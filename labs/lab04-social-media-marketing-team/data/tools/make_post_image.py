@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Make one 1080x1350 on-brand Kopi Kaki social image (offline, Pillow only).
-Usage: python tools/make_post_image.py --headline "Slow-brewed. Shiok cold." --sub "Gula Melaka Cold Brew · from 1 Dec" --out outputs/social/images/instagram.png"""
+Usage: python tools/make_post_image.py --headline "Slow-brewed. Shiok cold." --sub "Gula Melaka Cold Brew · from 1 Mar" --out outputs/social/images/instagram.png"""
 import argparse, os
 from PIL import Image, ImageDraw, ImageFont
 BROWN, GREEN, CREAM, AMBER = (91, 58, 41), (78, 138, 62), (246, 235, 217), (199, 120, 42)

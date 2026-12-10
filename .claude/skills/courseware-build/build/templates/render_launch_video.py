@@ -10,7 +10,7 @@ def font(size):
  raise RuntimeError('Install a scalable font or set a valid font path; do not render tiny fallback text.')
 def render(out):
  out.mkdir(parents=True,exist_ok=True)
- scenes=[('Heritage kopi.','Modern craft.','Kopi Kaki Co.'),('Gula Melaka','Cold Brew','SGD 6.80'),('Visit Kopi Kaki','1 December 2026','#ShiokColdBrew')]
+ scenes=[('Heritage kopi.','Modern craft.','Kopi Kaki Co.'),('Gula Melaka','Cold Brew','SGD 6.80'),('Visit Kopi Kaki','1 March 2027','#ShiokColdBrew')]
  for n,lines in enumerate(scenes):
   im=Image.new('RGB',(1080,1920),'#F6EBD9');d=ImageDraw.Draw(im)
   d.rounded_rectangle((100,120,980,1800),radius=60,fill='#5B3A29')

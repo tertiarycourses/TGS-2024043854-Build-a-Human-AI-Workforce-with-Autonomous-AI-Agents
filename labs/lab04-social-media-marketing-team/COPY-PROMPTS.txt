@@ -8,7 +8,7 @@ Hire my social media team as five bots and put them in one group chat. Workspace
 1. Create these five bots (Hermes profiles) by cloning your settings. Give each the name, title and description shown, and use its role file as its SOUL.md:
 - Rafi · Market Researcher · Finds launch angles, audience insights and facts for Kopi Kaki posts; cites the source file for every fact. (role file souls/rafi.SOUL.md)
 - Lin · LinkedIn Writer · Writes the founder's LinkedIn post: story, one proof point, call to action; professional Singapore English. (role file souls/lin.SOUL.md)
-- Farah · Facebook Writer · Writes the neighbourhood Facebook post: pop-up dates, the 1 Dec opening, friendly kopitiam voice. (role file souls/farah.SOUL.md)
+- Farah · Facebook Writer · Writes the neighbourhood Facebook post: pop-up dates, the 1 Mar opening, friendly kopitiam voice. (role file souls/farah.SOUL.md)
 - Ivy · Instagram Writer · Writes the Instagram hook, caption and hashtags, plus a one-line image brief. (role file souls/ivy.SOUL.md)
 - Pixel · Image Creator · Makes one on-brand 1080x1350 image per post and the review gallery that shows every post as it will look. (role file souls/pixel.SOUL.md)
 2. Create a group chat called 'Kopi Social Team' with all five bots.
@@ -21,7 +21,7 @@ Hi, I'm the founder of Kopi Kaki Co. In two sentences: what is your job on my ma
 
 [3] PROMPT — Post the brief and watch them hand off (15 min)  (paste into: Hermes Desktop → Kopi Social Team (group chat))
 ------------------------------------------------------------------------
-Team, we launch the Gula Melaka Cold Brew on 1 Dec 2026. Work in Desktop/kopi-kaki and follow AGENTS.md, brand-guide.md and compliance-rules.md.
+Team, we launch the Gula Melaka Cold Brew on 1 Mar 2027. Work in Desktop/kopi-kaki and follow AGENTS.md, brand-guide.md and compliance-rules.md.
 @rafi research first: write outputs/social/research.md with 3 launch angles, the top 3 things tasters loved (with review IDs) and 5 approved facts with their source file. Then hand off to @lin @farah @ivy.
 @lin write outputs/social/linkedin.md, @farah write outputs/social/facebook.md, @ivy write outputs/social/instagram.md — each from research.md and your own role file.
 Never post anything. If you are unsure about a fact, ask me with @user.

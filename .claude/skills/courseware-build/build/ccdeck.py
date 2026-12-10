@@ -374,9 +374,9 @@ def compare(D, kicker, title, left, right, sub=None, tipt=None):
     if tipt: tip(D, s, tipt, y=6.3)
     return s
 
-def table(D, kicker, title, head, body, sub=None, colw=None, tipt=None, size=11.5, dark=False, hi_col=None):
+def table(D, kicker, title, head, body, sub=None, colw=None, tipt=None, size=11.5, dark=False, hi_col=None, bottom=None):
     s = D.new(dark=dark); header(D, s, kicker, title, sub)
-    top = 2.4 if sub else 1.85; bot = 6.2 if tipt else 6.75
+    top = 2.4 if sub else 1.85; bot = bottom or (6.2 if tipt else 6.75)   # bottom: headroom for rows that wrap and grow
     nrows = len(body) + 1; ncols = len(head)
     colw = colw or [12.1 / ncols] * ncols
     tot = sum(colw); colw = [c * 12.1 / tot for c in colw]

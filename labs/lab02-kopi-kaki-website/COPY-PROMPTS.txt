@@ -13,7 +13,7 @@ Install these two skills from skills.sh for yourself: frontend-design from githu
 [3] PROMPT — Brief Mia like a design agency (15 min)  (paste into: Hermes Desktop — Mia, folder Desktop/kopi-kaki)
 ------------------------------------------------------------------------
 Use the frontend-design and web-design-guidelines skills. Build the Kopi Kaki Co. one-page website from website-brief.md.
-- Sections: hero (Gula Melaka Cold Brew, SGD 6.80, from 1 Dec 2026), our story (a startup founded in 2026), menu from product-catalogue.csv, pop-ups and the Tiong Bahru flagship, three short taster quotes from customer-reviews.csv (no names), app pre-order button, footer.
+- Sections: hero (Gula Melaka Cold Brew, SGD 6.80, from 1 Mar 2027), our story (a startup founded in 2026), menu from product-catalogue.csv, pop-ups and the Tiong Bahru flagship, three short taster quotes from customer-reviews.csv (no names), app pre-order button, footer.
 - Brand: colours and voice from brand-guide.md; use assets/kopi-kaki-logo.png and assets/cold-brew-product-card.png.
 - One self-contained outputs/website/index.html: inline CSS, no external libraries or fonts, responsive down to 375 px, accessible contrast.
 - No health or halal claims. Every price and date must match the source files.

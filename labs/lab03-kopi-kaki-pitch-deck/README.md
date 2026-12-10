@@ -8,7 +8,7 @@
 Use a presentation tool and a reviewed skill with one agent to produce a professional, editable deck; verify its facts and design before you accept it (LO2; PP Task 2).
 
 ## The business scenario
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Dec 2026 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. To open the flagship you need working capital, so you are pitching a bank relationship manager on Friday. You give Mia the campaign brief, the 60 tasting reviews from the pop-ups and the competitor list, plus a PPT tool and a presentation skill. She builds the deck; you check every number and approve it.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. To open the flagship you need working capital, so you are pitching a bank relationship manager on Friday. You give Mia the campaign brief, the 60 tasting reviews from the pop-ups and the competitor list, plus a PPT tool and a presentation skill. She builds the deck; you check every number and approve it.
 
 ## You will deliver
 - outputs/deck/kopi-kaki-pitch.pptx — 8–10 editable slides with one native chart
@@ -73,7 +73,7 @@ Start a New session in your kopi-kaki folder. This is the run you will screensho
 
 ```text
 Use the kopi-pitch-deck skill and python-pptx (from .office-venv in this folder). Build the Kopi Kaki Co. pitch deck for Friday's meeting with a bank relationship manager.
-- 8-10 slides: title · the problem · Gula Melaka Cold Brew (SGD 6.80, from 1 Dec 2026) · proof from the 60 pop-up tasting reviews (average rating and top themes with review IDs) · market and the 6 competitors · launch plan 17 Nov-14 Dec #ShiokColdBrew · KPIs (2,500 pre-orders, 8% engagement, 40,000 views) · budget SGD 15,000 · the ask (I will fill in the amount).
+- 8-10 slides: title · the problem · Gula Melaka Cold Brew (SGD 6.80, from 1 Mar 2027) · proof from the 60 pop-up tasting reviews (average rating and top themes with review IDs) · market and the 6 competitors · launch plan 15 Feb-14 Mar #ShiokColdBrew · KPIs (2,500 pre-orders, 8% engagement, 40,000 views) · budget SGD 15,000 · the ask (I will fill in the amount).
 - One NATIVE editable chart (ratings distribution or KPI targets), brand colours from brand-guide.md, the logo on the title slide.
 - Speaker notes: the source file for every number.
 Save outputs/deck/kopi-kaki-pitch.pptx. If LibreOffice is installed, also save outputs/deck/kopi-kaki-pitch.pdf and check every page for clipping or overlap. Write outputs/deck/qa-report.md, then open the deck for me.

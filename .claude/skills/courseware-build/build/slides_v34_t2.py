@@ -276,8 +276,8 @@ def website(D):
 
 def deck(D, T2S):
     flow(D, 'Topic 2 · Activity 3 · Single agent', 'A Pitch Deck Is a Decision Story', [
-        ('alert', 'Problem', 'Singapore office workers want kopi that tastes like home, cold.'), ('coffee', 'Product', 'Gula Melaka Cold Brew · SGD 6.80 · from 1 Dec.'),
-        ('star', 'Proof', '60 pop-up tasting reviews: average rating, top themes.'), ('map', 'Plan', '#ShiokColdBrew · 17 Nov–14 Dec · KPIs and budget.'),
+        ('alert', 'Problem', 'Singapore office workers want kopi that tastes like home, cold.'), ('coffee', 'Product', 'Gula Melaka Cold Brew · SGD 6.80 · from 1 Mar.'),
+        ('star', 'Proof', '60 pop-up tasting reviews: average rating, top themes.'), ('map', 'Plan', '#ShiokColdBrew · 15 Feb–14 Mar · KPIs and budget.'),
         ('target', 'Ask', 'What you need from the bank, and what it buys.')],
         sub='The kopi-pitch-deck skill gives Mia this order; python-pptx gives her editable slides and a native chart.',
         tipt='PP Task 2: ONE screenshot of Hermes Desktop showing your request and the finished deck.')

@@ -1,5 +1,16 @@
 # Courseware change history
 
+## v3.11 — 10 December 2026
+
+- **Topic 3: why AI teams fail, then try three of them.** After hub-and-spoke, task decomposition and subagents, a new slide names four failure modes, each with a Kopi Kaki example and a guard: wrong task decomposition, misunderstood human intent, the wrong task given to a sub-agent, and isolated sub-agents given the wrong context (Cemri et al., arXiv 2503.13657).
+- **Group activity (30 min, new lab `labs/group-activity-multi-agent-simulators/`).** The trainer demos the social media simulator; three groups then run the social media, customer support and animation simulators (https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/, links and QR codes on the slides) and report one failure point each. A live poll follows (https://alfredang.github.io/livepoll/?results=190243).
+- **Bonus: micro-drama with Meta Muse replaces Paperclip.** 4 to 7 episodes, each with a hook, a build-up and a twist; storyboard, character-set (body without the head, back, face close-up) and per-episode video prompts; demo story "Uncle Tan's Biggest Dream". The bonus opens with an example Short, *The $500 Dinner Date* (Cortexa Films), playable in PowerPoint. New lab `labs/bonus-micro-drama-meta-muse/`; the Paperclip lab is removed.
+- **Activity 5 result slide plays the real videos.** The two static frames are replaced by the trainer's two Kopi Kaki clips (10 s hero shot, 20 s explainer), embedded as MP4s that play on click. Both clips still say "from 1 Dec 2026"; the speaker notes point this out.
+- **Kopi Kaki launch moved to 1 March 2027** (campaign 15 Feb to 14 Mar 2027) across slides, labs, data, LG and LP. Trainer screenshots and the two clips keep their original dates.
+- Day 2 re-timed inside LU2 and LU3; LU hours unchanged. 171 slides (4 added).
+- README: simulator link, new date, micro-drama bonus and group-activity row. Sources page drops Paperclip and adds Meta AI, the simulators, the failure-mode paper and the example Short.
+- FG and AP v17: slide ranges re-read; Paperclip removed from the facilitation notes; the appendix copies assessment v8 (7 Dec 2026: version label and grade wording only; questions, K/A codes and rubric unchanged).
+
 ## v3.10 — 12 November 2026
 
 - **The trainer's new Hermes Desktop screenshots, each on its own explained slide.**

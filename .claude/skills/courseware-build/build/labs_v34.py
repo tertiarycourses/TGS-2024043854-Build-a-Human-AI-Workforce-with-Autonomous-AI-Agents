@@ -8,9 +8,10 @@ Topic 3  AI marketing teams Activity 4  Five named bots in one group chat write 
                             Activity 5  One prompt builds a video team on a Kanban board (PP Task 3)
                             Activity 6  Scheduled jobs auto-generate next week's posts and video drafts
 v3.5: no command lines for learners — every step is a Desktop click or a prompt the agent carries out.
-Bonus    One-person company Paperclip: CEO -> Chief of Staff -> marketing team -> the video; compare with Hermes Kanban
+Topic 3  Group activity      Three multi-agent simulators (social media, customer support, animation), one per group (v3.11)
+Bonus    Micro-drama with Meta Muse: storyboard (hook, build-up, twist), character set, one prompt per episode (v3.11; replaces Paperclip)
 
-Every lab carries `label` (shown to learners) and `code` (file names): Lab 1..6, "Setup" (S2) and "Bonus" (B).
+Every lab carries `label` (shown to learners) and `code` (file names): Lab 1..6, "Setup" (S2), "Group Activity" (GA) and "Bonus" (B).
 Facts that change with vendor releases live in F (checked 31 Oct 2026 against official docs; see SOURCES).
 """
 from copy import deepcopy
@@ -25,7 +26,7 @@ F = dict(
 SOURCES = []   # (title, url) — filled with the verified official sources
 
 STORY = ("You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on "
-         "1 Dec 2026 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take "
+         "1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take "
          "app pre-orders. Your team is two baristas — and the AI agents you set up in this course.")
 
 def lab(**k):
@@ -67,7 +68,7 @@ def act2():
  short="Website · single agent", minutes=45, paradigm="Single agent + installed UX skills",
  hook="A startup without a website does not exist. Ask Mia to install two UX skills from skills.sh, then let her design, build and test your one-page site in 45 minutes.",
  scenario=STORY + " Customers who taste the cold brew at a pop-up search for you that evening — and find nothing. You need a one-page site "
-          "before the flagship opens: hero, menu, the 1 Dec launch, pop-up locations and an app pre-order button. You have no designer, so you "
+          "before the flagship opens: hero, menu, the 1 Mar launch, pop-up locations and an app pre-order button. You have no designer, so you "
           "install design skills and brief Mia like an agency.",
  objective="Install third-party UX skills after reviewing their source, use them to brief a single agent, and judge the result against the brand guide (LO2).",
  deliverables=["outputs/website/index.html — responsive one-page Kopi Kaki site (hero, menu, launch, pop-ups, pre-order CTA)",
@@ -193,32 +194,62 @@ def act6():
  check="Scheduled jobs lists both jobs with the right times, each test run produced drafts and a Telegram message, and nothing was published without your approval.",
  steps=[], verify=[], trouble=[], challenge="")
 
-# ============================================================== Bonus · Paperclip one-person company
+# ============================================================== v3.11 · Topic 3 group activity: three multi-agent simulators
+SIM_URL = "https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/"
+
+def group_sims():
+    return lab(
+ num=9, code="GA", label="Group Activity", day=2, topic=3, slug="group-activity-multi-agent-simulators", icon="users",
+ title="Multi-Agent Simulators: Three Teams, Three Groups",
+ short="Group · Simulators", minutes=30, paradigm="A coordinator and named specialists; you approve",
+ hook="Watch a coordinator split one request, hand it to named specialists and bring it back for your approval. Then catch the moment it could go wrong.",
+ scenario=STORY + " Before you hire five bots for real in Activity 4, you watch three permanent agent teams work in a browser simulator: "
+          "a social media marketing team, a customer support desk and an animation studio. The trainer runs the social media team first; "
+          "then the class splits into three groups, one team each, and every group reports where its coordinator could fail.",
+ objective="Observe how a coordinator agent decomposes a request, routes work to specialist agents and returns it for human approval, and spot the "
+           "four multi-agent failure points in a running team (LO2).",
+ deliverables=["One run of your group's simulator to the approval step (demo mode is enough)",
+               "A screenshot of your team mid-run, with two or more robots working at once",
+               "notes.md: the coordinator, the specialists, who worked in parallel, where you approved, and one place the team could fail",
+               "A one-minute report-back to the class"],
+ agents="3 permanent teams, each run by a coordinator: Mia's social team, Tara's support desk, Remy's animation studio",
+ human="You send the request, approve, ask for changes or reject; your group names the riskiest hand-off",
+ concepts=["Coordinator (hub) and specialists (spokes): one plan, many hand-offs",
+           "Permanent team: the same named agents, roles and rules on every request",
+           "Parallel where jobs are independent, in sequence where one needs another's output",
+           "The four failure points: wrong split, misread intent, wrong assignment, wrong context"],
+ flow=[("film", "Watch", "Trainer demo: the social team.", "human"), ("users", "Split up", "Three groups, one simulator each.", "human"),
+       ("chat", "Request", "Type your group's request.", "human"), ("network", "Team works", "Coordinator plans; robots hand off.", "agent"),
+       ("alert", "Spot it", "Where could it fail?", "human"), ("megaphone", "Report", "One minute per group.", "human")],
+ check="Each group ran its simulator to the approval step, can name the coordinator and the parallel agents, and named one realistic failure point and its guard.",
+ steps=[], verify=[], trouble=[], challenge="")
+
+# ============================================================== v3.11 · Bonus: micro-drama with Meta Muse (replaces the Paperclip one-person company)
 def bonus():
     return lab(
- num=7, code="B", label="Bonus Lab", day=2, topic=4, slug="bonus-paperclip-one-person-company", icon="building",
- title="Paperclip: Run Kopi Kaki as a One-Person Company",
- short="Bonus · Paperclip OPC", minutes=60, paradigm="AI company with an org chart, governed by you",
- hook="You are the only human. A CEO agent hires a Chief of Staff, the Chief of Staff hires the marketing team, and you approve every hire from the Board seat.",
- scenario=STORY + " You have proved that agents can do the work. Now you decide to run Kopi Kaki as a one-person company (OPC): "
-          "you sit on the Board, and an AI CEO runs the day-to-day. You set up Paperclip, write the CEO's instructions, and let the CEO hire a "
-          "Chief of Staff, who hires the marketing team. Then you give the team the same launch-video brief as Activity 5 and compare.",
- objective="Set up a governed AI company with an org chart, hiring approvals and budgets, and compare it with the Hermes Kanban team (LO3).",
- deliverables=["Paperclip running at http://localhost:3100 with the company 'Kopi Kaki Co.'",
-               "CEO agent with written instructions; a Chief of Staff hired through Board approval",
-               "Marketing team hired by the Chief of Staff (researcher, writers, image creator, video producer, reviewer)",
-               "Org chart screenshot: Board → CEO → Chief of Staff → team",
-               "The launch-video task delivered by the team, and comparison.md: Paperclip vs Hermes Kanban"],
- agents="CEO → Chief of Staff → 6 marketing agents", human="You are the Board: write the mission, approve hires and budgets, accept the video",
- data=["pc_company", "brand", "brief", "compliance", "video_qa"],
- concepts=["OPC: one human founder, an AI workforce, governance by design",
-           "Paperclip = the company; agents = employees; you = the Board",
-           "Delegated hiring: managers propose, the Board approves",
-           "Kanban organises tasks; Paperclip organises people, budgets and reporting lines"],
- flow=[("server", "Install", "Ask Mia to install it.", "agent"), ("building", "Company", "Kopi Kaki Co., mission, budget.", "human"),
-       ("briefcase", "CEO", "Instructions + task: hire a Chief of Staff.", "human"), ("users", "Chief of Staff", "Hires the marketing team.", "agent"),
-       ("org", "Org chart", "Board → CEO → CoS → team.", "human"), ("film", "Deliver", "Team makes the video; you compare.", "agent")],
- check="The org chart shows Board → CEO → Chief of Staff → marketing team, every hire has a Board approval, and comparison.md answers when to use Kanban and when to use Paperclip.",
+ num=7, code="B", label="Bonus Lab", day=2, topic=4, slug="bonus-micro-drama-meta-muse", icon="film",
+ title="Micro-Drama: a 4 to 7 Episode Series with Meta Muse",
+ short="Bonus · Micro-drama", minutes=60, paradigm="One storyboard, one character set, one prompt per episode",
+ hook="An old man flies into Singapore to find the biggest dream of his life. A million dollars? No. A mansion? No. A sports car? No. Five episodes later you find out.",
+ scenario=STORY + " Your launch needs a story people binge, not another ad. You write a micro-drama: 4 to 7 vertical episodes of about "
+          "10 seconds, each with a hook, a build-up and a twist. Meta Muse writes the storyboard, draws a character set so the hero looks "
+          "the same in every clip, and films one episode per prompt. The demo: an old man's biggest dream turns out to be a Gula Melaka Cold Brew.",
+ objective="Use an AI assistant (Meta Muse) to plan and produce a consistent multi-episode video story, and judge where the AI output still needs a human edit (LO1).",
+ deliverables=["storyboard.md: 4 to 7 episodes, each with a hook, a build-up and a twist",
+               "One character set per recurring character: body without the head, the back, a close-up of the face",
+               "4 to 7 episode clips (9:16, about 10 seconds) made with the character set attached",
+               "One link (YouTube Unlisted or a shared folder), or the storyboard and the set if the video tool runs out of time"],
+ agents="Meta Muse (Meta AI): storyboard writer, character designer and video maker",
+ human="You pick the story, approve the storyboard, check every clip for continuity and facts, and decide what is shared",
+ data=["brand", "brief", "compliance"],
+ concepts=["Every episode: hook (first 2 seconds), build-up (raise the stakes), twist (the reason to watch the next one)",
+           "Across the series: episode 1 is the hook, the middle episodes build up, the last episode is the twist",
+           "Character set: three panels keep the face, hair and clothes the same from clip to clip",
+           "One prompt per episode, the set attached; facts only from the campaign brief; fictional people only"],
+ flow=[("pen", "Storyboard", "Hook · build-up · twist per episode.", "agent"), ("user", "Approve", "Cut, reorder, check facts.", "human"),
+       ("image", "Character set", "Body · back · face close-up.", "agent"), ("film", "Episodes", "One prompt per episode, set attached.", "agent"),
+       ("eyecheck", "Review", "Continuity, facts, no claims.", "human"), ("send", "Share", "Unlisted link to the team.", "human")],
+ check="The storyboard has a hook, build-up and twist for every episode, the hero looks the same in every clip, and every fact on screen matches the campaign brief.",
  steps=[], verify=[], trouble=[], challenge="")
 
 
@@ -243,7 +274,7 @@ def apply(labs, raw):
                          .replace("Own assistant image A", "Your PP Task 1 screenshot"))
                 st[k] = re.sub(r" You will add a Hermes art[^.]*\.", "", st[k])
     from labs_v34_steps import fill
-    out = [a1, setup_t2(), act2(), act3(), act4(), act5(), act6(), bonus()]
-    for L in out: L.setdefault('lo', {'02': 'LO2', '03': 'LO2', '04': 'LO2', '05': 'LO3', '06': 'LO3', 'B': 'LO3'}.get(L['code'], 'LO1'))
+    out = [a1, setup_t2(), act2(), act3(), group_sims(), act4(), act5(), act6(), bonus()]
+    for L in out: L.setdefault('lo', {'02': 'LO2', '03': 'LO2', '04': 'LO2', '05': 'LO3', '06': 'LO3', 'GA': 'LO2', 'B': 'LO1'}.get(L['code'], 'LO1'))
     fill(out, raw)
     labs[:] = out

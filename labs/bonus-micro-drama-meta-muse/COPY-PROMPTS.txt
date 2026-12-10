@@ -1,0 +1,34 @@
+BONUS LAB — Micro-Drama: a 4 to 7 Episode Series with Meta Muse
+Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
+========================================================================
+
+[1] PROMPT — Write the storyboard (10 min)  (paste into: Meta Muse chat (attach campaign-brief.md if your app accepts files))
+------------------------------------------------------------------------
+You are a micro-drama writer. Write the storyboard for a [5]-episode vertical micro-drama (9:16, about 10 seconds per episode) for [Kopi Kaki's Gula Melaka Cold Brew launch].
+Premise: [an old man flies into Singapore to find the biggest dream of his life; the twist is that his dream is a cup of Gula Melaka Cold Brew].
+Every episode has three beats: HOOK (the first 2 seconds: a line or image that stops the scroll), BUILD-UP (raise the stakes), TWIST (an ending that makes people watch the next episode).
+Across the series: episode 1 is the hook, the middle episodes build up, the last episode is the big twist.
+For each episode give: title, setting, characters, the three beats as shots, one line of dialogue, and on-screen text of 6 words or fewer.
+Facts (use only these): [Gula Melaka Cold Brew, SGD 6.80, Kopi Kaki Tiong Bahru flagship, opens 1 Mar 2027, #ShiokColdBrew].
+Rules: fictional people only; no health or halal claims; no other brands. Return a table, one row per episode.
+
+[2] PROMPT — Make the character set (8 min)  (paste into: Meta Muse chat)
+------------------------------------------------------------------------
+Create a character set for [Uncle Tan]: [a 78-year-old man from Melaka, thin and slightly stooped, short white hair, kind wrinkled smile, white singlet under an open short-sleeved blue checked shirt, grey slacks, brown sandals, carrying an old brown leather suitcase].
+One image, three panels side by side on a plain light grey background:
+1. Full body from the neck down, WITHOUT the head, front view.
+2. Full body from the back.
+3. A close-up of the face, front view, gentle smile.
+Same clothes, colours and proportions in all three panels. Photorealistic, soft daylight, no text.
+
+[3] PROMPT — Film one episode per prompt (25 min)  (paste into: Meta Muse chat, character set attached)
+------------------------------------------------------------------------
+Create episode [5] of [5] of the micro-drama '[Uncle Tan's Biggest Dream]': vertical 9:16, about 10 seconds.
+Use the attached character set for [Uncle Tan]: keep the same face, hair, clothes and suitcase.
+Setting: [Kopi Kaki's Tiong Bahru flagship on opening morning, 1 Mar 2027].
+HOOK (0-3 s): [he stops outside the cafe and sniffs the air].
+BUILD-UP (3-7 s): [a barista pours gula melaka syrup and coconut cream over cold brew; he takes the first sip].
+TWIST (7-10 s): [he smiles, eyes wet, and says the line].
+Dialogue: '[YES. This is my biggest dream.]'
+On-screen text: '[Gula Melaka Cold Brew · from 1 Mar]'
+Style: cinematic, warm Singapore daylight, natural colour. No other brands, no health claims.

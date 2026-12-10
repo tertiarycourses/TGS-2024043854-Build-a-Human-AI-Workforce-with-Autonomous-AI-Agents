@@ -18,7 +18,8 @@ from data_labs import LABS
 import workflow_visuals
 workflow_visuals.build()
 import prodoc
-from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310
+import labs_v34_steps as _ST
+from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311
 
 def _find_repo(start):
     env = os.environ.get("COURSE_REPO")
@@ -58,7 +59,7 @@ h2("Course Structure")
 table(["Topic", "Day", "What you do"], [
     ("1 · " + C.TOPICS[0]["title"], "Day 1 AM", "; ".join(C.TOPICS[0]["items"]) + "; Activity 1: join Meta Muse with the trainer’s invite code and set up an OpenAI Dot"),
     ("2 · " + C.TOPICS[1]["title"], "Day 1 PM", "Topic 2 setup in Hermes Desktop (model, Telegram QR, voice, tools, skills, Firecrawl, Gmail connector, scheduled jobs) + Activity 2 website + Activity 3 pitch deck, each by a single agent (PP Task 2)"),
-    ("3 · " + C.TOPICS[2]["title"], "Day 2", "Activity 4 five bots in a group chat + Activity 5 Kanban video team (PP Task 3) + Activity 6 content crons, AI security; bonus: Paperclip one-person company")])
+    ("3 · " + C.TOPICS[2]["title"], "Day 2", "Four ways an AI team fails; group activity on three multi-agent simulators and a live poll; Activity 4 five bots in a group chat + Activity 5 Kanban video team (PP Task 3) + Activity 6 content crons, AI security; bonus: micro-drama with Meta Muse")])
 h2("How to Use the Lab Materials")
 numbered(["Download the course repository (Code → Download ZIP) and unzip it.",
           "Open prompts/index.html in your browser. Pick a lab, click Copy and paste the prompt into Hermes Desktop (or the app the page names). It works offline.",
@@ -112,7 +113,7 @@ img(os.path.join(SHOTS, "topic1", "patterns-strip.jpg"), "The five collaboration
 table(["Scenario","How it works","Where you see it today"],[
  ("1 · One human, one AI agent","Use case: personal assistant. Your own chief of staff that never clocks off. It works through your inbox and calendar overnight and has a brief, a clash and a draft ready by morning. Let it read and draft; you keep the Send button.","Always-on assistants: OpenAI Dots, Meta Muse, Grok Bot, Claude Duet, Manus Cue (Activity 1); your Hermes agent's 8:00 inbox summary on Telegram (Activity 2); an assistant that flags a calendar clash before you accept."),
  ("2 · Multiple humans, one AI agent","Use case: chatbot and customer service. One agent on the front line answers every customer at once, clears the routine questions and hands the tricky ones to a person.","Tertiary Infotech Academy's WhatsApp Business account (try it below); Klarna's AI assistant, 2.3 million chats in its first month, two-thirds of its customer service chats (Klarna, 27 Feb 2024); a helpdesk bot in a staff group chat."),
- ("3 · One human, multiple AI agents","Use case: one-person company. You are the only human on the payroll; specialist agents do the jobs a startup would hire for and work in parallel while you approve the hand-offs.","A Paperclip company where a CEO agent hires a Chief of Staff, who hires the marketing team (bonus topic); five Hermes agents making the Day 2 video on a Kanban board (Activity 5); six Hermes profiles running a YouTube channel."),
+ ("3 · One human, multiple AI agents","Use case: one-person company. You are the only human on the payroll; specialist agents do the jobs a startup would hire for and work in parallel while you approve the hand-offs.","The three multi-agent simulators in Topic 3 (a social media team, a support desk and an animation studio, each run by a coordinator); five Hermes agents making the Day 2 video on a Kanban board (Activity 5); six Hermes profiles running a YouTube channel."),
  ("4 · Multiple humans, multiple AI agents","A whole organisation runs on agents: many people build and run their own, all aimed at shared goals.","Singapore public healthcare: 80,000+ staff built 12,000+ AgentSea agents; Stanford's virtual biotech of 37,000 AI scientist agents; a department Kanban board where each card has a human owner and an agent assignee."),
  ("5 · Inter-company collaboration","Your agent negotiates with their agent. Requests, quotes and data cross the company wall, and people on both sides sign off.","Grok Bots with their own @mail.grokbot.com inbox, where an outside company's email can start a routine; Meta Muse working with Singapore partners such as Grab and Singapore Airlines; Manus Cue agents with their own email, phone and wallet dealing with outside businesses.")])
 p("Real examples shown in class: an assistant flagging a weekend schedule clash (scenario 1), an OpenClaw agent in a trainers' group chat reassigning a course run and reporting a blocker (scenario 2), and six Hermes profiles running a YouTube channel (scenario 3). Third-party names in these screenshots are blurred. As scenarios scale, govern them with named owners, permissions for each role and an audit trail, and treat anything from another company's agent as untrusted until a person verifies it.")
@@ -192,7 +193,8 @@ LAB_SHOTS = {"01": ("workflows/activity-01.png", "Activity 1 workflow model — 
              "04": ("screenshots/desktop/bot-group-chat.png", "A bot group chat in Hermes Desktop (trainer's test room); yours is the Kopi Social Team"),
              "06": ("screenshots/desktop/scheduled-jobs.png", "Scheduled jobs: frequency, next run, prompt, Pause and Trigger now"),
              "05": ("screenshots/desktop/kanban-voiceover-running.png", "The trainer's Activity 5 board: voice-over running after the HUMAN script approval. PP Task 3 uses your own board and video"),
-             "B": ("paperclip/org-chart.png", "Paperclip org chart (trainer's demo company); yours shows Board → CEO → Chief of Staff → team")}
+             "GA": ("simulators/social-working.png", "The social media simulator mid-run: Mia (coordinator) has handed the topic to the team; robots show Working, Done or Waiting for you"),
+             "B": ("microdrama/hr-manager-sheet.jpg", "A character set: body without the head, the back, a close-up of the face (from our programmer series)")}
 
 
 def lab_section(L):
@@ -349,14 +351,30 @@ p("**Hand-offs in practice.** “My order arrived damaged. I need a replacement.
   "a customer agent confirms the fix. Each hands a structured message to the next. At Kopi Kaki the same four hand-offs handle “My cold brew pre-order arrived spilled”, with refunds above SGD 20 waiting for you.")
 p("**Task decomposition** turns one large objective into smaller, specialised tasks that subagents can do on their own: understand the request, identify logical subtasks, assign responsibilities, and make sure the outputs can be combined later. Ask five questions in order:")
 table(["Step", "Question", "Answered for Kopi Kaki (Activity 5)"], [
-    ("1 · Understand the primary objective", "What is the user actually asking for?", "A 20-second cold brew launch video you can post on 1 Dec"),
+    ("1 · Understand the primary objective", "What is the user actually asking for?", "A 20-second cold brew launch video you can post on 1 Mar"),
     ("2 · Identify independent subtasks", "Which parts can be separated cleanly?", "Research, script, voice-over, render and review"),
     ("3 · Assign specialisation", "Which subagent is best suited for each task?", "video-researcher, scriptwriter, voice-over, video-producer, video-reviewer"),
     ("4 · Define expected outputs", "What should each subagent return?", "research.md, script.md, the narration, the MP4, review notes"),
     ("5 · Plan aggregation", "How will the coordinator combine the results?", "Mia follows the board; your two HUMAN cards close each stage")])
 p("**Subagents.** A coordinator spawns a subagent through a task tool; in Hermes that tool is delegate_task. The subagent starts with a completely fresh conversation: it knows only the goal and context the coordinator writes, it inherits the coordinator's enabled tools, and only its final summary comes back. Hermes runs up to 10 subagents at once by default. Subagents are temporary helpers for one job; your named bots (Rafi and the team) and the video agents are profiles that stay, with their own role, memory and chat.")
 src("Hermes subagent delegation (checked 31 Oct 2026): https://hermes-agent.nousresearch.com/docs/user-guide/features/delegation")
-h2("3.3 Bots and group chats")
+h2("3.3 Four ways an AI team fails")
+p("A team of agents is not automatically better than one. UC Berkeley researchers traced more than 1,600 runs of 7 multi-agent frameworks and found 14 distinct failure modes, grouped as system-design problems, misalignment between agents and weak verification. Four of them bite first, and all four start at the coordinator:")
+table(["Failure", "At Kopi Kaki", "Your guard"], [
+    ("1 · Wrong task decomposition — the coordinator splits the job wrong", "Mia cuts the launch video into research, script and render and drops the reviewer card; the MP4 reaches you with a health claim in scene 3.", "Read the board before anyone starts: one card per subtask, a reviewer and your HUMAN card."),
+    ("2 · Misunderstood human intent — the coordinator misreads what you meant", "You ask for a teaser for office workers; Mia hears 'launch ad' and the team pushes SHIOK20 two weeks before the opening.", "Make the coordinator restate the goal and the 'done when' before it splits the work."),
+    ("3 · Wrong task assignment — the right task lands on the wrong agent", "The Instagram brief goes to Lin, the LinkedIn writer: 150 formal words and three hashtags under a photo.", "One role file per bot and a named owner on every task."),
+    ("4 · Isolated agents, wrong context — specialists work blind", "A subagent starts with a blank memory; Mia forwards last month's brief and the script says 'from 1 Dec'. The launch is 1 Mar 2027.", "Hand over the source files, not a summary; the reviewer checks against the same files.")])
+src("Cemri et al., 'Why Do Multi-Agent LLM Systems Fail?', UC Berkeley, arXiv 2503.13657 (2025; NeurIPS 2025): https://arxiv.org/abs/2503.13657")
+h2("3.4 Group activity: three multi-agent simulators, then a live poll")
+p(f"The trainer first runs the social media simulator: one request goes to Mia (coordinator), Rafi researches, Lin, Farah and Ivy write in parallel, Pixel draws, and the posts wait for your decision. Then the class splits into three groups, one simulator each, and every group names one of the four failure points in its team and the guard that would catch it. Simulators: {C.SIM_URL} (demo mode needs no key).")
+table(["Group", "Simulator", "Coordinator", "Specialists"], [
+    ("1", "Social media marketing team", "Mia", "Rafi (research), Lin (LinkedIn), Farah (Facebook), Ivy (Instagram), Pixel (images)"),
+    ("2", "Customer support team", "Tara (triage)", "Kai (knowledge base), Omar (orders and billing), Dex (technical), Joy (tone and QA)"),
+    ("3", "Animation studio", "Remy (director)", "Quill (script), Coco (characters), Sketch (storyboard), Echo (sound), Flip (animation), Splice (editing)")])
+p(f"**Live poll.** After the report-back, vote: how likely is it that humans and AI agents will work side by side as one team in your workplace by 2027? Join at {C.POLL_JOIN} (room {C.POLL_CODE}); the trainer shows the live results.")
+lab_section(LAB["GA"])
+h2("3.5 Bots and group chats")
 bullets(["Bot — a Hermes agent with a name you can @mention: its own role, model, memory and skills, and one permanent Bot Chat. You can hire one by hand in the Bots tab → New Agent (Name, Title, Description; Advanced takes its role file as Custom SOUL.md), but in Activity 4 one prompt to Mia hires the whole team, each bot with its role file as its SOUL.md. Right-click → Edit Profile gives a bot an avatar.",
          "Group chat — a room for 2–6 bots. Mia creates Kopi Social Team in the same hiring prompt; by hand, right-click a bot → Manage groups → create one. Your message starts up to three rounds of bot turns; bots hand work to each other with @name and ask you with @user. Built-in caps (3 rounds, 10 messages per send) stop a room from spinning; Stop, Rename and Disband are in the room header.",
          "Activity 4 team: Rafi (Market Researcher), Lin (LinkedIn Writer), Farah (Facebook Writer), Ivy (Instagram Writer) and Pixel (Image Creator), hired by one prompt to Mia (the same method as the Activity 5 video team) and placed in the group 'Kopi Social Team'. You approve every post."])
@@ -365,7 +383,7 @@ img(os.path.join(SHOTS, "screenshots", "desktop", "social-team-created.png"), "O
 img(os.path.join(SHOTS, "screenshots", "desktop", "social-posts-approved.png"), "What the team shipped: Lin's LinkedIn founder story, Farah's Facebook post (edited, then re-approved) and Ivy's Instagram post, each with its compliance checks C1–C9 (trainer's run)", 5.6)
 img(os.path.join(SHOTS, "screenshots", "desktop", "bot-edit-profile.png"), "Edit Profile: avatar (Bot, Generate, Upload, Pet), title and description", 4.4)
 lab_section(LAB["04"])
-h2("3.4 Video skills and tools, and the Kanban board")
+h2("3.6 Video skills and tools, and the Kanban board")
 table(["Tool", "How it makes video", "How to install"], [
     ("HyperFrames (HeyGen)", "HTML/CSS + GSAP timing → MP4; lint, snapshot, preview, render", "Ask Mia to install the official hyperframes skill and check what it needs"),
     ("Remotion", "React components → MP4; strong for templated videos at scale", "Capabilities → Skills → search 'remotion'"),
@@ -378,7 +396,7 @@ img(os.path.join(SHOTS, "screenshots", "desktop", "kanban-render-ready.png"), "V
 img(os.path.join(SHOTS, "screenshots", "desktop", "kanban-blocked-notice.png"), "Blocked means it's your turn: both HUMAN cards wait in BLOCKED from the start and Desktop pops Task blocked — needs your input (trainer's run)", 5.6)
 img(os.path.join(SHOTS, "screenshots", "desktop", "kanban-review-running.png"), "Five cards done, one decision left: the reviewer checks final.mp4 while HUMAN: approve the exact video stays BLOCKED for you (trainer's run)", 5.6)
 img(os.path.join(SHOTS, "screenshots", "desktop", "video-frame-01.png"), "Scene 1 of the rendered vertical how-to video in the reviewer's preview (trainer's run)", 2.4)
-h2("3.5 Grounding: RAG versus a standard LLM")
+h2("3.7 Grounding: RAG versus a standard LLM")
 p("A standard LLM answers from what it learned: fluent and cheap, but it does not know your price, dates or latest policy and can state a wrong fact confidently. A retrieval-augmented (RAG) system answers from passages it retrieved, "
   "quotes the approved source and its version, and says INSUFFICIENT EVIDENCE when nothing supports a claim — but it needs source owners, indexing, access control and refresh. "
   "In Activity 5 the researcher writes claim | source file | exact quote: that table is your RAG audit trail.")
@@ -390,16 +408,16 @@ table(["Test", "Example question", "Correct behaviour"], [
 p("Maintenance is part of feasibility: when a source changes, refresh the index, retire the obsolete version, re-run the four tests and re-review everything that quoted it. Evaluate retrieval by relevance, support, latency and cost — not fluency. "
   "A regulated business (bank, insurer, clinic) adds a named source owner, per-document access control and an audit log of every refresh.")
 lab_section(LAB["05"])
-h2("3.6 Activity 6 — crons make next week's content")
+h2("3.8 Activity 6 — crons make next week's content")
 p("A cron (scheduled job) starts the team's work without you: every Monday at 9:00 the week's three social drafts, every Friday at 10:00 a new video run on the Kanban board. "
   "Automate the start of the work, never the approval: drafts wait for your APPROVE, the video still stops at both HUMAN gates. Test every job with Trigger now, pause what you cannot watch, and log what each job produced in cron-log.md.")
 img(os.path.join(SHOTS, "screenshots", "desktop", "cron-weekly-video.png"), "Scheduled jobs → Weekly video draft: 0 10 * * 5 (every Friday 10:00), delivered to Telegram, draft-only with fresh approval each run; Trigger now and Pause at the top (trainer screenshot)", 5.6)
 lab_section(LAB["06"])
-h2("3.7 Evaluate and improve the team")
+h2("3.9 Evaluate and improve the team")
 table(["Metric", "What to measure"], [("Cycle time", "Brief to accepted output, including reviews and retries"), ("First-pass acceptance", "Share of outputs approved without revision"),
       ("Cost per accepted item", "Model and tool spend plus review minutes"), ("Defect rate", "Fact, brand and video-quality failures, counted separately")])
 p("Measure the same four numbers before and after any change to a skill, a SOUL.md or the team; keep a change only when the measured benefit exceeds its overhead. Compare the team with the agency quote (SGD 3,000 and two weeks) including your own review time.")
-h2("3.8 Five principles of AI security")
+h2("3.10 Five principles of AI security")
 table(["Principle", "Question", "Rule"], [
     ("Data Control", "What AI can see", "Classify your data (public, internal, confidential) and decide exactly which data the AI may access."),
     ("Permission Control", "What AI can do", "Grant only the rights needed — read, write, edit, delete. Ask before anything destructive."),
@@ -408,20 +426,24 @@ table(["Principle", "Question", "Rule"], [
     ("Right-Sized Models", "Not the most powerful", "The smallest model that does the job has less autonomy and risk.")])
 p("In Hermes: a read-only Gmail connector, the Telegram approved-users list, @user questions in group chats, HUMAN Kanban cards, run history and file fingerprints, and a smaller model per bot.")
 
-h1("Bonus Topic (optional) — Paperclip: Kopi Kaki as a One-Person Company")
-p("Kopi Kaki Co. decides to run as a one-person company (OPC): you are the founder, the Board and the only human. Paperclip (open source, github.com/paperclipai/paperclip) runs a company of AI agents — org chart, job titles, "
-  "reporting lines, budgets, tasks and an approval inbox. Hermes Kanban organises tasks; Paperclip organises people. Its agents run on CLIs you already have (Hermes, Claude Code, Codex or Gemini CLI) as adapters.")
-bullets(["Install: ask Mia to install and start Paperclip (she runs its one-line onboarder for you), then open http://localhost:3100. Node.js 24.11+ must be on the laptop.",
-         "Set up the company: Kopi Kaki Co., the mission, a USD 60/month training budget, and Settings → General → Hiring → 'Require board approval for new hires' ON.",
-         "Set up the CEO (Ava): ask Mia to set her role to CEO (Paperclip has no Role field), then paste her written instructions into AGENTS.md; her first task is to hire a Chief of Staff.",
-         "The Chief of Staff hires the marketing team — researcher, social copywriter, image creator, video producer, voice-over artist and an independent content reviewer — each through your Board approval.",
-         "Show the org chart: Board → CEO → Chief of Staff → team. Then give the team the Activity 5 video brief and compare the result with your Hermes Kanban team."])
-img(os.path.join(SHOTS, "paperclip", "dashboard.png"), "Paperclip dashboard at http://localhost:3100 (trainer's demo company)", 5.2)
-table(["", "Hermes Kanban team (Activity 5)", "Paperclip company (bonus)"], [
-    ("Who breaks down the work", "You create every card and parent", "The CEO and Chief of Staff create tasks"),
-    ("Who decides the team", "You (one prompt to Mia) create the agents", "Managers propose hires; you approve"),
-    ("Control", "HUMAN cards on the board", "Approval inbox, budgets, hiring gate"),
-    ("Best for", "A known pipeline you want to run exactly", "An ongoing operation you want to delegate and govern")])
+h1("Bonus Topic (optional) — " + C.BONUS["title"].split("— ", 1)[1])
+p("Your launch needs a story people binge, not another ad. A **micro-drama** is a short series of vertical episodes (9:16, about 10 seconds each). "
+  "Meta Muse — the Meta AI assistant you joined in Activity 1 — writes the storyboard, draws a character set and films one episode per prompt. You approve every step."
+  " To see the format first, watch *The $500 Dinner Date* (Cortexa Films, YouTube Shorts): https://www.youtube.com/shorts/HY3TKF94IW8 and spot its hook, build-up and twist.")
+h2("B.1 Hook, build-up, twist")
+table(["Beat", "Time in an episode", "Job", "Across the series"], [
+    ("Hook", "0–2 s", "Stop the scroll: a strange line, a face, a question", "Episode 1 hooks the whole series"),
+    ("Build-up", "2–7 s", "Raise the stakes: an offer, a choice, a crowd", "The middle episodes build up"),
+    ("Twist", "7–10 s", "Turn it: a refusal, a reveal, a cliff-hanger", "The last episode is the big twist")])
+h2("B.2 Trainer demo: Uncle Tan's Biggest Dream")
+p("An old man (Uncle Tan, a fictional 78-year-old from Melaka) flies into Singapore to find the biggest dream of his life. Three dreams are offered and refused; the last one is a Gula Melaka Cold Brew at Kopi Kaki.")
+table(["Ep", "Title", "Hook", "Build-up", "Twist"], [(str(i + 1), t, h, bu, tw) for i, (t, h, bu, tw) in enumerate(_ST.DEMO_EPISODES)])
+h2("B.3 The three prompts")
+bullets(["**Storyboard prompt** — the whole series in one table: for each episode a hook, a build-up, a twist, one line of dialogue and on-screen text of six words or fewer. Facts come only from campaign-brief.md.",
+         "**Character set prompt** — one image, three panels on a plain background: (1) the full body from the neck down, without the head; (2) the full body from the back; (3) a close-up of the face. Make one set per recurring character and attach it to every episode so the face, clothes and props stay the same.",
+         "**Episode prompt** — one prompt per episode, the character set attached: setting, the three beats with timings, the dialogue and the on-screen text. Regenerate only the episode that is wrong."])
+img(os.path.join(SHOTS, "microdrama", "programmer-sheet.jpg"), "A finished character set from our programmer series: body without the head, the back, a close-up of the face", 5.6)
+note("Fictional people only: never upload a real colleague's or customer's face. Check every on-screen fact (SGD 6.80, 1 Mar 2027, Tiong Bahru) and that nothing makes a health or halal claim before you share.")
 lab_section(LAB["B"])
 
 # ====================================================================== close
@@ -481,7 +503,7 @@ normal = doc.styles["Normal"]; normal.font.name = "Arial"; normal.font.size = Pt
 prodoc.style_headings(doc)
 prodoc.add_cover_page(doc, "Learner Guide", C.TITLE, C.VERSION.lstrip("v"),
                       org_logo=os.path.join(ASSETS, "tertiary-infotech-logo.png"), course_logo=None, course_code=C.COURSE_CODE)
-prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310])
+prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311])
 prodoc.add_toc(doc)
 
 def add_md_runs(par, text, size=None, color=None):

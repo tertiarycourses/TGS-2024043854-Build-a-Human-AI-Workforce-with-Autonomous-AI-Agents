@@ -5,6 +5,7 @@ import os
 from ccdeck import *
 import ccdeck as K
 from slides_2026 import tag
+from pptx.util import Inches
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.path.normpath(os.path.join(HERE, '..', '..', '..', '..', 'courseware', 'assets'))
@@ -105,7 +106,7 @@ def social_team(D):
                         'Give each bot a name you will remember and a role it cannot misread. They share one group chat; you have the final word.')
     team = [('search', 'Rafi', 'Market Researcher', 'Angles and facts, each with its source file. Goes first.'),
             ('linkedin', 'Lin', 'LinkedIn Writer', 'The founder story for investors and catering buyers.'),
-            ('users', 'Farah', 'Facebook Writer', 'Neighbours, pop-up dates and the 1 Dec opening.'),
+            ('users', 'Farah', 'Facebook Writer', 'Neighbours, pop-up dates and the 1 Mar opening.'),
             ('image', 'Ivy', 'Instagram Writer', 'The scroll-stopping hook, caption and hashtags.'),
             ('sparkles', 'Pixel', 'Image Creator', 'One on-brand image per post and the review gallery.'),
             ('user', 'You', 'Founder · @user', 'APPROVE, EDIT or REJECT every post. Nothing goes out without you.')]
@@ -175,13 +176,21 @@ def board_live(D):
     tag(D, 'SCREENSHOT', 'Trainer run of Activity 5 in Hermes Desktop, 1 Nov 2026 ; ' + HK)
 
 def video_result(D):
-    """Trainer screenshots (v3.8 hand edit): two frames of the rendered vertical how-to video."""
-    s = D.new(); header(D, s, 'Topic 3 · Activity 5', 'What the Team Shipped: A Vertical How-To, Scene by Scene',
-                        'Research, script, voice and render, all by agents. You approved twice and touched no editing software.')
-    for i, n in enumerate(['video-frame-01', 'video-frame-02']):
-        picture(s, desk(n), .7 + i * 2.65, 2.3, maxw=2.45, maxh=3.95)
-    notes = [('01', 'Scene 1 hooks the viewer', '“How to brew coffee like a barista”: a big title, then beans dropping into the filter.'),
-             ('02', 'Each scene teaches one step', '“Steep for 12 hours”: a numbered card, a clock and a single fact the viewer remembers.'),
+    """Activity 5 result: the trainer's two Kopi Kaki clips, embedded as MP4s that play on click (owner request, v3.11, 10 Dec 2026;
+    replaced the two static frames of v3.8). set_video_timing writes PowerPoint's click-to-play trigger (pptx-youtube-video skill)."""
+    from pptx_online_video import set_video_timing
+    s = D.new(); header(D, s, 'Topic 3 · Activity 5', 'What the Team Shipped: Two Clips, Zero Editing Software',
+                        'Research, script, voice and render, all by agents. Click each clip to play it. You approved twice and never opened an editor.')
+    clips = [(1, 'Clip 1 · 10 s · the hero shot'), (2, 'Clip 2 · 20 s · the explainer')]
+    for i, (n, cap) in enumerate(clips):
+        x = .7 + i * 2.6
+        mov = s.shapes.add_movie(asset('video', f'kopi-kaki-activity5-clip{n}.mp4'), Inches(x), Inches(2.3), Inches(2.14), Inches(3.8),
+                                 poster_frame_image=asset('video', f'kopi-kaki-activity5-clip{n}-poster.jpg'), mime_type='video/mp4')
+        mov.name = f'Kopi Kaki Activity 5 clip {n} (MP4)'
+        text(s, x - .2, 6.12, 2.54, .3, cap, 11, MUTED, align='c', autofit=False)
+    set_video_timing(s)
+    notes = [('01', 'Clip 1 sells in one shot', 'The cold brew, the SGD 6.80 price card, the launch offer in the app and the Tiong Bahru flagship sign, in ten seconds.'),
+             ('02', 'Clip 2 teaches, scene by scene', '“Steeped for 12 hours”, then gula melaka and coconut cream over ice, then the price and a Pre-order button, with an AI voice-over.'),
              ('▶', 'You review the real file', 'The reviewer sends a local preview link. Watch it end to end before you approve that exact MP4.')]
     for i, (num, head, body) in enumerate(notes):
         y = 2.35 + i * 1.32
@@ -189,8 +198,12 @@ def video_result(D):
         text(s, 6.25, y, .55, .55, num, 15, WHITE, bold=True, align='c', anchor='m', autofit=False)
         text(s, 7.0, y - .02, 5.7, .38, head, 16.5, INK, bold=True, font=SERIF, autofit=False)
         text(s, 7.0, y + .38, 5.7, .8, body, 12.5, MUTED, minpt=10)
-    tip(D, s, 'Task 3 asks for two screenshots: your Kanban board (like the previous slide) and your video playing (like this one).', y=6.45, label='PP')
-    tag(D, 'SCREENSHOT', 'Trainer run of Activity 5: HyperFrames preview, 1 Nov 2026 ; ' + HF)
+    tip(D, s, 'Task 3 asks for two screenshots: your Kanban board (like the previous slide) and your video playing (like this one).', y=6.5, label='PP')
+    s.notes_slide.notes_text_frame.text = (
+        'Both clips are embedded MP4s: in Slide Show, click a clip to play it and click again to pause; no internet needed. A PDF shows only the poster. '
+        'Clip 1 (10 s) is the product hero shot; clip 2 (20 s) is the step-by-step explainer with an AI voice-over. Both were rendered before the launch '
+        'moved, so they still say "from 1 Dec 2026": the launch is now 1 March 2027. Point this out: it is exactly the kind of fact the reviewer must catch before approving.')
+    tag(D, 'VIDEO', 'Trainer run of Activity 5: Kopi Kaki clips supplied 10 Dec 2026 ; ' + HF)
 
 def activity4_team(D):
     """Trainer screenshot (v3.10): the three approved posts in outputs/social/gallery.html."""
@@ -198,7 +211,7 @@ def activity4_team(D):
                                  'The trainer’s run: the same launch facts, a different voice for each audience, and every post approved before anything goes out.')
     picture(s, desk('social-posts-approved'), .6, 2.3, maxw=4.4, maxh=4.05)
     _numbered(s, 5.4, 2.35, 7.3, [
-        ('in', 'LinkedIn · Lin, the founder story', 'Why you started, what seven tasters asked for, the 1 Dec flagship. 145 words against a 150 limit, three hashtags, no promo code.'),
+        ('in', 'LinkedIn · Lin, the founder story', 'Why you started, what seven tasters asked for, the 1 Mar flagship. 145 words against a 150 limit, three hashtags, no promo code.'),
         ('f', 'Facebook · Farah, edited then re-approved', 'Your EDIT put the Raffles Place pop-up dates in the first line and cut 95 words to 76. The gallery keeps v1 so you can compare.'),
         ('ig', 'Instagram · Ivy, the scroll-stopper', '“12 hours in the making. Gone in a few sips.” SHIOK20 with its terms, five hashtags, and an image brief handed to Pixel.')],
         step=1.32, dark=True, size=12.5)
@@ -319,7 +332,7 @@ def bonus(D, C, mark):
                         'Agents → Ava → Instructions → AGENTS.md. These instructions steer every decision she makes.')
     card(s, .6, 2.35, 7.7, 4.4, fill=K.CODEBG)
     text(s, .85, 2.5, 7.3, 4.15, 'You are Ava, CEO of Kopi Kaki Co., a Singapore kopi startup run as a one-person company:\nthe founder is the Board and the only human.\n\n'
-         'Mission: launch the Gula Melaka Cold Brew on 1 Dec 2026.\n\n- You do not do the marketing work. You hire and manage.\n- First hire: a Chief of Staff who runs the marketing team.\n'
+         'Mission: launch the Gula Melaka Cold Brew on 1 Mar 2027.\n\n- You do not do the marketing work. You hire and manage.\n- First hire: a Chief of Staff who runs the marketing team.\n'
          '- Every hire: mandate, reporting line, budget, Board approval.\n- Every public item: independent reviewer, then the Board.\n- Report weekly: progress, spend, risks, decisions.',
          12.5, 'F1EDE4', font=K.MONO, minpt=9, cw=.62, lh=1.12)
     for i, (ic, t, d) in enumerate([('briefcase', 'Role: CEO', 'Paperclip has no Role field: ask Mia to set it'), ('file', 'Source files', 'Upload brand guide, brief, compliance rules'),
@@ -492,7 +505,7 @@ def framework(D):
     s = D.new(dark=True); header(D, s, 'Topic 3 · Task decomposition', 'Five Questions Before Any Agent Starts Work',
                                  'The 5-step decomposition framework. Ask the questions in order: your answers become the prompt that builds the team.')
     from pptx.enum.shapes import MSO_SHAPE as _S
-    steps = [(ACC, 'user', 'Understand the primary objective', 'What is the user actually asking for?', 'A 20-second cold brew launch video you can post on 1 Dec.'),
+    steps = [(ACC, 'user', 'Understand the primary objective', 'What is the user actually asking for?', 'A 20-second cold brew launch video you can post on 1 Mar.'),
              (TEAL, 'search', 'Identify independent subtasks', 'Which parts can be separated cleanly?', 'Research, script, voice-over, render and review.'),
              (PLUM, 'users', 'Assign specialisation', 'Which subagent suits each task best?', 'Researcher, scriptwriter, voice-over, producer, reviewer.'),
              (OLIVE, 'file', 'Define expected outputs', 'What should each subagent return?', 'research.md · script.md · narration · MP4 · review notes.'),

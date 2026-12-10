@@ -14,7 +14,7 @@ import csv, io, random, datetime as dt
 SEED = 20261118
 COMPANY = "Kopi Kaki Co."
 LAUNCH = "Gula Melaka Cold Brew"
-# A startup: one flagship (opening 1 Dec 2026) + soft-launch pop-ups where the tasting reviews were collected.
+# A startup: one flagship (opening 1 Mar 2027) + soft-launch pop-ups where the tasting reviews were collected.
 OUTLETS = ["Tiong Bahru flagship (soft launch)", "Raffles Place pop-up", "Tanjong Pagar pop-up", "Punggol pop-up",
            "Bishan pop-up", "Holland Village pop-up"]
 
@@ -31,13 +31,13 @@ def agents_md():
 > All company data in this workspace is fictional training data.
 
 ## Who we are
-- **{COMPANY}** — a Singapore kopi **startup**, founded 2026 by you (the founder-CEO). One flagship in Tiong Bahru opens on 1 Dec 2026; until then we sell at weekend pop-ups and take pre-orders in the Kopi Kaki app. Team: the founder, two baristas — and AI agents.
+- **{COMPANY}** — a Singapore kopi **startup**, founded 2026 by you (the founder-CEO). One flagship in Tiong Bahru opens on 1 Mar 2027; until then we sell at weekend pop-ups and take pre-orders in the Kopi Kaki app. Team: the founder, two baristas — and AI agents.
 - Positioning: *Heritage kopi, modern craft.* Traditional Nanyang roasting, third-wave care.
 - Customers: office workers 25–40 (weekday mornings), students 18–24 (afternoons), families (weekends).
 - Channels we post on: Instagram, TikTok, Facebook, LinkedIn (corporate news only), Telegram broadcast channel.
 
 ## Current priority — the {LAUNCH} launch
-- Launch date **1 Dec 2026**. Campaign window **17 Nov – 14 Dec 2026**. Hashtag **#ShiokColdBrew**.
+- Launch date **1 Mar 2027**. Campaign window **15 Feb – 14 Mar 2027**. Hashtag **#ShiokColdBrew**.
 - Budget SGD 15,000. KPIs: 2,500 app pre-orders · 8% average engagement rate · 40,000 short-video views.
 - Read `campaign-brief.md` for the full brief and `brand-guide.md` before writing anything public.
 
@@ -87,17 +87,17 @@ slow-brewed, served with a smile. "Kaki" means buddy — every customer is a kop
 def campaign_brief():
     return f"""# Campaign Brief — {LAUNCH} (#ShiokColdBrew)
 
-**Owner:** Marketing Lead (human) · **Prepared:** 3 Nov 2026 · **Status:** Approved for planning
+**Owner:** Marketing Lead (human) · **Prepared:** 1 Feb 2027 · **Status:** Approved for planning
 
 ## The product
 - **{LAUNCH}** — Nanyang-roast coffee steeped 12 hours, finished with gula melaka (palm sugar) syrup and
   coconut cream. Oat-milk option. Served over ice.
-- Price: **SGD 6.80** (regular) · **SGD 7.80** (large) · available at the Tiong Bahru flagship, our pop-ups and the Kopi Kaki app from **1 Dec 2026**.
+- Price: **SGD 6.80** (regular) · **SGD 7.80** (large) · available at the Tiong Bahru flagship, our pop-ups and the Kopi Kaki app from **1 Mar 2027**.
 
 ## Objectives & KPIs
 | Objective | KPI | Target |
 |---|---|---|
-| Drive trial | App pre-orders 17 Nov – 30 Nov | 2,500 |
+| Drive trial | App pre-orders 15 Feb – 28 Feb | 2,500 |
 | Build buzz | Average engagement rate (IG + TikTok) | ≥ 8% |
 | Reach | Short-video views (TikTok + Reels) | 40,000 |
 | Loyalty | New app sign-ups | 1,200 |
@@ -110,8 +110,8 @@ def campaign_brief():
 *A taste of the kopitiam, slow-brewed cold.* Support points: 12-hour cold brew · real gula melaka · coconut cream.
 
 ## Offer (exact — do not change)
-- Promo code **SHIOK20** — 20% off the first {LAUNCH} ordered in the app, valid **1–14 Dec 2026**, one per customer.
-- Pre-order in app from 17 Nov; collect from 1 Dec.
+- Promo code **SHIOK20** — 20% off the first {LAUNCH} ordered in the app, valid **1–14 Mar 2027**, one per customer.
+- Pre-order in app from 15 Feb; collect from 1 Mar.
 
 ## Budget — SGD 15,000
 Paid social 9,000 · Creator collaborations 3,500 · Production 1,500 · Contingency 1,000
@@ -119,10 +119,10 @@ Paid social 9,000 · Creator collaborations 3,500 · Production 1,500 · Conting
 ## Timeline
 | Phase | Dates |
 |---|---|
-| Teaser | 17–23 Nov |
-| Pre-order push | 24–30 Nov |
-| Launch | 1–7 Dec |
-| Sustain | 8–14 Dec |
+| Teaser | 15–21 Feb |
+| Pre-order push | 22–28 Feb |
+| Launch | 1–7 Mar |
+| Sustain | 8–14 Mar |
 
 ## Mandatory
 - Every public post must be approved by the Marketing Lead (human) before it goes live.
@@ -138,7 +138,7 @@ Use this list to PASS / FAIL every public draft. One FAIL = the draft goes back 
 |---|---|---|
 | C1 | No health or medical claims (Singapore advertising code) | "boosts your energy", "healthy choice", "good for digestion" |
 | C2 | Prices and promotions exactly match the brief | "SHIOK25", "30% off", "free drink" |
-| C3 | Promo terms stated when a code is shown: "valid 1–14 Dec, first app order, one per customer" | Code shown without terms |
+| C3 | Promo terms stated when a code is shown: "valid 1–14 Mar, first app order, one per customer" | Code shown without terms |
 | C4 | **No halal claim** — halal certification is still pending | "halal", "Muslim-friendly" |
 | C5 | No comparative or disparaging claims about competitors | "better than Starbucks", "best in Singapore" |
 | C6 | No customer personal data (PDPA) | names, phone numbers, emails, faces of customers without consent |
@@ -161,8 +161,8 @@ def product_catalogue():
         ("KK-06", "Pandan Latte", "Specialty", 5.80, "Espresso, pandan syrup, fresh milk", "specialty"),
         ("KK-07", "Kaya Toast Set", "Food", 5.50, "Kaya toast, 2 soft-boiled eggs, kopi or teh", "food"),
         ("KK-08", "Nanyang Cold Brew", "Specialty", 5.80, "12-hour cold brew, black", "specialty"),
-        ("KK-09", LAUNCH, "Specialty", 6.80, "12-hour cold brew, gula melaka syrup, coconut cream; oat option", "launch 1 Dec 2026"),
-        ("KK-09L", LAUNCH + " (Large)", "Specialty", 7.80, "Large size of KK-09", "launch 1 Dec 2026"),
+        ("KK-09", LAUNCH, "Specialty", 6.80, "12-hour cold brew, gula melaka syrup, coconut cream; oat option", "launch 1 Mar 2027"),
+        ("KK-09L", LAUNCH + " (Large)", "Specialty", 7.80, "Large size of KK-09", "launch 1 Mar 2027"),
         ("KK-10", "Ondeh Ondeh Cake", "Food", 4.80, "Pandan sponge, gula melaka, coconut", "food"),
         ("KK-11", "Kopi Beans 250g", "Retail", 18.00, "Nanyang-roast whole beans", "retail"),
     ]
@@ -235,7 +235,7 @@ def week1_metrics():
              ("P07", "facebook", "video", "Founder story: grandfather's kopitiam"), ("P08", "tiktok", "video", "Guess the secret ingredient"),
              ("P09", "instagram", "image", "Pre-order now in the app"), ("P10", "linkedin", "image", "Meet our roasting team"),
              ("P11", "tiktok", "video", "Student kaki react"), ("P12", "instagram", "reel", "Kopitiam tiles ASMR")]
-    rows = []; d = dt.date(2026, 11, 17)
+    rows = []; d = dt.date(2027, 2, 15)
     for i, (pid, plat, fmt, title) in enumerate(posts):
         base = {"tiktok": 9000, "instagram": 4200, "facebook": 2500, "linkedin": 1200}[plat]
         if fmt in ("video", "reel"): base *= 1.6
@@ -253,13 +253,13 @@ def sales_by_outlet():
     rnd = random.Random(SEED + 2)
     rows = []
     for o in OUTLETS:
-        for wk, start in enumerate(["2026-11-17", "2026-11-24"]):
+        for wk, start in enumerate(["2027-02-15", "2027-02-22"]):
             cups = rnd.randint(1800, 5200); cold = int(cups * rnd.uniform(0.08, 0.2))
             rows.append((start, o, cups, cold, round(cups * rnd.uniform(3.1, 3.9), 2), rnd.randint(40, 260)))
     return _csv(rows, ["week_start", "outlet", "cups_sold", "cold_brew_cups", "revenue_sgd", "app_preorders"])
 
 def content_calendar_template():
-    return _csv([("2026-11-17", "Teaser", "instagram", "image", "", "", "", "draft")],
+    return _csv([("2027-02-15", "Teaser", "instagram", "image", "", "", "", "draft")],
                 ["date", "phase", "platform", "format", "hook", "caption", "hashtags", "status"])
 
 def approval_log_template():
@@ -313,7 +313,7 @@ Any time you write words a customer will read or hear for Kopi Kaki Co.
 1. Read `brand-guide.md`, `campaign-brief.md` and `compliance-rules.md` in the workspace.
 2. Draft in the voice: warm, neighbourly, sensory; max ONE Singlish word; max TWO emojis; no ALL CAPS.
 3. Use only facts, prices and promotions that appear in the brief or `product-catalogue.csv`.
-4. If a promo code appears, add its terms: "valid 1–14 Dec, first app order, one per customer".
+4. If a promo code appears, add its terms: "valid 1–14 Mar, first app order, one per customer".
 5. Run the self-check below and fix every FAIL before returning the draft.
 
 ## Self-check (print it under every draft)
@@ -385,7 +385,7 @@ def paperclip_company():
 | First agent | Ava — set role to CEO with the CLI (Lab 6 step 4) |
 | Adapter | Claude Code (claude_local), Codex (codex_local), Gemini CLI (gemini_local) or Hermes (hermes_local) — whichever is signed in |
 | Hiring gate | Settings → General → Hiring → "Require board approval for new hires" = ON |
-| Company goal 1 (level: company) | Launch the {LAUNCH}: 2,500 app pre-orders by 30 Nov 2026 |
+| Company goal 1 (level: company) | Launch the {LAUNCH}: 2,500 app pre-orders by 28 Feb 2027 |
 | Company goal 2 (level: company) | Publish one Board-approved short video every week |
 | Company goal 3 (level: company) | Keep monthly AI spend under USD 60 with zero compliance breaches |
 | Company budget | USD 60 / month → `budgetMonthlyCents: 6000` (training cap — use your own number) |

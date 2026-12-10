@@ -8,7 +8,7 @@
 Run a multi-agent video team with Kanban dependencies, source checks and an independent review, and accept only the exact video version you have watched (LO3; PP Task 3).
 
 ## The business scenario
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Dec 2026 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The launch video is your biggest bet: 40,000 views is the campaign target. Agencies quoted SGD 3,000 and two weeks. You build a production line instead: a researcher grounds every claim in your source files, a scriptwriter writes the scenes, a producer renders with HyperFrames, a voice-over artist narrates, and a reviewer checks the cut and sends you a link to watch.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The launch video is your biggest bet: 40,000 views is the campaign target. Agencies quoted SGD 3,000 and two weeks. You build a production line instead: a researcher grounds every claim in your source files, a scriptwriter writes the scenes, a producer renders with HyperFrames, a voice-over artist narrates, and a reviewer checks the cut and sends you a link to watch.
 
 ## You will deliver
 - Video skill installed from Capabilities → Skills: HyperFrames (Remotion, Manim for reference)
@@ -125,7 +125,7 @@ Open outputs/video/research.md for me and pick two claims. For each, show me the
 ✓ **Expected:** Every claim names its source file and quote; unsupported ideas are marked UNVERIFIED.
 
 ### 6. Approve the script — your first gate (5 min)
-Read script.md: four scenes, 20 seconds, on-screen text of seven words or fewer per scene, price SGD 6.80, launch 1 Dec 2026, no health or halal claims. Approve it, or ask for one change first.
+Read script.md: four scenes, 20 seconds, on-screen text of seven words or fewer per scene, price SGD 6.80, launch 1 Mar 2027, no health or halal claims. Approve it, or ask for one change first.
 
 **Prompt** — paste into *Hermes Desktop — Mia*:
 

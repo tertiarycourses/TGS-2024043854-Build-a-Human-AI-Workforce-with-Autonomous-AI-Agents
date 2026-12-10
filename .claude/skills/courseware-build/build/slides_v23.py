@@ -330,7 +330,7 @@ def topic1(D,C,mark):
  whatsapp_try(D)
  scenario(D,3,'One Human, Multiple AI Agents','One founder, a whole AI staff',
   'You are the only human on the payroll. Specialist agents do the jobs a startup would hire for, in parallel, while you approve the hand-offs.',
-  [('building','A company run in Paperclip','A CEO agent hires a Chief of Staff, who hires the marketing team: Kopi Kaki in the bonus topic.'),
+  [('users','A launch team in one group chat','Five named Hermes bots research and write the LinkedIn, Facebook and Instagram posts: Kopi Kaki in Activity 4.'),
    ('kanban','A video studio on a Kanban board','Five Hermes agents take your Day 2 video from research to script, voice-over, render and review.'),
    ('film','A YouTube channel with no staff','Six Hermes profiles run a channel from research to upload, shown on the right.')],
   'pattern3.jpg','p3-hermes-profiles.png','Real example · Hermes profiles',use='One-person company',

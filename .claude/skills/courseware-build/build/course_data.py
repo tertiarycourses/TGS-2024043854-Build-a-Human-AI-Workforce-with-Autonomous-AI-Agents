@@ -11,15 +11,19 @@ Plan, Learner Guide, labs/ folder, lab PDFs and the Lab Prompts page.
 TITLE        = "Build a Human-AI Workforce with Autonomous AI Agents"
 SHORT_TITLE  = "Human-AI Workforce with Autonomous AI Agents"   # used in output filenames
 COURSE_CODE  = "TGS-2024043854"
-VERSION      = "v3.10"
-VERSION_DATE = "12 November 2026"
+VERSION      = "v3.11"
+VERSION_DATE = "10 December 2026"
 ORG          = "Tertiary Infotech Academy Pte Ltd"
 UEN          = "UEN: 201200696W"
 TRAINER      = "Dr. Alfred Ang"
 DAYS         = 2
 REPO_URL     = "https://github.com/tertiarycourses/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents"
+SIM_URL      = "https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/"   # multi-agent simulators (public GitHub Page)
+POLL_CODE    = "190243"
+POLL_JOIN    = "https://alfredang.github.io/livepoll/?join=" + POLL_CODE
+POLL_RESULTS = "https://alfredang.github.io/livepoll/?results=" + POLL_CODE
 COURSE_URL   = "https://www.tertiarycourses.com.sg/wsq-build-a-human-ai-workforce-with-autonomous-ai-agents.html"
-SCENARIO     = "Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Dec 2026 (#ShiokColdBrew)"
+SCENARIO     = "Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Mar 2027 (#ShiokColdBrew)"
 
 # ------------------------------------------------------------------ outcomes (from the Course Proposal / TSC ICT-TEM-4034-1.1)
 LEARNING_OUTCOMES = [
@@ -32,10 +36,10 @@ LEARNING_OUTCOMES = [
 TOPICS = [
  dict(num=1,code="01",weighting="30%",title="Human–AI Collaboration & Always-On AI Agents",short="Landscape & Always-On",items=["Brief AI history and what agentic AI is", "Under the hood: the model in a harness, tools, skills and the agentic loop; humans decide", "Two work modes, five collaboration scenarios, use cases and the Big Five always-on agents", "Activity 1 · Join Meta Muse (invite code) and set up an OpenAI Dot"]),
  dict(num=2,code="02",weighting="35%",title="Hermes Agent — Your First AI Employee: Setup, Tools, Skills & Schedules",short="Hermes Agent",items=["What an AI agent is, part by part; what Hermes Agent is; install Hermes Desktop and point it at your kopi-kaki folder", "Provider and model: Nous Portal free (Upstage Solar Mini 4) or your ChatGPT Plus plan; Telegram bot by QR code or BotFather", "Tools and skills: the difference, then Gmail, web design and PPTX; Firecrawl web search; scheduled jobs", "Activity 2 · One agent + UX skills build the Kopi Kaki website", "Activity 3 · One agent + PPT tool and skill build the Kopi Kaki deck (PP Task 2)"]),
- dict(num=3,code="03",weighting="35%",title="Hermes Teams — Bots, Group Chats, Kanban & Crons for Marketing and Video",short="Hermes Teams",items=["Multiple agents: own tools, skills, model, instructions and context window; hub-and-spoke, task decomposition and subagents", "Activity 4 · One prompt hires five named bots and their group chat; get LinkedIn, Facebook and Instagram posts", "Activity 5 · One prompt builds a video team and its Kanban board: research → script → video → review → your approval (PP Task 3)", "Activity 6 · Crons auto-generate next week’s posts and video drafts, still behind your approval", "Five principles of AI security"]),
+ dict(num=3,code="03",weighting="35%",title="Hermes Teams — Bots, Group Chats, Kanban & Crons for Marketing and Video",short="Hermes Teams",items=["Multiple agents: hub-and-spoke, task decomposition and subagents", "Four ways an AI team fails: wrong split, misread intent, wrong agent, wrong context", "Group activity: three multi-agent simulators, then a live poll", "Activity 4 · One prompt hires five bots and their group chat to write the posts", "Activity 5 · One prompt builds a Kanban video team (PP Task 3)", "Activity 6 · Crons draft next week’s posts and video, behind your approval", "Five principles of AI security"]),
 ]
-BONUS = dict(num=4,code="B",title="Bonus (optional) — Paperclip: Kopi Kaki as a One-Person Company",short="Bonus · Paperclip",items=["What Paperclip is; install it", "Set up the company and the CEO (with instructions)", "CEO hires a Chief of Staff; the Chief of Staff hires the marketing team", "Org chart, then the team produces the video", "Compare Paperclip with the Hermes Kanban team"])
-DAY_THEMES = {1:"Human–AI overview → always-on assistants → Hermes Agent setup, tools, skills and schedules (Activities 1–3)",2:"Hermes bots in a group chat, a Kanban video team and content crons (Activities 4–6), AI security, optional Paperclip bonus, then assessment"}
+BONUS = dict(num=4,code="B",title="Bonus (optional) — Micro-Drama: a 4 to 7 Episode Series with Meta Muse",short="Bonus · Micro-drama",items=["Every episode: hook, build-up, twist", "Storyboard prompt: the whole series in one table", "Character set: body without the head, the back, a face close-up", "One video prompt per episode, character set attached", "Demo: an old man's biggest dream ends at Kopi Kaki"])
+DAY_THEMES = {1:"Human–AI overview → always-on assistants → Hermes Agent setup, tools, skills and schedules (Activities 1–3)",2:"Hermes bots in a group chat, a Kanban video team and content crons (Activities 4–6), AI security, optional micro-drama bonus (Meta Muse), then assessment"}
 CONTACT_TIME_NOTE = "9:30 am–6:30 pm both days. 16 scheduled course hours excluding lunch include 13 hours instruction/practice, 1 hour tea breaks and 2 hours assessment. Tea is included in the scheduled LU allocations; this is not a claim of 14 net instructional hours."
 
 # ------------------------------------------------------------------ learning units (approved CP TPG-2024060313, TSC ICT-TEM-4034-1.1)
@@ -46,10 +50,10 @@ LUS = [
          covers="Topic 1 history, collaboration, harness and Big Five + Activity 1 always-on assistant + Topic 2 Part A: what an AI agent is, Hermes Agent, Desktop and the company folder, provider and model (Nous free Solar Mini 4 or ChatGPT Plus) and a Telegram bot (QR or BotFather)"),
     dict(lu="LU2", hours=5, codes=["K4", "K5", "A2", "A6"], lo=1,
          title="Agent and multi-agent design for efficiency, with humans in the loop",
-         covers="Topic 2 Parts B–C: voice, tools vs skills, Firecrawl, then Gmail (connector + scheduled brief), web design and PPTX + Activities 2–3 (single-agent website and PPT) + Topic 3 bots and group chats + Activity 4 social media bots"),
+         covers="Topic 2 Parts B–C: voice, tools vs skills, Firecrawl, then Gmail (connector + scheduled brief), web design and PPTX + Activities 2–3 (single-agent website and PPT) + Topic 3 multi-agent design, four failure modes, the simulator group activity, bots and group chats + Activity 4 social media bots"),
     dict(lu="LU3", hours=4, codes=["K2", "K3", "A4", "A5"], lo=2,
          title="Evaluate and improve the effectiveness of an AI-agent workforce in product development",
-         covers="Activity 5 Kanban video team (researcher source checks, review and human approval), Activity 6 content crons, five principles of AI security, evaluation metrics and the optional Paperclip comparison"),
+         covers="Activity 5 Kanban video team (researcher source checks, review and human approval), Activity 6 content crons, five principles of AI security, evaluation metrics and the optional micro-drama bonus (Meta Muse)"),
 ]
 
 # ------------------------------------------------------------------ schedule (9:30–18:30, 8 training hours/day)
@@ -73,16 +77,17 @@ SCHEDULE = {
  ],
  2: [
   ("9:30", "9:45", 15, "recap", "Day 1 recap and AM attendance", "LU2"),
-  ("9:45", "10:15", 30, "topic", "Topic 3 (Part A) — introduction to multiple agents (each with its own tools, skills, model, instructions and context window); hub-and-spoke, task decomposition and subagents; bots and group chats (by hand, or hired by one prompt to Mia)", "LU2"),
-  ("10:15", "11:15", 60, "lab", "Lab 4: Activity 4 — one prompt to Mia hires five named bots (researcher, LinkedIn, Facebook and Instagram writers, image creator) and their group chat; they write the launch posts; you approve each", "LU2"),
-  ("11:15", "11:30", 15, "break", "Tea break (included in scheduled LU time)", "LU2"),
-  ("11:30", "12:15", 45, "lab", "Lab 5: Activity 5A — video skills and tools; one prompt creates the video team and its Kanban board; researcher source checks and script", "LU3"),
-  ("12:15", "13:15", 60, "lunch", "Lunch break", ""),
-  ("13:15", "14:25", 70, "lab", "Lab 5: Activity 5B — video production, voice-over and review; human approval of the exact video via its review link (PP Task 3)", "LU3"),
-  ("14:25", "14:55", 30, "lab", "Lab 6: Activity 6 — scheduled jobs auto-generate the weekly social posts and a video draft; you approve before anything is used", "LU3"),
-  ("14:55", "15:10", 15, "break", "Tea break (included in scheduled LU time)", "LU3"),
-  ("15:10", "15:40", 30, "topic", "Topic 3 (Part B) — five principles of AI security; RAG vs a standard LLM; four metrics to evaluate and improve the team", "LU3"),
-  ("15:40", "16:00", 20, "topic", "Bonus (optional) — Paperclip: Kopi Kaki as a one-person company (trainer demo; full lab self-paced) and comparison with the Hermes Kanban team", "LU3"),
+  ("9:45", "10:10", 25, "topic", "Topic 3 (Part A) — introduction to multiple agents (each with its own tools, skills, model, instructions and context window); hub-and-spoke, task decomposition and subagents; four ways a multi-agent team fails (wrong split, misread intent, wrong assignment, wrong context)", "LU2"),
+  ("10:10", "10:40", 30, "activity", "Group activity — trainer demo of the social media simulator, then three groups run the social media, customer support and animation simulators, spot the failure points and report back; live poll on human–AI teams in 2027", "LU2"),
+  ("10:40", "11:30", 50, "lab", "Lab 4: Activity 4 — bots and group chats; one prompt to Mia hires five named bots (researcher, LinkedIn, Facebook and Instagram writers, image creator) and their group chat; they write the launch posts; you approve each", "LU2"),
+  ("11:30", "11:45", 15, "break", "Tea break (included in scheduled LU time)", "LU3"),
+  ("11:45", "12:30", 45, "lab", "Lab 5: Activity 5A — video skills and tools; one prompt creates the video team and its Kanban board; researcher source checks and script", "LU3"),
+  ("12:30", "13:30", 60, "lunch", "Lunch break", ""),
+  ("13:30", "14:35", 65, "lab", "Lab 5: Activity 5B — video production, voice-over and review; human approval of the exact video via its review link (PP Task 3)", "LU3"),
+  ("14:35", "15:00", 25, "lab", "Lab 6: Activity 6 — scheduled jobs auto-generate the weekly social posts and a video draft; you approve before anything is used", "LU3"),
+  ("15:00", "15:15", 15, "break", "Tea break (included in scheduled LU time)", "LU3"),
+  ("15:15", "15:40", 25, "topic", "Topic 3 (Part B) — five principles of AI security; RAG vs a standard LLM; four metrics to evaluate and improve the team", "LU3"),
+  ("15:40", "16:00", 20, "topic", "Bonus (optional) — micro-drama with Meta Muse: hook, build-up and twist; storyboard, character set and episode prompts; trainer demo of the old man's biggest dream (filming self-paced after class)", "LU3"),
   ("16:00", "16:15", 15, "recap", "Course recap, practice questions and Q&A", "LU3"),
   ("16:15", "16:30", 15, "assess", "Briefing for Assessment", "LU3"),
   ("16:30", "17:30", 60, "assess", "Written Assessment (WA) — 1 hour, open book; TRAQOM survey and assessment attendance first", "ASSESS"),

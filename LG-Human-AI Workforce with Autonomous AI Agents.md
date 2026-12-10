@@ -1,6 +1,6 @@
 # Learner Guide — Build a Human-AI Workforce with Autonomous AI Agents
 
-**TGS-2024043854 · Version 3.10 · 12 November 2026 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
+**TGS-2024043854 · Version 3.11 · 10 December 2026 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
 
 > Markdown mirror of `courseware/LG-Human-AI Workforce with Autonomous AI Agents.docx` — generated from the same source.
 
@@ -11,7 +11,7 @@
 - [Topic 1 — Human–AI Collaboration & Always-On AI Agents](#topic-1--humanai-collaboration--always-on-ai-agents)
 - [Topic 2 — Hermes Agent — Your First AI Employee: Setup, Tools, Skills & Schedules](#topic-2--hermes-agent--your-first-ai-employee-setup-tools-skills--schedules)
 - [Topic 3 — Hermes Teams — Bots, Group Chats, Kanban & Crons for Marketing and Video](#topic-3--hermes-teams--bots-group-chats-kanban--crons-for-marketing-and-video)
-- [Bonus Topic (optional) — Paperclip: Kopi Kaki as a One-Person Company](#bonus-topic-optional--paperclip-kopi-kaki-as-a-one-person-company)
+- [Bonus Topic (optional) — Micro-Drama: a 4 to 7 Episode Series with Meta Muse](#bonus-topic-optional--micro-drama-a-4-to-7-episode-series-with-meta-muse)
 - [Assessment Preparation](#assessment-preparation)
 - [Glossary](#glossary)
 
@@ -25,7 +25,7 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 | Course code | TGS-2024043854 |
 | Duration | 2 days; 16 scheduled hours incl. 1 hour tea and 2 hours assessment |
 | Provider | Tertiary Infotech Academy Pte Ltd (UEN: 201200696W) |
-| Course scenario | Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Dec 2026 (#ShiokColdBrew) — all company data is fictional |
+| Course scenario | Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Mar 2027 (#ShiokColdBrew) — all company data is fictional |
 | Course repository | https://github.com/tertiarycourses/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents |
 
 ### Learning Outcomes
@@ -40,7 +40,7 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 |---|---|---|
 | 1 · Human–AI Collaboration & Always-On AI Agents | Day 1 AM | Brief AI history and what agentic AI is; Under the hood: the model in a harness, tools, skills and the agentic loop; humans decide; Two work modes, five collaboration scenarios, use cases and the Big Five always-on agents; Activity 1 · Join Meta Muse (invite code) and set up an OpenAI Dot; Activity 1: join Meta Muse with the trainer’s invite code and set up an OpenAI Dot |
 | 2 · Hermes Agent — Your First AI Employee: Setup, Tools, Skills & Schedules | Day 1 PM | Topic 2 setup in Hermes Desktop (model, Telegram QR, voice, tools, skills, Firecrawl, Gmail connector, scheduled jobs) + Activity 2 website + Activity 3 pitch deck, each by a single agent (PP Task 2) |
-| 3 · Hermes Teams — Bots, Group Chats, Kanban & Crons for Marketing and Video | Day 2 | Activity 4 five bots in a group chat + Activity 5 Kanban video team (PP Task 3) + Activity 6 content crons, AI security; bonus: Paperclip one-person company |
+| 3 · Hermes Teams — Bots, Group Chats, Kanban & Crons for Marketing and Video | Day 2 | Four ways an AI team fails; group activity on three multi-agent simulators and a live poll; Activity 4 five bots in a group chat + Activity 5 Kanban video team (PP Task 3) + Activity 6 content crons, AI security; bonus: micro-drama with Meta Muse |
 
 ### How to Use the Lab Materials
 
@@ -162,7 +162,7 @@ People and agents team up in five scenarios. Each step down the list adds more p
 |---|---|---|
 | 1 · One human, one AI agent | Use case: personal assistant. Your own chief of staff that never clocks off. It works through your inbox and calendar overnight and has a brief, a clash and a draft ready by morning. Let it read and draft; you keep the Send button. | Always-on assistants: OpenAI Dots, Meta Muse, Grok Bot, Claude Duet, Manus Cue (Activity 1); your Hermes agent's 8:00 inbox summary on Telegram (Activity 2); an assistant that flags a calendar clash before you accept. |
 | 2 · Multiple humans, one AI agent | Use case: chatbot and customer service. One agent on the front line answers every customer at once, clears the routine questions and hands the tricky ones to a person. | Tertiary Infotech Academy's WhatsApp Business account (try it below); Klarna's AI assistant, 2.3 million chats in its first month, two-thirds of its customer service chats (Klarna, 27 Feb 2024); a helpdesk bot in a staff group chat. |
-| 3 · One human, multiple AI agents | Use case: one-person company. You are the only human on the payroll; specialist agents do the jobs a startup would hire for and work in parallel while you approve the hand-offs. | A Paperclip company where a CEO agent hires a Chief of Staff, who hires the marketing team (bonus topic); five Hermes agents making the Day 2 video on a Kanban board (Activity 5); six Hermes profiles running a YouTube channel. |
+| 3 · One human, multiple AI agents | Use case: one-person company. You are the only human on the payroll; specialist agents do the jobs a startup would hire for and work in parallel while you approve the hand-offs. | The three multi-agent simulators in Topic 3 (a social media team, a support desk and an animation studio, each run by a coordinator); five Hermes agents making the Day 2 video on a Kanban board (Activity 5); six Hermes profiles running a YouTube channel. |
 | 4 · Multiple humans, multiple AI agents | A whole organisation runs on agents: many people build and run their own, all aimed at shared goals. | Singapore public healthcare: 80,000+ staff built 12,000+ AgentSea agents; Stanford's virtual biotech of 37,000 AI scientist agents; a department Kanban board where each card has a human owner and an agent assignee. |
 | 5 · Inter-company collaboration | Your agent negotiates with their agent. Requests, quotes and data cross the company wall, and people on both sides sign off. | Grok Bots with their own @mail.grokbot.com inbox, where an outside company's email can start a routine; Meta Muse working with Singapore partners such as Grab and Singapore Airlines; Manus Cue agents with their own email, phone and wallet dealing with outside businesses. |
 
@@ -350,7 +350,7 @@ Check the schedule in Asia/Singapore against actual source events, draft a reply
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Dec 2026 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Your week is packed: a launch review with your two baristas, a supplier tasting for the gula melaka, a pop-up site visit. Your always-on CEO assistant checks the calendar and drafts the replies. Use only the trainer-assigned Google account with synthetic Kopi Kaki mail and events.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Your week is packed: a launch review with your two baristas, a supplier tasting for the gula melaka, a pop-up site visit. Your always-on CEO assistant checks the calendar and drafts the replies. Use only the trainer-assigned Google account with synthetic Kopi Kaki mail and events.
 
 #### Goal
 
@@ -521,7 +521,7 @@ Run the same schedule check in Muse and in your dot: compare source accuracy, ap
 
 ## Topic 2 — Hermes Agent — Your First AI Employee: Setup, Tools, Skills & Schedules
 
-Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Dec 2026 (#ShiokColdBrew). You are the founder-CEO; all company data is fictional. In Topic 1 an always-on assistant handled your schedule. In Topic 2 you hire your first AI employee — a Hermes agent called Mia — and give her, step by step, everything an employee needs.
+Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Mar 2027 (#ShiokColdBrew). You are the founder-CEO; all company data is fictional. In Topic 1 an always-on assistant handled your schedule. In Topic 2 you hire your first AI employee — a Hermes agent called Mia — and give her, step by step, everything an employee needs.
 
 ### 2.1 What an AI agent is
 
@@ -674,7 +674,7 @@ Ask for a deck with the tool alone and every run is a fresh guess about order, c
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Dec 2026 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Today your first hire is Mia, a Hermes agent that works from your laptop: she reads your Kopi Kaki inbox, searches the web for cold-brew trends, and messages you a summary on Telegram every morning before you open the pop-up.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Today your first hire is Mia, a Hermes agent that works from your laptop: she reads your Kopi Kaki inbox, searches the web for cold-brew trends, and messages you a summary on Telegram every morning before you open the pop-up.
 
 #### Goal
 
@@ -751,7 +751,7 @@ Prompt — paste into *Hermes Desktop — New session*:
 You are Mia, the first AI employee of Kopi Kaki Co. Read AGENTS.md and campaign-brief.md in the attached folder and follow AGENTS.md for this session. In five bullets: who we are, what we launch and when, the price, our KPIs, and the three rules you must never break.
 ```
 
-✓ Expected: Five correct bullets: startup, Gula Melaka Cold Brew on 1 Dec 2026, SGD 6.80, the KPIs and the rules.
+✓ Expected: Five correct bullets: startup, Gula Melaka Cold Brew on 1 Mar 2027, SGD 6.80, the KPIs and the rules.
 
 **Step 5 — Let Mia set up her own toolbox (3 min)**
 
@@ -891,7 +891,7 @@ Mia — a single agent — installs two design skills from skills.sh and builds 
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Dec 2026 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Customers who taste the cold brew at a pop-up search for you that evening — and find nothing. You need a one-page site before the flagship opens: hero, menu, the 1 Dec launch, pop-up locations and an app pre-order button. You have no designer, so you install design skills and brief Mia like an agency.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Customers who taste the cold brew at a pop-up search for you that evening — and find nothing. You need a one-page site before the flagship opens: hero, menu, the 1 Mar launch, pop-up locations and an app pre-order button. You have no designer, so you install design skills and brief Mia like an agency.
 
 #### Goal
 
@@ -966,7 +966,7 @@ Prompt — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
 
 ```text
 Use the frontend-design and web-design-guidelines skills. Build the Kopi Kaki Co. one-page website from website-brief.md.
-- Sections: hero (Gula Melaka Cold Brew, SGD 6.80, from 1 Dec 2026), our story (a startup founded in 2026), menu from product-catalogue.csv, pop-ups and the Tiong Bahru flagship, three short taster quotes from customer-reviews.csv (no names), app pre-order button, footer.
+- Sections: hero (Gula Melaka Cold Brew, SGD 6.80, from 1 Mar 2027), our story (a startup founded in 2026), menu from product-catalogue.csv, pop-ups and the Tiong Bahru flagship, three short taster quotes from customer-reviews.csv (no names), app pre-order button, footer.
 - Brand: colours and voice from brand-guide.md; use assets/kopi-kaki-logo.png and assets/cold-brew-product-card.png.
 - One self-contained outputs/website/index.html: inline CSS, no external libraries or fonts, responsive down to 375 px, accessible contrast.
 - No health or halal claims. Every price and date must match the source files.
@@ -979,7 +979,7 @@ When done, open the page in my browser, then list which skill rules you applied 
 
 Look at the page Mia opened (or double-click outputs/website/index.html in your kopi-kaki folder). Narrow the browser window to phone width. Check the price, the date, the pop-up information and the button.
 
-✓ Expected: The hero shows Gula Melaka Cold Brew, SGD 6.80 and 'Pouring from 1 Dec 2026'; the page still works at phone width.
+✓ Expected: The hero shows Gula Melaka Cold Brew, SGD 6.80 and 'Pouring from 1 Mar 2027'; the page still works at phone width.
 
 **Step 6 — Ask for one concrete revision (8 min)**
 
@@ -1042,7 +1042,7 @@ Problem → product → proof → plan → ask. The kopi-pitch-deck skill gives 
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Dec 2026 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. To open the flagship you need working capital, so you are pitching a bank relationship manager on Friday. You give Mia the campaign brief, the 60 tasting reviews from the pop-ups and the competitor list, plus a PPT tool and a presentation skill. She builds the deck; you check every number and approve it.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. To open the flagship you need working capital, so you are pitching a bank relationship manager on Friday. You give Mia the campaign brief, the 60 tasting reviews from the pop-ups and the competitor list, plus a PPT tool and a presentation skill. She builds the deck; you check every number and approve it.
 
 #### Goal
 
@@ -1105,7 +1105,7 @@ Prompt — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
 
 ```text
 Use the kopi-pitch-deck skill and python-pptx (from .office-venv in this folder). Build the Kopi Kaki Co. pitch deck for Friday's meeting with a bank relationship manager.
-- 8-10 slides: title · the problem · Gula Melaka Cold Brew (SGD 6.80, from 1 Dec 2026) · proof from the 60 pop-up tasting reviews (average rating and top themes with review IDs) · market and the 6 competitors · launch plan 17 Nov-14 Dec #ShiokColdBrew · KPIs (2,500 pre-orders, 8% engagement, 40,000 views) · budget SGD 15,000 · the ask (I will fill in the amount).
+- 8-10 slides: title · the problem · Gula Melaka Cold Brew (SGD 6.80, from 1 Mar 2027) · proof from the 60 pop-up tasting reviews (average rating and top themes with review IDs) · market and the 6 competitors · launch plan 15 Feb-14 Mar #ShiokColdBrew · KPIs (2,500 pre-orders, 8% engagement, 40,000 views) · budget SGD 15,000 · the ask (I will fill in the amount).
 - One NATIVE editable chart (ratings distribution or KPI targets), brand colours from brand-guide.md, the logo on the title slide.
 - Speaker notes: the source file for every number.
 Save outputs/deck/kopi-kaki-pitch.pptx. If LibreOffice is installed, also save outputs/deck/kopi-kaki-pitch.pdf and check every page for clipping or overlap. Write outputs/deck/qa-report.md, then open the deck for me.
@@ -1184,7 +1184,7 @@ A multi-agent system splits one big goal into specialist jobs that hand work to 
 
 | Step | Question | Answered for Kopi Kaki (Activity 5) |
 |---|---|---|
-| 1 · Understand the primary objective | What is the user actually asking for? | A 20-second cold brew launch video you can post on 1 Dec |
+| 1 · Understand the primary objective | What is the user actually asking for? | A 20-second cold brew launch video you can post on 1 Mar |
 | 2 · Identify independent subtasks | Which parts can be separated cleanly? | Research, script, voice-over, render and review |
 | 3 · Assign specialisation | Which subagent is best suited for each task? | video-researcher, scriptwriter, voice-over, video-producer, video-reviewer |
 | 4 · Define expected outputs | What should each subagent return? | research.md, script.md, the narration, the MP4, review notes |
@@ -1194,7 +1194,161 @@ A multi-agent system splits one big goal into specialist jobs that hand work to 
 
 <sub>Hermes subagent delegation (checked 31 Oct 2026): https://hermes-agent.nousresearch.com/docs/user-guide/features/delegation</sub>
 
-### 3.3 Bots and group chats
+### 3.3 Four ways an AI team fails
+
+A team of agents is not automatically better than one. UC Berkeley researchers traced more than 1,600 runs of 7 multi-agent frameworks and found 14 distinct failure modes, grouped as system-design problems, misalignment between agents and weak verification. Four of them bite first, and all four start at the coordinator:
+
+| Failure | At Kopi Kaki | Your guard |
+|---|---|---|
+| 1 · Wrong task decomposition — the coordinator splits the job wrong | Mia cuts the launch video into research, script and render and drops the reviewer card; the MP4 reaches you with a health claim in scene 3. | Read the board before anyone starts: one card per subtask, a reviewer and your HUMAN card. |
+| 2 · Misunderstood human intent — the coordinator misreads what you meant | You ask for a teaser for office workers; Mia hears 'launch ad' and the team pushes SHIOK20 two weeks before the opening. | Make the coordinator restate the goal and the 'done when' before it splits the work. |
+| 3 · Wrong task assignment — the right task lands on the wrong agent | The Instagram brief goes to Lin, the LinkedIn writer: 150 formal words and three hashtags under a photo. | One role file per bot and a named owner on every task. |
+| 4 · Isolated agents, wrong context — specialists work blind | A subagent starts with a blank memory; Mia forwards last month's brief and the script says 'from 1 Dec'. The launch is 1 Mar 2027. | Hand over the source files, not a summary; the reviewer checks against the same files. |
+
+<sub>Cemri et al., 'Why Do Multi-Agent LLM Systems Fail?', UC Berkeley, arXiv 2503.13657 (2025; NeurIPS 2025): https://arxiv.org/abs/2503.13657</sub>
+
+### 3.4 Group activity: three multi-agent simulators, then a live poll
+
+The trainer first runs the social media simulator: one request goes to Mia (coordinator), Rafi researches, Lin, Farah and Ivy write in parallel, Pixel draws, and the posts wait for your decision. Then the class splits into three groups, one simulator each, and every group names one of the four failure points in its team and the guard that would catch it. Simulators: https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/ (demo mode needs no key).
+
+| Group | Simulator | Coordinator | Specialists |
+|---|---|---|---|
+| 1 | Social media marketing team | Mia | Rafi (research), Lin (LinkedIn), Farah (Facebook), Ivy (Instagram), Pixel (images) |
+| 2 | Customer support team | Tara (triage) | Kai (knowledge base), Omar (orders and billing), Dex (technical), Joy (tone and QA) |
+| 3 | Animation studio | Remy (director) | Quill (script), Coco (characters), Sketch (storyboard), Echo (sound), Flip (animation), Splice (editing) |
+
+**Live poll.** After the report-back, vote: how likely is it that humans and AI agents will work side by side as one team in your workplace by 2027? Join at https://alfredang.github.io/livepoll/?join=190243 (room 190243); the trainer shows the live results.
+
+### Group Activity — Multi-Agent Simulators: Three Teams, Three Groups
+
+**Day 2 · 30 min · A coordinator and named specialists; you approve · LO2** — Watch a coordinator split one request, hand it to named specialists and bring it back for your approval. Then catch the moment it could go wrong.
+
+#### Business scenario
+
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Before you hire five bots for real in Activity 4, you watch three permanent agent teams work in a browser simulator: a social media marketing team, a customer support desk and an animation studio. The trainer runs the social media team first; then the class splits into three groups, one team each, and every group reports where its coordinator could fail.
+
+#### Goal
+
+Observe how a coordinator agent decomposes a request, routes work to specialist agents and returns it for human approval, and spot the four multi-agent failure points in a running team (LO2).
+
+#### Before you start
+
+- A laptop browser (Chrome, Edge or Safari); nothing to install
+- Your group: about a third of the class. Group 1 social media, Group 2 customer support, Group 3 animation
+- Optional, for live mode: your own Anthropic API key from console.anthropic.com (pay-as-you-go)
+
+![The social media simulator mid-run: Mia (coordinator) has handed the topic to the team; robots show Working, Done or Waiting for you](courseware/assets/simulators/social-working.png)
+*The social media simulator mid-run: Mia (coordinator) has handed the topic to the team; robots show Working, Done or Waiting for you*
+
+#### You will deliver
+
+- One run of your group's simulator to the approval step (demo mode is enough)
+- A screenshot of your team mid-run, with two or more robots working at once
+- notes.md: the coordinator, the specialists, who worked in parallel, where you approved, and one place the team could fail
+- A one-minute report-back to the class
+
+| Who | Role |
+|---|---|
+| Agents | 3 permanent teams, each run by a coordinator: Mia's social team, Tara's support desk, Remy's animation studio |
+| You (human) | You send the request, approve, ask for changes or reject; your group names the riskiest hand-off |
+
+#### Concepts in action
+
+- Coordinator (hub) and specialists (spokes): one plan, many hand-offs
+- Permanent team: the same named agents, roles and rules on every request
+- Parallel where jobs are independent, in sequence where one needs another's output
+- The four failure points: wrong split, misread intent, wrong assignment, wrong context
+
+#### Lab files
+
+labs/group-activity-multi-agent-simulators/ — README.md, LAB-GA-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in Hermes Desktop or a prompt Mia carries out.
+
+#### Step-by-step
+
+**Step 1 — Watch the trainer demo: the social media team (5 min)**
+
+The trainer opens https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/social-media.html and sends the request below. Watch Mia (coordinator) hand the topic to Rafi (research), then Lin, Farah and Ivy write the LinkedIn, Facebook and Instagram posts in parallel while Pixel designs the visuals. Each robot's status chip shows Working, Done or Waiting for you.
+
+Prompt — paste into *Social Media Team simulator · chat box*:
+
+```text
+Launch posts for the Gula Melaka Cold Brew at Kopi Kaki's Tiong Bahru flagship, 1 Mar 2027, SGD 6.80, #ShiokColdBrew. Audience: office workers nearby.
+```
+
+✓ Expected: Three platform mock-ups, research notes with sources, then Approve / Request changes / Reject.
+
+**Step 2 — Open your group's simulator (2 min)**
+
+Scan the QR code on the slide or open https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/ and pick your group's card. Demo mode is on by default: it needs no key and works on slow Wi-Fi. Every robot is one agent with a name, a role and its own rules; the coordinator is the hub.
+
+**Step 3 — Group 1 · Social media marketing team (10 min)**
+
+Run Mia's team on your own angle: change the audience (students, tourists, families) and compare the three posts with the demo run.
+
+Prompt — paste into *Social Media Team simulator · chat box*:
+
+```text
+Launch posts for the Gula Melaka Cold Brew at Kopi Kaki's Tiong Bahru flagship, 1 Mar 2027, SGD 6.80, #ShiokColdBrew. Audience: [students / tourists / families].
+```
+
+✓ Expected: Three platform posts written for your audience, with visuals, waiting for your decision.
+
+**Step 4 — Group 2 · Customer support team (10 min)**
+
+Tara the triage coordinator routes the ticket; Kai, the knowledge-base agent, finds the policy (a small RAG search you can see); the specialists draft; Joy checks the tone; a refund or an angry customer comes to you.
+
+Prompt — paste into *Customer Support Team simulator · chat box*:
+
+```text
+Hi, I pre-ordered 3 Gula Melaka Cold Brews on the app for pick-up at Tiong Bahru on 1 Mar but I was charged twice. Can I get a refund for the extra charge?
+```
+
+✓ Expected: A drafted reply, the routing decision, the policy it cites and the priority; you Approve, Edit or Escalate.
+
+**Step 5 — Group 3 · Animation studio team (10 min)**
+
+Remy the director hands your idea to Quill (script), Sketch (storyboard), Coco (characters), Echo (sound), Flip (animation) and Splice (editing). When they finish, the short plays in the page.
+
+Prompt — paste into *Animation Studio simulator · chat box*:
+
+```text
+A 30-second animated short: a kopi cup robot learns to make the perfect Gula Melaka Cold Brew for the Tiong Bahru opening.
+```
+
+✓ Expected: A script, storyboard panels, a character sheet, then the animated short with captions (play, pause, replay).
+
+**Step 6 — Spot the failure point (5 min)**
+
+As a group, write notes.md: the coordinator, the specialists, who worked in parallel and where you approved. Then pick ONE of the four failure modes (wrong split, misread intent, wrong assignment, wrong context) that could hit your team on a real job, and the guard that would catch it.
+
+✓ Expected: notes.md with one named failure point and one guard.
+
+**Step 7 — Report back (1 minute per group)**
+
+One speaker per group: what the team did, the riskiest hand-off you saw, and the guard you would add. Then everyone votes in the live poll.
+
+#### Test it
+
+> **✓ Test it:** Each group ran its simulator to the approval step, can name the coordinator and the parallel agents, and named one realistic failure point and its guard.
+>
+> - [ ] Your group's simulator ran to the approval step
+> - [ ] You captured the team mid-run with two or more robots working
+> - [ ] notes.md names the coordinator, the parallel agents, the human decision, one failure point and its guard
+
+#### Troubleshooting
+
+| Symptom | Fix |
+|---|---|
+| Nothing moves | Press Reset, then send the request again. Demo mode needs no key. |
+| Live mode says the key is invalid | Check it starts with sk-ant- and has credit at console.anthropic.com; or switch back to Demo. |
+| Too many requests (429) | Wait a minute or use Demo mode; a classroom sharing one key hits the rate limit fast. |
+| The page looks cramped | Zoom the browser to 90% or use a laptop screen, not a phone. |
+
+#### Stretch challenge
+
+Design a fourth permanent team for your own department: name the coordinator and three specialists, what each one owns, and the one decision that always comes back to you.
+
+### 3.5 Bots and group chats
 
 - Bot — a Hermes agent with a name you can @mention: its own role, model, memory and skills, and one permanent Bot Chat. You can hire one by hand in the Bots tab → New Agent (Name, Title, Description; Advanced takes its role file as Custom SOUL.md), but in Activity 4 one prompt to Mia hires the whole team, each bot with its role file as its SOUL.md. Right-click → Edit Profile gives a bot an avatar.
 - Group chat — a room for 2–6 bots. Mia creates Kopi Social Team in the same hiring prompt; by hand, right-click a bot → Manage groups → create one. Your message starts up to three rounds of bot turns; bots hand work to each other with @name and ask you with @user. Built-in caps (3 rounds, 10 messages per send) stop a room from spinning; Stop, Rename and Disband are in the room header.
@@ -1217,7 +1371,7 @@ A multi-agent system splits one big goal into specialist jobs that hand work to 
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Dec 2026 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Two weeks to launch. LinkedIn needs a founder story for investors and corporate catering buyers, Facebook needs the neighbourhood and the pop-up dates, Instagram needs a scroll-stopping image. One agent writing all three sounds the same everywhere, so you ask Mia to hire a team of bots for you, the same way she hires the video team in Activity 5: each specialist owns one platform, they talk in one group chat, and you approve every post before anything goes public.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Two weeks to launch. LinkedIn needs a founder story for investors and corporate catering buyers, Facebook needs the neighbourhood and the pop-up dates, Instagram needs a scroll-stopping image. One agent writing all three sounds the same everywhere, so you ask Mia to hire a team of bots for you, the same way she hires the video team in Activity 5: each specialist owns one platform, they talk in one group chat, and you approve every post before anything goes public.
 
 #### Goal
 
@@ -1275,7 +1429,7 @@ Hire my social media team as five bots and put them in one group chat. Workspace
 1. Create these five bots (Hermes profiles) by cloning your settings. Give each the name, title and description shown, and use its role file as its SOUL.md:
 - Rafi · Market Researcher · Finds launch angles, audience insights and facts for Kopi Kaki posts; cites the source file for every fact. (role file souls/rafi.SOUL.md)
 - Lin · LinkedIn Writer · Writes the founder's LinkedIn post: story, one proof point, call to action; professional Singapore English. (role file souls/lin.SOUL.md)
-- Farah · Facebook Writer · Writes the neighbourhood Facebook post: pop-up dates, the 1 Dec opening, friendly kopitiam voice. (role file souls/farah.SOUL.md)
+- Farah · Facebook Writer · Writes the neighbourhood Facebook post: pop-up dates, the 1 Mar opening, friendly kopitiam voice. (role file souls/farah.SOUL.md)
 - Ivy · Instagram Writer · Writes the Instagram hook, caption and hashtags, plus a one-line image brief. (role file souls/ivy.SOUL.md)
 - Pixel · Image Creator · Makes one on-brand 1080x1350 image per post and the review gallery that shows every post as it will look. (role file souls/pixel.SOUL.md)
 2. Create a group chat called 'Kopi Social Team' with all five bots.
@@ -1304,7 +1458,7 @@ One message briefs the whole team. Rafi researches first; the three writers star
 Prompt — paste into *Hermes Desktop → Kopi Social Team (group chat)*:
 
 ```text
-Team, we launch the Gula Melaka Cold Brew on 1 Dec 2026. Work in Desktop/kopi-kaki and follow AGENTS.md, brand-guide.md and compliance-rules.md.
+Team, we launch the Gula Melaka Cold Brew on 1 Mar 2027. Work in Desktop/kopi-kaki and follow AGENTS.md, brand-guide.md and compliance-rules.md.
 @rafi research first: write outputs/social/research.md with 3 launch angles, the top 3 things tasters loved (with review IDs) and 5 approved facts with their source file. Then hand off to @lin @farah @ivy.
 @lin write outputs/social/linkedin.md, @farah write outputs/social/facebook.md, @ivy write outputs/social/instagram.md — each from research.md and your own role file.
 Never post anything. If you are unsure about a fact, ask me with @user.
@@ -1326,7 +1480,7 @@ Prompt — paste into *Hermes Desktop → Kopi Social Team*:
 
 **Step 6 — Review like the founder: APPROVE, EDIT or REJECT (10 min)**
 
-Check every post against brand-guide.md and compliance-rules.md: price SGD 6.80, launch 1 Dec 2026, SHIOK20 terms if the code appears, no health or halal claims, no competitor bashing. Send one post back with a concrete edit.
+Check every post against brand-guide.md and compliance-rules.md: price SGD 6.80, launch 1 Mar 2027, SHIOK20 terms if the code appears, no health or halal claims, no competitor bashing. Send one post back with a concrete edit.
 
 Prompt — paste into *Hermes Desktop → Kopi Social Team*:
 
@@ -1377,7 +1531,7 @@ Compare today's five-bot group chat with you working alone on Day 1: time to fir
 
 Ask Mia to hire a sixth bot, Tash the TikTok Writer, and add her to the group and ask for a 15-second script. What did the extra specialist cost in time and review effort, and was it worth it?
 
-### 3.4 Video skills and tools, and the Kanban board
+### 3.6 Video skills and tools, and the Kanban board
 
 | Tool | How it makes video | How to install |
 |---|---|---|
@@ -1404,7 +1558,7 @@ Ask Mia to hire a sixth bot, Tash the TikTok Writer, and add her to the group an
 ![Scene 1 of the rendered vertical how-to video in the reviewer's preview (trainer's run)](courseware/assets/screenshots/desktop/video-frame-01.png)
 *Scene 1 of the rendered vertical how-to video in the reviewer's preview (trainer's run)*
 
-### 3.5 Grounding: RAG versus a standard LLM
+### 3.7 Grounding: RAG versus a standard LLM
 
 A standard LLM answers from what it learned: fluent and cheap, but it does not know your price, dates or latest policy and can state a wrong fact confidently. A retrieval-augmented (RAG) system answers from passages it retrieved, quotes the approved source and its version, and says INSUFFICIENT EVIDENCE when nothing supports a claim — but it needs source owners, indexing, access control and refresh. In Activity 5 the researcher writes claim | source file | exact quote: that table is your RAG audit trail.
 
@@ -1423,7 +1577,7 @@ Maintenance is part of feasibility: when a source changes, refresh the index, re
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Dec 2026 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The launch video is your biggest bet: 40,000 views is the campaign target. Agencies quoted SGD 3,000 and two weeks. You build a production line instead: a researcher grounds every claim in your source files, a scriptwriter writes the scenes, a producer renders with HyperFrames, a voice-over artist narrates, and a reviewer checks the cut and sends you a link to watch.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The launch video is your biggest bet: 40,000 views is the campaign target. Agencies quoted SGD 3,000 and two weeks. You build a production line instead: a researcher grounds every claim in your source files, a scriptwriter writes the scenes, a producer renders with HyperFrames, a voice-over artist narrates, and a reviewer checks the cut and sends you a link to watch.
 
 #### Goal
 
@@ -1530,7 +1684,7 @@ Open outputs/video/research.md for me and pick two claims. For each, show me the
 
 **Step 6 — Approve the script — your first gate (5 min)**
 
-Read script.md: four scenes, 20 seconds, on-screen text of seven words or fewer per scene, price SGD 6.80, launch 1 Dec 2026, no health or halal claims. Approve it, or ask for one change first.
+Read script.md: four scenes, 20 seconds, on-screen text of seven words or fewer per scene, price SGD 6.80, launch 1 Mar 2027, no health or halal claims. Approve it, or ask for one change first.
 
 Prompt — paste into *Hermes Desktop — Mia*:
 
@@ -1611,7 +1765,7 @@ Summarise the kopi-video run: total time, number of runs per card, what the revi
 
 Ask Mia to add a second cut: a 1:1 square version from the same script. How much extra review does a second format cost you?
 
-### 3.6 Activity 6 — crons make next week's content
+### 3.8 Activity 6 — crons make next week's content
 
 A cron (scheduled job) starts the team's work without you: every Monday at 9:00 the week's three social drafts, every Friday at 10:00 a new video run on the Kanban board. Automate the start of the work, never the approval: drafts wait for your APPROVE, the video still stops at both HUMAN gates. Test every job with Trigger now, pause what you cannot watch, and log what each job produced in cron-log.md.
 
@@ -1624,7 +1778,7 @@ A cron (scheduled job) starts the team's work without you: every Monday at 9:00 
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Dec 2026 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The launch campaign runs for four weeks. You do not want to brief the team from scratch every Monday, so you schedule the work: every Monday the social bots draft the week's three posts, and every Friday the video team starts a new 15-second clip. The schedule starts the work; you still approve everything before it is used.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The launch campaign runs for four weeks. You do not want to brief the team from scratch every Monday, so you schedule the work: every Monday the social bots draft the week's three posts, and every Friday the video team starts a new 15-second clip. The schedule starts the work; you still approve everything before it is used.
 
 #### Goal
 
@@ -1739,7 +1893,7 @@ Write outputs/automation/cron-log.md: one row per scheduled job with name, sched
 
 Use the Competitor news watch blueprint for Kopi Kaki's six competitors. What should the job do when it finds a price cut: alert you, or draft a response for your approval?
 
-### 3.7 Evaluate and improve the team
+### 3.9 Evaluate and improve the team
 
 | Metric | What to measure |
 |---|---|
@@ -1750,7 +1904,7 @@ Use the Competitor news watch blueprint for Kopi Kaki's six competitors. What sh
 
 Measure the same four numbers before and after any change to a skill, a SOUL.md or the team; keep a change only when the measured benefit exceeds its overhead. Compare the team with the agency quote (SGD 3,000 and two weeks) including your own review time.
 
-### 3.8 Five principles of AI security
+### 3.10 Five principles of AI security
 
 | Principle | Question | Rule |
 |---|---|---|
@@ -1762,208 +1916,171 @@ Measure the same four numbers before and after any change to a skill, a SOUL.md 
 
 In Hermes: a read-only Gmail connector, the Telegram approved-users list, @user questions in group chats, HUMAN Kanban cards, run history and file fingerprints, and a smaller model per bot.
 
-## Bonus Topic (optional) — Paperclip: Kopi Kaki as a One-Person Company
+## Bonus Topic (optional) — Micro-Drama: a 4 to 7 Episode Series with Meta Muse
 
-Kopi Kaki Co. decides to run as a one-person company (OPC): you are the founder, the Board and the only human. Paperclip (open source, github.com/paperclipai/paperclip) runs a company of AI agents — org chart, job titles, reporting lines, budgets, tasks and an approval inbox. Hermes Kanban organises tasks; Paperclip organises people. Its agents run on CLIs you already have (Hermes, Claude Code, Codex or Gemini CLI) as adapters.
+Your launch needs a story people binge, not another ad. A **micro-drama** is a short series of vertical episodes (9:16, about 10 seconds each). Meta Muse — the Meta AI assistant you joined in Activity 1 — writes the storyboard, draws a character set and films one episode per prompt. You approve every step. To see the format first, watch *The $500 Dinner Date* (Cortexa Films, YouTube Shorts): https://www.youtube.com/shorts/HY3TKF94IW8 and spot its hook, build-up and twist.
 
-- Install: ask Mia to install and start Paperclip (she runs its one-line onboarder for you), then open http://localhost:3100. Node.js 24.11+ must be on the laptop.
-- Set up the company: Kopi Kaki Co., the mission, a USD 60/month training budget, and Settings → General → Hiring → 'Require board approval for new hires' ON.
-- Set up the CEO (Ava): ask Mia to set her role to CEO (Paperclip has no Role field), then paste her written instructions into AGENTS.md; her first task is to hire a Chief of Staff.
-- The Chief of Staff hires the marketing team — researcher, social copywriter, image creator, video producer, voice-over artist and an independent content reviewer — each through your Board approval.
-- Show the org chart: Board → CEO → Chief of Staff → team. Then give the team the Activity 5 video brief and compare the result with your Hermes Kanban team.
+### B.1 Hook, build-up, twist
 
-![Paperclip dashboard at http://localhost:3100 (trainer's demo company)](courseware/assets/paperclip/dashboard.png)
-*Paperclip dashboard at http://localhost:3100 (trainer's demo company)*
+| Beat | Time in an episode | Job | Across the series |
+|---|---|---|---|
+| Hook | 0–2 s | Stop the scroll: a strange line, a face, a question | Episode 1 hooks the whole series |
+| Build-up | 2–7 s | Raise the stakes: an offer, a choice, a crowd | The middle episodes build up |
+| Twist | 7–10 s | Turn it: a refusal, a reveal, a cliff-hanger | The last episode is the big twist |
 
-|  | Hermes Kanban team (Activity 5) | Paperclip company (bonus) |
-|---|---|---|
-| Who breaks down the work | You create every card and parent | The CEO and Chief of Staff create tasks |
-| Who decides the team | You (one prompt to Mia) create the agents | Managers propose hires; you approve |
-| Control | HUMAN cards on the board | Approval inbox, budgets, hiring gate |
-| Best for | A known pipeline you want to run exactly | An ongoing operation you want to delegate and govern |
+### B.2 Trainer demo: Uncle Tan's Biggest Dream
 
-### Bonus Lab — Paperclip: Run Kopi Kaki as a One-Person Company
+An old man (Uncle Tan, a fictional 78-year-old from Melaka) flies into Singapore to find the biggest dream of his life. Three dreams are offered and refused; the last one is a Gula Melaka Cold Brew at Kopi Kaki.
 
-**Day 2 · 60 min · AI company with an org chart, governed by you · LO3** — You are the only human. A CEO agent hires a Chief of Staff, the Chief of Staff hires the marketing team, and you approve every hire from the Board seat.
+| Ep | Title | Hook | Build-up | Twist |
+|---|---|---|---|---|
+| 1 | The Arrival | Uncle Tan, 78, steps out at Changi with an old suitcase. | A young taxi driver asks why he came. | “To find the biggest dream of my life.” |
+| 2 | A Million Dollars? | At Marina Bay a man in a suit waves a giant cheque at him. | Cameras flash; a crowd cheers his name. | He shakes his head: “NO.” |
+| 3 | A Big House? | An agent unlocks a Sentosa Cove bungalow for him. | Infinity pool, gold taps, a view of the sea. | He leaves the key on the table: “NO.” |
+| 4 | A Luxury Car? | On Orchard Road a red sports car purrs beside him. | The salesman holds out the key and revs the engine. | “NO.” He turns and follows the smell of kopi. |
+| 5 | The Biggest Dream | He stops outside Kopi Kaki, Tiong Bahru, opening day 1 Mar 2027. | Gula melaka syrup and coconut cream swirl into cold brew; first sip. | “YES. This is my biggest dream.” |
+
+### B.3 The three prompts
+
+- **Storyboard prompt** — the whole series in one table: for each episode a hook, a build-up, a twist, one line of dialogue and on-screen text of six words or fewer. Facts come only from campaign-brief.md.
+- **Character set prompt** — one image, three panels on a plain background: (1) the full body from the neck down, without the head; (2) the full body from the back; (3) a close-up of the face. Make one set per recurring character and attach it to every episode so the face, clothes and props stay the same.
+- **Episode prompt** — one prompt per episode, the character set attached: setting, the three beats with timings, the dialogue and the on-screen text. Regenerate only the episode that is wrong.
+
+![A finished character set from our programmer series: body without the head, the back, a close-up of the face](courseware/assets/microdrama/programmer-sheet.jpg)
+*A finished character set from our programmer series: body without the head, the back, a close-up of the face*
+
+> **Note:** Fictional people only: never upload a real colleague's or customer's face. Check every on-screen fact (SGD 6.80, 1 Mar 2027, Tiong Bahru) and that nothing makes a health or halal claim before you share.
+
+### Bonus Lab — Micro-Drama: a 4 to 7 Episode Series with Meta Muse
+
+**Day 2 · 60 min · One storyboard, one character set, one prompt per episode · LO1** — An old man flies into Singapore to find the biggest dream of his life. A million dollars? No. A mansion? No. A sports car? No. Five episodes later you find out.
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Dec 2026 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. You have proved that agents can do the work. Now you decide to run Kopi Kaki as a one-person company (OPC): you sit on the Board, and an AI CEO runs the day-to-day. You set up Paperclip, write the CEO's instructions, and let the CEO hire a Chief of Staff, who hires the marketing team. Then you give the team the same launch-video brief as Activity 5 and compare.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Your launch needs a story people binge, not another ad. You write a micro-drama: 4 to 7 vertical episodes of about 10 seconds, each with a hook, a build-up and a twist. Meta Muse writes the storyboard, draws a character set so the hero looks the same in every clip, and films one episode per prompt. The demo: an old man's biggest dream turns out to be a Gula Melaka Cold Brew.
 
 #### Goal
 
-Set up a governed AI company with an org chart, hiring approvals and budgets, and compare it with the Hermes Kanban team (LO3).
+Use an AI assistant (Meta Muse) to plan and produce a consistent multi-episode video story, and judge where the AI output still needs a human edit (LO1).
 
 #### Before you start
 
-- Hermes Desktop with Mia working (Topic 2) — Mia installs and starts Paperclip for you
-- Node.js 24.11+ on the laptop (Mia checks; the trainer installs it if missing)
-- This lab's data/ dragged into Desktop/kopi-kaki
+- Meta Muse in the Meta AI app or meta.ai (you joined it in Activity 1)
+- This lab's data/: brand-guide.md, campaign-brief.md, compliance-rules.md (the facts your episodes may show)
+- Optional: a YouTube channel, to share the episodes as Unlisted
 
-![Paperclip org chart (trainer's demo company); yours shows Board → CEO → Chief of Staff → team](courseware/assets/paperclip/org-chart.png)
-*Paperclip org chart (trainer's demo company); yours shows Board → CEO → Chief of Staff → team*
+![A character set: body without the head, the back, a close-up of the face (from our programmer series)](courseware/assets/microdrama/hr-manager-sheet.jpg)
+*A character set: body without the head, the back, a close-up of the face (from our programmer series)*
 
 #### You will deliver
 
-- Paperclip running at http://localhost:3100 with the company 'Kopi Kaki Co.'
-- CEO agent with written instructions; a Chief of Staff hired through Board approval
-- Marketing team hired by the Chief of Staff (researcher, writers, image creator, video producer, reviewer)
-- Org chart screenshot: Board → CEO → Chief of Staff → team
-- The launch-video task delivered by the team, and comparison.md: Paperclip vs Hermes Kanban
+- storyboard.md: 4 to 7 episodes, each with a hook, a build-up and a twist
+- One character set per recurring character: body without the head, the back, a close-up of the face
+- 4 to 7 episode clips (9:16, about 10 seconds) made with the character set attached
+- One link (YouTube Unlisted or a shared folder), or the storyboard and the set if the video tool runs out of time
 
 | Who | Role |
 |---|---|
-| Agents | CEO → Chief of Staff → 6 marketing agents |
-| You (human) | You are the Board: write the mission, approve hires and budgets, accept the video |
+| Agents | Meta Muse (Meta AI): storyboard writer, character designer and video maker |
+| You (human) | You pick the story, approve the storyboard, check every clip for continuity and facts, and decide what is shared |
 
 #### Concepts in action
 
-- OPC: one human founder, an AI workforce, governance by design
-- Paperclip = the company; agents = employees; you = the Board
-- Delegated hiring: managers propose, the Board approves
-- Kanban organises tasks; Paperclip organises people, budgets and reporting lines
+- Every episode: hook (first 2 seconds), build-up (raise the stakes), twist (the reason to watch the next one)
+- Across the series: episode 1 is the hook, the middle episodes build up, the last episode is the twist
+- Character set: three panels keep the face, hair and clothes the same from clip to clip
+- One prompt per episode, the set attached; facts only from the campaign brief; fictional people only
 
 #### Lab files
 
-labs/bonus-paperclip-one-person-company/ — README.md, LAB-B-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in Hermes Desktop or a prompt Mia carries out.
+labs/bonus-micro-drama-meta-muse/ — README.md, LAB-B-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in Hermes Desktop or a prompt Mia carries out.
 
 #### Step-by-step
 
-**Step 1 — What Paperclip is (5 min)**
+**Step 1 — Learn the shape: hook, build-up, twist (3 min)**
 
-Paperclip (open source, github.com/paperclipai/paperclip) runs a company of AI agents: an org chart, job titles, reporting lines, budgets, tasks and an approval inbox. You are the Board. Hermes Kanban organised tasks for your team; Paperclip organises the people — who reports to whom, who may hire, and what each agent may spend. Watch the overview first: https://www.youtube.com/watch?v=WNYe5mD4fY8
+A micro-drama is a series of vertical episodes of about 10 seconds. Each one opens with a HOOK in the first 2 seconds, BUILDS UP the stakes and ends on a TWIST that makes people watch the next one. The series has the same shape: episode 1 hooks, the middle episodes build up, the last one twists. Demo story: Uncle Tan flies into Singapore to find the biggest dream of his life. A million dollars? NO. A big house? NO. A luxury car? NO. A Gula Melaka Cold Brew at Kopi Kaki? YES. To see the format, watch The $500 Dinner Date (Cortexa Films, YouTube Shorts): https://www.youtube.com/shorts/HY3TKF94IW8 and name its hook, build-up and twist.
 
-**Step 2 — Ask Mia to install and start Paperclip (10 min)**
+**Step 2 — Write the storyboard (10 min)**
 
-No terminal for you: Mia runs the installer and keeps it running.
+Use the demo premise or your own. Keep 4 to 7 episodes. Read every row before you film: cut anything that breaks the brief.
 
-Prompt — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
-
-```text
-Install Paperclip for me with its one-line onboarder (npx paperclipai onboard --yes) and keep it running. Check first that Node.js is 24.11 or newer; if not, stop and tell me what the trainer must install. When it is up, give me the link to open.
-```
-
-✓ Expected: Mia reports 'Server running at http://localhost:3100' — open it in your browser.
-
-**Step 3 — Set up the company: Kopi Kaki Co. (5 min)**
-
-In the onboarding wizard name the organization Kopi Kaki Co. Create the first agent and name her Ava. Connect a model. Then open Company settings: put the mission in the description and set the monthly budget to USD 60. Leave the onboarding task waiting — hiring rules come first.
-
-✓ Expected: Kopi Kaki Co. exists with a USD 60/month budget.
-
-**Step 4 — Make Ava the CEO and write her instructions (8 min)**
-
-Paperclip's screen has no Role field, so ask Mia to set it. Then paste the CEO instructions below into Agents → Ava → Instructions → AGENTS.md, upload brand-guide.md, campaign-brief.md and compliance-rules.md with + (Add agent file), and switch ON Settings → General → Hiring → 'Require board approval for new hires'.
-
-Prompt — paste into *Paperclip → Agents → Ava → Instructions → AGENTS.md (after asking Mia: 'In Paperclip, set Ava's role to CEO and her title to CEO for me.')*:
+Prompt — paste into *Meta Muse chat (attach campaign-brief.md if your app accepts files)*:
 
 ```text
-You are Ava, CEO of Kopi Kaki Co., a Singapore kopi startup run as a one-person company: the founder is the Board and the only human.
-Mission: launch the Gula Melaka Cold Brew on 1 Dec 2026 - 2,500 app pre-orders, one approved short video every week, AI spend under USD 60/month, zero compliance breaches.
-How you work:
-- You do not do the marketing work yourself. You hire and manage.
-- Your first hire is a Chief of Staff who runs the marketing team for you.
-- Every hire needs a mandate, a reporting line and a monthly budget, and waits for Board approval.
-- Every public item passes an independent reviewer and then the Board. Never publish anything yourself.
-- Source of truth: brand-guide.md, campaign-brief.md, compliance-rules.md.
-- Report weekly to the Board: progress, spend vs budget, risks, decisions needed.
+You are a micro-drama writer. Write the storyboard for a [5]-episode vertical micro-drama (9:16, about 10 seconds per episode) for [Kopi Kaki's Gula Melaka Cold Brew launch].
+Premise: [an old man flies into Singapore to find the biggest dream of his life; the twist is that his dream is a cup of Gula Melaka Cold Brew].
+Every episode has three beats: HOOK (the first 2 seconds: a line or image that stops the scroll), BUILD-UP (raise the stakes), TWIST (an ending that makes people watch the next episode).
+Across the series: episode 1 is the hook, the middle episodes build up, the last episode is the big twist.
+For each episode give: title, setting, characters, the three beats as shots, one line of dialogue, and on-screen text of 6 words or fewer.
+Facts (use only these): [Gula Melaka Cold Brew, SGD 6.80, Kopi Kaki Tiong Bahru flagship, opens 1 Mar 2027, #ShiokColdBrew].
+Rules: fictional people only; no health or halal claims; no other brands. Return a table, one row per episode.
 ```
 
-✓ Expected: Ava's role is CEO, her instructions show the mandate and three files, and the hiring gate is ON.
+✓ Expected: A table: one row per episode, each with a hook, a build-up, a twist, a line of dialogue and short on-screen text.
 
-**Step 5 — CEO task: hire a Chief of Staff (5 min)**
+**Step 3 — Make the character set (8 min)**
 
-Give Ava her first task. She proposes the hire; it lands in your approval inbox.
+Run the prompt once per recurring character (Uncle Tan, and the barista if you use one). Save each image: you attach it to every episode.
 
-Prompt — paste into *Paperclip → New Task (assign to Ava)*:
+Prompt — paste into *Meta Muse chat*:
 
 ```text
-Hire a Chief of Staff for Kopi Kaki Co.
-Mandate (3 bullets): turn my goals into weekly plans, hire and manage the marketing team, report progress and risks to you every Friday.
-Reports to: you (CEO). Monthly budget: USD 10. Use the same adapter as you.
-Submit the hire for Board approval and tell me when it is waiting.
+Create a character set for [Uncle Tan]: [a 78-year-old man from Melaka, thin and slightly stooped, short white hair, kind wrinkled smile, white singlet under an open short-sleeved blue checked shirt, grey slacks, brown sandals, carrying an old brown leather suitcase].
+One image, three panels side by side on a plain light grey background:
+1. Full body from the neck down, WITHOUT the head, front view.
+2. Full body from the back.
+3. A close-up of the face, front view, gentle smile.
+Same clothes, colours and proportions in all three panels. Photorealistic, soft daylight, no text.
 ```
 
-✓ Expected: A 'Hire Agent' card in Pending Approvals.
+✓ Expected: One image with three panels: body without the head, the back, a close-up of the face.
 
-**Step 6 — Approve the hire from the Board seat (3 min)**
+**Step 4 — Film one episode per prompt (25 min)**
 
-Dashboard → Pending Approvals → View details → See full request. Check mandate, budget and reporting line, then click Approve.
+Attach the character set, paste the prompt, fill every [ ] from your storyboard row, and generate. Repeat for each episode (4 to 7). If Muse makes a still image first, use its animate option to turn it into a clip.
 
-✓ Expected: The Chief of Staff is active and reports to Ava.
-
-**Step 7 — Chief of Staff task: hire the marketing team (8 min)**
-
-Now the Chief of Staff staffs the same team you built in Activities 4 and 5. In Pending Approvals approve the hires that fit; send one back with Request revision.
-
-Prompt — paste into *Paperclip → New Task (assign to the Chief of Staff)*:
+Prompt — paste into *Meta Muse chat, character set attached*:
 
 ```text
-Hire the Kopi Kaki marketing team. All report to you.
-- Market Researcher (finds facts with sources)
-- Social Copywriter (LinkedIn, Facebook and Instagram posts)
-- Image Creator
-- Video Producer (HyperFrames)
-- Voice-over Artist
-- Content Reviewer (independent: checks posts and videos against compliance-rules.md and video-qa-checklist.md; can block release)
-Give each a 3-bullet mandate and a monthly budget. The whole company must stay under USD 60/month including Ava and you. Submit every hire for Board approval.
+Create episode [5] of [5] of the micro-drama '[Uncle Tan's Biggest Dream]': vertical 9:16, about 10 seconds.
+Use the attached character set for [Uncle Tan]: keep the same face, hair, clothes and suitcase.
+Setting: [Kopi Kaki's Tiong Bahru flagship on opening morning, 1 Mar 2027].
+HOOK (0-3 s): [he stops outside the cafe and sniffs the air].
+BUILD-UP (3-7 s): [a barista pours gula melaka syrup and coconut cream over cold brew; he takes the first sip].
+TWIST (7-10 s): [he smiles, eyes wet, and says the line].
+Dialogue: '[YES. This is my biggest dream.]'
+On-screen text: '[Gula Melaka Cold Brew · from 1 Mar]'
+Style: cinematic, warm Singapore daylight, natural colour. No other brands, no health claims.
 ```
 
-✓ Expected: Six hire requests; after your decisions the team is active.
+✓ Expected: 4 to 7 clips with the same face, hair and clothes in each.
 
-**Step 8 — Show the organization chart (3 min)**
+**Step 5 — Review and share (5 min)**
 
-Open Agents → Org chart view (icon next to New Agent). Expected: Board (you) → Ava (CEO) → Chief of Staff → six marketing agents. Take a screenshot: this is your one-person company.
-
-**Step 9 — Get the team to produce the launch video (10 min)**
-
-Give the Chief of Staff the same brief as Activity 5 so you can compare like with like. Watch the tasks the Chief of Staff creates and assigns.
-
-Prompt — paste into *Paperclip → New Task (assign to the Chief of Staff)*:
-
-```text
-Produce the Gula Melaka Cold Brew launch video: 20 seconds, 1080x1920, 4 scenes, narration, facts only from campaign-brief.md and product-catalogue.csv, SGD 6.80, launch 1 Dec 2026, no health or halal claims.
-Split it into tasks for the team, with the Content Reviewer checking the final file against video-qa-checklist.md. Ask me to approve the script before rendering and the exact final file before anything is used. Never publish.
-```
-
-✓ Expected: Sub-tasks assigned across the team, a script approval request, then a final-file approval request.
-
-**Step 10 — Compare Paperclip with the Hermes Kanban team (8 min)**
-
-Write down what each approach gave you.
-
-Prompt — paste into *Paperclip → New Task (assign to Ava)*:
-
-```text
-Write comparison.md for the Board: Paperclip company vs the Hermes Kanban team from Activity 5 for the same launch video.
-Rows: set-up time, who decides the task breakdown, approvals and hiring control, budget control, visibility (org chart, audit), output quality, my review effort, cost.
-End with a recommendation: when should a one-person company use a Kanban team, and when a Paperclip company?
-```
-
-✓ Expected: A table and a clear recommendation.
+Play the episodes in order. Check the price (SGD 6.80), the date (1 Mar 2027) and the place (Tiong Bahru) against campaign-brief.md, and that nothing claims health benefits. Share as YouTube Unlisted or a shared folder with your team. If the video tool runs out of time, share the storyboard and the character set instead.
 
 #### Test it
 
-> **✓ Test it:** The org chart shows Board → CEO → Chief of Staff → marketing team, every hire has a Board approval, and comparison.md answers when to use Kanban and when to use Paperclip.
+> **✓ Test it:** The storyboard has a hook, build-up and twist for every episode, the hero looks the same in every clip, and every fact on screen matches the campaign brief.
 >
-> - [ ] http://localhost:3100 shows Kopi Kaki Co.; the hiring gate is ON
-> - [ ] Ava is CEO with written instructions
-> - [ ] Chief of Staff and six marketing agents hired through Board approvals
-> - [ ] Org chart: Board → CEO → Chief of Staff → team
-> - [ ] The video task ran with script and final-file approvals; comparison.md written
+> - [ ] storyboard.md has 4 to 7 episodes, each with a hook, a build-up and a twist
+> - [ ] A character set with three panels for every recurring character
+> - [ ] Every episode was made with the set attached; the hero looks the same throughout
+> - [ ] Every on-screen fact matches campaign-brief.md; no health or halal claims
 
 #### Troubleshooting
 
 | Symptom | Fix |
 |---|---|
-| Node.js too old | Ask the trainer to install Node.js 24.11+ (nodejs.org), then ask Mia to try again. |
-| Port 3100 busy | Paperclip picks another port — ask Mia for the link it printed. |
-| Run test fails | The agent's model is not signed in: connect a model in the agent's Harness / Runtime page. |
-| Hires joined without approval | The hiring gate was OFF — Settings → General → Hiring. Pause the agent and re-hire. |
+| The face changes between clips | Attach the character set to every episode and repeat the look in words (hair, clothes, suitcase). |
+| One long clip instead of an episode | Ask for one episode per prompt, about 10 seconds. |
+| Muse makes images, not video | Use its animate option on the still, or film the clips in any AI video tool with the same set. |
+| No credits or slow generation | Share the storyboard and the set now; film the episodes after class. |
 
 #### Stretch challenge
 
-Add a weekly routine (Routines → Create) that asks the Chief of Staff for one new video every Monday at 10:00, still behind your approval. What would you need to trust it to run unattended?
+Write episode 6: a stranger in the queue asks Uncle Tan what his dream was. Make it the hook for a second season.
 
 ## Assessment Preparation
 

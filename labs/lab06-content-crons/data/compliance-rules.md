@@ -6,7 +6,7 @@ Use this list to PASS / FAIL every public draft. One FAIL = the draft goes back 
 |---|---|---|
 | C1 | No health or medical claims (Singapore advertising code) | "boosts your energy", "healthy choice", "good for digestion" |
 | C2 | Prices and promotions exactly match the brief | "SHIOK25", "30% off", "free drink" |
-| C3 | Promo terms stated when a code is shown: "valid 1–14 Dec, first app order, one per customer" | Code shown without terms |
+| C3 | Promo terms stated when a code is shown: "valid 1–14 Mar, first app order, one per customer" | Code shown without terms |
 | C4 | **No halal claim** — halal certification is still pending | "halal", "Muslim-friendly" |
 | C5 | No comparative or disparaging claims about competitors | "better than Starbucks", "best in Singapore" |
 | C6 | No customer personal data (PDPA) | names, phone numbers, emails, faces of customers without consent |

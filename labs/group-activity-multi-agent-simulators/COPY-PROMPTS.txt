@@ -1,0 +1,19 @@
+GROUP ACTIVITY — Multi-Agent Simulators: Three Teams, Three Groups
+Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
+========================================================================
+
+[1] PROMPT — Watch the trainer demo: the social media team (5 min)  (paste into: Social Media Team simulator · chat box)
+------------------------------------------------------------------------
+Launch posts for the Gula Melaka Cold Brew at Kopi Kaki's Tiong Bahru flagship, 1 Mar 2027, SGD 6.80, #ShiokColdBrew. Audience: office workers nearby.
+
+[2] PROMPT — Group 1 · Social media marketing team (10 min)  (paste into: Social Media Team simulator · chat box)
+------------------------------------------------------------------------
+Launch posts for the Gula Melaka Cold Brew at Kopi Kaki's Tiong Bahru flagship, 1 Mar 2027, SGD 6.80, #ShiokColdBrew. Audience: [students / tourists / families].
+
+[3] PROMPT — Group 2 · Customer support team (10 min)  (paste into: Customer Support Team simulator · chat box)
+------------------------------------------------------------------------
+Hi, I pre-ordered 3 Gula Melaka Cold Brews on the app for pick-up at Tiong Bahru on 1 Mar but I was charged twice. Can I get a refund for the extra charge?
+
+[4] PROMPT — Group 3 · Animation studio team (10 min)  (paste into: Animation Studio simulator · chat box)
+------------------------------------------------------------------------
+A 30-second animated short: a kopi cup robot learns to make the perfect Gula Melaka Cold Brew for the Tiong Bahru opening.

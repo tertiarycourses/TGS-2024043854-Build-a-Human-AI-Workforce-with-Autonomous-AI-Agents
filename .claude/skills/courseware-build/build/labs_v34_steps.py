@@ -22,7 +22,7 @@ COPY = ("In Finder (Mac) or File Explorer (Windows), open this lab's data folder
 SOCIAL_TEAM = [
  ("Rafi", "Market Researcher", "Finds launch angles, audience insights and facts for Kopi Kaki posts; cites the source file for every fact.", "rafi"),
  ("Lin", "LinkedIn Writer", "Writes the founder's LinkedIn post: story, one proof point, call to action; professional Singapore English.", "lin"),
- ("Farah", "Facebook Writer", "Writes the neighbourhood Facebook post: pop-up dates, the 1 Dec opening, friendly kopitiam voice.", "farah"),
+ ("Farah", "Facebook Writer", "Writes the neighbourhood Facebook post: pop-up dates, the 1 Mar opening, friendly kopitiam voice.", "farah"),
  ("Ivy", "Instagram Writer", "Writes the Instagram hook, caption and hashtags, plus a one-line image brief.", "ivy"),
  ("Pixel", "Image Creator", "Makes one on-brand 1080x1350 image per post and the review gallery that shows every post as it will look.", "pixel"),
 ]
@@ -63,7 +63,7 @@ def act4(L):
      S("Post the brief and watch them hand off (15 min)",
        "One message briefs the whole team. Rafi researches first; the three writers start when Rafi hands off. Watch the room: who speaks, who passes, who asks you.",
        where="Hermes Desktop → Kopi Social Team (group chat)",
-       prompt="Team, we launch the Gula Melaka Cold Brew on 1 Dec 2026. Work in Desktop/kopi-kaki and follow AGENTS.md, brand-guide.md and compliance-rules.md.\n"
+       prompt="Team, we launch the Gula Melaka Cold Brew on 1 Mar 2027. Work in Desktop/kopi-kaki and follow AGENTS.md, brand-guide.md and compliance-rules.md.\n"
               "@rafi research first: write outputs/social/research.md with 3 launch angles, the top 3 things tasters loved (with review IDs) and 5 approved facts with their source file. Then hand off to @lin @farah @ivy.\n"
               "@lin write outputs/social/linkedin.md, @farah write outputs/social/facebook.md, @ivy write outputs/social/instagram.md — each from research.md and your own role file.\n"
               "Never post anything. If you are unsure about a fact, ask me with @user.",
@@ -74,7 +74,7 @@ def act4(L):
        prompt="@pixel make one 1080x1350 image for each of linkedin.md, facebook.md and instagram.md with tools/make_post_image.py (Python from .office-venv), save them in outputs/social/images/, then build outputs/social/gallery.html with one card per platform and open it for me.",
        expect="gallery.html opens: three platform cards, each with its image, copy and hashtags."),
      S("Review like the founder: APPROVE, EDIT or REJECT (10 min)",
-       "Check every post against brand-guide.md and compliance-rules.md: price SGD 6.80, launch 1 Dec 2026, SHIOK20 terms if the code appears, no health or halal claims, no competitor bashing. Send one post back with a concrete edit.",
+       "Check every post against brand-guide.md and compliance-rules.md: price SGD 6.80, launch 1 Mar 2027, SHIOK20 terms if the code appears, no health or halal claims, no competitor bashing. Send one post back with a concrete edit.",
        where="Hermes Desktop → Kopi Social Team",
        prompt="My decisions:\n- LinkedIn: APPROVE\n- Facebook: EDIT — @farah put the first pop-up date in the first line and cut the post to 80 words\n- Instagram: APPROVE\n"
               "@pixel when Farah is done, refresh the gallery and record every decision with today's date and my reason in outputs/social/approval-log.md.",
@@ -135,7 +135,7 @@ def act5(L):
        prompt="Open outputs/video/research.md for me and pick two claims. For each, show me the exact line in the source file that supports it.",
        expect="Every claim names its source file and quote; unsupported ideas are marked UNVERIFIED."),
      S("Approve the script — your first gate (5 min)",
-       "Read script.md: four scenes, 20 seconds, on-screen text of seven words or fewer per scene, price SGD 6.80, launch 1 Dec 2026, no health or halal claims. Approve it, or ask for one change first.",
+       "Read script.md: four scenes, 20 seconds, on-screen text of seven words or fewer per scene, price SGD 6.80, launch 1 Mar 2027, no health or halal claims. Approve it, or ask for one change first.",
        where="Hermes Desktop — Mia",
        prompt="I have read outputs/video/script.md and APPROVE it as written. Record my approval with today's date in outputs/video/approvals.md, then complete the 'HUMAN: approve the script' card on the kopi-video board for me.",
        expect="The voice-over and render cards start.", decide="Is every word on screen true, on-brand and allowed?"),
@@ -213,74 +213,142 @@ def act6(L):
                     ("The job did more than asked", "Pause it, then tell Mia exactly what to remove from its prompt. Approval steps never move into a cron.")]
     L["challenge"] = "Use the Competitor news watch blueprint for Kopi Kaki's six competitors. What should the job do when it finds a price cut: alert you, or draft a response for your approval?"
 
-# ---------------------------------------------------------------- Bonus · Paperclip one-person company
-def bonus(L, raw):
-    L["prereq"] = ["Hermes Desktop with Mia working (Topic 2) — Mia installs and starts Paperclip for you",
-                   "Node.js 24.11+ on the laptop (Mia checks; the trainer installs it if missing)", f"This lab's data/ dragged into {WSF}"]
+# ---------------------------------------------------------------- v3.11 · Topic 3 group activity · three multi-agent simulators
+SIM = "https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/"
+SIM_SOCIAL = ("Launch posts for the Gula Melaka Cold Brew at Kopi Kaki's Tiong Bahru flagship, 1 Mar 2027, SGD 6.80, #ShiokColdBrew. "
+              "Audience: office workers nearby.")
+SIM_SUPPORT = ("Hi, I pre-ordered 3 Gula Melaka Cold Brews on the app for pick-up at Tiong Bahru on 1 Mar but I was charged twice. "
+               "Can I get a refund for the extra charge?")
+SIM_ANIM = "A 30-second animated short: a kopi cup robot learns to make the perfect Gula Melaka Cold Brew for the Tiong Bahru opening."
+
+def group_sims(L):
+    L["prereq"] = ["A laptop browser (Chrome, Edge or Safari); nothing to install",
+                   "Your group: about a third of the class. Group 1 social media, Group 2 customer support, Group 3 animation",
+                   "Optional, for live mode: your own Anthropic API key from console.anthropic.com (pay-as-you-go)"]
     L["steps"] = [
-     S("What Paperclip is (5 min)",
-       "Paperclip (open source, github.com/paperclipai/paperclip) runs a company of AI agents: an org chart, job titles, reporting lines, budgets, tasks and an approval inbox. You are the Board. "
-       "Hermes Kanban organised tasks for your team; Paperclip organises the people — who reports to whom, who may hire, and what each agent may spend. Watch the overview first: https://www.youtube.com/watch?v=WNYe5mD4fY8"),
-     S("Ask Mia to install and start Paperclip (10 min)", "No terminal for you: Mia runs the installer and keeps it running.",
-       where=f"Hermes Desktop — Mia, folder {WSF}",
-       prompt="Install Paperclip for me with its one-line onboarder (npx paperclipai onboard --yes) and keep it running. Check first that Node.js is 24.11 or newer; if not, stop and tell me what the trainer must install. When it is up, give me the link to open.",
-       expect="Mia reports 'Server running at http://localhost:3100' — open it in your browser."),
-     S("Set up the company: Kopi Kaki Co. (5 min)",
-       "In the onboarding wizard name the organization Kopi Kaki Co. Create the first agent and name her Ava. Connect a model. Then open Company settings: put the mission in the description and set the monthly budget to USD 60. "
-       "Leave the onboarding task waiting — hiring rules come first.",
-       expect="Kopi Kaki Co. exists with a USD 60/month budget."),
-     S("Make Ava the CEO and write her instructions (8 min)",
-       "Paperclip's screen has no Role field, so ask Mia to set it. Then paste the CEO instructions below into Agents → Ava → Instructions → AGENTS.md, upload brand-guide.md, campaign-brief.md and compliance-rules.md with + (Add agent file), "
-       "and switch ON Settings → General → Hiring → 'Require board approval for new hires'.",
-       where="Paperclip → Agents → Ava → Instructions → AGENTS.md (after asking Mia: 'In Paperclip, set Ava's role to CEO and her title to CEO for me.')",
-       prompt="You are Ava, CEO of Kopi Kaki Co., a Singapore kopi startup run as a one-person company: the founder is the Board and the only human.\n"
-              "Mission: launch the Gula Melaka Cold Brew on 1 Dec 2026 - 2,500 app pre-orders, one approved short video every week, AI spend under USD 60/month, zero compliance breaches.\n"
-              "How you work:\n- You do not do the marketing work yourself. You hire and manage.\n- Your first hire is a Chief of Staff who runs the marketing team for you.\n"
-              "- Every hire needs a mandate, a reporting line and a monthly budget, and waits for Board approval.\n"
-              "- Every public item passes an independent reviewer and then the Board. Never publish anything yourself.\n"
-              "- Source of truth: brand-guide.md, campaign-brief.md, compliance-rules.md.\n- Report weekly to the Board: progress, spend vs budget, risks, decisions needed.",
-       expect="Ava's role is CEO, her instructions show the mandate and three files, and the hiring gate is ON."),
-     S("CEO task: hire a Chief of Staff (5 min)", "Give Ava her first task. She proposes the hire; it lands in your approval inbox.",
-       where="Paperclip → New Task (assign to Ava)",
-       prompt="Hire a Chief of Staff for Kopi Kaki Co.\nMandate (3 bullets): turn my goals into weekly plans, hire and manage the marketing team, report progress and risks to you every Friday.\n"
-              "Reports to: you (CEO). Monthly budget: USD 10. Use the same adapter as you.\nSubmit the hire for Board approval and tell me when it is waiting.",
-       expect="A 'Hire Agent' card in Pending Approvals."),
-     S("Approve the hire from the Board seat (3 min)",
-       "Dashboard → Pending Approvals → View details → See full request. Check mandate, budget and reporting line, then click Approve.",
-       expect="The Chief of Staff is active and reports to Ava.", decide="Does the mandate and budget make sense for a startup?"),
-     S("Chief of Staff task: hire the marketing team (8 min)",
-       "Now the Chief of Staff staffs the same team you built in Activities 4 and 5. In Pending Approvals approve the hires that fit; send one back with Request revision.",
-       where="Paperclip → New Task (assign to the Chief of Staff)",
-       prompt="Hire the Kopi Kaki marketing team. All report to you.\n- Market Researcher (finds facts with sources)\n- Social Copywriter (LinkedIn, Facebook and Instagram posts)\n- Image Creator\n- Video Producer (HyperFrames)\n- Voice-over Artist\n- Content Reviewer (independent: checks posts and videos against compliance-rules.md and video-qa-checklist.md; can block release)\n"
-              "Give each a 3-bullet mandate and a monthly budget. The whole company must stay under USD 60/month including Ava and you. Submit every hire for Board approval.",
-       expect="Six hire requests; after your decisions the team is active.", decide="Approve, revise or reject each hire."),
-     S("Show the organization chart (3 min)",
-       "Open Agents → Org chart view (icon next to New Agent). Expected: Board (you) → Ava (CEO) → Chief of Staff → six marketing agents. Take a screenshot: this is your one-person company."),
-     S("Get the team to produce the launch video (10 min)",
-       "Give the Chief of Staff the same brief as Activity 5 so you can compare like with like. Watch the tasks the Chief of Staff creates and assigns.",
-       where="Paperclip → New Task (assign to the Chief of Staff)",
-       prompt="Produce the Gula Melaka Cold Brew launch video: 20 seconds, 1080x1920, 4 scenes, narration, facts only from campaign-brief.md and product-catalogue.csv, SGD 6.80, launch 1 Dec 2026, no health or halal claims.\n"
-              "Split it into tasks for the team, with the Content Reviewer checking the final file against video-qa-checklist.md. Ask me to approve the script before rendering and the exact final file before anything is used. Never publish.",
-       expect="Sub-tasks assigned across the team, a script approval request, then a final-file approval request."),
-     S("Compare Paperclip with the Hermes Kanban team (8 min)", "Write down what each approach gave you.",
-       where="Paperclip → New Task (assign to Ava)",
-       prompt="Write comparison.md for the Board: Paperclip company vs the Hermes Kanban team from Activity 5 for the same launch video.\n"
-              "Rows: set-up time, who decides the task breakdown, approvals and hiring control, budget control, visibility (org chart, audit), output quality, my review effort, cost.\n"
-              "End with a recommendation: when should a one-person company use a Kanban team, and when a Paperclip company?",
-       expect="A table and a clear recommendation."),
+     S("Watch the trainer demo: the social media team (5 min)",
+       f"The trainer opens {SIM}social-media.html and sends the request below. Watch Mia (coordinator) hand the topic to Rafi (research), then Lin, "
+       "Farah and Ivy write the LinkedIn, Facebook and Instagram posts in parallel while Pixel designs the visuals. Each robot's status chip shows Working, Done or Waiting for you.",
+       where="Social Media Team simulator · chat box", prompt=SIM_SOCIAL,
+       expect="Three platform mock-ups, research notes with sources, then Approve / Request changes / Reject.",
+       decide="The trainer asks for one change (a shorter Instagram caption): only Ivy and Pixel rerun."),
+     S("Open your group's simulator (2 min)",
+       f"Scan the QR code on the slide or open {SIM} and pick your group's card. Demo mode is on by default: it needs no key and works on slow Wi-Fi. "
+       "Every robot is one agent with a name, a role and its own rules; the coordinator is the hub."),
+     S("Group 1 · Social media marketing team (10 min)",
+       "Run Mia's team on your own angle: change the audience (students, tourists, families) and compare the three posts with the demo run.",
+       where="Social Media Team simulator · chat box",
+       prompt="Launch posts for the Gula Melaka Cold Brew at Kopi Kaki's Tiong Bahru flagship, 1 Mar 2027, SGD 6.80, #ShiokColdBrew. Audience: [students / tourists / families].",
+       expect="Three platform posts written for your audience, with visuals, waiting for your decision.",
+       decide="Approve one post, request a change to another, reject the third. Who reruns each time?"),
+     S("Group 2 · Customer support team (10 min)",
+       "Tara the triage coordinator routes the ticket; Kai, the knowledge-base agent, finds the policy (a small RAG search you can see); the specialists draft; "
+       "Joy checks the tone; a refund or an angry customer comes to you.",
+       where="Customer Support Team simulator · chat box", prompt=SIM_SUPPORT,
+       expect="A drafted reply, the routing decision, the policy it cites and the priority; you Approve, Edit or Escalate.",
+       decide="Would you send this reply as is? What must a human always check before a refund goes out?"),
+     S("Group 3 · Animation studio team (10 min)",
+       "Remy the director hands your idea to Quill (script), Sketch (storyboard), Coco (characters), Echo (sound), Flip (animation) and Splice (editing). When they finish, the short plays in the page.",
+       where="Animation Studio simulator · chat box", prompt=SIM_ANIM,
+       expect="A script, storyboard panels, a character sheet, then the animated short with captions (play, pause, replay)."),
+     S("Spot the failure point (5 min)",
+       "As a group, write notes.md: the coordinator, the specialists, who worked in parallel and where you approved. Then pick ONE of the four failure modes "
+       "(wrong split, misread intent, wrong assignment, wrong context) that could hit your team on a real job, and the guard that would catch it.",
+       expect="notes.md with one named failure point and one guard."),
+     S("Report back (1 minute per group)",
+       "One speaker per group: what the team did, the riskiest hand-off you saw, and the guard you would add. Then everyone votes in the live poll."),
     ]
-    L["verify"] = ["http://localhost:3100 shows Kopi Kaki Co.; the hiring gate is ON", "Ava is CEO with written instructions",
-                   "Chief of Staff and six marketing agents hired through Board approvals", "Org chart: Board → CEO → Chief of Staff → team",
-                   "The video task ran with script and final-file approvals; comparison.md written"]
-    L["trouble"] = [("Node.js too old", "Ask the trainer to install Node.js 24.11+ (nodejs.org), then ask Mia to try again."),
-                    ("Port 3100 busy", "Paperclip picks another port — ask Mia for the link it printed."),
-                    ("Run test fails", "The agent's model is not signed in: connect a model in the agent's Harness / Runtime page."),
-                    ("Hires joined without approval", "The hiring gate was OFF — Settings → General → Hiring. Pause the agent and re-hire.")]
-    L["challenge"] = "Add a weekly routine (Routines → Create) that asks the Chief of Staff for one new video every Monday at 10:00, still behind your approval. What would you need to trust it to run unattended?"
+    L["verify"] = ["Your group's simulator ran to the approval step", "You captured the team mid-run with two or more robots working",
+                   "notes.md names the coordinator, the parallel agents, the human decision, one failure point and its guard"]
+    L["trouble"] = [("Nothing moves", "Press Reset, then send the request again. Demo mode needs no key."),
+                    ("Live mode says the key is invalid", "Check it starts with sk-ant- and has credit at console.anthropic.com; or switch back to Demo."),
+                    ("Too many requests (429)", "Wait a minute or use Demo mode; a classroom sharing one key hits the rate limit fast."),
+                    ("The page looks cramped", "Zoom the browser to 90% or use a laptop screen, not a phone.")]
+    L["challenge"] = "Design a fourth permanent team for your own department: name the coordinator and three specialists, what each one owns, and the one decision that always comes back to you."
+
+# ---------------------------------------------------------------- v3.11 · Bonus · micro-drama with Meta Muse (replaces Paperclip)
+STORYBOARD_PROMPT = (
+    "You are a micro-drama writer. Write the storyboard for a [5]-episode vertical micro-drama (9:16, about 10 seconds per episode) "
+    "for [Kopi Kaki's Gula Melaka Cold Brew launch].\n"
+    "Premise: [an old man flies into Singapore to find the biggest dream of his life; the twist is that his dream is a cup of Gula Melaka Cold Brew].\n"
+    "Every episode has three beats: HOOK (the first 2 seconds: a line or image that stops the scroll), BUILD-UP (raise the stakes), "
+    "TWIST (an ending that makes people watch the next episode).\n"
+    "Across the series: episode 1 is the hook, the middle episodes build up, the last episode is the big twist.\n"
+    "For each episode give: title, setting, characters, the three beats as shots, one line of dialogue, and on-screen text of 6 words or fewer.\n"
+    "Facts (use only these): [Gula Melaka Cold Brew, SGD 6.80, Kopi Kaki Tiong Bahru flagship, opens 1 Mar 2027, #ShiokColdBrew].\n"
+    "Rules: fictional people only; no health or halal claims; no other brands. Return a table, one row per episode.")
+CHARSET_PROMPT = (
+    "Create a character set for [Uncle Tan]: [a 78-year-old man from Melaka, thin and slightly stooped, short white hair, kind wrinkled smile, "
+    "white singlet under an open short-sleeved blue checked shirt, grey slacks, brown sandals, carrying an old brown leather suitcase].\n"
+    "One image, three panels side by side on a plain light grey background:\n"
+    "1. Full body from the neck down, WITHOUT the head, front view.\n"
+    "2. Full body from the back.\n"
+    "3. A close-up of the face, front view, gentle smile.\n"
+    "Same clothes, colours and proportions in all three panels. Photorealistic, soft daylight, no text.")
+EPISODE_PROMPT = (
+    "Create episode [5] of [5] of the micro-drama '[Uncle Tan's Biggest Dream]': vertical 9:16, about 10 seconds.\n"
+    "Use the attached character set for [Uncle Tan]: keep the same face, hair, clothes and suitcase.\n"
+    "Setting: [Kopi Kaki's Tiong Bahru flagship on opening morning, 1 Mar 2027].\n"
+    "HOOK (0-3 s): [he stops outside the cafe and sniffs the air].\n"
+    "BUILD-UP (3-7 s): [a barista pours gula melaka syrup and coconut cream over cold brew; he takes the first sip].\n"
+    "TWIST (7-10 s): [he smiles, eyes wet, and says the line].\n"
+    "Dialogue: '[YES. This is my biggest dream.]'\n"
+    "On-screen text: '[Gula Melaka Cold Brew · from 1 Mar]'\n"
+    "Style: cinematic, warm Singapore daylight, natural colour. No other brands, no health claims.")
+DEMO_EPISODES = [   # (title, hook, build-up, twist) — the trainer's demo story, v3.11
+    ("The Arrival", "Uncle Tan, 78, steps out at Changi with an old suitcase.", "A young taxi driver asks why he came.",
+     "“To find the biggest dream of my life.”"),
+    ("A Million Dollars?", "At Marina Bay a man in a suit waves a giant cheque at him.", "Cameras flash; a crowd cheers his name.",
+     "He shakes his head: “NO.”"),
+    ("A Big House?", "An agent unlocks a Sentosa Cove bungalow for him.", "Infinity pool, gold taps, a view of the sea.",
+     "He leaves the key on the table: “NO.”"),
+    ("A Luxury Car?", "On Orchard Road a red sports car purrs beside him.", "The salesman holds out the key and revs the engine.",
+     "“NO.” He turns and follows the smell of kopi."),
+    ("The Biggest Dream", "He stops outside Kopi Kaki, Tiong Bahru, opening day 1 Mar 2027.",
+     "Gula melaka syrup and coconut cream swirl into cold brew; first sip.", "“YES. This is my biggest dream.”"),
+]
+
+def bonus(L, raw):
+    L["prereq"] = ["Meta Muse in the Meta AI app or meta.ai (you joined it in Activity 1)",
+                   "This lab's data/: brand-guide.md, campaign-brief.md, compliance-rules.md (the facts your episodes may show)",
+                   "Optional: a YouTube channel, to share the episodes as Unlisted"]
+    L["steps"] = [
+     S("Learn the shape: hook, build-up, twist (3 min)",
+       "A micro-drama is a series of vertical episodes of about 10 seconds. Each one opens with a HOOK in the first 2 seconds, BUILDS UP the stakes and ends on a "
+       "TWIST that makes people watch the next one. The series has the same shape: episode 1 hooks, the middle episodes build up, the last one twists. "
+       "Demo story: Uncle Tan flies into Singapore to find the biggest dream of his life. A million dollars? NO. A big house? NO. A luxury car? NO. "
+       "A Gula Melaka Cold Brew at Kopi Kaki? YES. To see the format, watch The $500 Dinner Date (Cortexa Films, YouTube Shorts): https://www.youtube.com/shorts/HY3TKF94IW8 and name its hook, build-up and twist."),
+     S("Write the storyboard (10 min)", "Use the demo premise or your own. Keep 4 to 7 episodes. Read every row before you film: cut anything that breaks the brief.",
+       where="Meta Muse chat (attach campaign-brief.md if your app accepts files)", prompt=STORYBOARD_PROMPT,
+       expect="A table: one row per episode, each with a hook, a build-up, a twist, a line of dialogue and short on-screen text.",
+       decide="Does every twist make you want the next episode? Are the date, price and place right?"),
+     S("Make the character set (8 min)",
+       "Run the prompt once per recurring character (Uncle Tan, and the barista if you use one). Save each image: you attach it to every episode.",
+       where="Meta Muse chat", prompt=CHARSET_PROMPT,
+       expect="One image with three panels: body without the head, the back, a close-up of the face."),
+     S("Film one episode per prompt (25 min)",
+       "Attach the character set, paste the prompt, fill every [ ] from your storyboard row, and generate. Repeat for each episode (4 to 7). "
+       "If Muse makes a still image first, use its animate option to turn it into a clip.",
+       where="Meta Muse chat, character set attached", prompt=EPISODE_PROMPT,
+       expect="4 to 7 clips with the same face, hair and clothes in each.",
+       decide="Same person in every clip? Any wrong fact, logo or claim on screen? Regenerate that episode only."),
+     S("Review and share (5 min)",
+       "Play the episodes in order. Check the price (SGD 6.80), the date (1 Mar 2027) and the place (Tiong Bahru) against campaign-brief.md, and that nothing claims health benefits. "
+       "Share as YouTube Unlisted or a shared folder with your team. If the video tool runs out of time, share the storyboard and the character set instead."),
+    ]
+    L["verify"] = ["storyboard.md has 4 to 7 episodes, each with a hook, a build-up and a twist",
+                   "A character set with three panels for every recurring character",
+                   "Every episode was made with the set attached; the hero looks the same throughout",
+                   "Every on-screen fact matches campaign-brief.md; no health or halal claims"]
+    L["trouble"] = [("The face changes between clips", "Attach the character set to every episode and repeat the look in words (hair, clothes, suitcase)."),
+                    ("One long clip instead of an episode", "Ask for one episode per prompt, about 10 seconds."),
+                    ("Muse makes images, not video", "Use its animate option on the still, or film the clips in any AI video tool with the same set."),
+                    ("No credits or slow generation", "Share the storyboard and the set now; film the episodes after class.")]
+    L["challenge"] = "Write episode 6: a stranger in the queue asks Uncle Tan what his dream was. Make it the hook for a second season."
 
 
 def fill(labs, raw):
     import labs_v34_t2
     by = {L["code"]: L for L in labs}
     labs_v34_t2.setup(by["S2"], raw); labs_v34_t2.act2(by["02"]); labs_v34_t2.act3(by["03"])
-    act4(by["04"]); act5(by["05"]); act6(by["06"]); bonus(by["B"], raw)
+    group_sims(by["GA"]); act4(by["04"]); act5(by["05"]); act6(by["06"]); bonus(by["B"], raw)

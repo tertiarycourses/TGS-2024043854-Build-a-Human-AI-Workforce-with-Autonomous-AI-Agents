@@ -6,7 +6,7 @@ import pack_2026
 
 WS = "~/Desktop/kopi-kaki"
 RULES = ("Workspace: " + WS + " (read sources and write outputs there). Rules: read AGENTS.md, campaign-brief.md, brand-guide.md and compliance-rules.md first. "
-         "Use only facts you can point to in a source file (price SGD 6.80, launch 1 Dec 2026, flagship in Tiong Bahru, SHIOK20 terms only if the code is used). No health, "
+         "Use only facts you can point to in a source file (price SGD 6.80, launch 1 Mar 2027, flagship in Tiong Bahru, SHIOK20 terms only if the code is used). No health, "
          "halal or competitor claims. Never post, send or publish anything. Write only the files your task names. If unsure, ask the founder (@user).")
 
 SOULS = {
@@ -14,9 +14,9 @@ SOULS = {
  "rafi": "You are Rafi, Kopi Kaki's Market Researcher. Find launch angles, audience insights and proof points for the Gula Melaka Cold Brew launch. "
          "Write outputs/social/research.md: 3 launch angles, the top 3 things tasters loved (with review IDs from customer-reviews.csv), 5 approved facts with their source file, and one angle per platform. "
          "Cite the source file for every fact; mark anything you cannot source as UNVERIFIED. When done, hand off to @lin @farah @ivy in the group. " + RULES,
- "lin": "You are Lin, Kopi Kaki's LinkedIn Writer. From research.md write outputs/social/linkedin.md: the founder's story of starting Kopi Kaki, one proof point, the 1 Dec opening and a call to action. "
+ "lin": "You are Lin, Kopi Kaki's LinkedIn Writer. From research.md write outputs/social/linkedin.md: the founder's story of starting Kopi Kaki, one proof point, the 1 Mar opening and a call to action. "
         "Professional Singapore English, 120-180 words, at most 3 hashtags. " + RULES,
- "farah": "You are Farah, Kopi Kaki's Facebook Writer. From research.md write outputs/social/facebook.md for neighbours near Tiong Bahru: friendly kopitiam voice, pop-up dates and the 1 Dec flagship opening first, "
+ "farah": "You are Farah, Kopi Kaki's Facebook Writer. From research.md write outputs/social/facebook.md for neighbours near Tiong Bahru: friendly kopitiam voice, pop-up dates and the 1 Mar flagship opening first, "
           "SGD 6.80, app pre-order; 60-100 words. " + RULES,
  "ivy": "You are Ivy, Kopi Kaki's Instagram Writer. From research.md write outputs/social/instagram.md: a first line that stops the scroll, a 40-80 word caption, 5-8 hashtags including #ShiokColdBrew, "
         "and a one-line image brief for Pixel. " + RULES,
@@ -38,7 +38,7 @@ SOULS = {
 }
 TASKS = {
  "v1-research.md": "# Research the launch video\nExtract the facts the video may use into outputs/video/research.md (claim | source file | exact quote) from campaign-brief.md, product-catalogue.csv, brand-guide.md and the tasting reviews. Propose one hook.",
- "v2-script.md": "# Write the 20-second script\nFrom research.md write outputs/video/script.md: 4 scenes x 5 s; on-screen text max 7 words; narration line; visual. End card: Gula Melaka Cold Brew · SGD 6.80 · from 1 Dec 2026 · Tiong Bahru. Wait for the founder's approval.",
+ "v2-script.md": "# Write the 20-second script\nFrom research.md write outputs/video/script.md: 4 scenes x 5 s; on-screen text max 7 words; narration line; visual. End card: Gula Melaka Cold Brew · SGD 6.80 · from 1 Mar 2027 · Tiong Bahru. Wait for the founder's approval.",
  "v3-voice.md": "# Record the voice-over\nFrom the APPROVED script write outputs/video/narration.txt and record the narration with Hermes's text-to-speech tool (free Edge voice). Save it in outputs/video/ and report its duration.",
  "v4-produce.md": "# Render the video\nBuild a HyperFrames composition in outputs/video/project from the APPROVED script and DESIGN.md, add the narration audio, run the HyperFrames check, render "
                   "outputs/video/final.mp4 at delivery quality, then save its width, height, duration and audio streams to outputs/video/metadata.json.",
@@ -52,7 +52,7 @@ EMAIL_SKILL = ("kopi-email-brief", "Summarise the Kopi Kaki inbox read-only thro
 5. Never send, delete, archive, label or forward anything. Sending needs the founder's explicit SEND on the exact text, in a separate chat.
 6. Times in Asia/Singapore. Keep the brief under 150 words.""")
 PPT_SKILL = ("kopi-pitch-deck", "Build a professional, editable investor/launch pitch deck for Kopi Kaki Co. from the source files with python-pptx.", """1. Read AGENTS.md, campaign-brief.md, brand-guide.md, product-catalogue.csv, competitors.csv and customer-reviews.csv.
-2. Story (8-10 slides): title · the problem · the product (Gula Melaka Cold Brew, SGD 6.80) · proof from 60 tasting reviews (average rating, top themes with review IDs) · market and 6 competitors · launch plan (17 Nov-14 Dec, #ShiokColdBrew) · KPIs (2,500 pre-orders, 8% engagement, 40,000 views) · budget SGD 15,000 · the ask.
+2. Story (8-10 slides): title · the problem · the product (Gula Melaka Cold Brew, SGD 6.80) · proof from 60 tasting reviews (average rating, top themes with review IDs) · market and 6 competitors · launch plan (15 Feb-14 Mar, #ShiokColdBrew) · KPIs (2,500 pre-orders, 8% engagement, 40,000 views) · budget SGD 15,000 · the ask.
 3. Design: 16:9, brand colours Kopi Brown #5B3A29, Pandan Green #4E8A3E, Cream #F6EBD9, Amber #C7782A; one idea per slide; headline that states the point; at most 5 short bullets; readable 18 pt+ body text.
 4. Use a NATIVE editable chart (python-pptx chart, not an image) for the review ratings or KPI targets. Put the source file in the speaker notes of every slide with a number.
 5. Never invent figures, awards, partners or a loan amount the founder did not give. Mark assumptions.
@@ -61,7 +61,7 @@ PPT_SKILL = ("kopi-pitch-deck", "Build a professional, editable investor/launch 
 
 MAKE_IMAGE = r'''#!/usr/bin/env python3
 """Make one 1080x1350 on-brand Kopi Kaki social image (offline, Pillow only).
-Usage: python tools/make_post_image.py --headline "Slow-brewed. Shiok cold." --sub "Gula Melaka Cold Brew · from 1 Dec" --out outputs/social/images/instagram.png"""
+Usage: python tools/make_post_image.py --headline "Slow-brewed. Shiok cold." --sub "Gula Melaka Cold Brew · from 1 Mar" --out outputs/social/images/instagram.png"""
 import argparse, os
 from PIL import Image, ImageDraw, ImageFont
 BROWN, GREEN, CREAM, AMBER = (91, 58, 41), (78, 138, 62), (246, 235, 217), (199, 120, 42)
@@ -100,7 +100,7 @@ OPC_SETUP = """# Paperclip set-up sheet — Kopi Kaki Co. as a one-person compan
 | Adapter | Whichever agent CLI is signed in: Hermes (hermes_local), Claude Code, Codex or Gemini CLI |
 | Hiring gate | Settings → General → Hiring → "Require board approval for new hires" = ON |
 | Company budget | USD 60 / month → `budgetMonthlyCents: 6000` (training cap) |
-| Mission | Launch the Gula Melaka Cold Brew on 1 Dec 2026: 2,500 app pre-orders, one approved short video every week, AI spend under USD 60/month, zero compliance breaches |
+| Mission | Launch the Gula Melaka Cold Brew on 1 Mar 2027: 2,500 app pre-orders, one approved short video every week, AI spend under USD 60/month, zero compliance breaches |
 
 ## Target org chart
 
@@ -121,7 +121,7 @@ Rule: nothing public without the Board; the reviewer never reviews its own work.
 WEBSITE_BRIEF = """# Website brief — Kopi Kaki Co. (one page)
 
 - Audience: office workers 25-40 and students 18-24 who tasted us at a pop-up and search for us that evening.
-- Sections: hero (Gula Melaka Cold Brew, SGD 6.80, from 1 Dec 2026) · our story (a startup founded in 2026) · menu (from product-catalogue.csv) ·
+- Sections: hero (Gula Melaka Cold Brew, SGD 6.80, from 1 Mar 2027) · our story (a startup founded in 2026) · menu (from product-catalogue.csv) ·
   pop-up dates and the Tiong Bahru flagship · what tasters say (3 short quotes from customer-reviews.csv, no names) · app pre-order button · footer.
 - Brand: brand-guide.md colours and voice; assets/kopi-kaki-logo.png and assets/cold-brew-product-card.png.
 - Constraints: one self-contained index.html (inline CSS, no external libraries or fonts), responsive to 375 px, accessible contrast, no health or halal claims.
@@ -157,6 +157,21 @@ def assets(L, ddir):
             put(f"souls/{k}.SOUL.md", f"# {k} — SOUL.md\n\n{SOULS[k]}\n")
         for k in ("v1-research.md", "v2-script.md", "v3-voice.md", "v4-produce.md", "v5-review.md"):
             put(f"tasks/{k}", TASKS[k] + "\n")
+    if code == "GA":
+        import labs_v34_steps as _st
+        put("simulators.md", "# Group activity · Three multi-agent simulators\n\nOpen " + _st.SIM + "\n\n"
+            "| Group | Simulator | Coordinator | Specialists |\n|---|---|---|---|\n"
+            "| 1 | Social media marketing team (social-media.html) | Mia | Rafi (research), Lin (LinkedIn), Farah (Facebook), Ivy (Instagram), Pixel (images) |\n"
+            "| 2 | Customer support team (customer-support.html) | Tara (triage) | Kai (knowledge base), Omar (orders and billing), Dex (technical), Joy (tone and QA) |\n"
+            "| 3 | Animation studio (animation.html) | Remy (director) | Quill (script), Coco (characters), Sketch (storyboard), Echo (sound), Flip (animation), Splice (editing) |\n\n"
+            "Demo mode needs no key. Live mode uses your own Anthropic API key, kept only in your browser.\n\n"
+            "## Spot the failure point\n\n1. Wrong task decomposition by the coordinator\n2. The coordinator misunderstands the human's intent\n"
+            "3. The wrong task goes to a specialist\n4. Specialists are isolated: the coordinator passes the wrong information or context\n")
     if code == "B":
-        put("paperclip-opc-setup.md", OPC_SETUP)
+        import labs_v34_steps as _st
+        rows = "\n".join(f"| {i + 1} | {t} | {h} | {b} | {w} |" for i, (t, h, b, w) in enumerate(_st.DEMO_EPISODES))
+        put("micro-drama-prompts.md", "# Bonus · Micro-drama with Meta Muse\n\n## Demo storyboard: Uncle Tan's Biggest Dream\n\n"
+            "| Ep | Title | Hook | Build-up | Twist |\n|---|---|---|---|---|\n" + rows +
+            "\n\n## 1. Storyboard prompt\n\n" + _st.STORYBOARD_PROMPT + "\n\n## 2. Character set prompt (one per recurring character)\n\n" + _st.CHARSET_PROMPT +
+            "\n\n## 3. Episode prompt (one per episode, character set attached)\n\n" + _st.EPISODE_PROMPT + "\n")
     return files

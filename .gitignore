@@ -71,3 +71,21 @@ courseware/.~lock.*
 courseware/lu*.tmp
 
 .claude/skills/courseware-build/build/build_assessment_v7.py
+
+# Agent tooling is not courseware: publish only the course build sources (github-push-course rule, 10 Dec 2026)
+/.claude/*
+!/.claude/skills/
+/.claude/skills/*
+!/.claude/skills/courseware-build/
+/.claude/skills/courseware-build/*
+!/.claude/skills/courseware-build/build/
+
+# Trainer-only Drive file ids for the FG/AP
+**/pushed_links.json
+
+# Superseded versions at any depth
+archive/
+
+# Finder / iCloud conflict copies ("name 2.ext")
+* [2-9].*
+* [2-9]

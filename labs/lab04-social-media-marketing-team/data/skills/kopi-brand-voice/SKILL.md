@@ -12,7 +12,7 @@ Any time you write words a customer will read or hear for Kopi Kaki Co.
 1. Read `brand-guide.md`, `campaign-brief.md` and `compliance-rules.md` in the workspace.
 2. Draft in the voice: warm, neighbourly, sensory; max ONE Singlish word; max TWO emojis; no ALL CAPS.
 3. Use only facts, prices and promotions that appear in the brief or `product-catalogue.csv`.
-4. If a promo code appears, add its terms: "valid 1–14 Dec, first app order, one per customer".
+4. If a promo code appears, add its terms: "valid 1–14 Mar, first app order, one per customer".
 5. Run the self-check below and fix every FAIL before returning the draft.
 
 ## Self-check (print it under every draft)

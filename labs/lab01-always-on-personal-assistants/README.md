@@ -8,7 +8,7 @@
 Inspect one always-on agent’s real access, actions, strengths and limitations; retain own-work evidence for PP Task 1 (LO1).
 
 ## The business scenario
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Dec 2026 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Your week is packed: a launch review with your two baristas, a supplier tasting for the gula melaka, a pop-up site visit. Your always-on CEO assistant checks the calendar and drafts the replies. Use only the trainer-assigned Google account with synthetic Kopi Kaki mail and events.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Your week is packed: a launch review with your two baristas, a supplier tasting for the gula melaka, a pop-up site visit. Your always-on CEO assistant checks the calendar and drafts the replies. Use only the trainer-assigned Google account with synthetic Kopi Kaki mail and events.
 
 ## You will deliver
 - outputs/assistant/setup-check.md — agent/version, actual route, connection status, source IDs, limits and stop check

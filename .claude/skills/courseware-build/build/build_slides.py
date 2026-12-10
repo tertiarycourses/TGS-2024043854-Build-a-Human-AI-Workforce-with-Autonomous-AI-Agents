@@ -74,13 +74,13 @@ cards(D, "Housekeeping", "Ground Rules", [
     ("75% attendance", "Required for funding eligibility.", "check"),
     ("Stay hands-on", "Follow along with every lab.", "tool")], cols=3, bottom=5.9)
 
-s = D.new(); header(D, s, "Roadmap", "Course Outline", "You are the founder of Kopi Kaki Co. Three topics of agents help you start it; a bonus topic runs it as a one-person company.")
+s = D.new(); header(D, s, "Roadmap", "Course Outline", "You are the founder of Kopi Kaki Co. Three topics of agents help you start it; a bonus topic tells the launch as a micro-drama.")
 for i, tp in enumerate(C.TOPICS + [C.BONUS]):
     x = 0.6 + i * 3.08; bonus = tp is C.BONUS
     card(s, x, 2.45, 2.9, 4.35, fill=CHAR if bonus else WHITE)
     circle(s, x + 0.25, 2.65, 0.58, ACC); text(s, x + 0.25, 2.65, 0.58, 0.58, "B" if bonus else str(tp["num"]), 18, WHITE, bold=True, font=SERIF, align="c", anchor="m", autofit=False)
     text(s, x + 0.95, 2.72, 1.85, 0.45, "BONUS · OPTIONAL" if bonus else f"TOPIC {tp['num']}", 10, ACC, bold=True, autofit=False)
-    text(s, x + 0.25, 3.35, 2.45, 1.05, tp["short"] if not bonus else "Paperclip one-person company", 15, WHITE if bonus else INK, bold=True, font=SERIF, minpt=11)
+    text(s, x + 0.25, 3.35, 2.45, 1.05, tp["short"] if not bonus else "Micro-drama with Meta Muse", 15, WHITE if bonus else INK, bold=True, font=SERIF, minpt=11)
     text(s, x + 0.25, 4.4, 2.5, 2.3, "\n".join("•  " + it for it in tp["items"]), 10.5, SOFT if bonus else MUTED, lh=1.18, minpt=8.5)
 
 cards(D, "What you'll achieve", "Learning Outcomes", [
@@ -96,18 +96,18 @@ table(D, "What you'll achieve", "Learning Units, Topics and Labs", ["LU", "Learn
 for day in (1, 2):
     rows_ = [(f"{a}–{b}", t, "Assess" if lu == "ASSESS" else (lu or "—")) for a, b, m, k, t, lu in C.SCHEDULE[day]]
     table(D, "Roadmap", f"Lesson Plan — Day {day} (9:30 AM – 6:30 PM)", ["Time", "Session", "LU"], rows_,
-          colw=[1.5, 9.7, 0.9], size=10.5 if day == 1 else 11)
+          colw=[1.5, 9.7, 0.9], size=10.5 if day == 1 else 9.5, bottom=None if day == 1 else 6.35)
 
-s = D.new(); header(D, s, "Roadmap · Hands-on", "Six Activities and a Bonus, One Startup Story",
-                    "Day 1: a CEO assistant, then one AI employee builds your website and deck. Day 2: bots, a Kanban team and crons — then an AI company.")
-for i, L in enumerate(LABS):
-    r, c = divmod(i, 4); x = 0.6 + c * 3.08; y = 2.3 + r * 2.07
+s = D.new(); header(D, s, "Roadmap · Hands-on", "Six Activities, a Group Simulator Run and a Bonus, One Startup Story",
+                    "Day 1: one AI employee builds your website and deck. Day 2: simulators, bots, a Kanban team, crons, then a micro-drama.")
+for i, L in enumerate(LABS):   # v3.11: nine labs in a 5 x 2 grid
+    r, c = divmod(i, 5); x = 0.6 + c * 2.44; y = 2.3 + r * 2.07
     dark = L["day"] == 2
-    card(s, x, y, 2.9, 1.97, fill=CHAR if dark else WHITE)
-    text(s, x + 0.18, y + 0.14, 2.6, 0.3, f"{L['label'].upper()}  ·  DAY {L['day']}", 10, ACC, bold=True, autofit=False)
-    icon(s, L["icon"], x + 0.18, y + 0.5, 0.48, fill=ACC if dark else TEAL)
-    text(s, x + 0.8, y + 0.52, 1.95, 0.5, L["short"], 13.5, WHITE if dark else INK, bold=True, font=SERIF, minpt=10, lh=1.0)
-    text(s, x + 0.18, y + 1.12, 2.55, 0.75, L["paradigm"], 10, SOFT if dark else MUTED, minpt=8, lh=1.05)
+    card(s, x, y, 2.3, 1.97, fill=CHAR if dark else WHITE)
+    text(s, x + 0.15, y + 0.14, 2.05, 0.3, f"{L['label'].upper()}  ·  DAY {L['day']}", 9, ACC, bold=True, autofit=False)
+    icon(s, L["icon"], x + 0.15, y + 0.5, 0.44, fill=ACC if dark else TEAL)
+    text(s, x + 0.68, y + 0.5, 1.5, 0.55, L["short"], 12.5, WHITE if dark else INK, bold=True, font=SERIF, minpt=9.5, lh=1.0)
+    text(s, x + 0.15, y + 1.12, 2.02, 0.78, L["paradigm"], 9.5, SOFT if dark else MUTED, minpt=8, lh=1.05)
 tip(D, s, "PP evidence: Task 1 = Lab 1 Muse/Dots · Task 2 = Lab 3 Hermes PPT · Task 3 = Lab 5 Kanban + video. The bonus is optional.", y=6.5)
 
 s = D.new(); header(D, s, "Roadmap · Hands-on", "Lab Materials & the Lab Prompts Page",
@@ -143,14 +143,14 @@ cards(D, "Assessment", "Briefing for Assessment", [
     ("Manage your time", "WA (1 hour) then PP (1 hour).", "clock"),
     ("Appeals", "An appeal process is available if you disagree with the outcome.", "scale")], cols=3, bottom=5.9)
 
-s = D.new(); header(D, s, "Assessment", "Assessment & Funding")
-card(s, 0.6, 1.95, 6.0, 4.6); icon(s, "clipboard", 0.9, 2.25, 0.6)
-text(s, 1.65, 2.3, 4.7, 0.5, "Final Assessment", 19, INK, bold=True, font=SERIF)
-text(s, 0.95, 3.15, 5.4, 3.2, "•  " + C.ASSESSMENT["written"] + "\n•  " + C.ASSESSMENT["practical"] +
-     "\n•  Day 2, from 4:30 PM — open book\n•  Allowed: slides, Learner Guide, approved materials\n•  Appeal process available", 13.5, MUTED, lh=1.25)
-card(s, 6.85, 1.95, 5.85, 4.6, fill=CHAR); icon(s, "coins", 7.15, 2.25, 0.6)
-text(s, 7.9, 2.3, 4.6, 0.5, "Criteria for Funding", 19, WHITE, bold=True, font=SERIF)
-text(s, 7.2, 3.15, 5.3, 3.2, "Minimum 75% attendance\nBased on SSG digital attendance records.\n\nAssessed as 'Competent'\nComplete and pass both assessment components (WA and PP).", 14, SOFT, lh=1.25)
+cards(D, "Assessment", "Assessment & Funding", [   # v3.11: tiles, not a bullet wall (QA)
+    ("Written Assessment", "Short-answer questions (SAQ): 1 hour, open book.", "clipboard"),
+    ("Practical Performance", "Three tasks plus written analysis: 1 hour, open book. Evidence: screenshots from Activities 1, 3 and 5.", "pen"),
+    ("Day 2 · from 4:30 PM", "Open book: slides, Learner Guide and approved materials. An appeal process is available.", "clock"),
+    ("75% attendance", "Counted from the SSG digital attendance records.", "phone"),
+    ("Assessed Competent", "Pass both components: the WA and the PP.", "check"),
+    ("Funding eligibility", "Meet both criteria to qualify for course-fee funding.", "coins")],
+    cols=3, hi=(3, 4, 5), sub="Two open-book assessments on Day 2. Funding needs both your attendance and a Competent result.")
 
 ASSESS_FLOW = [("clipboard", "TRAQOM", "Scan the TRAQOM QR code on the LMS and complete the survey."),
                ("phone", "Attendance", "Take the Assessment digital attendance (SSG QR)."),
@@ -167,9 +167,9 @@ def meet_kopi(kick):
     """The course company, introduced at the start of Activity 1 (its meetings drive the Lab 1 schedule check)."""
     s = D.new(dark=True); header(D, s, kick + " · Your company", "Meet Kopi Kaki Co.",
                                  "You are the founder-CEO of this fictional Singapore kopi startup. Agents help you start it, from this activity to Day 2. All data is synthetic.")
-    facts = [("store", "A startup, founded by you", "Heritage kopi, modern craft. Flagship in Tiong Bahru opens 1 Dec 2026; pop-ups and app pre-orders until then."),
-             ("coffee", "Launch: Gula Melaka Cold Brew", "SGD 6.80 · 1 Dec 2026 · code SHIOK20 (20% off first app order, 1–14 Dec)."),
-             ("target", "Campaign #ShiokColdBrew", "17 Nov – 14 Dec · SGD 15,000 · 2,500 pre-orders · 8% engagement · 40k views."),
+    facts = [("store", "A startup, founded by you", "Heritage kopi, modern craft. Flagship in Tiong Bahru opens 1 Mar 2027; pop-ups and app pre-orders until then."),
+             ("coffee", "Launch: Gula Melaka Cold Brew", "SGD 6.80 · 1 Mar 2027 · code SHIOK20 (20% off first app order, 1–14 Mar)."),
+             ("target", "Campaign #ShiokColdBrew", "15 Feb – 14 Mar · SGD 15,000 · 2,500 pre-orders · 8% engagement · 40k views."),
              ("shield", "Rules that matter", "No health or halal claims · no competitor bashing · human APPROVE before anything is public.")]
     for i, (ic, t, d) in enumerate(facts):
         r, c = divmod(i, 2); x = 0.6 + c * 6.15; y = 2.55 + r * 2.05
@@ -233,7 +233,7 @@ T2.open_(D, C)
 table(D, "The course scenario", "The Kopi Kaki Company Pack (data/ in every lab)", ["File", "What it is", "Used in"],
       [("AGENTS.md", "Who Kopi Kaki is and the rules; Hermes loads it from the folder", "Every Hermes lab"),
        ("brand-guide.md · campaign-brief.md", "Voice, colours, formats · product, offer, KPIs, timeline", "Every Hermes lab"),
-       ("compliance-rules.md · video-qa-checklist.md", "C1–C10 brand-safety rules · V1–V9 video checks", "Labs 2–5, bonus"),
+       ("compliance-rules.md · video-qa-checklist.md", "C1–C10 brand-safety rules · V1–V9 video checks", "Labs 2–5; bonus (rules)"),
        ("customer-reviews.csv · competitors.csv", "60 pop-up tasting reviews · 6 fictional competitors", "Setup, Labs 2–4"),
        ("product-catalogue.csv", "Menu and prices", "Labs 2–5"),
        ("skills/ · souls/ · tasks/ · tools/", "Reviewed skills, bot role files, Kanban task briefs, small tools", "Setup, Labs 3–6")],
@@ -256,14 +256,19 @@ V34.multi_intro(D)   # general introduction to multiple agents + the five things
 V34.hub_spoke(D); V34.comm_flow(D)   # trainer screenshots (v3.5 hand edit): hub-and-spoke
 V34.each_can(D); V34.handoff(D)   # trainer-added v3.3 slides, recreated natively
 V34.decomposition(D); V34.framework(D); V34.subagents(D)   # trainer screenshots (v3.5): task decomposition, subagents
-V34.bots_and_groups(D)   # Part A: bots and group chats by hand (concept); Lab 4 hires them by prompt
+import slides_v311 as N   # v3.11 (owner, 10 Dec 2026): failure modes -> simulator demo -> group activity -> live poll
+mark("t3fail"); N.failure_modes(D)
+mark("labGA"); N.sim_demo(D, C); lab_block(LAB["GA"], 0); N.sim_groups(D, C); N.sim_team_details(D, C)
+mark("poll"); N.live_poll(D, C)
+mark("botsgrp"); V34.bots_and_groups(D)   # Part A: bots and group chats by hand (concept); Lab 4 hires them by prompt
 mark("lab04"); V34.social_team(D); V34.social_hired(D); V34.activity4_team(D); lab_block(LAB["04"], 5)   # v3.10 (5 prompt slides incl. the review gate): team hired by one prompt; real posts
 mark("lab05"); V34.video_tools(D); V34.team_sidebar(D); V34.kanban_board(D); V34.board_blocked(D); V34.video_team(D); V34.video_result(D); lab_block(LAB["05"], 3)   # v3.9: trainer Activity 5 screenshots
 mark("lab06"); V34.crons_week(D); V34.cron_job(D); lab_block(LAB["06"], 2)
 mark("t3b"); V34.security(D); V34.grounding(D); V34.evaluation(D)   # Part B: security, RAG, metrics (LP row)
 mark("t3sum")
-# ====================================================================== BONUS · PAPERCLIP (optional)
-V34.bonus(D, C, mark); lab_block(LAB["B"], 3)
+# ====================================================================== BONUS · MICRO-DRAMA WITH META MUSE (optional; v3.11 replaces Paperclip)
+N.bonus_open(D, C, mark); N.example_short(D); N.watch_series(D); N.beats(D); N.demo_storyboard(D); N.character_set(D)
+lab_block(LAB["B"], 3)   # intro, flow and the storyboard, character set and episode prompts
 mark("bonusend")
 
 mark("wrap")
@@ -271,7 +276,7 @@ section(D, "Wrap-up", "Course Summary & Next Steps", ["What you can now do", "As
 cards(D, "Wrap-up", "Summary & Q&A", [
     ("Topic 1", "An always-on CEO assistant checked your schedule and drafted your email; the harness and the human make agents reliable.", "brain"),
     ("Topic 2", "One Hermes agent — Mia — got a model, Telegram, voice, tools, skills, web search, Gmail and a schedule, all from one app, then built the website and the pitch deck.", "robot"),
-    ("Topic 3", "Five bots, hired by one prompt, wrote the posts in a group chat, a Kanban team made the video, and crons now start both every week; you approved everything. Bonus: Paperclip ran it as a company.", "building"),
+    ("Topic 3", "Five bots, hired by one prompt, wrote the posts in a group chat, a Kanban team made the video, and crons now start both every week; you approved everything. A group ran three simulated AI teams and named where each could fail. Bonus: the launch became a micro-drama.", "building"),
     ("Your workforce", "Decide per task: agent, agent team or human — and where the human approves.", "handshake")],
     cols=4)
 rows(D, "Wrap-up", "Continue Building Your Human–AI Workforce", [
@@ -312,3 +317,7 @@ mark("end")
 import json
 json.dump(MARK, open(os.path.join(HERE, "slide_map.json"), "w"), indent=1)
 print(f"Saved {OUT}  ({D.n} slides)")
+# Builder fix (v3.11): python-pptx leaves the notes master out of <p:notesMasterIdLst>; PowerPoint/iOS flag it. Run the wsq-slides repair check.
+import subprocess
+_RC = os.path.expanduser("~/.claude/skills/wsq-slides/scripts/pptx_repair_check.py")
+if os.path.exists(_RC): subprocess.run([sys.executable, _RC, OUT, "--fix"], check=False)

@@ -67,7 +67,7 @@ def brand_images(dst):
     d.polygon([(405, 330), (675, 330), (670, 400), (410, 400)], fill=(236, 222, 200))
     for y in (450, 520, 590): d.line((440, y, 640, y + 30), fill=AMBER, width=10)
     d.text((80, 840), "Gula Melaka Cold Brew", font=font(60), fill=BROWN)
-    d.text((80, 920), "SGD 6.80 · from 1 Dec 2026 · #ShiokColdBrew", font=font(36, False), fill=BROWN)
+    d.text((80, 920), "SGD 6.80 · from 1 Mar 2027 · #ShiokColdBrew", font=font(36, False), fill=BROWN)
     im.save(os.path.join(dst, "cold-brew-product-card.png"))
 
 # ------------------------------------------------------------------ data packs
@@ -96,7 +96,7 @@ DESCR = {
  "sales-by-outlet.csv": "Weekly sales for 12 outlets", "video-qa-checklist.md": "V1–V9 video QA checks", "DESIGN.md": "Visual identity for HyperFrames",
  "paperclip-company-setup.md": "Values for the Paperclip company set-up", "paperclip-org-plan.md": "Reference hiring plan",
  "paperclip-backlog.csv": "7 launch issues with dependencies", "paperclip-routine-weekly-kopi-short.md": "Routine spec", "agent-scorecard.csv": "Month-1 agent scorecard (mock)",
- "paperclip-opc-setup.md": "Values for the Kopi Kaki one-person company and the target org chart", "website-brief.md": "One-page website brief",
+ "simulators.md": "The three simulator teams, links and the four failure points", "micro-drama-prompts.md": "Demo storyboard and the storyboard, character set and episode prompts", "website-brief.md": "One-page website brief",
  "approved-test-send.md": "Procedure for the one approved test email", "make_post_image.py": "Offline on-brand image tool (Pillow)",
 }
 def describe(rel):
@@ -198,10 +198,11 @@ def to_pdf(html_text, out_pdf):
         src = os.path.join(td, "page.html"); open(src, "w", encoding="utf-8").write(html_text)
         subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
                         f"--print-to-pdf={out_pdf}", "file://" + src], check=True, capture_output=True)
+        subprocess.run(["python3", str(__import__("pathlib").Path.home() / ".claude/skills/wsq-courseware/scripts/pdf_compat.py"), "--fix", str(out_pdf)], check=True, capture_output=True)   # Chrome prints PDF 1.4, unlinearised; learners get linearised 1.5 (TGS-2024042309 QA, 1 Dec 2026)
 
 # ------------------------------------------------------------------ prompts page
 SECTIONS = [(1, "Topic 1 · Your always-on CEO assistant"), (2, "Topic 2 · Your first AI employee: one Hermes agent"),
-            (3, "Topic 3 · Your AI marketing teams: social media and video"), (4, "Bonus topic (optional) · Kopi Kaki as a one-person company in Paperclip")]
+            (3, "Topic 3 · Your AI marketing teams: social media and video"), (4, "Bonus topic (optional) · Micro-drama with Meta Muse: an old man's biggest dream")]
 def prompts_page():
     nav = "".join(f"<a href='#lab-{L['code']}'>{e(L['label'])}</a>" for L in LABS)
     picks = ""
@@ -248,9 +249,9 @@ details{{background:var(--panel);border:1px solid var(--rule);border-radius:10px
 @media(max-width:600px){{nav{{flex-wrap:nowrap;overflow:auto}}nav a{{flex:none}}h1{{font-size:26px}}pre{{font-size:12.5px}}}}
 </style></head><body><main class="wrap" id="top">
 <p class="k">{C.COURSE_CODE} · {e(C.SHORT_TITLE)} · {C.VERSION}</p><h1>Lab Steps & Copyable Prompts</h1>
-<p class="meta">{e(C.TITLE)} — you are the founder of Kopi Kaki Co., a Singapore kopi startup, and AI agents help you start it: a CEO assistant, your first AI employee, a team of bots, a Kanban video team, content crons and, as a bonus, a one-person company. Every step below has its instructions and a <b>Copy</b> button: copy, paste into the named place, and verify every result.
+<p class="meta">{e(C.TITLE)} — you are the founder of Kopi Kaki Co., a Singapore kopi startup, and AI agents help you start it: a CEO assistant, your first AI employee, a team of bots, a Kanban video team, content crons and, as a bonus, a micro-drama made with Meta Muse. Every step below has its instructions and a <b>Copy</b> button: copy, paste into the named place, and verify every result.
 This page works offline: open <code>prompts/index.html</code> from the downloaded course folder.</p>
-<div class="pick"><b>One connected story: start Kopi Kaki Co.</b><p>Day 1: always-on CEO assistant (Muse or Dots) → Hermes Desktop setup (model, Telegram, voice, tools, skills, Firecrawl, Gmail, scheduled jobs) → one agent builds the website → one agent builds the pitch deck.<br>Day 2: five bots in a group chat write the posts → one prompt builds a Kanban video team → crons make next week's content → AI security → bonus: Paperclip one-person company. No terminal needed: every step is a click in Hermes Desktop or a prompt.</p><p><a href="https://www.myskillsfuture.gov.sg/content/portal/en/career-resources/career-resources/education-career-personal-development/redeem-ai-subscription.html">Official SWDA free AI subscription steps</a> · <a href="resources.html">Sources and further reading</a> · <a href="{C.REPO_URL}/archive/refs/heads/main.zip">Download course ZIP</a></p></div>
+<div class="pick"><b>One connected story: start Kopi Kaki Co.</b><p>Day 1: always-on CEO assistant (Muse or Dots) → Hermes Desktop setup (model, Telegram, voice, tools, skills, Firecrawl, Gmail, scheduled jobs) → one agent builds the website → one agent builds the pitch deck.<br>Day 2: multi-agent failure modes → group activity on three agent-team simulators (<a href="https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/">open them</a>) → five bots in a group chat write the posts → one prompt builds a Kanban video team → crons make next week's content → AI security → bonus: a micro-drama with Meta Muse. No terminal needed: every step is a click in Hermes Desktop or a prompt.</p><p><a href="https://www.myskillsfuture.gov.sg/content/portal/en/career-resources/career-resources/education-career-personal-development/redeem-ai-subscription.html">Official SWDA free AI subscription steps</a> · <a href="resources.html">Sources and further reading</a> · <a href="{C.REPO_URL}/archive/refs/heads/main.zip">Download course ZIP</a></p></div>
 <nav aria-label="Labs">{nav}</nav>
 <div class="pick"><b>How it fits together:</b> Lab 1 uses the trainer-assigned Google account. From the Topic 2 setup on, everything happens in one company folder, <code>kopi-kaki</code> on your Desktop: drag each lab's <code>data/</code> folder into it as you go (Finder or File Explorer), and each lab saves to <code>kopi-kaki/outputs/</code> (website, deck, social, video).{picks}</div>
 {''.join(secs)}
@@ -268,8 +269,8 @@ document.querySelectorAll('.copy').forEach(function(b){{b.addEventListener('clic
 
 def labs_index():
     o = [f"# Labs — {C.TITLE}", "",
-         "**The story:** you are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup opening its Tiong Bahru flagship on 1 Dec 2026. "
-         "AI agents help you start it — three mandatory topics and one bonus topic, one workspace (`~/kopi-kaki`).", "",
+         "**The story:** you are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup opening its Tiong Bahru flagship on 1 Mar 2027. "
+         "AI agents help you start it — three mandatory topics, a group activity on three multi-agent simulators and one bonus topic (a micro-drama with Meta Muse), one workspace (`~/kopi-kaki`).", "",
          "**Copy-ready prompts:** open the [Lab Prompts page](../prompts/index.html) (also online on the course GitHub Page) — pick a lab, click **Copy**.", "",
          "Each folder contains `README.md`, `LAB-<code>-Instructions.pdf` (printable, every step and prompt), `COPY-PROMPTS.txt` and `data/` (mock company files, skills, role files and tools).", ""]
     for tp, name in SECTIONS:
@@ -285,7 +286,7 @@ def labs_index():
           "- Hermes: in the chat box click + → Folder… and choose your kopi-kaki folder, then ask Mia to read and follow `AGENTS.md`.",
           "- Nothing public is ever posted or sent without your explicit APPROVE.",
           "- Platforms move fast — if a command differs on your version, check `--help` and the official docs "
-          "([Hermes](https://hermes-agent.nousresearch.com/docs/) · [Paperclip](https://github.com/paperclipai/paperclip) · [OpenAI Dots](https://learn.chatgpt.com/docs/dots/getting-started)).", "",
+          "([Hermes](https://hermes-agent.nousresearch.com/docs/) · [Simulators](https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/) · [Meta AI](https://www.meta.ai/) · [OpenAI Dots](https://learn.chatgpt.com/docs/dots/getting-started)).", "",
           f"<sub>{FOOT.replace('<b>', '**').replace('</b>', '**')}</sub>", ""]
     return "\n".join(o)
 
