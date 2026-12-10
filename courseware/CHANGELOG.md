@@ -1,5 +1,14 @@
 # Courseware change history
 
+## v3.12 — 10 December 2026
+
+- **The micro-drama bonus ends with a two-question premiere vote.** A new slide after the bonus lab: each team plays its episodes, then the class votes in a live poll (https://alfredang.github.io/livepoll/?join=217813, room 217813): Q1 which micro-drama has the better story (hooks, escalation, twists); Q2 which has the better video quality (consistent characters and voice-over). The poll opens with Team A and Team B. The trainer link (https://alfredang.github.io/livepoll/?results=217813) moves every phone from Q1 to Q2, adds Team C and more to both questions with **+ Add option**, and resets the poll to Q1. Projected at full width, the vote page shows its own Scan-to-join QR.
+- The bonus lab gains a "Premiere and vote (5 min)" step and a matching check. LP bonus row and the course-outline bonus card updated.
+- **Topic 3 closes on a summary slide** (split the work, name the failure, hire by prompt, put it on a clock, guard and ground, measure then change), as Topics 1 and 2 close on their labs. The LP Topic 3 row now reads 99–154. 173 slides (2 added).
+- No command line for learners: the Learner Guide's Hermes Desktop note drops the PowerShell setup file and `--help`; the labs README drops the "terminal commands are marked bash" convention.
+- QA fixes: the LP Topic 3 range (was 99–162), a Learner Guide row naming the trainer deck and its slide count, and page numbers on the section dividers.
+- FG and AP v18: bonus and wrap-up slide ranges re-read, premiere-vote facilitation note, and the AP names the deck. Assessment v8 unchanged.
+
 ## v3.11 — 10 December 2026
 
 - **Topic 3: why AI teams fail, then try three of them.** After hub-and-spoke, task decomposition and subagents, a new slide names four failure modes, each with a Kopi Kaki example and a guard: wrong task decomposition, misunderstood human intent, the wrong task given to a sub-agent, and isolated sub-agents given the wrong context (Cemri et al., arXiv 2503.13657).

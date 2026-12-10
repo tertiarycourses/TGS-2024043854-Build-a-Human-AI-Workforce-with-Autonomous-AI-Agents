@@ -11,7 +11,7 @@ Plan, Learner Guide, labs/ folder, lab PDFs and the Lab Prompts page.
 TITLE        = "Build a Human-AI Workforce with Autonomous AI Agents"
 SHORT_TITLE  = "Human-AI Workforce with Autonomous AI Agents"   # used in output filenames
 COURSE_CODE  = "TGS-2024043854"
-VERSION      = "v3.11"
+VERSION      = "v3.12"
 VERSION_DATE = "10 December 2026"
 ORG          = "Tertiary Infotech Academy Pte Ltd"
 UEN          = "UEN: 201200696W"
@@ -22,6 +22,11 @@ SIM_URL      = "https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-A
 POLL_CODE    = "190243"
 POLL_JOIN    = "https://alfredang.github.io/livepoll/?join=" + POLL_CODE
 POLL_RESULTS = "https://alfredang.github.io/livepoll/?results=" + POLL_CODE
+VOTE_CODE    = "217813"   # bonus premiere vote: Q1 best story, Q2 best video; Team A vs Team B (trainer adds teams live)
+VOTE_JOIN    = "https://alfredang.github.io/livepoll/?join=" + VOTE_CODE
+VOTE_RESULTS = "https://alfredang.github.io/livepoll/?results=" + VOTE_CODE
+VOTE_Q1      = "Which micro-drama has the better story, in terms of hooks, escalation and twists?"
+VOTE_Q2      = "Which micro-drama has the better video quality, with consistent characters and voice-over?"
 COURSE_URL   = "https://www.tertiarycourses.com.sg/wsq-build-a-human-ai-workforce-with-autonomous-ai-agents.html"
 SCENARIO     = "Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Mar 2027 (#ShiokColdBrew)"
 
@@ -38,7 +43,7 @@ TOPICS = [
  dict(num=2,code="02",weighting="35%",title="Hermes Agent — Your First AI Employee: Setup, Tools, Skills & Schedules",short="Hermes Agent",items=["What an AI agent is, part by part; what Hermes Agent is; install Hermes Desktop and point it at your kopi-kaki folder", "Provider and model: Nous Portal free (Upstage Solar Mini 4) or your ChatGPT Plus plan; Telegram bot by QR code or BotFather", "Tools and skills: the difference, then Gmail, web design and PPTX; Firecrawl web search; scheduled jobs", "Activity 2 · One agent + UX skills build the Kopi Kaki website", "Activity 3 · One agent + PPT tool and skill build the Kopi Kaki deck (PP Task 2)"]),
  dict(num=3,code="03",weighting="35%",title="Hermes Teams — Bots, Group Chats, Kanban & Crons for Marketing and Video",short="Hermes Teams",items=["Multiple agents: hub-and-spoke, task decomposition and subagents", "Four ways an AI team fails: wrong split, misread intent, wrong agent, wrong context", "Group activity: three multi-agent simulators, then a live poll", "Activity 4 · One prompt hires five bots and their group chat to write the posts", "Activity 5 · One prompt builds a Kanban video team (PP Task 3)", "Activity 6 · Crons draft next week’s posts and video, behind your approval", "Five principles of AI security"]),
 ]
-BONUS = dict(num=4,code="B",title="Bonus (optional) — Micro-Drama: a 4 to 7 Episode Series with Meta Muse",short="Bonus · Micro-drama",items=["Every episode: hook, build-up, twist", "Storyboard prompt: the whole series in one table", "Character set: body without the head, the back, a face close-up", "One video prompt per episode, character set attached", "Demo: an old man's biggest dream ends at Kopi Kaki"])
+BONUS = dict(num=4,code="B",title="Bonus (optional) — Micro-Drama: a 4 to 7 Episode Series with Meta Muse",short="Bonus · Micro-drama",items=["Every episode: hook, build-up, twist", "Storyboard prompt: the whole series in one table", "Character set: body without the head, the back, a face close-up", "One video prompt per episode, character set attached", "Demo: an old man's biggest dream ends at Kopi Kaki", "Premiere: the class votes on story and video"])
 DAY_THEMES = {1:"Human–AI overview → always-on assistants → Hermes Agent setup, tools, skills and schedules (Activities 1–3)",2:"Hermes bots in a group chat, a Kanban video team and content crons (Activities 4–6), AI security, optional micro-drama bonus (Meta Muse), then assessment"}
 CONTACT_TIME_NOTE = "9:30 am–6:30 pm both days. 16 scheduled course hours excluding lunch include 13 hours instruction/practice, 1 hour tea breaks and 2 hours assessment. Tea is included in the scheduled LU allocations; this is not a claim of 14 net instructional hours."
 
@@ -87,7 +92,7 @@ SCHEDULE = {
   ("14:35", "15:00", 25, "lab", "Lab 6: Activity 6 — scheduled jobs auto-generate the weekly social posts and a video draft; you approve before anything is used", "LU3"),
   ("15:00", "15:15", 15, "break", "Tea break (included in scheduled LU time)", "LU3"),
   ("15:15", "15:40", 25, "topic", "Topic 3 (Part B) — five principles of AI security; RAG vs a standard LLM; four metrics to evaluate and improve the team", "LU3"),
-  ("15:40", "16:00", 20, "topic", "Bonus (optional) — micro-drama with Meta Muse: hook, build-up and twist; storyboard, character set and episode prompts; trainer demo of the old man's biggest dream (filming self-paced after class)", "LU3"),
+  ("15:40", "16:00", 20, "topic", "Bonus (optional) — micro-drama with Meta Muse: hook, build-up and twist; storyboard, character set and episode prompts; trainer demo of the old man's biggest dream; premiere vote on best story and best video (live poll) (filming self-paced after class)", "LU3"),
   ("16:00", "16:15", 15, "recap", "Course recap, practice questions and Q&A", "LU3"),
   ("16:15", "16:30", 15, "assess", "Briefing for Assessment", "LU3"),
   ("16:30", "17:30", 60, "assess", "Written Assessment (WA) — 1 hour, open book; TRAQOM survey and assessment attendance first", "ASSESS"),

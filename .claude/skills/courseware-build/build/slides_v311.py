@@ -175,7 +175,7 @@ def live_poll(D, C):
         card(s, 0.6, y, 7.3, 0.6, fill=K.PANEL, shadow=False)
         box(s, 0.6, y, 0.09, 0.6, fill=ACC if i < 2 else (TEAL if i == 2 else PLUM))
         text(s, 0.95, y, 6.8, 0.6, o, 17, WHITE, bold=True, font=SERIF, anchor="m", autofit=False)
-    card(s, 8.3, 2.35, 4.4, 4.3, fill=K.PANEL, shadow=False)
+    card(s, 8.3, 2.35, 4.4, 4.1, fill=K.PANEL, shadow=False)   # bottom 6.45 clears the TRAINER strip at 6.55
     text(s, 8.3, 2.48, 4.4, 0.3, "SCAN TO VOTE", 11.5, ACC, bold=True, align="c", autofit=False)
     qr(s, C.POLL_JOIN, 9.45, 2.92, 2.1, dark=True)
     text(s, 8.3, 5.12, 4.4, 0.45, " ".join(C.POLL_CODE), 24, ACC, bold=True, font=SERIF, align="c", anchor="m", autofit=False)
@@ -333,3 +333,60 @@ def character_set(D):
     tip(D, s, "Fictional people only: never upload a real colleague's or customer's face to build a character.", y=6.55, label="SAFE")
     s.notes_slide.notes_text_frame.text = "Character set prompt (also on the prompt slide and the Lab Prompts page):\n" + ST.CHARSET_PROMPT.replace("\\n", "\n")
     return s
+
+
+def premiere_vote(D, C):
+    """v3.12 (owner request): the bonus ends with a premiere; the class votes for the best series in a live poll."""
+    s = D.new(dark=True); header(D, s, "Bonus · Micro-drama · Premiere vote · 5 min", "Premiere Night: Two Votes, Best Story and Best Video",
+                                 "Each team plays its episodes on the big screen. Then the room votes twice on their phones; the bars race live.")
+    teams = [("TEAM A", "Plays first", ACC), ("TEAM B", "Plays second", TEAL)]
+    for i, (lab, sub, col) in enumerate(teams):
+        x = 0.6 + i * 2.48
+        card(s, x, 2.4, 2.32, 2.0, fill=K.PANEL, shadow=False); box(s, x, 2.4, 2.32, 0.08, fill=col)
+        icon(s, "film", x + 0.82, 2.65, 0.68, fill=col)
+        text(s, x, 3.42, 2.32, 0.45, lab, 20, WHITE, bold=True, font=SERIF, align="c", anchor="m", autofit=False)
+        text(s, x, 3.86, 2.32, 0.35, sub + " · ~1 min", 11.5, SOFT, align="c", autofit=False)
+    # a dashed "add a team" card: the trainer adds Team C and more live
+    from pptx.enum.dml import MSO_LINE_DASH_STYLE
+    sh = K.box(s, 5.56, 2.4, 2.32, 2.0, fill=None, line=SOFT, lw=1.5, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.08)
+    sh.line.dash_style = MSO_LINE_DASH_STYLE.DASH
+    text(s, 5.56, 2.75, 2.32, 0.6, "+", 34, SOFT, bold=True, align="c", anchor="m", autofit=False)
+    text(s, 5.66, 3.42, 2.12, 0.45, "TEAM C, D …", 17, SOFT, bold=True, font=SERIF, align="c", anchor="m", autofit=False)
+    text(s, 5.66, 3.86, 2.12, 0.45, "Trainer adds them live", 11.5, SOFT, align="c", autofit=False)
+    steps = [("1", "Play", "Each team plays its 4 to 7 episodes in order, no commentary.", ACC),
+             ("Q1", "Story", "Better story: hooks, escalation and twists?", TEAL),
+             ("Q2", "Video", "Better video: consistent characters and voice-over?", TEAL),
+             ("4", "Debrief", "Winners name their hook. Everyone names one twist to steal.", ACC)]
+    for i, (n, t, d, col) in enumerate(steps):
+        y = 4.55 + i * 0.47
+        circle(s, 0.6, y + 0.04, 0.4, col); text(s, 0.6, y + 0.04, 0.4, 0.4, n, 11.5 if len(n) > 1 else 13, WHITE, bold=True, align="c", anchor="m", autofit=False)
+        text(s, 1.15, y, 1.2, 0.48, t, 14, WHITE, bold=True, font=SERIF, anchor="m", autofit=False)
+        text(s, 2.3, y, 5.6, 0.48, d, 12.5, SOFT, anchor="m", minpt=10)
+    card(s, 8.3, 2.35, 4.4, 4.1, fill=K.PANEL, shadow=False)   # bottom 6.45 clears the TRAINER strip at 6.55
+    text(s, 8.3, 2.48, 4.4, 0.3, "SCAN TO VOTE", 11.5, ACC, bold=True, align="c", autofit=False)
+    qr(s, C.VOTE_JOIN, 9.45, 2.92, 2.1, dark=True)
+    text(s, 8.3, 5.12, 4.4, 0.45, " ".join(C.VOTE_CODE), 24, ACC, bold=True, font=SERIF, align="c", anchor="m", autofit=False)
+    button(s, 8.55, 5.72, 1.95, 0.5, "Vote now", C.VOTE_JOIN, size=12.5)
+    button(s, 10.55, 5.72, 1.95, 0.5, "Trainer link", C.VOTE_RESULTS, fill=TEAL, size=12.5)
+    tip(D, s, "Trainer link: Next question → moves every phone to Q2 · + Add option adds Team C, D … to both questions · ↺ Reset poll starts over at Q1.",
+        y=6.55, label="TRAINER")
+    s.notes_slide.notes_text_frame.text = (
+        "Premiere vote (owner request, v3.12): two questions. Q1: " + C.VOTE_Q1 + " Q2: " + C.VOTE_Q2 + " Trainer link = '" + C.VOTE_RESULTS + "': Next question → moves every phone from Q1 to Q2; + Add option and Reset poll live there too. The vote page (" + C.VOTE_JOIN + ") can also go on the projector: at full width it shows a Scan-to-join QR on the right. Before the class: open the trainer link on the projector and click Reset poll "
+        "to clear the last class's votes. The poll starts with Team A and Team B. For a third or fourth team, click + Add option on the results "
+        "screen and accept the suggested name (Team C, then Team D), then say yes to add it to the other question too; learners' phones show it at once and votes already cast are kept. "
+        "Learners vote at " + C.VOTE_JOIN + " (room " + C.VOTE_CODE + "). Debrief: ask the winners which hook stopped the scroll, then ask "
+        "everyone for one twist they would steal.")
+    footer(D, s)
+    return s
+
+
+def topic3_summary(D):
+    """v3.12 (QA, 10 Dec 2026): Topic 3 closes on a recap, as Topics 1 and 2 close on their labs."""
+    K.cards(D, "Topic 3 · Summary", "Your AI Department Now Runs on a Clock, Under Your Approval", [
+        ("Split the work", "Mia is the hub: she breaks one goal into jobs and hands each to the agent with the right tools, model and context.", "users"),
+        ("Name the failure", "Wrong split, misread intent, wrong assignment, wrong context: your group traced each one in a simulated team.", "alert"),
+        ("Hire by prompt", "One prompt to Mia hired five social bots and their group chat; another ran the Kanban video team.", "robot"),
+        ("Put it on a clock", "Crons start the posts and the video every week. Nothing goes out until you approve it.", "clock"),
+        ("Guard and ground", "Five security controls limit what agents see and do; RAG answers from Kopi Kaki's own files.", "shield"),
+        ("Measure, then change", "Cycle time, first-pass acceptance, cost per accepted item and defect rate, before and after every change.", "check")],
+        sub="Topic 3 in six moves: what you built, where it breaks, and the numbers that tell you it got better.", cols=3, desc_pt=13)

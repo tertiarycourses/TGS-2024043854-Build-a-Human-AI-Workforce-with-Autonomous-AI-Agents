@@ -41,9 +41,9 @@ Each folder contains `README.md`, `LAB-<code>-Instructions.pdf` (printable, ever
 - Task 3: TWO screenshots — your Hermes Kanban board and the video it produced (Lab 5).
 
 ## Conventions
-- Prompts are plain English; terminal commands are marked `bash`.
+- Prompts are plain English: paste them into Hermes Desktop or the agent's chat, never a terminal.
 - Hermes: in the chat box click + → Folder… and choose your kopi-kaki folder, then ask Mia to read and follow `AGENTS.md`.
 - Nothing public is ever posted or sent without your explicit APPROVE.
-- Platforms move fast — if a command differs on your version, check `--help` and the official docs ([Hermes](https://hermes-agent.nousresearch.com/docs/) · [Simulators](https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/) · [Meta AI](https://www.meta.ai/) · [OpenAI Dots](https://learn.chatgpt.com/docs/dots/getting-started)).
+- Platforms move fast — if a screen looks different on your version, check the official docs ([Hermes](https://hermes-agent.nousresearch.com/docs/) · [Simulators](https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/) · [Meta AI](https://www.meta.ai/) · [OpenAI Dots](https://learn.chatgpt.com/docs/dots/getting-started)).
 
 <sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2026 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>

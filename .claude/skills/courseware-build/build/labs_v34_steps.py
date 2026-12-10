@@ -335,11 +335,21 @@ def bonus(L, raw):
      S("Review and share (5 min)",
        "Play the episodes in order. Check the price (SGD 6.80), the date (1 Mar 2027) and the place (Tiong Bahru) against campaign-brief.md, and that nothing claims health benefits. "
        "Share as YouTube Unlisted or a shared folder with your team. If the video tool runs out of time, share the storyboard and the character set instead."),
+     S("Premiere and vote (5 min)",
+       "Each team plays its episodes in order on the big screen (about 1 minute per team). Then everyone votes twice: "
+       "scan the QR on the slide or open https://alfredang.github.io/livepoll/?join=217813 (room 217813). "
+       "Q1: which micro-drama has the better story, in terms of hooks, escalation and twists? "
+       "Q2: which micro-drama has the better video quality, with consistent characters and voice-over? "
+       "Your phone moves to Q2 when the trainer does. More than two teams? The trainer adds Team C and more to both questions; your phone shows the new team at once.",
+       where="Your phone: alfredang.github.io/livepoll, room 217813",
+       expect="Two live bar charts on the projector: best story and best video; the winning teams take a bow.",
+       decide="Which hook stopped you scrolling, and which twist made you want episode 2?"),
     ]
     L["verify"] = ["storyboard.md has 4 to 7 episodes, each with a hook, a build-up and a twist",
                    "A character set with three panels for every recurring character",
                    "Every episode was made with the set attached; the hero looks the same throughout",
-                   "Every on-screen fact matches campaign-brief.md; no health or halal claims"]
+                   "Every on-screen fact matches campaign-brief.md; no health or halal claims",
+                   "Your team played its episodes and the class voted on story (Q1) and video (Q2) in the premiere poll"]
     L["trouble"] = [("The face changes between clips", "Attach the character set to every episode and repeat the look in words (hair, clothes, suitcase)."),
                     ("One long clip instead of an episode", "Ask for one episode per prompt, about 10 seconds."),
                     ("Muse makes images, not video", "Use its animate option on the still, or film the clips in any AI video tool with the same set."),

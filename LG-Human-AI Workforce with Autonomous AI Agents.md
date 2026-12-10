@@ -1,6 +1,6 @@
 # Learner Guide — Build a Human-AI Workforce with Autonomous AI Agents
 
-**TGS-2024043854 · Version 3.11 · 10 December 2026 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
+**TGS-2024043854 · Version 3.12 · 10 December 2026 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
 
 > Markdown mirror of `courseware/LG-Human-AI Workforce with Autonomous AI Agents.docx` — generated from the same source.
 
@@ -27,6 +27,7 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 | Provider | Tertiary Infotech Academy Pte Ltd (UEN: 201200696W) |
 | Course scenario | Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Mar 2027 (#ShiokColdBrew) — all company data is fictional |
 | Course repository | https://github.com/tertiarycourses/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents |
+| Trainer deck | Human-AI Workforce with Autonomous AI Agents-v3.12.pptx (173 slides). Slide numbers refer to this deck. |
 
 ### Learning Outcomes
 
@@ -38,7 +39,7 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 
 | Topic | Day | What you do |
 |---|---|---|
-| 1 · Human–AI Collaboration & Always-On AI Agents | Day 1 AM | Brief AI history and what agentic AI is; Under the hood: the model in a harness, tools, skills and the agentic loop; humans decide; Two work modes, five collaboration scenarios, use cases and the Big Five always-on agents; Activity 1 · Join Meta Muse (invite code) and set up an OpenAI Dot; Activity 1: join Meta Muse with the trainer’s invite code and set up an OpenAI Dot |
+| 1 · Human–AI Collaboration & Always-On AI Agents | Day 1 AM | Brief AI history and what agentic AI is; Under the hood: the model in a harness, tools, skills and the agentic loop; humans decide; Two work modes, five collaboration scenarios, use cases and the Big Five always-on agents; Activity 1 · Join Meta Muse (invite code) and set up an OpenAI Dot |
 | 2 · Hermes Agent — Your First AI Employee: Setup, Tools, Skills & Schedules | Day 1 PM | Topic 2 setup in Hermes Desktop (model, Telegram QR, voice, tools, skills, Firecrawl, Gmail connector, scheduled jobs) + Activity 2 website + Activity 3 pitch deck, each by a single agent (PP Task 2) |
 | 3 · Hermes Teams — Bots, Group Chats, Kanban & Crons for Marketing and Video | Day 2 | Four ways an AI team fails; group activity on three multi-agent simulators and a live poll; Activity 4 five bots in a group chat + Activity 5 Kanban video team (PP Task 3) + Activity 6 content crons, AI security; bonus: micro-drama with Meta Muse |
 
@@ -53,8 +54,8 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 ![The Lab Prompts page (prompts/index.html)](courseware/assets/screenshots/prompts-page.png)
 *The Lab Prompts page (prompts/index.html)*
 
-> **Note:** Preferred surface: Hermes Desktop. macOS/Windows learners use the official Desktop installer: download it from https://hermes-agent.nousresearch.com/desktop . On native Windows use the supplied PowerShell setup file and the same local profile for tools and Telegram; WSL is a separate runtime.
-Platforms change quickly. If a command differs on your version, run it with --help and check the official docs: https://hermes-agent.nousresearch.com/docs/ and https://learn.chatgpt.com/docs/dots/getting-started.
+> **Note:** Preferred surface: Hermes Desktop. macOS and Windows learners download the official Desktop app from https://hermes-agent.nousresearch.com/desktop and install it like any other app; no terminal is needed.
+Platforms change quickly. If a screen looks different on your version, check the official docs: https://hermes-agent.nousresearch.com/docs/ and https://learn.chatgpt.com/docs/dots/getting-started.
 
 ## Before You Begin — Official SWDA AI Subscription
 
@@ -2060,6 +2061,12 @@ Style: cinematic, warm Singapore daylight, natural colour. No other brands, no h
 
 Play the episodes in order. Check the price (SGD 6.80), the date (1 Mar 2027) and the place (Tiong Bahru) against campaign-brief.md, and that nothing claims health benefits. Share as YouTube Unlisted or a shared folder with your team. If the video tool runs out of time, share the storyboard and the character set instead.
 
+**Step 6 — Premiere and vote (5 min)**
+
+Each team plays its episodes in order on the big screen (about 1 minute per team). Then everyone votes twice: scan the QR on the slide or open https://alfredang.github.io/livepoll/?join=217813 (room 217813). Q1: which micro-drama has the better story, in terms of hooks, escalation and twists? Q2: which micro-drama has the better video quality, with consistent characters and voice-over? Your phone moves to Q2 when the trainer does. More than two teams? The trainer adds Team C and more to both questions; your phone shows the new team at once.
+
+✓ Expected: Two live bar charts on the projector: best story and best video; the winning teams take a bow.
+
 #### Test it
 
 > **✓ Test it:** The storyboard has a hook, build-up and twist for every episode, the hero looks the same in every clip, and every fact on screen matches the campaign brief.
@@ -2068,6 +2075,7 @@ Play the episodes in order. Check the price (SGD 6.80), the date (1 Mar 2027) an
 > - [ ] A character set with three panels for every recurring character
 > - [ ] Every episode was made with the set attached; the hero looks the same throughout
 > - [ ] Every on-screen fact matches campaign-brief.md; no health or halal claims
+> - [ ] Your team played its episodes and the class voted on story (Q1) and video (Q2) in the premiere poll
 
 #### Troubleshooting
 

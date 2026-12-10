@@ -265,10 +265,11 @@ mark("lab04"); V34.social_team(D); V34.social_hired(D); V34.activity4_team(D); l
 mark("lab05"); V34.video_tools(D); V34.team_sidebar(D); V34.kanban_board(D); V34.board_blocked(D); V34.video_team(D); V34.video_result(D); lab_block(LAB["05"], 3)   # v3.9: trainer Activity 5 screenshots
 mark("lab06"); V34.crons_week(D); V34.cron_job(D); lab_block(LAB["06"], 2)
 mark("t3b"); V34.security(D); V34.grounding(D); V34.evaluation(D)   # Part B: security, RAG, metrics (LP row)
-mark("t3sum")
+mark("t3sum"); N.topic3_summary(D)   # v3.12 QA: Topic 3 ends on its summary slide
 # ====================================================================== BONUS · MICRO-DRAMA WITH META MUSE (optional; v3.11 replaces Paperclip)
 N.bonus_open(D, C, mark); N.example_short(D); N.watch_series(D); N.beats(D); N.demo_storyboard(D); N.character_set(D)
 lab_block(LAB["B"], 3)   # intro, flow and the storyboard, character set and episode prompts
+N.premiere_vote(D, C)   # v3.12: the class votes for the best series (live poll, room C.VOTE_CODE)
 mark("bonusend")
 
 mark("wrap")

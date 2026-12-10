@@ -282,10 +282,10 @@ def labs_index():
     o += ["## Assessment evidence (Practical Performance)", "- Task 1: ONE Meta Muse or OpenAI Dots screenshot (Lab 1).",
           "- Task 2: ONE Hermes Desktop/dashboard screenshot of your professional PPT (Lab 3).",
           "- Task 3: TWO screenshots — your Hermes Kanban board and the video it produced (Lab 5).", "",
-          "## Conventions", "- Prompts are plain English; terminal commands are marked `bash`.",
+          "## Conventions", "- Prompts are plain English: paste them into Hermes Desktop or the agent's chat, never a terminal.",
           "- Hermes: in the chat box click + → Folder… and choose your kopi-kaki folder, then ask Mia to read and follow `AGENTS.md`.",
           "- Nothing public is ever posted or sent without your explicit APPROVE.",
-          "- Platforms move fast — if a command differs on your version, check `--help` and the official docs "
+          "- Platforms move fast — if a screen looks different on your version, check the official docs "
           "([Hermes](https://hermes-agent.nousresearch.com/docs/) · [Simulators](https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/) · [Meta AI](https://www.meta.ai/) · [OpenAI Dots](https://learn.chatgpt.com/docs/dots/getting-started)).", "",
           f"<sub>{FOOT.replace('<b>', '**').replace('</b>', '**')}</sub>", ""]
     return "\n".join(o)

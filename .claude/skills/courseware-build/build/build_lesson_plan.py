@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import course_data as C
 from data_labs import LABS
 import prodoc
-from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311
+from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312
 
 def _find_repo(start):
     env = os.environ.get("COURSE_REPO")
@@ -53,7 +53,7 @@ def slides_for(day, text):
     if t.startswith("Lab 5: Activity 5A"): return rng("lab05", "lab05i")
     if t.startswith("Lab 5: Activity 5B"): return rng("lab05i", "lab06")
     if t.startswith("Lab 6:"): return rng("lab06", "t3b")
-    if t.startswith("Topic 3 (Part B)"): return rng("t3b", "t3sum")
+    if t.startswith("Topic 3 (Part B)"): return rng("t3b", "bonus")   # v3.12: includes the Topic 3 summary slide
     if t.startswith("Bonus"): return rng("bonus", "bonusend")
     if t.startswith("Course recap"): return rng("wrap", "assess")
     if t.startswith("Briefing"): return str(MAP["briefing"])
@@ -65,7 +65,7 @@ normal = doc.styles["Normal"]; normal.font.name = "Arial"; normal.font.size = Pt
 prodoc.style_headings(doc)
 prodoc.add_cover_page(doc, "LESSON PLAN", C.TITLE, C.VERSION.lstrip("v"),
                       org_logo=os.path.join(ASSETS, "tertiary-infotech-logo.png"), course_logo=None, course_code=C.COURSE_CODE)
-prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311])
+prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312])
 prodoc.add_toc(doc)
 H = lambda t, l=1: doc.add_heading(t, level=l)
 
@@ -99,7 +99,7 @@ tt = doc.add_table(rows=0, cols=3); tt.style = "Table Grid"
 hdr = tt.add_row().cells
 for i, h in enumerate(["Topic", "Content / labs", "Slides"]):
     set_cell(hdr[i], h, bold=True, size=10, color=RGBColor(0xFF, 0xFF, 0xFF), fill=HEADER_FILL)
-topic_slides = {1: rng("t1a", "t2"), 2: rng("t2", "t3"), 3: rng("t3", "wrap")}
+topic_slides = {1: rng("t1a", "t2"), 2: rng("t2", "t3"), 3: rng("t3", "bonus")}
 for tp in C.TOPICS:
     c = tt.add_row().cells
     set_cell(c[0], f"Topic {tp['num']}: {tp['title']}", bold=True, fill=TOPIC_FILL)

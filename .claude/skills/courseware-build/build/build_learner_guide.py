@@ -19,7 +19,7 @@ import workflow_visuals
 workflow_visuals.build()
 import prodoc
 import labs_v34_steps as _ST
-from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311
+from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312
 
 def _find_repo(start):
     env = os.environ.get("COURSE_REPO")
@@ -46,18 +46,21 @@ def img(path, caption, width=6.0): B.append(("img", path, caption, width))
 def src(t): B.append(("src", t))
 
 # ====================================================================== front matter
+import json as _json
+_DECK_N = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "slide_map.json")))["end"] - 1
 h1("About This Learner Guide")
 p(f"This Learner Guide accompanies the WSQ course **{C.TITLE}** ({C.COURSE_CODE}). It explains the concepts of Topic 1 in "
   "depth and gives you detailed, step-by-step instructions for the eight connected activities. Use it during class and as an "
   "open-book reference in the assessment.")
 table(["Item", "Details"], [("Course", C.TITLE), ("Course code", C.COURSE_CODE), ("Duration", "2 days; 16 scheduled hours incl. 1 hour tea and 2 hours assessment"),
                             ("Provider", f"{C.ORG} ({C.UEN})"), ("Course scenario", C.SCENARIO + " — all company data is fictional"),
-                            ("Course repository", C.REPO_URL)])
+                            ("Course repository", C.REPO_URL),
+                            ("Trainer deck", f"{C.SHORT_TITLE}-{C.VERSION}.pptx ({_DECK_N} slides). Slide numbers refer to this deck.")])
 h2("Learning Outcomes")
 bullets(C.LEARNING_OUTCOMES)
 h2("Course Structure")
 table(["Topic", "Day", "What you do"], [
-    ("1 · " + C.TOPICS[0]["title"], "Day 1 AM", "; ".join(C.TOPICS[0]["items"]) + "; Activity 1: join Meta Muse with the trainer’s invite code and set up an OpenAI Dot"),
+    ("1 · " + C.TOPICS[0]["title"], "Day 1 AM", "; ".join(C.TOPICS[0]["items"])),
     ("2 · " + C.TOPICS[1]["title"], "Day 1 PM", "Topic 2 setup in Hermes Desktop (model, Telegram QR, voice, tools, skills, Firecrawl, Gmail connector, scheduled jobs) + Activity 2 website + Activity 3 pitch deck, each by a single agent (PP Task 2)"),
     ("3 · " + C.TOPICS[2]["title"], "Day 2", "Four ways an AI team fails; group activity on three multi-agent simulators and a live poll; Activity 4 five bots in a group chat + Activity 5 Kanban video team (PP Task 3) + Activity 6 content crons, AI security; bonus: micro-drama with Meta Muse")])
 h2("How to Use the Lab Materials")
@@ -67,7 +70,7 @@ numbered(["Download the course repository (Code → Download ZIP) and unzip it."
           "Morning Activity 1 introduces Kopi Kaki Co.: your assistant checks any of the company's meetings and drafts a reply. In the Topic 2 setup, create one kopi-kaki folder on your Desktop for the company labs; Day 2 reuses its outputs.",
           "Finish each lab with its checkpoint: evidence, not vibes."])
 img(os.path.join(SHOTS, "screenshots", "prompts-page.png"), "The Lab Prompts page (prompts/index.html)", 4.2)
-note("Preferred surface: Hermes Desktop. macOS/Windows learners use the official Desktop installer: download it from https://hermes-agent.nousresearch.com/desktop . On native Windows use the supplied PowerShell setup file and the same local profile for tools and Telegram; WSL is a separate runtime.\nPlatforms change quickly. If a command differs on your version, run it with --help and check the official docs: "
+note("Preferred surface: Hermes Desktop. macOS and Windows learners download the official Desktop app from https://hermes-agent.nousresearch.com/desktop and install it like any other app; no terminal is needed.\nPlatforms change quickly. If a screen looks different on your version, check the official docs: "
      "https://hermes-agent.nousresearch.com/docs/ and https://learn.chatgpt.com/docs/dots/getting-started.")
 
 # ====================================================================== TOPIC 1
@@ -503,7 +506,7 @@ normal = doc.styles["Normal"]; normal.font.name = "Arial"; normal.font.size = Pt
 prodoc.style_headings(doc)
 prodoc.add_cover_page(doc, "Learner Guide", C.TITLE, C.VERSION.lstrip("v"),
                       org_logo=os.path.join(ASSETS, "tertiary-infotech-logo.png"), course_logo=None, course_code=C.COURSE_CODE)
-prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311])
+prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312])
 prodoc.add_toc(doc)
 
 def add_md_runs(par, text, size=None, color=None):
@@ -524,7 +527,10 @@ for b in B:
     if k in ("h1", "h2", "h3"):
         doc.add_heading(b[1], level={"h1": 1, "h2": 2, "h3": 3}[k]).paragraph_format.keep_with_next = True
     elif k == "p":
-        add_md_runs(doc.add_paragraph(), b[1])
+        par = doc.add_paragraph(); add_md_runs(par, b[1])
+        t = b[1].strip()
+        if t.startswith("**") and t.endswith("**") and t.count("**") == 2:   # a bold step heading stays with its body (v3.12 QA: LG p.90)
+            par.paragraph_format.keep_with_next = True
     elif k == "bullets":
         for x in b[1]: add_md_runs(doc.add_paragraph(style="List Bullet"), x)
     elif k == "numbered":

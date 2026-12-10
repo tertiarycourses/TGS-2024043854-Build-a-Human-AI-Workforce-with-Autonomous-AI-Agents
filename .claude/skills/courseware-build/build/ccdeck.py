@@ -270,7 +270,8 @@ def section(D, label, title, items, sub=None):
         yy = py + 0.25 + i * rowh
         text(s, 9.15, yy, 0.5, 0.42, str(i + 1), 17, ACC, bold=True, font=SERIF, autofit=False)
         text(s, 9.65, yy, 3.0, rowh, it, 13.5, LIGHT, anchor="t", minpt=10)
-    text(s, 6.4, 7.08, 6.4, 0.3, f"© Tertiary Infotech Academy Pte Ltd  ·  {D.code}", 9, FOOT, align="r", autofit=False)
+    text(s, 12.4, 7.08, 0.55, 0.3, str(D.n), 9, FOOT, align="r", autofit=False)  # every slide carries a page number (QA v3.12)
+    text(s, 6.4, 7.08, 5.9, 0.3, f"© Tertiary Infotech Academy Pte Ltd  ·  {D.code}", 9, FOOT, align="r", autofit=False)
     return s
 
 def cards(D, kicker, title, items, sub=None, cols=3, dark=False, tipt=None, icons=None,
