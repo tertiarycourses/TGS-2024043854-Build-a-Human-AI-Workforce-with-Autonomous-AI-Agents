@@ -1,7 +1,7 @@
 """v3.13 slides (26 Dec 2026, owner request): one activity straight after collaboration scenarios 1 to 4.
 
 SC1 Muse New Year 2027 video by Gmail · SC2 WhatsApp QR (slides_v23.whatsapp_try) · SC3 multi-agent simulators · SC4 LahLah OPC.
-LahLah OPC screenshots: Windows edition 4.1.0 running the course team file, 26 Dec 2026.
+LahLah OPC screenshots: Windows edition 4.1.0 (26 Dec 2026), and 4.2.0 for the key screen, running the course team file.
 """
 import os
 from pptx.enum.shapes import MSO_SHAPE
@@ -131,7 +131,7 @@ def sc4(D, L, pb, link, mark):
         button(s, x + 1.6, 6.24, 2.6, 0.38, "Download the installer", url, size=11.5)
     pb(s, L)
     s.notes_slide.notes_text_frame.text = (
-        f"Scenario 4 activity (owner request, v3.13). Windows: {A.OPC_WIN} . Mac: {A.OPC_MAC} . Both links always serve the latest release (4.1 on 26 Dec 2026). "
+        f"Scenario 4 activity (owner request, v3.13). Windows: {A.OPC_WIN} . Mac: {A.OPC_MAC} . Both links always serve the latest release (4.2 on 27 Dec 2026). "
         "Ask learners to download before the tea break. Timing: install 5, import 3, key 4, people 4, hub 5, board 5, agent to agent 4. "
         "Learners who already use LahLah OPC must export their own team file first: importing replaces the team on that device. "
         "No laptop rights to install? Pair up.")
@@ -141,7 +141,7 @@ def sc4(D, L, pb, link, mark):
                         "One file brings the staff. One free key brings the brain. Both live in Settings.")
     for i, (n, t, d, f, alt) in enumerate((
             ("1", "Import the team file", "Settings → Team file → Import team file… → kopi-kaki-workforce.json → Replace team. You get 8 members and 2 cards.", "import.jpg", "Import team file, Replace team"),
-            ("2", "Save a free OpenRouter key", "Sign up at openrouter.ai, create a key, then Settings → Model providers → OpenRouter → paste → Save.", "key.jpg", "OpenRouter key saved in LahLah OPC"))):
+            ("2", "Save a free OpenRouter key", "Sign up at openrouter.ai, create a key, then Settings → AI models → More providers → OpenRouter → paste → Save.", "key.jpg", "OpenRouter key saved in LahLah OPC"))):
         x = 0.6 + i * 6.15
         _num(s, x, 2.35, n); text(s, x + 0.62, 2.3, 5.2, 0.36, t, 16, INK, bold=True, font=SERIF, autofit=False)
         text(s, x + 0.62, 2.67, 5.25, 0.55, d, 11.5, MUTED, minpt=9.5)
@@ -181,7 +181,7 @@ def sc4(D, L, pb, link, mark):
     pb(s, L)
     s.notes_slide.notes_text_frame.text = (
         "Screenshot: LahLah OPC 4.1.0 for Windows, 26 Dec 2026, running the course team file with a local open model in place of openrouter/free, so wording and speed will differ in class. "
-        "Atlas made hand-offs to Nova, Forge and Mei and answered once; six model calls. Version 4.1.0 does not wrap long answers inside the window. "
+        "Atlas made hand-offs to Nova, Forge and Mei and answered once; six model calls. Version 4.2.0 does not wrap long answers inside the window. "
         "Teaching point: the promo error is real output. A person who knows the offer catches it in five seconds.")
     # 5 · one board, two kinds of worker
     s = D.new(); header(D, s, kick, "One Board, Two Kinds of Worker",

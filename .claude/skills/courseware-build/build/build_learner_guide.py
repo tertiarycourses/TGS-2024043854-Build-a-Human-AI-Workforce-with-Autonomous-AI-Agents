@@ -79,7 +79,7 @@ PAGES = "https://tertiarycourses.github.io/" + C.REPO_URL.rstrip("/").split("/")
 import labs_v313 as _SC
 SC_SRC = {"SC1": [f"Muse Video 2 (Meta, 16 Dec 2026): {_SC.MUSE_VIDEO_NEWS} ; connectors: https://www.meta.com/help/superintelligence/1687253048996149/"],
           "SC3": [f"Multi-agent simulators: {_ST.SIM}"],
-          "SC4": ["LahLah OPC 4.1 source code: https://github.com/alfredang/lahlahopc_windows (Windows) ; https://github.com/alfredang/lahlahopc (Mac and iPhone)",
+          "SC4": ["LahLah OPC 4.2 source code: https://github.com/alfredang/lahlahopc_windows (Windows) ; https://github.com/alfredang/lahlahopc (Mac and iPhone)",
                   f"OpenRouter free models and limits (checked 26 Dec 2026): {_SC.OR_FREE} ; {_SC.OR_LIMITS}"]}
 LAB_SHOTS = {"01": ("workflows/activity-01.png", "Activity 1 workflow model — design diagram, not executed learner evidence"),
              "S2": ("screenshots/desktop/telegram-setup.png", "Hermes Desktop → Messaging → Telegram → Create with QR"),

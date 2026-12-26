@@ -58,12 +58,12 @@ Download kopi-kaki-workforce.json from this lab's data folder. In LahLah OPC ope
 *Settings → Team file → Import team file…, then Replace team*
 
 ### 3. Give the agents a brain: a free OpenRouter key (4 min)
-Sign up at https://openrouter.ai, open https://openrouter.ai/settings/keys, create a key and copy it. In LahLah OPC go to Settings → Model providers → OpenRouter, paste it into OpenRouter API key and click Save. Check that Run agents on this PC (Mac: Run agents on this device) is on. The team already uses openrouter/free, which picks a free model for each call. Free models allow 50 requests a day per account; this lab uses about a dozen. Load models lists models even when the key is wrong, so the real test is step 5. Never paste a key into a prompt or a screenshot.
+Sign up at https://openrouter.ai, open https://openrouter.ai/settings/keys, create a key and copy it. In LahLah OPC open Settings and find AI models. Scroll past Claude, OpenAI and DeepSeek, open More providers → OpenRouter, paste the key into OpenRouter API key (Mac: API key) and click Save. Check that Run agents on this PC (Mac: Run agents on this device) is on. The team already uses openrouter/free, which picks a free model for each call. Free models allow 50 requests a day per account; this lab uses about a dozen. Load models says “It works” even for a wrong key, so the real test is step 5. Never paste a key into a prompt or a screenshot.
 
-✓ **Expected:** OpenRouter shows Key set.
+✓ **Expected:** OpenRouter shows Key set (Mac: API key saved on this device).
 
-![Settings → Model providers → OpenRouter, after Save](images/key.jpg)
-*Settings → Model providers → OpenRouter, after Save*
+![Settings → AI models → More providers → OpenRouter, after Save](images/key.jpg)
+*Settings → AI models → More providers → OpenRouter, after Save*
 
 ### 4. Put your neighbour and a finance agent on the org chart (4 min)
 Open Team → Add human (Mac: Add person). Type your neighbour's first name and a role, choose Reports to: You, and Save. Then Add from a template… → Finance: an agent called Ledger appears. Click Ledger, set Provider to OpenRouter and Model to openrouter/free, then Save; the template starts on a paid model. Open Org chart to see everyone.
@@ -88,7 +88,7 @@ Plan our Saturday pop-up at Tiong Bahru on 27 February 2027. Ask Nova which cust
 *Atlas delegates to Nova, Forge and Mei, then answers once. The words will differ in your run*
 
 ### 6. Kanban: give Mei a card (2 min)
-Switch to Kanban. Paste the task, set Assign to: Mei, and click Add card. Always choose a name: in version 4.1 a card left in Triage can come back Blocked.
+Switch to Kanban. Paste the task, set Assign to: Mei, and click Add card. Always choose a name: a card left in Triage can come back Blocked.
 
 **Prompt** — paste into *LahLah OPC → Work → Kanban · Assign to: Mei*:
 
@@ -148,7 +148,7 @@ Write one Facebook post for the 1 March 2027 opening. Before you answer, message
 | Symptom | Fix |
 |---|---|
 | Windows protected your PC | The installer is not signed yet. If it came from the link above, choose More info → Run anyway. If your company blocks it, pair up. |
-| A run fails with 401 | The key is wrong or incomplete. Create a new one at https://openrouter.ai/settings/keys and save it again in Settings → Model providers → OpenRouter. |
+| A run fails with 401 | The key is wrong or incomplete. Create a new one at https://openrouter.ai/settings/keys and save it again in Settings → AI models → More providers → OpenRouter. |
 | A run fails with 429, or the free limit is reached | Free models allow 20 requests a minute and 50 a day per account. Wait a minute, or use your neighbour's laptop. |
 | An agent says it needs a Claude key | Its model is still the template default. Open the agent in Team and set Provider OpenRouter, Model openrouter/free. |
 | A card is Blocked | Open it, choose a name under Assigned to, set Status to To do and Save. |
