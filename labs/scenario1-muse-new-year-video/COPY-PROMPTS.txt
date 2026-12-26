@@ -1,0 +1,20 @@
+SCENARIO 1 ACTIVITY — Meta Muse Makes a New Year 2027 Video and Emails It to a Friend
+Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
+========================================================================
+
+[1] PROMPT — Ask Muse to film the greeting (6 min)  (paste into: Muse chat)
+------------------------------------------------------------------------
+Make a 10-second vertical video (9:16) that wishes my friend a happy new year 2027.
+Scene 1 (0-4 s): a kopitiam table by the window at night, two glasses of iced kopi, the Singapore skyline behind.
+Scene 2 (4-8 s): the glasses clink and fireworks open over Marina Bay.
+Scene 3 (8-10 s): the words "Happy New Year 2027" fill the sky and stay readable.
+Sound: bright, warm music and one friendly voice saying "Happy New Year 2027! More kopi, more good days."
+No real people, no celebrities, no brand logos. Show me the video first; do not post or send it anywhere.
+
+[2] PROMPT — Send it to your friend (4 min)  (paste into: Muse chat)
+------------------------------------------------------------------------
+Use my connected Gmail to write to my friend [name] at [email address].
+Subject: Happy New Year 2027!
+Message: two warm sentences in my voice, and say the video was made with AI.
+Attach the New Year video you just made. If you cannot attach it, put a link to it in the message and tell me you did that.
+Show me the exact To, Subject, message and attachment or link. Do not send until I reply SEND.

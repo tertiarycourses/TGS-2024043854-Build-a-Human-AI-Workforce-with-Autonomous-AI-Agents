@@ -40,3 +40,26 @@ TWIST (7-10 s): [he smiles, eyes wet, and says the line].
 Dialogue: '[YES. This is my biggest dream.]'
 On-screen text: '[Gula Melaka Cold Brew · from 1 Mar]'
 Style: cinematic, warm Singapore daylight, natural colour. No other brands, no health claims.
+
+# Story B · Film a job redesign instead
+
+## Character set prompt (run it twice: the person and their manager)
+
+Create a character set of [name, role]: [age, look, hair, clothes].
+One image, three panels on a plain light grey background:
+1. Full body from the neck down, WITHOUT the head, front view.
+2. Full body from the back.
+3. A close-up of the face, front view.
+Same clothes and colours in all three panels. A fictional person. No text.
+
+## Episode prompt (one per episode, both character sets attached)
+
+Create episode [1] of 5 of the micro-drama '[The Receptionist Who Runs the Front Desk Team]': vertical 9:16, about 10 seconds, in a [Singapore clinic].
+Use the two attached character sets, [name] and [their manager]: same faces, hair and clothes in every episode.
+The five episodes, make only the one I ask for:
+Ep 1: [name] at work today, buried in [the routine task the agent will take].
+Ep 2: the manager says an AI agent will do [that task] from now on; [name] looks worried.
+Ep 3: [name] sets the goal and checks the agent's work: [the decision they now own].
+Ep 4: the agent gets one case wrong; [name] catches it.
+Ep 5: [name] shows the result to the team and signs it off.
+Open with a hook in the first 2 seconds and end on a twist. Fictional people only, no company names or logos.

@@ -19,7 +19,7 @@ import workflow_visuals
 workflow_visuals.build()
 import prodoc
 import labs_v34_steps as _ST
-from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312
+from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313
 
 def _find_repo(start):
     env = os.environ.get("COURSE_REPO")
@@ -50,7 +50,7 @@ import json as _json
 _DECK_N = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "slide_map.json")))["end"] - 1
 h1("About This Learner Guide")
 p(f"This Learner Guide accompanies the WSQ course **{C.TITLE}** ({C.COURSE_CODE}). It explains the concepts of Topic 1 in "
-  "depth and gives you detailed, step-by-step instructions for the eight connected activities. Use it during class and as an "
+  "depth and gives you detailed, step-by-step instructions for every activity: four short scenario activities, the Hermes setup, Activities 1 to 6, the group activity and the bonus. Use it during class and as an "
   "open-book reference in the assessment.")
 table(["Item", "Details"], [("Course", C.TITLE), ("Course code", C.COURSE_CODE), ("Duration", "2 days; 16 scheduled hours incl. 1 hour tea and 2 hours assessment"),
                             ("Provider", f"{C.ORG} ({C.UEN})"), ("Course scenario", C.SCENARIO + " — all company data is fictional"),
@@ -66,12 +66,62 @@ table(["Topic", "Day", "What you do"], [
 h2("How to Use the Lab Materials")
 numbered(["Download the course repository (Code → Download ZIP) and unzip it.",
           "Open prompts/index.html in your browser. Pick a lab, click Copy and paste the prompt into Hermes Desktop (or the app the page names). It works offline.",
-          "Each lab folder labs/labNN-…/ contains README.md, LAB-NN-Instructions.pdf (printable), COPY-PROMPTS.txt and data/ (mock company files, skills and brand assets).",
-          "Morning Activity 1 introduces Kopi Kaki Co.: your assistant checks any of the company's meetings and drafts a reply. In the Topic 2 setup, create one kopi-kaki folder on your Desktop for the company labs; Day 2 reuses its outputs.",
+          "Each folder in labs/ contains README.md, a printable Instructions PDF, COPY-PROMPTS.txt and, where the lab needs files, data/ (mock company files, skills and brand assets). The LahLah OPC set-up also has a page of its own: prompts/lahlah-opc.html.",
+          "The Scenario 4 activity staffs Kopi Kaki Co. with people and AI agents. In Activity 1 your assistant checks any of the company's meetings and drafts a reply. In the Topic 2 setup, create one kopi-kaki folder on your Desktop for the company labs; Day 2 reuses its outputs.",
           "Finish each lab with its checkpoint: evidence, not vibes."])
 img(os.path.join(SHOTS, "screenshots", "prompts-page.png"), "The Lab Prompts page (prompts/index.html)", 4.2)
 note("Preferred surface: Hermes Desktop. macOS and Windows learners download the official Desktop app from https://hermes-agent.nousresearch.com/desktop and install it like any other app; no terminal is needed.\nPlatforms change quickly. If a screen looks different on your version, check the official docs: "
      "https://hermes-agent.nousresearch.com/docs/ and https://learn.chatgpt.com/docs/dots/getting-started.")
+
+# ====================================================================== labs
+LAB = {l["code"]: l for l in LABS}
+PAGES = "https://tertiarycourses.github.io/" + C.REPO_URL.rstrip("/").split("/")[-1] + "/"
+import labs_v313 as _SC
+SC_SRC = {"SC1": [f"Muse Video 2 (Meta, 16 Dec 2026): {_SC.MUSE_VIDEO_NEWS} ; connectors: https://www.meta.com/help/superintelligence/1687253048996149/"],
+          "SC3": [f"Multi-agent simulators: {_ST.SIM}"],
+          "SC4": ["LahLah OPC 4.1 source code: https://github.com/alfredang/lahlahopc_windows (Windows) ; https://github.com/alfredang/lahlahopc (Mac and iPhone)",
+                  f"OpenRouter free models and limits (checked 26 Dec 2026): {_SC.OR_FREE} ; {_SC.OR_LIMITS}"]}
+LAB_SHOTS = {"01": ("workflows/activity-01.png", "Activity 1 workflow model — design diagram, not executed learner evidence"),
+             "S2": ("screenshots/desktop/telegram-setup.png", "Hermes Desktop → Messaging → Telegram → Create with QR"),
+             "02": ("screenshots/desktop/kopi-website.png", "The trainer's Activity 2 result: one agent, two UX skills, one brief — your version will differ"),
+             "03": ("screenshots/desktop/install-skill-by-asking.png", "Install a skill by asking: “install the kopi pitch deck skill”"),
+             "04": ("screenshots/desktop/bot-group-chat.png", "A bot group chat in Hermes Desktop (trainer's test room); yours is the Kopi Social Team"),
+             "06": ("screenshots/desktop/scheduled-jobs.png", "Scheduled jobs: frequency, next run, prompt, Pause and Trigger now"),
+             "05": ("screenshots/desktop/kanban-voiceover-running.png", "The trainer's Activity 5 board: voice-over running after the HUMAN script approval. PP Task 3 uses your own board and video"),
+             "GA": ("simulators/social-working.png", "The social media simulator mid-run: Mia (coordinator) has handed the topic to the team; robots show Working, Done or Waiting for you"),
+             "B": ("microdrama/hr-manager-sheet.jpg", "A character set: body without the head, the back, a close-up of the face (from our programmer series)")}
+
+
+def lab_section(L):
+    h2(f"{L['label']} — {L['title']}")
+    p(f"**Day {L['day']} · {L['minutes']} min · {L['paradigm']} · {L['lo']}** — {L['hook']}")
+    h3("Business scenario"); p(L["scenario"])
+    h3("Goal"); p(L["objective"])
+    if L.get("prereq"): h3("Before you start"); bullets(L["prereq"])
+    shot = LAB_SHOTS.get(L["code"])
+    if shot: img(os.path.join(SHOTS, *shot[0].split("/")), shot[1], 5.0)
+    h3("You will deliver"); bullets(L["deliverables"])
+    table(["Who", "Role"], [("Agents", L["agents"]), ("You (human)", L["human"])])
+    h3("Concepts in action"); bullets(L["concepts"])
+    if L["code"].startswith("SC"):
+        h3("Where to find the prompts")
+        p(f"Copy every prompt from {PAGES}prompts/#lab-{L['code']}. The printable version is labs/{L['slug']}/LAB-{L['code']}-Instructions.pdf." + (f" This activity also has a page of its own: {PAGES}prompts/lahlah-opc.html." if L["code"] == "SC4" else ""))
+    else:
+        h3("Lab files")
+        p(f"labs/{L['slug']}/ — README.md, LAB-{L['code']}-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in Hermes Desktop or a prompt Mia carries out.")
+    h3("Step-by-step")
+    for i, st in enumerate(L["steps"], 1):
+        p(f"**Step {i} — {st['title']}**")
+        if st.get("body"): p(st["body"])
+        if st.get("link"): p(f"{st['link'][0]}: {PAGES}labs/{L['slug']}/{st['link'][1]}")
+        if st.get("cmd"): code(st["cmd"], "bash")
+        if st.get("prompt"):
+            p(f"Prompt — paste into *{st.get('where', 'Hermes chat')}*:"); code(st["prompt"], "text")
+        if st.get("expect"): p(f"✓ Expected: {st['expect']}")
+        if st.get("img"): img(os.path.join(SHOTS, *st["img"][0].split("/")), st["img"][1], 2.2 if "whatsapp-qr" in st["img"][0] or "muse-invite" in st["img"][0] else 3.9 if "review-card" in st["img"][0] else 5.2)
+    h3("Test it"); B.append(("testit", L["check"], L["verify"]))
+    h3("Troubleshooting"); table(["Symptom", "Fix"], L["trouble"])
+    h3("Stretch challenge"); p(L["challenge"])
 
 # ====================================================================== TOPIC 1
 from data_2026 import CASE_GROUPS, PATTERNS, SOURCES, VIDEOS
@@ -114,14 +164,16 @@ h2("1.5 Five collaboration scenarios")
 p("People and agents team up in five scenarios. Each step down the list adds more people or more agents, and with them more hand-offs, permissions and ownership to get right.")
 img(os.path.join(SHOTS, "topic1", "patterns-strip.jpg"), "The five collaboration scenarios, from one human with one agent (left) to inter-company collaboration (right)", 6.3)
 table(["Scenario","How it works","Where you see it today"],[
- ("1 · One human, one AI agent","Use case: personal assistant. Your own chief of staff that never clocks off. It works through your inbox and calendar overnight and has a brief, a clash and a draft ready by morning. Let it read and draft; you keep the Send button.","Always-on assistants: OpenAI Dots, Meta Muse, Grok Bot, Claude Duet, Manus Cue (Activity 1); your Hermes agent's 8:00 inbox summary on Telegram (Activity 2); an assistant that flags a calendar clash before you accept."),
- ("2 · Multiple humans, one AI agent","Use case: chatbot and customer service. One agent on the front line answers every customer at once, clears the routine questions and hands the tricky ones to a person.","Tertiary Infotech Academy's WhatsApp Business account (try it below); Klarna's AI assistant, 2.3 million chats in its first month, two-thirds of its customer service chats (Klarna, 27 Feb 2024); a helpdesk bot in a staff group chat."),
- ("3 · One human, multiple AI agents","Use case: one-person company. You are the only human on the payroll; specialist agents do the jobs a startup would hire for and work in parallel while you approve the hand-offs.","The three multi-agent simulators in Topic 3 (a social media team, a support desk and an animation studio, each run by a coordinator); five Hermes agents making the Day 2 video on a Kanban board (Activity 5); six Hermes profiles running a YouTube channel."),
- ("4 · Multiple humans, multiple AI agents","A whole organisation runs on agents: many people build and run their own, all aimed at shared goals.","Singapore public healthcare: 80,000+ staff built 12,000+ AgentSea agents; Stanford's virtual biotech of 37,000 AI scientist agents; a department Kanban board where each card has a human owner and an agent assignee."),
+ ("1 · One human, one AI agent","Use case: personal assistant. Your own chief of staff that never clocks off. It works through your inbox and calendar overnight and has a brief, a clash and a draft ready by morning. Let it read and draft; you keep the Send button.","Meta Muse making and emailing your New Year 2027 video (Scenario 1 activity); always-on assistants: OpenAI Dots, Meta Muse, Grok Bot, Claude Duet, Manus Cue (Activity 1); your Hermes agent's 8:00 inbox summary on Telegram (Topic 2 setup lab); an assistant that flags a calendar clash before you accept."),
+ ("2 · Multiple humans, one AI agent","Use case: chatbot and customer service. One agent on the front line answers every customer at once, clears the routine questions and hands the tricky ones to a person.","Tertiary Infotech Academy's WhatsApp Business account (Scenario 2 activity); Klarna's AI assistant, 2.3 million chats in its first month, two-thirds of its customer service chats (Klarna, 27 Feb 2024); a helpdesk bot in a staff group chat."),
+ ("3 · One human, multiple AI agents","Use case: one-person company. You are the only human on the payroll; specialist agents do the jobs a startup would hire for and work in parallel while you approve the hand-offs.","The three multi-agent simulators (Scenario 3 activity, and the group activity in Topic 3: a social media team, a support desk and an animation studio, each run by a coordinator); five Hermes agents making the Day 2 video on a Kanban board (Activity 5); six Hermes profiles running a YouTube channel."),
+ ("4 · Multiple humans, multiple AI agents","A whole organisation runs on agents: many people build and run their own, all aimed at shared goals.","Singapore public healthcare: 80,000+ staff built 12,000+ AgentSea agents; Stanford's virtual biotech of 37,000 AI scientist agents; Kopi Kaki Co. in LahLah OPC, where three people and five agents share one org chart and one Kanban board (Scenario 4 activity)."),
  ("5 · Inter-company collaboration","Your agent negotiates with their agent. Requests, quotes and data cross the company wall, and people on both sides sign off.","Grok Bots with their own @mail.grokbot.com inbox, where an outside company's email can start a routine; Meta Muse working with Singapore partners such as Grab and Singapore Airlines; Manus Cue agents with their own email, phone and wallet dealing with outside businesses.")])
 p("Real examples shown in class: an assistant flagging a weekend schedule clash (scenario 1), an OpenClaw agent in a trainers' group chat reassigning a course run and reporting a blocker (scenario 2), and six Hermes profiles running a YouTube channel (scenario 3). Third-party names in these screenshots are blurred. As scenarios scale, govern them with named owners, permissions for each role and an audit trail, and treat anything from another company's agent as untrusted until a person verifies it.")
-p("**Try scenario 2 now.** Scan the QR code below (or open https://wa.me/message/YMQB2CFYVGL3I1) to message Tertiary Infotech Academy's WhatsApp Business account. Everyone in the class messages the same account at once. Ask something real, such as which AI agent courses run next month or for this course's brochure, then compare answers with your neighbour: which replies came back instantly, and which waited for a person?")
-img(os.path.join(SHOTS, "topic1", "whatsapp-qr.png"), "Scan to chat with Tertiary Infotech Academy on WhatsApp", 2.2)
+p("Scenarios 1 to 4 each have an activity, and you do it as soon as the scenario has been introduced. The four activities follow. Scenario 5 is taught through the examples in the table.")
+for _c in ("SC1", "SC2", "SC3", "SC4"):
+    lab_section(LAB[_c])
+    for _t in SC_SRC.get(_c, []): src(_t)
 h2("1.6 Use cases and product development")
 p("Five business use cases show where agents already help organisations. In each, the agent prepares the work and a person keeps the decision that carries business risk.")
 table(["Use case","What the agent does","What the human decides"],[("Customer service operations","Classifies requests, looks up the account and past conversations, drafts a reply and suggests the next action; may complete simple cases within approved limits","Complex or sensitive cases; the limits on what it may complete"),("IT service management","Collects technical details, checks known issues, creates tickets and routes them to the right support group","Technician fixes the problem; access changes are approved"),("Finance operations","Reads invoices and payment queries, matches them with internal records, flags missing details and prepares items for approval","Payments and high-risk actions under clear approval rules"),("Sales operations","Updates customer records, prepares meeting notes, checks account history and creates follow-up tasks","The salesperson owns the customer relationship"),("Procurement and supply chain","Monitors orders, reviews supplier information, flags delays and gathers facts from several systems","The operations manager decides the response"),("AI + scientist","Generates and critiques hypotheses","Scientist validates experimentally"),("Humanoid + caregiver","Bounded elderly-care task such as handing over water or a walking aid","Caregiver authorises the task, keeps the stop control and checks the hand-off; future design scenario")])
@@ -135,6 +187,17 @@ table(["Result","What the agents did","What still has to be checked"],[
  ("Maths, physics and computing claims (Firstpost, 27 Oct 2026)","OpenAI claims proofs on Kakeya conjectures and 4D quantum field theory, and an algorithm that would disprove the Exponential Time Hypothesis.","Claims awaiting verification by expert panels.")])
 p("Agents can now propose results at massive scale, but proof checkers, laboratories and experts still decide what counts as a discovery.")
 src("Sources: https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/ ; https://med.stanford.edu/news/all-news/2026/09/virtual-biotech-company.html ; https://www.nature.com/articles/d41586-026-03196-8 ; https://www.firstpost.com/tech/openai-claims-three-new-ai-breakthroughs-in-math-physics-and-computer-science-14055633.html")
+h3("Where this is heading: four pictures")
+p("The slides show these as short animations. They look ahead; the figures inside them are illustrations, not forecasts.")
+p("**1. Agents take the routine. You move up.** Always-on agents pick up tasks that repeat: sorting the inbox, booking meetings, chasing invoices. The hours they free go to work that needs judgment and trust. You still check what they finish, and you still answer for it.")
+img(os.path.join(SHOTS, "future", "shift.png"), "Six routine tasks move to always-on agents; six higher-value tasks take their place", 6.3)
+p("**2. The AI-native company.** An OPC, or one-person company, grows by adding agents instead of desks. In this picture one founder directs a chief-of-staff agent, 6 department leads, 36 specialists and 216 helpers that are hired for one task and released: 259 agents. Routine cases follow rules lower down the chart, so only the exceptions reach the founder. You built the small version of this chart in LahLah OPC.")
+img(os.path.join(SHOTS, "future", "opc.png"), "One human, 259 agents: only the decisions that need a person reach the top", 6.3)
+p("**3. An AI employee with a staff pass.** An agent that works in company systems needs what any employee needs: an identity, a role, a human owner and access that ends when the job does. Companies manage this with **IAM**, identity and access management. Products for agents already exist: Microsoft Entra Agent ID, Google Cloud Agent Identity, Amazon Bedrock AgentCore Identity and Okta for AI Agents. Features and licences change, so check the product page before you plan around one.")
+img(os.path.join(SHOTS, "future", "iam.png"), "Every request is checked: who is asking, what is the job, is this allowed?", 6.3)
+p("**4. Policies as code.** A policy in a PDF relies on someone reading it. Written as code, the same rule runs before every agent action and answers allow, stop or ask a person. The example is a refund rule in Cedar, an open policy language: S$12 passes, S$80 stops, S$80 with a manager's approval passes, and a price change is refused because no rule permits it. A prompt asks an agent to behave. A gate outside the agent makes sure.")
+img(os.path.join(SHOTS, "future", "policy.png"), "A written refund rule becomes Cedar code, and the code decides each request", 6.3)
+src("Sources, read 27 December 2026: Microsoft Entra Agent ID https://learn.microsoft.com/en-us/entra/agent-id/ ; Google Cloud Agent Identity https://docs.cloud.google.com/iam/docs/agent-identity-overview ; Amazon Bedrock AgentCore Identity https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/identity.html ; Okta for AI Agents https://www.okta.com/solutions/secure-ai/ ; Cedar https://docs.cedarpolicy.com/ ; Open Policy Agent https://www.openpolicyagent.org/docs/latest/ ; Policy in Amazon Bedrock AgentCore https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy.html")
 h3("Product development: agents across the lifecycle")
 p("Worked example: Kopi Kaki Co. launches a new iced oat latte. At every stage the agent does the work and a person makes the decision that carries business risk.")
 table(["Stage","What the agent does","What the human decides"],[("1 Discovery","Reads 200 customer reviews and competitor menus; lists the top requests with review IDs.","Which customer problem to solve."),("2 Design + build","Drafts the drink spec, menu card, poster and a short launch video script.","Recipe, price and brand wording."),("3 Test + QA","Auditor agent re-checks prices, allergens and claims against the source sheet.","Fix flagged errors; sign off release."),("4 Launch","Posts the approved content and sorts incoming feedback into a queue.","Complaints and anything sensitive."),("5 Measure + improve","Compares week-1 sales with the target and suggests what to change.","Keep, change or stop the product.")])
@@ -145,13 +208,12 @@ p("**The Big Five side by side.** The model decides how the agent thinks; the us
 table(["Agent (maker)","Model inside","Use it for","Single or multi-agent","Pricing"],[("Meta Muse (Meta)","Muse Spark; Meta says Muse Wonder will power Muse soon, subscribers first","Personal email, schedules and goals; errands with Singapore partners such as Grab, Shopee and Singapore Airlines as they roll out","Single agent only","Free: core use in Singapore"),("OpenAI Dots (OpenAI)","GPT-6 Astra","Ongoing goals inside ChatGPT, Slack and Teams; hands coding work to Codex","Single agent only","Paid: ChatGPT Pro or Business Premium"),("Grok Bot (xAI)","Launched on Grok 4.6; Grok 4.7 (21 Sep 2026) is trained for the Grok Bot harness","A team of named bots (Research, Sales, Ops) sharing one cloud computer","Multi-agent: named bots work as a team","Paid: included from Premium (US$30 a month); the free Grok plan covers chat only"),("Claude Duet (Anthropic)","Claude Opus 5.5","A morning brief, business inbox, invoices and follow-ups; asks before it sends, pays, signs or deletes","Unknown: Anthropic has not said","Paid: Pro or Max (US), waitlist"),("Manus Cue (Manus)","Runs on the Manus 2.0 Cascade agent harness; Manus does not publish the model","Agents with their own email, phone and wallet: calls, bookings and payments within a budget","Multi-agent: agents share a group chat and a goal","Free for now: early access with an invite code")])
 src("Models: Meta — https://ai.meta.com/blog/introducing-muse-spark-msl/ and https://research.meta.ai/blog/muse-wonder ; OpenAI — https://openai.com/index/introducing-dots/ ; xAI — https://x.ai/news/grok-4-7 ; Anthropic — https://claude.com/resources/articles/claude-duet ; Manus — https://manus.im/blog/introducing-manus-2-0")
 table(["Agent","Human control to inspect","Access checkpoint"],[("Meta Muse","Connector permissions + sensitive-action approval","Singapore since 27 Oct; free core use"),("OpenAI Dots","Connection permissions, custom rules and review","Pro, Business Premium; Enterprise beta"),("Grok Bot","Approval settings; shared cloud logins across bots","Check your plan's access"),("Claude Duet","Approval before sensitive actions; some actions disallowed","US Pro/Max waitlist preview"),("Manus Cue","Per-agent permissions, wallet budget, review boundaries","Early access; free with invite code")])
-p("Activity 1 has three parts. **1A, everyone:** join Meta Muse at muse.ai with your Facebook account and redeem your trainer’s invite code. **1B, if your ChatGPT plan includes dots:** set up an OpenAI Dot and give it a standing job. **1C, everyone:** install Wispr Flow and speak your prompts instead of typing them. Grok Bot, Claude Duet (US Pro/Max research preview) and Manus Cue (early access, invite code) are shown for reference. Use only the trainer-assigned Google account and connect Gmail and Google Calendar separately.")
+p("Activity 1 has three parts. **1A, everyone:** give Meta Muse your Google Calendar as well as Gmail; you joined Muse and redeemed the invite code in the Scenario 1 activity. **1B, if your ChatGPT plan includes dots:** set up an OpenAI Dot and give it a standing job. **1C, everyone:** install Wispr Flow and speak your prompts instead of typing them. Grok Bot, Claude Duet (US Pro/Max research preview) and Manus Cue (early access, invite code) are shown for reference. Use only the trainer-assigned Google account and connect Gmail and Google Calendar separately.")
 h3("Meta Muse (Activity 1A: everyone)")
 p("**What it can do** (Singapore since 27 Oct 2026; free for most needs): Manages email, schedules and goals; Gmail, Google Calendar and Instagram connectors; Singapore partners (Shopee, Lazada, Grab, Singapore Airlines, Agoda, Klook, Trip.com, ShopBack) rolling out; checks before sending or buying; Muse Secure VM keeps passwords and payment methods out of the agent's view.")
-p("**How to set it up:**")
-bullets(['Step 1 — Install Muse from Meta (iOS / Android) or open muse.ai; confirm the developer is Meta Platforms, Inc.', 'Step 2 — Complete sign-in and onboarding; Facebook, Instagram and Threads link automatically through Accounts Center.', 'Step 3 — Go to Settings → Connectors → Connect beside Gmail → Continue.', 'Step 4 — Finish the Google login in the browser; repeat for Google Calendar.', 'Step 5 — Keep retrieve-only where offered and approve sends and invites. Shortcut: ask “Connect my Gmail”; disconnect anytime in Settings → Connectors.'])
+p("**You already joined Muse in the Scenario 1 activity.** Pick up from there:")
+bullets(['Open Settings → Connectors and check which Google account Gmail shows. It must be the trainer-assigned one: this activity reads Kopi Kaki mail only.', 'Press Connect beside Google Calendar and finish the Google login in the browser, or just ask “Connect my Google Calendar”.', 'Choose retrieve-only where Muse offers it, and keep approval on for sends and invites. You can disconnect any time on the same page.', 'Missed Scenario 1? Do its first and fourth steps now, then come back.'])
 p("**Activity 1C — speak, don't type.** Install Wispr Flow (https://wisprflow.ai; Mac, Windows, iPhone and Android; free for 2,000 words a week) and speak your prompts to Muse, Dots and Hermes instead of typing. Hold the Flow shortcut, talk, release: the tidied text lands in the app you are using. Talking makes it natural to give the goal, context, constraints and what done looks like, which is exactly what an agent needs. Wispr says Flow is 4x faster than typing (a vendor claim). Do not dictate passwords or personal data.")
-p("**Your trainer’s invite code: H1KWDZ.** Within 48 hours of joining, go to Settings → General → Usage → Redeem invite code and key it in. You and your trainer each receive 1 billion Muse tokens. Happy learning and collaborating with AI.")
 src("Muse connector steps: https://www.meta.com/help/superintelligence/1687253048996149/")
 src("Video (YouTube Short): 10 ways to use Muse — https://www.youtube.com/shorts/zuAAjV5dNMA")
 p("Meta's announcement of 27 October 2026 confirms Singapore availability, Gmail/Google Calendar/Instagram connections, sensitive-action approval and free core use with optional subscriptions. Local partner features roll out progressively.")
@@ -188,44 +250,7 @@ h2("1.8 Activity 1 checks and PP Task 1 evidence")
 p("Check the schedule in Asia/Singapore against actual source events, draft a reply, correct one detail and inspect the real task stop/pause state. Closing a chat need not stop an ongoing responsibility. A store/install screen, generic chatbot or trainer demonstration is not your executed work. PP Task 1 needs ONE readable screenshot of your own Meta Muse or OpenAI Dots request and its result (a schedule check or a drafted email), with credentials and unrelated private data hidden.")
 
 
-# ====================================================================== labs
-LAB_SHOTS = {"01": ("workflows/activity-01.png", "Activity 1 workflow model — design diagram, not executed learner evidence"),
-             "S2": ("screenshots/desktop/telegram-setup.png", "Hermes Desktop → Messaging → Telegram → Create with QR"),
-             "02": ("screenshots/desktop/kopi-website.png", "The trainer's Activity 2 result: one agent, two UX skills, one brief — your version will differ"),
-             "03": ("screenshots/desktop/install-skill-by-asking.png", "Install a skill by asking: “install the kopi pitch deck skill”"),
-             "04": ("screenshots/desktop/bot-group-chat.png", "A bot group chat in Hermes Desktop (trainer's test room); yours is the Kopi Social Team"),
-             "06": ("screenshots/desktop/scheduled-jobs.png", "Scheduled jobs: frequency, next run, prompt, Pause and Trigger now"),
-             "05": ("screenshots/desktop/kanban-voiceover-running.png", "The trainer's Activity 5 board: voice-over running after the HUMAN script approval. PP Task 3 uses your own board and video"),
-             "GA": ("simulators/social-working.png", "The social media simulator mid-run: Mia (coordinator) has handed the topic to the team; robots show Working, Done or Waiting for you"),
-             "B": ("microdrama/hr-manager-sheet.jpg", "A character set: body without the head, the back, a close-up of the face (from our programmer series)")}
-
-
-def lab_section(L):
-    h2(f"{L['label']} — {L['title']}")
-    p(f"**Day {L['day']} · {L['minutes']} min · {L['paradigm']} · {L['lo']}** — {L['hook']}")
-    h3("Business scenario"); p(L["scenario"])
-    h3("Goal"); p(L["objective"])
-    if L.get("prereq"): h3("Before you start"); bullets(L["prereq"])
-    shot = LAB_SHOTS.get(L["code"])
-    if shot: img(os.path.join(SHOTS, *shot[0].split("/")), shot[1], 5.0)
-    h3("You will deliver"); bullets(L["deliverables"])
-    table(["Who", "Role"], [("Agents", L["agents"]), ("You (human)", L["human"])])
-    h3("Concepts in action"); bullets(L["concepts"])
-    h3("Lab files")
-    p(f"labs/{L['slug']}/ — README.md, LAB-{L['code']}-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in Hermes Desktop or a prompt Mia carries out.")
-    h3("Step-by-step")
-    for i, st in enumerate(L["steps"], 1):
-        p(f"**Step {i} — {st['title']}**")
-        if st.get("body"): p(st["body"])
-        if st.get("cmd"): code(st["cmd"], "bash")
-        if st.get("prompt"):
-            p(f"Prompt — paste into *{st.get('where', 'Hermes chat')}*:"); code(st["prompt"], "text")
-        if st.get("expect"): p(f"✓ Expected: {st['expect']}")
-    h3("Test it"); B.append(("testit", L["check"], L["verify"]))
-    h3("Troubleshooting"); table(["Symptom", "Fix"], L["trouble"])
-    h3("Stretch challenge"); p(L["challenge"])
-
-lab_section(LABS[0])   # Topic 1 ends with its lab
+lab_section(LAB["01"])   # Topic 1 ends with its lab
 h2("1.9 Sources and further reading")
 for title,url in SOURCES:src(title+": "+url)
 for title,url in [
@@ -242,7 +267,6 @@ for title,url in [
 ("OpenAI Dots","https://learn.chatgpt.com/docs/dots/getting-started"),
 ("Figure Helix","https://www.figure.ai/news/helix"),
 ("Responsible robotics","https://deepmind.google/models/gemini-robotics/responsibly-advancing-ai-and-robotics/")]:src(title+": "+url)
-LAB = {L["code"]: L for L in LABS}
 import labs_v34_t2 as T2SRC
 h1("Topic 2 — " + C.TOPICS[1]["title"])
 p(C.SCENARIO + ". You are the founder-CEO; all company data is fictional. "
@@ -431,7 +455,7 @@ p("In Hermes: a read-only Gmail connector, the Telegram approved-users list, @us
 
 h1("Bonus Topic (optional) — " + C.BONUS["title"].split("— ", 1)[1])
 p("Your launch needs a story people binge, not another ad. A **micro-drama** is a short series of vertical episodes (9:16, about 10 seconds each). "
-  "Meta Muse — the Meta AI assistant you joined in Activity 1 — writes the storyboard, draws a character set and films one episode per prompt. You approve every step."
+  "Meta Muse — the Meta AI assistant you joined in the Scenario 1 activity — writes the storyboard, draws a character set and films one episode per prompt. You approve every step."
   " To see the format first, watch *The $500 Dinner Date* (Cortexa Films, YouTube Shorts): https://www.youtube.com/shorts/HY3TKF94IW8 and spot its hook, build-up and twist.")
 h2("B.1 Hook, build-up, twist")
 table(["Beat", "Time in an episode", "Job", "Across the series"], [
@@ -446,6 +470,12 @@ bullets(["**Storyboard prompt** — the whole series in one table: for each epis
          "**Character set prompt** — one image, three panels on a plain background: (1) the full body from the neck down, without the head; (2) the full body from the back; (3) a close-up of the face. Make one set per recurring character and attach it to every episode so the face, clothes and props stay the same.",
          "**Episode prompt** — one prompt per episode, the character set attached: setting, the three beats with timings, the dialogue and the on-screen text. Regenerate only the episode that is wrong."])
 img(os.path.join(SHOTS, "microdrama", "programmer-sheet.jpg"), "A finished character set from our programmer series: body without the head, the back, a close-up of the face", 5.6)
+h2("B.4 Story B: film a job changing hands")
+p("Your team can film a workplace story instead of the launch. Pick a job you know and invent the person who does it. Over five episodes they stop doing the routine and start running the agent that does it. "
+  "Episode 4 carries the message: the agent gets one case wrong, and your character catches it.")
+bullets(["Make **two character sets**, one for the person and one for their manager, and attach both to every episode.",
+         "Use the two **Story B** prompts in the lab below or on the Lab Prompts page.",
+         "Before the premiere, ask a teammate which task the agent took and which decision your character kept. If they cannot say, film episode 3 again."])
 note("Fictional people only: never upload a real colleague's or customer's face. Check every on-screen fact (SGD 6.80, 1 Mar 2027, Tiong Bahru) and that nothing makes a health or halal claim before you share.")
 lab_section(LAB["B"])
 
@@ -468,6 +498,9 @@ table(["Term", "Meaning"], [
     ("Human-on-the-loop", "A person monitors and can intervene while the agent acts"),
     ("Desktop bot (Hermes)", "A profile presented as a named Bot Mode roster entry"),
     ("OpenAI dot", "A persistent assistant whose actual access, actions and controls must be inspected"),
+    ("Hub and spoke", "One coordinator agent splits a request, briefs the specialists and returns one answer"),
+    ("Agent to agent (A2A)", "One agent messages another directly and uses the reply in its own work"),
+    ("LahLah OPC", "A free desktop app that puts people and AI agents on one org chart and one Kanban board (Scenario 4 activity)"),
     ("RAG", "Retrieval Augmented Generation — retrieve from a curated corpus, then generate"),
     ("World model", "A model that predicts how the world changes after an action"),
     ("MCP", "Model Context Protocol — an open standard for connecting agents to tools and data")])
@@ -506,7 +539,7 @@ normal = doc.styles["Normal"]; normal.font.name = "Arial"; normal.font.size = Pt
 prodoc.style_headings(doc)
 prodoc.add_cover_page(doc, "Learner Guide", C.TITLE, C.VERSION.lstrip("v"),
                       org_logo=os.path.join(ASSETS, "tertiary-infotech-logo.png"), course_logo=None, course_code=C.COURSE_CODE)
-prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312])
+prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313])
 prodoc.add_toc(doc)
 
 def add_md_runs(par, text, size=None, color=None):
@@ -545,6 +578,7 @@ for b in B:
         par = doc.add_paragraph(); shade_par(par, "FDF0EA"); add_md_runs(par, "Note: " + b[1], size=10)
     elif k == "testit":
         t = doc.add_table(rows=1, cols=1); t.style = "Table Grid"; c = t.rows[0].cells[0]
+        t.rows[0]._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
         prodoc._shade_cell(c, "E8F7EE"); c.text = ""
         r = c.paragraphs[0].add_run("✓ Test it — " + b[1]); r.bold = True; r.font.size = Pt(10.5)
         for v in b[2]:
@@ -566,7 +600,8 @@ for b in B:
             c = t.rows[0].cells[i]; c.text = ""; r = c.paragraphs[0].add_run(h); r.bold = True; r.font.size = Pt(9.5)
             r.font.color.rgb = RGBColor(0xFF, 0xFF, 0xFF); prodoc._shade_cell(c, "1F6FEB")
         for row in rows:
-            cells = t.add_row().cells
+            tr = t.add_row(); cells = tr.cells
+            tr._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))   # a row never breaks across two pages
             for i, v in enumerate(row):
                 cells[i].text = ""; r = cells[i].paragraphs[0].add_run(str(v)); r.font.size = Pt(9.5)
         doc.add_paragraph().paragraph_format.space_after = Pt(2)

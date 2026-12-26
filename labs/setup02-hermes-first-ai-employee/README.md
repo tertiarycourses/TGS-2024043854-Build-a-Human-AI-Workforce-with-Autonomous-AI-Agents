@@ -38,18 +38,18 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 
 | File | What it is |
 |---|---|
-| `AGENTS.md` | Company rulebook: attach this folder with + → Folder… and tell Mia to follow it |
-| `brand-guide.md` | Brand voice, colours, platform formats |
-| `campaign-brief.md` | Gula Melaka Cold Brew campaign brief (offer, KPIs, timeline) |
-| `compliance-rules.md` | C1–C10 brand-safety and escalation rules |
-| `product-catalogue.csv` | 12 products and prices |
-| `competitors.csv` | 6 fictional competitors |
-| `customer-reviews.csv` | 60 synthetic customer reviews |
-| `assets/brand-palette.png` | Brand image asset |
-| `assets/cold-brew-product-card.png` | Brand image asset |
-| `assets/kopi-kaki-logo.png` | Brand image asset |
-| `skills/kopi-email-brief/SKILL.md` | Agent skill (SKILL.md) |
-| `approved-test-send.md` | Procedure for the one approved test email |
+| [`AGENTS.md`](data/AGENTS.md) | Company rulebook: attach this folder with + → Folder… and tell Mia to follow it |
+| [`brand-guide.md`](data/brand-guide.md) | Brand voice, colours, platform formats |
+| [`campaign-brief.md`](data/campaign-brief.md) | Gula Melaka Cold Brew campaign brief (offer, KPIs, timeline) |
+| [`compliance-rules.md`](data/compliance-rules.md) | C1–C10 brand-safety and escalation rules |
+| [`product-catalogue.csv`](data/product-catalogue.csv) | 12 products and prices |
+| [`competitors.csv`](data/competitors.csv) | 6 fictional competitors |
+| [`customer-reviews.csv`](data/customer-reviews.csv) | 60 synthetic customer reviews |
+| [`assets/brand-palette.png`](data/assets/brand-palette.png) | Brand image asset |
+| [`assets/cold-brew-product-card.png`](data/assets/cold-brew-product-card.png) | Brand image asset |
+| [`assets/kopi-kaki-logo.png`](data/assets/kopi-kaki-logo.png) | Brand image asset |
+| [`skills/kopi-email-brief/SKILL.md`](data/skills/kopi-email-brief/SKILL.md) | Agent skill (SKILL.md) |
+| [`approved-test-send.md`](data/approved-test-send.md) | Procedure for the one approved test email |
 
 _All company data in this lab (Kopi Kaki Co., people, reviews, comments, metrics, competitors) is fictional and generated for training._
 
@@ -62,12 +62,12 @@ Download the course ZIP (the trainer shares the link), unzip it, and create a fo
 
 ✓ **Expected:** Desktop/kopi-kaki holds AGENTS.md, brand-guide.md, campaign-brief.md, the reviews and competitor files and skills/.
 
-### 2. Install Hermes Desktop (10 min)
+### 2. Install Hermes Desktop (15 min)
 Download the installer from hermes-agent.nousresearch.com/desktop: Hermes-Setup.dmg (Mac, Apple Silicon) or Hermes-Setup.exe (Windows), and run it like any app. On first run choose 'Choose provider later' (you pick the brain in the next step) and the Basic layout. Then open Settings → About → Version & updates: it should say you are running the latest version.
 
 ✓ **Expected:** Hermes Desktop opens; Version & updates shows 'You're running the latest version'.
 
-### 3. Give Mia a brain: choose your model (10 min)
+### 3. Give Mia a brain: choose your model (15 min)
 The model is the agent's brain. Pick ONE route. This class (recommended): your ChatGPT Plus plan. Settings → Model → Main model → Provider: 'ChatGPT or Codex Subscription' → sign in with your ChatGPT account → pick the model → Apply. Free: click Sign in next to Nous in the status bar at the bottom of the window and create a free Nous Portal account, then Settings → Model → Provider: Nous Portal → Upstage Solar Mini 4 (FREE). Paid, if you want a stronger model later: Nous Portal Plus (USD 20 a month) or another provider's key in Settings → Providers.
 
 **Prompt** — paste into *Hermes Desktop — New session*:
@@ -78,7 +78,7 @@ Say hello in one line as Mia, Kopi Kaki's first AI employee, and tell me which m
 
 ✓ **Expected:** A one-line reply that names the model.
 
-### 4. Hand Mia the company rulebook and meet her (5 min)
+### 4. Hand Mia the company rulebook and meet her (10 min)
 Start a New session. In the chat box click + (left of Ask anything) → Folder… and choose Desktop/kopi-kaki: that hands Mia the company files, including AGENTS.md, the company rulebook. Then send this prompt. Do the same in every new session: + → Folder… → kopi-kaki, then 'Read AGENTS.md in the attached folder and follow it for this session.' Tip: type @ to point at one file, e.g. @AGENTS.md.
 
 **Prompt** — paste into *Hermes Desktop — New session*:
@@ -89,7 +89,7 @@ You are Mia, the first AI employee of Kopi Kaki Co. Read AGENTS.md and campaign-
 
 ✓ **Expected:** Five correct bullets: startup, Gula Melaka Cold Brew on 1 Mar 2027, SGD 6.80, the KPIs and the rules.
 
-### 5. Let Mia set up her own toolbox (3 min)
+### 5. Let Mia set up her own toolbox (5 min)
 Later labs need a few Python libraries (for slides, spreadsheets and images). You do not type any commands: Mia installs them for you and reports back.
 
 **Prompt** — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
@@ -100,12 +100,12 @@ Prepare this folder for the next labs: create a Python virtual environment calle
 
 ✓ **Expected:** Mia confirms .office-venv exists with python-pptx, openpyxl and Pillow.
 
-### 6. Put Mia on Telegram: the quick way (5 min)
+### 6. Put Mia on Telegram: the quick way (10 min)
 Left sidebar → Messaging → Telegram → Quick setup → Create with QR. Scan the code with the Telegram app on your phone, or open the link on this computer (it expires in 30 minutes), and confirm in Telegram. Hermes creates the bot and detects your Telegram user ID. Switch Telegram to Enabled and click Save changes.
 
 ✓ **Expected:** Telegram shows Connected and you are the only approved user. Send 'hi' to your bot — Mia replies. Then send /sethome in that chat so scheduled results arrive there.
 
-### 7. Or the manual way: create the bot with BotFather (10 min)
+### 7. Or the manual way: create the bot with BotFather (use instead of step 6)
 Use this if the QR code does not work, or to see what it does for you. Step 1 — talk to BotFather: open Telegram, search for BotFather (look for the blue verification tick), tap Start and send /newbot. Step 2 — name your bot: a display name (e.g. Mia · Kopi Kaki), then a unique username ending in bot or _bot (e.g. kopikaki_mia_bot); if it is taken, BotFather asks for another. Step 3 — get your API token: copy the token BotFather replies with and keep it safe; it is the password to your bot, so never paste it into a chat or a prompt. Step 4 — in Hermes Desktop, Messaging → Telegram: paste the token into Bot token, put your numeric user ID from @userinfobot under Allowed Telegram user IDs, then Enabled → Save changes.
 
 ✓ **Expected:** Telegram shows Connected with only you approved; your bot replies to 'hi'.
@@ -115,7 +115,7 @@ Settings → Voice. Speech to text: switch it on (Live Transcription shows your 
 
 ✓ **Expected:** Mia hears your question and reads her answer aloud.
 
-### 9. Check Mia's tools (5 min)
+### 9. Check Mia's tools (10 min)
 Capabilities → Tools shows every toolset Mia can use: web, files, terminal, browser, images, voice, schedules and more. Switch on only what the job needs (Principle 2: permission control). Mia uses the terminal tool for you — that is how she installed the toolbox — so you never have to.
 
 **Prompt** — paste into *Hermes Desktop — Mia*:
@@ -170,7 +170,7 @@ Draft a reply to the supplier tasting email confirming Thursday 3 pm at the Tion
 
 ✓ **Expected:** One sent message — nothing sent before your SEND.
 
-### 14. Schedule the daily 8:00 email summary (10 min)
+### 14. Schedule the daily 8:00 email summary (15 min)
 A scheduled job (cron) makes Mia start work without being asked. Open Scheduled jobs and look at the Blueprints (Morning briefing, Important-mail monitor …). Then create your own by asking Mia. Finally open the job in Scheduled jobs and click Trigger now to test it — do not wait until tomorrow.
 
 **Prompt** — paste into *Hermes Desktop — Mia*:

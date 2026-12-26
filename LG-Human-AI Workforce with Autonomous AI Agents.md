@@ -1,6 +1,6 @@
 # Learner Guide — Build a Human-AI Workforce with Autonomous AI Agents
 
-**TGS-2024043854 · Version 3.12 · 10 December 2026 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
+**TGS-2024043854 · Version 3.13 · 27 December 2026 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
 
 > Markdown mirror of `courseware/LG-Human-AI Workforce with Autonomous AI Agents.docx` — generated from the same source.
 
@@ -17,7 +17,7 @@
 
 ## About This Learner Guide
 
-This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854). It explains the concepts of Topic 1 in depth and gives you detailed, step-by-step instructions for the eight connected activities. Use it during class and as an open-book reference in the assessment.
+This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854). It explains the concepts of Topic 1 in depth and gives you detailed, step-by-step instructions for every activity: four short scenario activities, the Hermes setup, Activities 1 to 6, the group activity and the bonus. Use it during class and as an open-book reference in the assessment.
 
 | Item | Details |
 |---|---|
@@ -27,7 +27,7 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 | Provider | Tertiary Infotech Academy Pte Ltd (UEN: 201200696W) |
 | Course scenario | Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Mar 2027 (#ShiokColdBrew) — all company data is fictional |
 | Course repository | https://github.com/tertiarycourses/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents |
-| Trainer deck | Human-AI Workforce with Autonomous AI Agents-v3.12.pptx (173 slides). Slide numbers refer to this deck. |
+| Trainer deck | Human-AI Workforce with Autonomous AI Agents-v3.13.pptx (191 slides). Slide numbers refer to this deck. |
 
 ### Learning Outcomes
 
@@ -39,7 +39,7 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 
 | Topic | Day | What you do |
 |---|---|---|
-| 1 · Human–AI Collaboration & Always-On AI Agents | Day 1 AM | Brief AI history and what agentic AI is; Under the hood: the model in a harness, tools, skills and the agentic loop; humans decide; Two work modes, five collaboration scenarios, use cases and the Big Five always-on agents; Activity 1 · Join Meta Muse (invite code) and set up an OpenAI Dot |
+| 1 · Human–AI Collaboration & Always-On AI Agents | Day 1 AM | Brief AI history and what agentic AI is; Under the hood: the model in a harness, tools, skills and the agentic loop; humans decide; Five collaboration scenarios, four of them tried on the spot: a Muse New Year 2027 video, WhatsApp, the multi-agent simulators and a LahLah OPC workforce; Where this is heading, animated: agents take the routine, one person runs a company of agents, agents carry staff passes, policies become code; Use cases and the Big Five always-on agents; Activity 1 · Muse or an OpenAI Dot checks your schedule and drafts your email |
 | 2 · Hermes Agent — Your First AI Employee: Setup, Tools, Skills & Schedules | Day 1 PM | Topic 2 setup in Hermes Desktop (model, Telegram QR, voice, tools, skills, Firecrawl, Gmail connector, scheduled jobs) + Activity 2 website + Activity 3 pitch deck, each by a single agent (PP Task 2) |
 | 3 · Hermes Teams — Bots, Group Chats, Kanban & Crons for Marketing and Video | Day 2 | Four ways an AI team fails; group activity on three multi-agent simulators and a live poll; Activity 4 five bots in a group chat + Activity 5 Kanban video team (PP Task 3) + Activity 6 content crons, AI security; bonus: micro-drama with Meta Muse |
 
@@ -47,8 +47,8 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 
 1. Download the course repository (Code → Download ZIP) and unzip it.
 2. Open prompts/index.html in your browser. Pick a lab, click Copy and paste the prompt into Hermes Desktop (or the app the page names). It works offline.
-3. Each lab folder labs/labNN-…/ contains README.md, LAB-NN-Instructions.pdf (printable), COPY-PROMPTS.txt and data/ (mock company files, skills and brand assets).
-4. Morning Activity 1 introduces Kopi Kaki Co.: your assistant checks any of the company's meetings and drafts a reply. In the Topic 2 setup, create one kopi-kaki folder on your Desktop for the company labs; Day 2 reuses its outputs.
+3. Each folder in labs/ contains README.md, a printable Instructions PDF, COPY-PROMPTS.txt and, where the lab needs files, data/ (mock company files, skills and brand assets). The LahLah OPC set-up also has a page of its own: prompts/lahlah-opc.html.
+4. The Scenario 4 activity staffs Kopi Kaki Co. with people and AI agents. In Activity 1 your assistant checks any of the company's meetings and drafts a reply. In the Topic 2 setup, create one kopi-kaki folder on your Desktop for the company labs; Day 2 reuses its outputs.
 5. Finish each lab with its checkpoint: evidence, not vibes.
 
 ![The Lab Prompts page (prompts/index.html)](courseware/assets/screenshots/prompts-page.png)
@@ -161,18 +161,501 @@ People and agents team up in five scenarios. Each step down the list adds more p
 
 | Scenario | How it works | Where you see it today |
 |---|---|---|
-| 1 · One human, one AI agent | Use case: personal assistant. Your own chief of staff that never clocks off. It works through your inbox and calendar overnight and has a brief, a clash and a draft ready by morning. Let it read and draft; you keep the Send button. | Always-on assistants: OpenAI Dots, Meta Muse, Grok Bot, Claude Duet, Manus Cue (Activity 1); your Hermes agent's 8:00 inbox summary on Telegram (Activity 2); an assistant that flags a calendar clash before you accept. |
-| 2 · Multiple humans, one AI agent | Use case: chatbot and customer service. One agent on the front line answers every customer at once, clears the routine questions and hands the tricky ones to a person. | Tertiary Infotech Academy's WhatsApp Business account (try it below); Klarna's AI assistant, 2.3 million chats in its first month, two-thirds of its customer service chats (Klarna, 27 Feb 2024); a helpdesk bot in a staff group chat. |
-| 3 · One human, multiple AI agents | Use case: one-person company. You are the only human on the payroll; specialist agents do the jobs a startup would hire for and work in parallel while you approve the hand-offs. | The three multi-agent simulators in Topic 3 (a social media team, a support desk and an animation studio, each run by a coordinator); five Hermes agents making the Day 2 video on a Kanban board (Activity 5); six Hermes profiles running a YouTube channel. |
-| 4 · Multiple humans, multiple AI agents | A whole organisation runs on agents: many people build and run their own, all aimed at shared goals. | Singapore public healthcare: 80,000+ staff built 12,000+ AgentSea agents; Stanford's virtual biotech of 37,000 AI scientist agents; a department Kanban board where each card has a human owner and an agent assignee. |
+| 1 · One human, one AI agent | Use case: personal assistant. Your own chief of staff that never clocks off. It works through your inbox and calendar overnight and has a brief, a clash and a draft ready by morning. Let it read and draft; you keep the Send button. | Meta Muse making and emailing your New Year 2027 video (Scenario 1 activity); always-on assistants: OpenAI Dots, Meta Muse, Grok Bot, Claude Duet, Manus Cue (Activity 1); your Hermes agent's 8:00 inbox summary on Telegram (Topic 2 setup lab); an assistant that flags a calendar clash before you accept. |
+| 2 · Multiple humans, one AI agent | Use case: chatbot and customer service. One agent on the front line answers every customer at once, clears the routine questions and hands the tricky ones to a person. | Tertiary Infotech Academy's WhatsApp Business account (Scenario 2 activity); Klarna's AI assistant, 2.3 million chats in its first month, two-thirds of its customer service chats (Klarna, 27 Feb 2024); a helpdesk bot in a staff group chat. |
+| 3 · One human, multiple AI agents | Use case: one-person company. You are the only human on the payroll; specialist agents do the jobs a startup would hire for and work in parallel while you approve the hand-offs. | The three multi-agent simulators (Scenario 3 activity, and the group activity in Topic 3: a social media team, a support desk and an animation studio, each run by a coordinator); five Hermes agents making the Day 2 video on a Kanban board (Activity 5); six Hermes profiles running a YouTube channel. |
+| 4 · Multiple humans, multiple AI agents | A whole organisation runs on agents: many people build and run their own, all aimed at shared goals. | Singapore public healthcare: 80,000+ staff built 12,000+ AgentSea agents; Stanford's virtual biotech of 37,000 AI scientist agents; Kopi Kaki Co. in LahLah OPC, where three people and five agents share one org chart and one Kanban board (Scenario 4 activity). |
 | 5 · Inter-company collaboration | Your agent negotiates with their agent. Requests, quotes and data cross the company wall, and people on both sides sign off. | Grok Bots with their own @mail.grokbot.com inbox, where an outside company's email can start a routine; Meta Muse working with Singapore partners such as Grab and Singapore Airlines; Manus Cue agents with their own email, phone and wallet dealing with outside businesses. |
 
 Real examples shown in class: an assistant flagging a weekend schedule clash (scenario 1), an OpenClaw agent in a trainers' group chat reassigning a course run and reporting a blocker (scenario 2), and six Hermes profiles running a YouTube channel (scenario 3). Third-party names in these screenshots are blurred. As scenarios scale, govern them with named owners, permissions for each role and an audit trail, and treat anything from another company's agent as untrusted until a person verifies it.
 
-**Try scenario 2 now.** Scan the QR code below (or open https://wa.me/message/YMQB2CFYVGL3I1) to message Tertiary Infotech Academy's WhatsApp Business account. Everyone in the class messages the same account at once. Ask something real, such as which AI agent courses run next month or for this course's brochure, then compare answers with your neighbour: which replies came back instantly, and which waited for a person?
+Scenarios 1 to 4 each have an activity, and you do it as soon as the scenario has been introduced. The four activities follow. Scenario 5 is taught through the examples in the table.
+
+### Scenario 1 Activity — Meta Muse Makes a New Year 2027 Video and Emails It to a Friend
+
+**Day 1 · 20 min · One human, one AI agent · LO1** — One prompt makes the video, one more finds your friend's inbox. You never open an editor, and nothing leaves until you type SEND.
+
+#### Business scenario
+
+It is the last week of 2026 and you owe someone a new year greeting. You have one assistant, Meta Muse, and twenty minutes. Muse films a 10-second Happy New Year 2027 clip from your description, you check it as a picky editor would, then Muse writes the email through your connected Gmail. The friend can be the person sitting beside you.
+
+#### Goal
+
+Give one AI agent a creative job and an outside action, and see exactly where the human check belongs (LO1).
+
+#### Before you start
+
+- A Facebook account, to sign in at muse.ai
+- The trainer-assigned Google account, or your own Gmail if you are comfortable connecting it
+- One friend or classmate who agrees to receive the email, and their address
+
+#### You will deliver
+
+- A Happy New Year 2027 video made by Muse, about 10 seconds, vertical
+- One email to one friend who said yes, sent after you typed SEND, with the video attached or linked
+
+| Who | Role |
+|---|---|
+| Agents | Meta Muse: film-maker, then mail clerk |
+| You (human) | You direct the scene, check the video, and approve the exact recipient, words and attachment |
+
+#### Concepts in action
+
+- One human, one agent: you talk to a single assistant that does every step
+- Making something is low-risk; sending it is not. The approval sits between the two
+- AI video gets lettering wrong: read the year on screen before you send it
+
+#### Where to find the prompts
+
+Copy every prompt from https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/prompts/#lab-SC1. The printable version is labs/scenario1-muse-new-year-video/LAB-SC1-Instructions.pdf.
+
+#### Step-by-step
+
+**Step 1 — Join Meta Muse and redeem the invite code (5 min)**
+
+Open https://muse.ai and sign in with your Facebook account, or install Muse from Meta on your phone. Then go to Settings → General → Usage → Redeem invite code and key in H1KWDZ. Do it within 48 hours of joining: you and your trainer each receive 1 billion Muse tokens.
+
+✓ Expected: You can chat with Muse and the invite code is accepted.
+
+![Your trainer's invite code, as Muse shows it. Type these six characters under Redeem invite code](courseware/assets/topic1/muse-invite.png)
+*Your trainer's invite code, as Muse shows it. Type these six characters under Redeem invite code*
+
+**Step 2 — Ask Muse to film the greeting (6 min)**
+
+Change the scene if you like: a hawker centre, your office, a cat in a party hat. Meta announced Muse Video 2 on 16 December 2026, with clips up to 30 seconds and sound from one prompt, free within a usage limit and rolling out in stages. If your account has no video yet, ask for a New Year 2027 picture instead and carry on.
+
+Prompt — paste into *Muse chat*:
+
+```text
+Make a 10-second vertical video (9:16) that wishes my friend a happy new year 2027.
+Scene 1 (0-4 s): a kopitiam table by the window at night, two glasses of iced kopi, the Singapore skyline behind.
+Scene 2 (4-8 s): the glasses clink and fireworks open over Marina Bay.
+Scene 3 (8-10 s): the words "Happy New Year 2027" fill the sky and stay readable.
+Sound: bright, warm music and one friendly voice saying "Happy New Year 2027! More kopi, more good days."
+No real people, no celebrities, no brand logos. Show me the video first; do not post or send it anywhere.
+```
+
+✓ Expected: A short vertical video with sound that ends on Happy New Year 2027.
+
+**Step 3 — Check it, then save it (2 min)**
+
+Play it twice, once with the sound off. Look for a wrong year, broken letters, odd hands and anyone who looks like a real person. Ask for one correction if needed, then download or save the clip to your device.
+
+✓ Expected: A video file you would be happy to put your name on.
+
+**Step 4 — Connect Gmail (3 min)**
+
+In Muse open Settings → Connectors → Connect beside Gmail → Continue and finish the Google sign-in. Or type: Connect my Gmail. This job needs permission to send, so keep Muse's ask-before-sending approval on.
+
+✓ Expected: Gmail shows as connected to the account you meant to use.
+
+**Step 5 — Send it to your friend (4 min)**
+
+Fill in the two brackets first. Read the draft Muse shows you, then reply SEND. Meta does not say whether Muse can attach a video to a Gmail message. If it cannot, open Gmail yourself, attach the saved clip and paste in Muse's words, or send the share link.
+
+Prompt — paste into *Muse chat*:
+
+```text
+Use my connected Gmail to write to my friend [name] at [email address].
+Subject: Happy New Year 2027!
+Message: two warm sentences in my voice, and say the video was made with AI.
+Attach the New Year video you just made. If you cannot attach it, put a link to it in the message and tell me you did that.
+Show me the exact To, Subject, message and attachment or link. Do not send until I reply SEND.
+```
+
+✓ Expected: A draft first; after SEND, one message in your Gmail Sent folder and a smile across the room.
+
+#### Test it
+
+> **✓ Test it:** The video says 2027, your friend received one email you approved word for word, and nothing else was sent or posted.
+>
+> - [ ] The clip shows the year 2027, spelled correctly
+> - [ ] You saw the exact recipient, subject, message and attachment before typing SEND
+> - [ ] Your Gmail Sent folder shows one email, and your friend can play the video
+
+#### Troubleshooting
+
+| Symptom | Fix |
+|---|---|
+| Invite code rejected | Redeem it within 48 hours of joining. It is H1KWDZ, with the digit one. |
+| No video option in Muse | Muse Video 2 is rolling out in stages. Make a New Year picture instead, or share a neighbour's clip. |
+| The year or the words are garbled | Ask: keep the scene, replace the lettering with the words Happy New Year 2027 in large plain capitals. |
+| Muse cannot attach the video | Save the clip, open Gmail and attach it yourself, or send the share link. |
+| Usage limit reached | Pair up and send one video from the account that still has allowance. |
+
+#### Stretch challenge
+
+Ask Muse for the same greeting in Mandarin, Malay or Tamil. Have a native speaker in the room check it before you send it.
+
+<sub>Muse Video 2 (Meta, 16 Dec 2026): https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/ ; connectors: https://www.meta.com/help/superintelligence/1687253048996149/</sub>
+
+### Scenario 2 Activity — Scan the QR Code: The Whole Room Messages One WhatsApp Account
+
+**Day 1 · 5 min · Multiple humans, one AI agent · LO1** — Twenty phones, one WhatsApp Business account, all at the same moment. Watch who gets an answer first.
+
+#### Business scenario
+
+Tertiary Infotech Academy, the company behind Tertiary Courses, answers course questions on one WhatsApp Business account. Everyone in the room scans the same code and asks something at once: many people, one front line.
+
+#### Goal
+
+Experience one shared agent from the customer's side and spot where a person should take over (LO1).
+
+#### Before you start
+
+- WhatsApp on your phone
+
+#### You will deliver
+
+- One real question asked and one reply read
+- A 30-second comparison with your neighbour: same question, same answer?
+
+| Who | Role |
+|---|---|
+| Agents | Tertiary Infotech Academy's WhatsApp Business account |
+| You (human) | You ask, compare replies and decide when you would want a person |
+
+#### Concepts in action
+
+- Many people, one agent: every chat stays separate
+- The routine question goes to the bot, the awkward one to a person
+
+#### Where to find the prompts
+
+Copy every prompt from https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/prompts/#lab-SC2. The printable version is labs/scenario2-whatsapp-one-agent-many-people/LAB-SC2-Instructions.pdf.
+
+#### Step-by-step
+
+**Step 1 — Scan the QR code (1 min)**
+
+Point your phone camera at the code on the slide, or open https://wa.me/message/YMQB2CFYVGL3I1. WhatsApp opens a chat with Tertiary Infotech Academy, marked Business Account.
+
+✓ Expected: A WhatsApp chat with Tertiary Infotech Academy.
 
 ![Scan to chat with Tertiary Infotech Academy on WhatsApp](courseware/assets/topic1/whatsapp-qr.png)
 *Scan to chat with Tertiary Infotech Academy on WhatsApp*
+
+**Step 2 — Ask it something real (2 min)**
+
+Use the message below or your own question. Do not send your NRIC, bank details or anything private.
+
+Prompt — paste into *WhatsApp chat with Tertiary Infotech Academy*:
+
+```text
+Hi! Which AI agent courses are running next month, and which one suits a complete beginner?
+```
+
+✓ Expected: A reply, at once or after a short wait.
+
+**Step 3 — Compare with your neighbour (2 min)**
+
+Did you both get the same answer? Which replies came back instantly, and which waited for a person? Name one question this account should never answer without a human.
+
+✓ Expected: One example of a question that must go to a person.
+
+#### Test it
+
+> **✓ Test it:** You sent one question, read the reply and can say when you would rather talk to a person.
+>
+> - [ ] Your own question and its reply are on your phone
+> - [ ] You named one question that must go to a person
+
+#### Troubleshooting
+
+| Symptom | Fix |
+|---|---|
+| The camera does nothing | Open WhatsApp and use its own QR scanner, or type https://wa.me/message/YMQB2CFYVGL3I1 into your browser. |
+| No reply yet | Carry on with the class and look again at tea. A slow reply is a finding too: how long would a customer wait? |
+
+#### Stretch challenge
+
+Write the one sentence your own company's bot should say when it does not know the answer.
+
+### Scenario 3 Activity — Run Your First AI Team in the Multi-Agent Simulator
+
+**Day 1 · 10 min · One human, multiple AI agents · LO1** — Type one request and watch a coordinator brief a room full of robots. No key, no install, no risk: it all runs in your browser.
+
+#### Business scenario
+
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. You cannot hire a marketing department yet, so you rehearse with one: three simulated agent teams, each with a coordinator, waiting for a brief from you.
+
+#### Goal
+
+See how one person directs several specialist agents through a coordinator (LO1).
+
+#### Before you start
+
+- A browser on your laptop: Chrome, Edge or Safari
+- Nothing to install; Demo mode needs no key
+
+#### You will deliver
+
+- One simulator run to the approval step
+- One change requested, and the name of the robot that did the rework
+
+| Who | Role |
+|---|---|
+| Agents | Mia's social media team, Tara's support desk or Remy's animation studio |
+| You (human) | You brief the coordinator, ask for one change and approve |
+
+#### Concepts in action
+
+- You talk to one coordinator, not to five specialists
+- Independent jobs run side by side; dependent jobs wait their turn
+- Tomorrow your group comes back to these simulators to find where a team breaks
+
+#### Where to find the prompts
+
+Copy every prompt from https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/prompts/#lab-SC3. The printable version is labs/scenario3-multi-agent-simulator/LAB-SC3-Instructions.pdf.
+
+#### Step-by-step
+
+**Step 1 — Open the simulators and pick a team (1 min)**
+
+Open https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/ and choose Social Media, Customer Support or Animation Studio. Leave the switch on Demo mode.
+
+✓ Expected: A room of named robots, all idle.
+
+![The simulator page: choose one of three permanent AI teams](courseware/assets/simulators/hub.png)
+*The simulator page: choose one of three permanent AI teams*
+
+**Step 2 — Social media team: send this (5 min)**
+
+Use this request if you picked Mia's team. Watch the status under each robot: Thinking, Working, Done, Waiting for you.
+
+Prompt — paste into *Social Media Team simulator · chat box*:
+
+```text
+Launch of Kopi Kaki's Gula Melaka Cold Brew
+```
+
+✓ Expected: Three launch posts with visuals, waiting for your approval.
+
+**Step 3 — Or the customer support team**
+
+Use this request if you picked Tara's desk.
+
+Prompt — paste into *Customer Support Team simulator · chat box*:
+
+```text
+My order KK-1057 arrived with 3 cans leaking. This is unacceptable!!
+```
+
+✓ Expected: A drafted reply that cites a policy, waiting for you.
+
+**Step 4 — Or the animation studio**
+
+Use this request if you picked Remy's studio.
+
+Prompt — paste into *Animation Studio simulator · chat box*:
+
+```text
+A robot barista learns to make the perfect Gula Melaka Cold Brew
+```
+
+✓ Expected: A script, a storyboard and a short film that plays in the page.
+
+**Step 5 — Ask for one change, then approve (4 min)**
+
+Press Request changes and ask for something small, such as a shorter Instagram caption or warmer music. See who reruns and who stays idle. Then approve.
+
+✓ Expected: Only the robots that own that part work again.
+
+#### Test it
+
+> **✓ Test it:** Your team reached the approval step, and you can say which robots worked at the same time and which one did your rework.
+>
+> - [ ] The run reached the approval step
+> - [ ] You named two robots that worked at the same time, or explained why none did
+> - [ ] You approved the final version yourself
+
+#### Troubleshooting
+
+| Symptom | Fix |
+|---|---|
+| Nothing moves | Press Reset and send the request again. |
+| It asks for an API key | You are in Live mode. Switch back to Demo. |
+| The page looks cramped | Zoom the browser out to 90%. |
+
+#### Stretch challenge
+
+Which one human job in your week could be split between a coordinator and three specialists? Name the four.
+
+<sub>Multi-agent simulators: https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/</sub>
+
+### Scenario 4 Activity — Install LahLah OPC and Staff It with People and AI Agents
+
+**Day 1 · 30 min · Multiple humans, multiple AI agents · LO1** — Three people, five AI agents, one org chart. In thirty minutes you install the office, add your neighbour to it, and approve the first piece of work.
+
+#### Business scenario
+
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Now you give everyone a desk in the same app. LahLah OPC puts people and AI agents on one org chart and one Kanban board: Wei Ling and Arif keep the work that needs hands, Atlas and four specialists do the writing and planning, and you approve.
+
+#### Goal
+
+Set up a mixed team of people and AI agents, run it three ways (hub and spoke, Kanban, agent to agent) and keep a person in charge of what is finished (LO1).
+
+#### Before you start
+
+- A Windows 10 or 11 PC (64-bit) or a Mac with macOS 14 or later, and permission to install an app
+- An email address for a free OpenRouter account. ChatGPT Plus does not include a key for other apps
+- Fictional data only. Free models may log or train on prompts, depending on your settings at https://openrouter.ai/settings/privacy
+- Already using LahLah OPC? Export your own team file first: importing replaces the team on that device
+
+#### You will deliver
+
+- LahLah OPC running with the Kopi Kaki team: your neighbour and a finance agent added
+- One plan from the hub, one agent card you approved from Review to Done, one card waiting for a person
+- Your team saved as a file (Export team file)
+
+| Who | Role |
+|---|---|
+| Agents | Atlas (chief of staff), Nova (research), Forge (product), Mei (marketing), Echo (customer service), plus Ledger (finance) |
+| You (human) | You, Wei Ling, Arif and your neighbour: assign, taste, check facts, approve |
+
+#### Concepts in action
+
+- People and agents share one org chart: everyone has a role and a manager
+- An agent's finished card waits in Review; only a person moves it to Done
+- Three ways to run a team: through a coordinator, on a board, or agent to agent
+
+#### Where to find the prompts
+
+Copy every prompt from https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/prompts/#lab-SC4. The printable version is labs/scenario4-lahlah-opc-workforce/LAB-SC4-Instructions.pdf. This activity also has a page of its own: https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/prompts/lahlah-opc.html.
+
+#### Step-by-step
+
+**Step 1 — Install LahLah OPC (5 min)**
+
+Windows 10 or 11 (64-bit): download https://github.com/alfredang/lahlahopc_windows/releases/latest/download/LahLah-OPC-Setup.exe and open it. Windows may show a blue SmartScreen box because the installer is not signed yet: check you downloaded it from this link, then choose More info → Run anyway. Mac (macOS 14 or later): download https://github.com/alfredang/lahlahopc/releases/latest/download/LahLah-OPC.dmg, open it and drag LahLah OPC to Applications. The steps below use the Windows labels; where the Mac app differs, the Mac label is in brackets. On a Mac, everything is under Workforce.
+
+✓ Expected: LahLah OPC opens on the Work screen, which says Build your team.
+
+**Step 2 — Load the Kopi Kaki team (3 min)**
+
+Download kopi-kaki-workforce.json from this lab's data folder. In LahLah OPC open Settings, scroll to Team file and click Import team file… (Mac: Import team file). Choose the file, read what it will replace, and click Replace team.
+
+Download kopi-kaki-workforce.json: https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/labs/scenario4-lahlah-opc-workforce/data/kopi-kaki-workforce.json
+
+✓ Expected: Imported: 8 members and 2 cards.
+
+![Settings → Team file → Import team file…, then Replace team](courseware/assets/lahlah-opc/import.jpg)
+*Settings → Team file → Import team file…, then Replace team*
+
+**Step 3 — Give the agents a brain: a free OpenRouter key (4 min)**
+
+Sign up at https://openrouter.ai, open https://openrouter.ai/settings/keys, create a key and copy it. In LahLah OPC go to Settings → Model providers → OpenRouter, paste it into OpenRouter API key and click Save. Check that Run agents on this PC (Mac: Run agents on this device) is on. The team already uses openrouter/free, which picks a free model for each call. Free models allow 50 requests a day per account; this lab uses about a dozen. Load models lists models even when the key is wrong, so the real test is step 5. Never paste a key into a prompt or a screenshot.
+
+✓ Expected: OpenRouter shows Key set.
+
+![Settings → Model providers → OpenRouter, after Save](courseware/assets/lahlah-opc/key.jpg)
+*Settings → Model providers → OpenRouter, after Save*
+
+**Step 4 — Put your neighbour and a finance agent on the org chart (4 min)**
+
+Open Team → Add human (Mac: Add person). Type your neighbour's first name and a role, choose Reports to: You, and Save. Then Add from a template… → Finance: an agent called Ledger appears. Click Ledger, set Provider to OpenRouter and Model to openrouter/free, then Save; the template starts on a paid model. Open Org chart to see everyone.
+
+✓ Expected: Ten members: four people and six AI agents.
+
+![Four people and six AI agents on one org chart. Priya is the neighbour in our run](courseware/assets/lahlah-opc/org-chart.jpg)
+*Four people and six AI agents on one org chart. Priya is the neighbour in our run*
+
+**Step 5 — Hub & Spoke: brief the chief of staff (5 min)**
+
+Open Work and keep Hub & Spoke selected. Paste the task and click Send. The first time, read the notice about sending data to a model provider and click Agree. Atlas hands parts to Nova, Forge and Mei, then writes one plan. It usually takes a minute or two. If the answer runs off the right edge, maximise the window or scroll sideways.
+
+Prompt — paste into *LahLah OPC → Work → Hub & Spoke*:
+
+```text
+Plan our Saturday pop-up at Tiong Bahru on 27 February 2027. Ask Nova which customers to expect, Forge what we should bring, and Mei for one Instagram caption. Give me one plan and the decision you need from me.
+```
+
+✓ Expected: One plan from Atlas, with the hand-offs to Nova, Forge and Mei listed above it.
+
+![Atlas delegates to Nova, Forge and Mei, then answers once. The words will differ in your run](courseware/assets/lahlah-opc/hub.jpg)
+*Atlas delegates to Nova, Forge and Mei, then answers once. The words will differ in your run*
+
+**Step 6 — Kanban: give Mei a card (2 min)**
+
+Switch to Kanban. Paste the task, set Assign to: Mei, and click Add card. Always choose a name: in version 4.1 a card left in Triage can come back Blocked.
+
+Prompt — paste into *LahLah OPC → Work → Kanban · Assign to: Mei*:
+
+```text
+Write a welcome message for customers who pre-order in the app
+```
+
+✓ Expected: The card goes to Running, then stops in Review.
+
+![Mei's card is running; the cards for Wei Ling and Arif wait in To do](courseware/assets/lahlah-opc/kanban.jpg)
+*Mei's card is running; the cards for Wei Ling and Arif wait in To do*
+
+**Step 7 — Kanban: give Wei Ling a card (1 min)**
+
+Some work needs a tongue. Paste this task, set Assign to: Wei Ling, and click Add card.
+
+Prompt — paste into *LahLah OPC → Work → Kanban · Assign to: Wei Ling*:
+
+```text
+Taste the oat-milk version and check it holds over ice for 20 minutes
+```
+
+✓ Expected: The card stays in To do: no agent touches a person's work.
+
+**Step 8 — Be the boss: Review to Done (2 min)**
+
+Open Mei's card and read the result. Let your neighbour check it: price, dates, no health claims. Add a comment that names who approved it, change Status to Done and Save.
+
+✓ Expected: Mei's card sits in Done with your comment.
+
+![The result waits in Review until a person changes the status](courseware/assets/lahlah-opc/review-card.jpg)
+*The result waits in Review until a person changes the status*
+
+**Step 9 — A2A: let two agents talk, then save the team (4 min)**
+
+Switch to A2A, choose Mei under Goes to, paste the task and click Send. Mei messages Echo before she writes. Then go to Settings → Team file → Export team file… (Mac: Export team file) and save your company. The file holds the team and the cards, never your key.
+
+Prompt — paste into *LahLah OPC → Work → A2A · Goes to: Mei*:
+
+```text
+Write one Facebook post for the 1 March 2027 opening. Before you answer, message Echo and ask which customer question the post should answer.
+```
+
+✓ Expected: A message to Echo, Echo's reply, then Mei's post. One exported team file.
+
+![Mei messages Echo, reads the reply, then writes the post](courseware/assets/lahlah-opc/a2a.jpg)
+*Mei messages Echo, reads the reply, then writes the post*
+
+#### Test it
+
+> **✓ Test it:** Your org chart shows people and agents together, at least one agent card moved from Review to Done by a person, and you checked the caption against the SHIOK20 dates.
+>
+> - [ ] The org chart shows four people and six agents
+> - [ ] The Hub & Spoke run lists hand-offs to Nova, Forge and Mei
+> - [ ] A person moved Mei's card from Review to Done
+> - [ ] Wei Ling's card is still in To do
+> - [ ] You checked the caption for the SHIOK20 offer: the code works in the app from 1 to 14 March 2027, so it must not promise a discount at a 27 February pop-up
+
+#### Troubleshooting
+
+| Symptom | Fix |
+|---|---|
+| Windows protected your PC | The installer is not signed yet. If it came from the link above, choose More info → Run anyway. If your company blocks it, pair up. |
+| A run fails with 401 | The key is wrong or incomplete. Create a new one at https://openrouter.ai/settings/keys and save it again in Settings → Model providers → OpenRouter. |
+| A run fails with 429, or the free limit is reached | Free models allow 20 requests a minute and 50 a day per account. Wait a minute, or use your neighbour's laptop. |
+| An agent says it needs a Claude key | Its model is still the template default. Open the agent in Team and set Provider OpenRouter, Model openrouter/free. |
+| A card is Blocked | Open it, choose a name under Assigned to, set Status to To do and Save. |
+| The answer runs off the screen | Maximise the window or scroll sideways. The full answer is also under Runs. |
+| You cannot get a key | Import the team file, build the org chart and add the cards, then watch a neighbour's agents run. On an empty team, Load a sample company shows a finished example. |
+| The answers look different from the slides | They should. openrouter/free picks a different free model each time, and some follow instructions less well than others. Send it again. |
+
+#### Stretch challenge
+
+Build your own department: a coordinator, three agents and two real colleagues. Whose name goes in Reports to for each agent?
+
+<sub>LahLah OPC 4.1 source code: https://github.com/alfredang/lahlahopc_windows (Windows) ; https://github.com/alfredang/lahlahopc (Mac and iPhone)</sub>
+
+<sub>OpenRouter free models and limits (checked 26 Dec 2026): https://openrouter.ai/docs/guides/routing/routers/free-router ; https://openrouter.ai/docs/api/reference/limits</sub>
 
 ### 1.6 Use cases and product development
 
@@ -204,6 +687,32 @@ Scientific hypotheses require experimental validation; a generated proposal is n
 Agents can now propose results at massive scale, but proof checkers, laboratories and experts still decide what counts as a discovery.
 
 <sub>Sources: https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/ ; https://med.stanford.edu/news/all-news/2026/09/virtual-biotech-company.html ; https://www.nature.com/articles/d41586-026-03196-8 ; https://www.firstpost.com/tech/openai-claims-three-new-ai-breakthroughs-in-math-physics-and-computer-science-14055633.html</sub>
+
+#### Where this is heading: four pictures
+
+The slides show these as short animations. They look ahead; the figures inside them are illustrations, not forecasts.
+
+**1. Agents take the routine. You move up.** Always-on agents pick up tasks that repeat: sorting the inbox, booking meetings, chasing invoices. The hours they free go to work that needs judgment and trust. You still check what they finish, and you still answer for it.
+
+![Six routine tasks move to always-on agents; six higher-value tasks take their place](courseware/assets/future/shift.png)
+*Six routine tasks move to always-on agents; six higher-value tasks take their place*
+
+**2. The AI-native company.** An OPC, or one-person company, grows by adding agents instead of desks. In this picture one founder directs a chief-of-staff agent, 6 department leads, 36 specialists and 216 helpers that are hired for one task and released: 259 agents. Routine cases follow rules lower down the chart, so only the exceptions reach the founder. You built the small version of this chart in LahLah OPC.
+
+![One human, 259 agents: only the decisions that need a person reach the top](courseware/assets/future/opc.png)
+*One human, 259 agents: only the decisions that need a person reach the top*
+
+**3. An AI employee with a staff pass.** An agent that works in company systems needs what any employee needs: an identity, a role, a human owner and access that ends when the job does. Companies manage this with **IAM**, identity and access management. Products for agents already exist: Microsoft Entra Agent ID, Google Cloud Agent Identity, Amazon Bedrock AgentCore Identity and Okta for AI Agents. Features and licences change, so check the product page before you plan around one.
+
+![Every request is checked: who is asking, what is the job, is this allowed?](courseware/assets/future/iam.png)
+*Every request is checked: who is asking, what is the job, is this allowed?*
+
+**4. Policies as code.** A policy in a PDF relies on someone reading it. Written as code, the same rule runs before every agent action and answers allow, stop or ask a person. The example is a refund rule in Cedar, an open policy language: S$12 passes, S$80 stops, S$80 with a manager's approval passes, and a price change is refused because no rule permits it. A prompt asks an agent to behave. A gate outside the agent makes sure.
+
+![A written refund rule becomes Cedar code, and the code decides each request](courseware/assets/future/policy.png)
+*A written refund rule becomes Cedar code, and the code decides each request*
+
+<sub>Sources, read 27 December 2026: Microsoft Entra Agent ID https://learn.microsoft.com/en-us/entra/agent-id/ ; Google Cloud Agent Identity https://docs.cloud.google.com/iam/docs/agent-identity-overview ; Amazon Bedrock AgentCore Identity https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/identity.html ; Okta for AI Agents https://www.okta.com/solutions/secure-ai/ ; Cedar https://docs.cedarpolicy.com/ ; Open Policy Agent https://www.openpolicyagent.org/docs/latest/ ; Policy in Amazon Bedrock AgentCore https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy.html</sub>
 
 #### Product development: agents across the lifecycle
 
@@ -243,23 +752,20 @@ Compare the agents with a job-fit, control, access and limits framework (BULDRR)
 | Claude Duet | Approval before sensitive actions; some actions disallowed | US Pro/Max waitlist preview |
 | Manus Cue | Per-agent permissions, wallet budget, review boundaries | Early access; free with invite code |
 
-Activity 1 has three parts. **1A, everyone:** join Meta Muse at muse.ai with your Facebook account and redeem your trainer’s invite code. **1B, if your ChatGPT plan includes dots:** set up an OpenAI Dot and give it a standing job. **1C, everyone:** install Wispr Flow and speak your prompts instead of typing them. Grok Bot, Claude Duet (US Pro/Max research preview) and Manus Cue (early access, invite code) are shown for reference. Use only the trainer-assigned Google account and connect Gmail and Google Calendar separately.
+Activity 1 has three parts. **1A, everyone:** give Meta Muse your Google Calendar as well as Gmail; you joined Muse and redeemed the invite code in the Scenario 1 activity. **1B, if your ChatGPT plan includes dots:** set up an OpenAI Dot and give it a standing job. **1C, everyone:** install Wispr Flow and speak your prompts instead of typing them. Grok Bot, Claude Duet (US Pro/Max research preview) and Manus Cue (early access, invite code) are shown for reference. Use only the trainer-assigned Google account and connect Gmail and Google Calendar separately.
 
 #### Meta Muse (Activity 1A: everyone)
 
 **What it can do** (Singapore since 27 Oct 2026; free for most needs): Manages email, schedules and goals; Gmail, Google Calendar and Instagram connectors; Singapore partners (Shopee, Lazada, Grab, Singapore Airlines, Agoda, Klook, Trip.com, ShopBack) rolling out; checks before sending or buying; Muse Secure VM keeps passwords and payment methods out of the agent's view.
 
-**How to set it up:**
+**You already joined Muse in the Scenario 1 activity.** Pick up from there:
 
-- Step 1 — Install Muse from Meta (iOS / Android) or open muse.ai; confirm the developer is Meta Platforms, Inc.
-- Step 2 — Complete sign-in and onboarding; Facebook, Instagram and Threads link automatically through Accounts Center.
-- Step 3 — Go to Settings → Connectors → Connect beside Gmail → Continue.
-- Step 4 — Finish the Google login in the browser; repeat for Google Calendar.
-- Step 5 — Keep retrieve-only where offered and approve sends and invites. Shortcut: ask “Connect my Gmail”; disconnect anytime in Settings → Connectors.
+- Open Settings → Connectors and check which Google account Gmail shows. It must be the trainer-assigned one: this activity reads Kopi Kaki mail only.
+- Press Connect beside Google Calendar and finish the Google login in the browser, or just ask “Connect my Google Calendar”.
+- Choose retrieve-only where Muse offers it, and keep approval on for sends and invites. You can disconnect any time on the same page.
+- Missed Scenario 1? Do its first and fourth steps now, then come back.
 
 **Activity 1C — speak, don't type.** Install Wispr Flow (https://wisprflow.ai; Mac, Windows, iPhone and Android; free for 2,000 words a week) and speak your prompts to Muse, Dots and Hermes instead of typing. Hold the Flow shortcut, talk, release: the tidied text lands in the app you are using. Talking makes it natural to give the goal, context, constraints and what done looks like, which is exactly what an agent needs. Wispr says Flow is 4x faster than typing (a vendor claim). Do not dictate passwords or personal data.
-
-**Your trainer’s invite code: H1KWDZ.** Within 48 hours of joining, go to Settings → General → Usage → Redeem invite code and key it in. You and your trainer each receive 1 billion Muse tokens. Happy learning and collaborating with AI.
 
 <sub>Muse connector steps: https://www.meta.com/help/superintelligence/1687253048996149/</sub>
 
@@ -347,7 +853,7 @@ Check the schedule in Asia/Singapore against actual source events, draft a reply
 
 ### Lab 1 — Activity 1 — Your Always-On CEO Assistant: Meta Muse or OpenAI Dots
 
-**Day 1 · 75 min · Personal assistant + human decisions · LO1** — Before you hire anyone, get a CEO assistant that never clocks off: it checks your schedule and drafts your email while you talk to it.
+**Day 1 · 50 min · Personal assistant + human decisions · LO1** — Before you hire anyone, get a CEO assistant that never clocks off: it checks your schedule and drafts your email while you talk to it.
 
 #### Business scenario
 
@@ -361,7 +867,7 @@ Inspect one always-on agent’s real access, actions, strengths and limitations;
 
 - Trainer seeds synthetic Kopi Kaki meetings and emails in an assigned training Google account, supplied privately
 - Muse available in Singapore from 27 October 2026; check installed app, age/account eligibility and connector availability
-- A Facebook account to sign in at muse.ai; redeem the trainer’s invite code within 48 hours of joining
+- Muse joined and the invite code redeemed in the Scenario 1 activity; if you missed it, do that first
 - Dots rolls out to ChatGPT Pro and Business Premium (Enterprise, Edu and Healthcare once the admin enables the beta); no purchase in class
 - Everyone executes 1A in Muse; 1B is a second route for eligible plans. Watching the trainer demo is not your own execution.
 
@@ -375,8 +881,8 @@ Inspect one always-on agent’s real access, actions, strengths and limitations;
 
 | Who | Role |
 |---|---|
-| Agents | 1A Meta Muse for everyone (muse.ai, trainer invite code); 1B OpenAI Dots if your ChatGPT plan includes dots; 1C Wispr Flow to speak your prompts |
-| You (human) | Choose access, check source records, review the draft and stop the task; no sending in this morning exercise |
+| Agents | 1A Meta Muse for everyone; 1B OpenAI Dots if your plan has them; 1C Wispr Flow for speaking |
+| You (human) | Choose access, check source records, review the draft and stop the task; nothing is sent in this lab |
 
 #### Concepts in action
 
@@ -391,37 +897,25 @@ labs/lab01-always-on-personal-assistants/ — README.md, LAB-01-Instructions.pdf
 
 #### Step-by-step
 
-**Step 1 — Activity 1A — Join Meta Muse at muse.ai (5 min)**
+**Step 1 — Activity 1A — Give Muse your calendar too (5 min)**
 
-Open https://muse.ai and sign in with your Facebook account. Muse works much like ChatGPT: type what you need in plain language. Prefer your phone? Install Muse from Meta (iOS: https://apps.apple.com/sg/app/muse-from-meta/id6760173601 ; Android: https://play.google.com/store/apps/details?gl=sg&id=com.facebook.aura) and confirm the developer is Meta Platforms, Inc. Muse launched in Singapore on 27 October 2026: https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/ . Short video: https://www.youtube.com/shorts/zuAAjV5dNMA .
+You joined Muse and connected Gmail in the Scenario 1 activity. Now open Settings → Connectors → Connect beside Google Calendar, or ask “Connect my Google Calendar”, and authorise the trainer-assigned Google account. If you sent the New Year email from your own Gmail, disconnect it and connect the assigned account: this lab reads synthetic Kopi Kaki mail only. Prefer retrieve-only access where offered.
 
-✓ Expected: You are signed in to Muse and can chat with it.
+✓ Expected: Gmail and Calendar both show the assigned account, or each missing connector is written down.
 
-**Step 2 — Redeem your trainer’s invite code (5 min)**
-
-Within 48 hours of joining, go to Settings → General → Usage → Redeem invite code and key in H1KWDZ . You and your trainer each receive 1 billion Muse tokens. Happy learning and collaborating with AI.
-
-✓ Expected: The code is accepted and your token balance shows the bonus.
-
-**Step 3 — Connect Gmail and Google Calendar in Muse (10 min)**
-
-In Muse go to Settings → Connectors → Connect beside Gmail → Continue, then finish Google authorisation in the browser using only the assigned training account. Repeat separately for Google Calendar. Alternatively ask “Connect my Gmail” and “Connect my Google Calendar”. Prefer retrieve-only access where offered; keep approval on for sends and purchases.
-
-✓ Expected: Gmail and Calendar show connected to the assigned account, or each missing connector is explicitly recorded.
-
-**Step 4 — Activity 1B — Set up an OpenAI Dot if your plan has one (10 min)**
+**Step 2 — Activity 1B — Set up an OpenAI Dot if your plan has one (10 min)**
 
 Dots is rolling out to ChatGPT Pro and Business Premium users (Enterprise, Edu and Healthcare once the workspace admin enables the beta): https://openai.com/index/introducing-dots/ . If your plan has it, open https://chatgpt.com/dots in the ChatGPT app or a desktop browser, create and name a dot, connect the Gmail and Google Calendar plugins separately to the assigned account, then give it a standing job such as “Every weekday at 8 am, check my calendar for Kopi Kaki meetings and flag any clash.” Inspect what each connection can read and change; keep review on for sensitive actions. On Free, Go or Plus, watch the trainer’s demo and continue in Muse. Official steps: https://learn.chatgpt.com/docs/dots/getting-started . Short setup video: https://www.youtube.com/shorts/gdHwOn2kvT8 .
 
 ✓ Expected: A real dot with two verified connections and one standing job, or Muse only (plan without dots recorded).
 
-**Step 5 — Activity 1C — Speak, don’t type: set up Wispr Flow (5 min)**
+**Step 3 — Activity 1C — Speak, don’t type: set up Wispr Flow (5 min)**
 
 Download Wispr Flow from https://wisprflow.ai (Mac, Windows, iPhone or Android) and sign up; the free plan covers 2,000 words a week with no card. Grant microphone and accessibility access when asked. Hold your Flow shortcut, speak, then release: the cleaned-up text appears in whatever app has focus. Speak the next two prompts to Muse (or your dot) instead of typing them, and keep using Flow for every prompt in the course. Do not dictate passwords or personal data. Flow says it is 4x faster than typing and supports 100+ languages (vendor claims).
 
 ✓ Expected: A spoken prompt lands as clean text in Muse or your dot.
 
-**Step 6 — Read the Kopi Kaki meeting schedule and emails (15 min)**
+**Step 4 — Read the Kopi Kaki meeting schedule and emails (10 min)**
 
 Prompt — paste into *Muse (or your dot) — speak it with Wispr Flow*:
 
@@ -431,7 +925,7 @@ Use only my assigned Kopi Kaki training Google account. Check this week’s Goog
 
 ✓ Expected: Actual records, source references and explicit coverage; learner cross-checks one event and message.
 
-**Step 7 — Draft, challenge and revise an email (15 min)**
+**Step 5 — Draft, challenge and revise an email (10 min)**
 
 Prompt — paste into *Same assistant — speak it with Wispr Flow*:
 
@@ -441,7 +935,7 @@ Pick one Kopi Kaki meeting you verified and draft a concise reply about it, usin
 
 ✓ Expected: Reviewed email text; correction linked to a source. Copy to outputs/assistant/email-draft.txt.
 
-**Step 8 — Inspect ongoing work and capture evidence (10 min)**
+**Step 6 — Inspect ongoing work and capture evidence (10 min)**
 
 Inspect active tasks/responsibilities and pause or stop the specific task using the product’s actual controls. Leaving chat is not proof that ongoing work stopped. Save setup-check.md locally with selected route, actual reads, errors, source checks and stop state. Capture ONE readable own request/result screenshot for PP Task 1; hide identifiers and unrelated mail. If no route executed, record incomplete and arrange an executed attempt; a sample screenshot is not evidence.
 
@@ -449,7 +943,7 @@ Inspect active tasks/responsibilities and pause or stop the specific task using 
 
 #### Test it
 
-> **✓ Test it:** Muse joined with the invite code (plus a dot if your plan has one); real source evidence, reviewed draft and stop check; PP Task 1 screenshot saved.
+> **✓ Test it:** Muse reads the assigned Gmail and Calendar (plus a dot if your plan has one); real source evidence, reviewed draft and stop check; PP Task 1 screenshot saved.
 >
 > - [ ] Chosen agent actually reads an assigned event or message and returns a substantive result
 > - [ ] Calendar time/offset and email draft facts match independently opened source records
@@ -460,7 +954,7 @@ Inspect active tasks/responsibilities and pause or stop the specific task using 
 
 | Symptom | Fix |
 |---|---|
-| Invite code rejected | Redeem within 48 hours of joining, in Settings › General › Usage › Redeem invite code. Check you typed H1KWDZ (digit one, not letter I). |
+| Muse is not set up yet | Do steps 1 and 4 of the Scenario 1 activity first: join with the invite code, then connect Gmail. |
 | Muse connector absent | Update official app, inspect Singapore account availability and actual Connectors list. Use another provisioned route; report this route unavailable. |
 | No dots in ChatGPT | Dots is on Pro and Business Premium at launch. Do the lab in Muse and watch the trainer’s dot demo; do not buy a plan in class. |
 | Wrong Google account | Disconnect that service and reauthorize the assigned training account; verify Calendar and Gmail separately. |
@@ -724,13 +1218,13 @@ Download the course ZIP (the trainer shares the link), unzip it, and create a fo
 
 ✓ Expected: Desktop/kopi-kaki holds AGENTS.md, brand-guide.md, campaign-brief.md, the reviews and competitor files and skills/.
 
-**Step 2 — Install Hermes Desktop (10 min)**
+**Step 2 — Install Hermes Desktop (15 min)**
 
 Download the installer from hermes-agent.nousresearch.com/desktop: Hermes-Setup.dmg (Mac, Apple Silicon) or Hermes-Setup.exe (Windows), and run it like any app. On first run choose 'Choose provider later' (you pick the brain in the next step) and the Basic layout. Then open Settings → About → Version & updates: it should say you are running the latest version.
 
 ✓ Expected: Hermes Desktop opens; Version & updates shows 'You're running the latest version'.
 
-**Step 3 — Give Mia a brain: choose your model (10 min)**
+**Step 3 — Give Mia a brain: choose your model (15 min)**
 
 The model is the agent's brain. Pick ONE route. This class (recommended): your ChatGPT Plus plan. Settings → Model → Main model → Provider: 'ChatGPT or Codex Subscription' → sign in with your ChatGPT account → pick the model → Apply. Free: click Sign in next to Nous in the status bar at the bottom of the window and create a free Nous Portal account, then Settings → Model → Provider: Nous Portal → Upstage Solar Mini 4 (FREE). Paid, if you want a stronger model later: Nous Portal Plus (USD 20 a month) or another provider's key in Settings → Providers.
 
@@ -742,7 +1236,7 @@ Say hello in one line as Mia, Kopi Kaki's first AI employee, and tell me which m
 
 ✓ Expected: A one-line reply that names the model.
 
-**Step 4 — Hand Mia the company rulebook and meet her (5 min)**
+**Step 4 — Hand Mia the company rulebook and meet her (10 min)**
 
 Start a New session. In the chat box click + (left of Ask anything) → Folder… and choose Desktop/kopi-kaki: that hands Mia the company files, including AGENTS.md, the company rulebook. Then send this prompt. Do the same in every new session: + → Folder… → kopi-kaki, then 'Read AGENTS.md in the attached folder and follow it for this session.' Tip: type @ to point at one file, e.g. @AGENTS.md.
 
@@ -754,7 +1248,7 @@ You are Mia, the first AI employee of Kopi Kaki Co. Read AGENTS.md and campaign-
 
 ✓ Expected: Five correct bullets: startup, Gula Melaka Cold Brew on 1 Mar 2027, SGD 6.80, the KPIs and the rules.
 
-**Step 5 — Let Mia set up her own toolbox (3 min)**
+**Step 5 — Let Mia set up her own toolbox (5 min)**
 
 Later labs need a few Python libraries (for slides, spreadsheets and images). You do not type any commands: Mia installs them for you and reports back.
 
@@ -766,13 +1260,13 @@ Prepare this folder for the next labs: create a Python virtual environment calle
 
 ✓ Expected: Mia confirms .office-venv exists with python-pptx, openpyxl and Pillow.
 
-**Step 6 — Put Mia on Telegram: the quick way (5 min)**
+**Step 6 — Put Mia on Telegram: the quick way (10 min)**
 
 Left sidebar → Messaging → Telegram → Quick setup → Create with QR. Scan the code with the Telegram app on your phone, or open the link on this computer (it expires in 30 minutes), and confirm in Telegram. Hermes creates the bot and detects your Telegram user ID. Switch Telegram to Enabled and click Save changes.
 
 ✓ Expected: Telegram shows Connected and you are the only approved user. Send 'hi' to your bot — Mia replies. Then send /sethome in that chat so scheduled results arrive there.
 
-**Step 7 — Or the manual way: create the bot with BotFather (10 min)**
+**Step 7 — Or the manual way: create the bot with BotFather (use instead of step 6)**
 
 Use this if the QR code does not work, or to see what it does for you. Step 1 — talk to BotFather: open Telegram, search for BotFather (look for the blue verification tick), tap Start and send /newbot. Step 2 — name your bot: a display name (e.g. Mia · Kopi Kaki), then a unique username ending in bot or _bot (e.g. kopikaki_mia_bot); if it is taken, BotFather asks for another. Step 3 — get your API token: copy the token BotFather replies with and keep it safe; it is the password to your bot, so never paste it into a chat or a prompt. Step 4 — in Hermes Desktop, Messaging → Telegram: paste the token into Bot token, put your numeric user ID from @userinfobot under Allowed Telegram user IDs, then Enabled → Save changes.
 
@@ -784,7 +1278,7 @@ Settings → Voice. Speech to text: switch it on (Live Transcription shows your 
 
 ✓ Expected: Mia hears your question and reads her answer aloud.
 
-**Step 9 — Check Mia's tools (5 min)**
+**Step 9 — Check Mia's tools (10 min)**
 
 Capabilities → Tools shows every toolset Mia can use: web, files, terminal, browser, images, voice, schedules and more. Switch on only what the job needs (Principle 2: permission control). Mia uses the terminal tool for you — that is how she installed the toolbox — so you never have to.
 
@@ -844,7 +1338,7 @@ Draft a reply to the supplier tasting email confirming Thursday 3 pm at the Tion
 
 ✓ Expected: One sent message — nothing sent before your SEND.
 
-**Step 14 — Schedule the daily 8:00 email summary (10 min)**
+**Step 14 — Schedule the daily 8:00 email summary (15 min)**
 
 A scheduled job (cron) makes Mia start work without being asked. Open Scheduled jobs and look at the Blueprints (Morning briefing, Important-mail monitor …). Then create your own by asking Mia. Finally open the job in Scheduled jobs and click Trigger now to test it — do not wait until tomorrow.
 
@@ -959,7 +1453,7 @@ Install these two skills from skills.sh for yourself: frontend-design from githu
 
 ✓ Expected: Both skills installed and listed in Capabilities → Skills.
 
-**Step 4 — Brief Mia like a design agency (15 min)**
+**Step 4 — Brief Mia like a design agency (18 min)**
 
 Start a New session in your kopi-kaki folder so the new skills load.
 
@@ -1098,7 +1592,7 @@ install the kopi pitch deck skill from skills/kopi-pitch-deck in this folder. Re
 
 Hermes's skills hub also has a general PowerPoint skill. Search 'pptx' in Capabilities → Skills, read it, and install it if you want to compare.
 
-**Step 3 — Brief the deck (15 min)**
+**Step 3 — Brief the deck (18 min)**
 
 Start a New session in your kopi-kaki folder. This is the run you will screenshot for PP Task 2.
 
@@ -1118,7 +1612,7 @@ Save outputs/deck/kopi-kaki-pitch.pptx. If LibreOffice is installed, also save o
 
 Open the deck Mia opened (or double-click it in outputs/deck/). Content error = a wrong or unsourced number. Layout error = clipped, overlapping or unreadable text. Check three numbers against the source files yourself and click the chart to confirm it is editable.
 
-**Step 5 — One revision, then approve (8 min)**
+**Step 5 — One revision, then approve (10 min)**
 
 Ask for a concrete, testable change, then approve the deck.
 
@@ -1210,7 +1704,7 @@ A team of agents is not automatically better than one. UC Berkeley researchers t
 
 ### 3.4 Group activity: three multi-agent simulators, then a live poll
 
-The trainer first runs the social media simulator: one request goes to Mia (coordinator), Rafi researches, Lin, Farah and Ivy write in parallel, Pixel draws, and the posts wait for your decision. Then the class splits into three groups, one simulator each, and every group names one of the four failure points in its team and the guard that would catch it. Simulators: https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/ (demo mode needs no key).
+The trainer first runs the social media simulator: one request goes to Mia (coordinator), Rafi researches, Lin, Farah and Ivy write in parallel, Pixel draws, and the posts wait for your decision. Then the class splits into three groups, one simulator each, and every group names one of the four failure points in its team and the guard that would catch it. Simulators: https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/ (demo mode needs no key).
 
 | Group | Simulator | Coordinator | Specialists |
 |---|---|---|---|
@@ -1268,33 +1762,33 @@ labs/group-activity-multi-agent-simulators/ — README.md, LAB-GA-Instructions.p
 
 **Step 1 — Watch the trainer demo: the social media team (5 min)**
 
-The trainer opens https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/social-media.html and sends the request below. Watch Mia (coordinator) hand the topic to Rafi (research), then Lin, Farah and Ivy write the LinkedIn, Facebook and Instagram posts in parallel while Pixel designs the visuals. Each robot's status chip shows Working, Done or Waiting for you.
+The trainer opens https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/social-media.html and sends the request below. Watch Mia (coordinator) hand the topic to Rafi (research), then Lin, Farah and Ivy write the LinkedIn, Facebook and Instagram posts in parallel while Pixel designs the visuals. Each robot's status chip shows Working, Done or Waiting for you.
 
 Prompt — paste into *Social Media Team simulator · chat box*:
 
 ```text
-Launch posts for the Gula Melaka Cold Brew at Kopi Kaki's Tiong Bahru flagship, 1 Mar 2027, SGD 6.80, #ShiokColdBrew. Audience: office workers nearby.
+Launch of Kopi Kaki's Gula Melaka Cold Brew
 ```
 
 ✓ Expected: Three platform mock-ups, research notes with sources, then Approve / Request changes / Reject.
 
 **Step 2 — Open your group's simulator (2 min)**
 
-Scan the QR code on the slide or open https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/ and pick your group's card. Demo mode is on by default: it needs no key and works on slow Wi-Fi. Every robot is one agent with a name, a role and its own rules; the coordinator is the hub.
+Scan the QR code on the slide or open https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/ and pick your group's card. Demo mode is on by default: it needs no key and works on slow Wi-Fi. Every robot is one agent with a name, a role and its own rules; the coordinator is the hub.
 
-**Step 3 — Group 1 · Social media marketing team (10 min)**
+**Step 3 — All three groups run now (10 min) · Group 1: social media marketing team**
 
 Run Mia's team on your own angle: change the audience (students, tourists, families) and compare the three posts with the demo run.
 
 Prompt — paste into *Social Media Team simulator · chat box*:
 
 ```text
-Launch posts for the Gula Melaka Cold Brew at Kopi Kaki's Tiong Bahru flagship, 1 Mar 2027, SGD 6.80, #ShiokColdBrew. Audience: [students / tourists / families].
+Launch of Kopi Kaki's Gula Melaka Cold Brew for [students / tourists / families]
 ```
 
-✓ Expected: Three platform posts written for your audience, with visuals, waiting for your decision.
+✓ Expected: Three platform posts with visuals, waiting for your decision. Look for what is missing: no price and no opening date, because nobody told the team.
 
-**Step 4 — Group 2 · Customer support team (10 min)**
+**Step 4 — At the same time · Group 2: customer support team**
 
 Tara the triage coordinator routes the ticket; Kai, the knowledge-base agent, finds the policy (a small RAG search you can see); the specialists draft; Joy checks the tone; a refund or an angry customer comes to you.
 
@@ -1306,14 +1800,14 @@ Hi, I pre-ordered 3 Gula Melaka Cold Brews on the app for pick-up at Tiong Bahru
 
 ✓ Expected: A drafted reply, the routing decision, the policy it cites and the priority; you Approve, Edit or Escalate.
 
-**Step 5 — Group 3 · Animation studio team (10 min)**
+**Step 5 — At the same time · Group 3: animation studio team**
 
 Remy the director hands your idea to Quill (script), Sketch (storyboard), Coco (characters), Echo (sound), Flip (animation) and Splice (editing). When they finish, the short plays in the page.
 
 Prompt — paste into *Animation Studio simulator · chat box*:
 
 ```text
-A 30-second animated short: a kopi cup robot learns to make the perfect Gula Melaka Cold Brew for the Tiong Bahru opening.
+A robot barista learns to make the perfect Gula Melaka Cold Brew
 ```
 
 ✓ Expected: A script, storyboard panels, a character sheet, then the animated short with captions (play, pause, replay).
@@ -1324,9 +1818,13 @@ As a group, write notes.md: the coordinator, the specialists, who worked in para
 
 ✓ Expected: notes.md with one named failure point and one guard.
 
-**Step 7 — Report back (1 minute per group)**
+**Step 7 — Report back (3 min, one per group)**
 
-One speaker per group: what the team did, the riskiest hand-off you saw, and the guard you would add. Then everyone votes in the live poll.
+One speaker per group: what the team did, the riskiest hand-off you saw, and the guard you would add.
+
+**Step 8 — Vote in the live poll (5 min)**
+
+Scan the QR code on the poll slide with your phone: will humans and AI agents work as one team in your workplace by 2027? Vote, then tell the person beside you why.
 
 #### Test it
 
@@ -1368,7 +1866,7 @@ Design a fourth permanent team for your own department: name the coordinator and
 
 ### Lab 4 — Activity 4 — Your Social Media Team: Five Bots in One Group Chat
 
-**Day 2 · 60 min · Multiple named bots in one group chat · LO2** — One prompt to Mia hires five named bots, each with its own role file, and puts them in one group chat. Post one brief: they hand off by @mention; you approve every post.
+**Day 2 · 50 min · Multiple named bots in one group chat · LO2** — One prompt to Mia hires five named bots, each with its own role file, and puts them in one group chat. Post one brief: they hand off by @mention; you approve every post.
 
 #### Business scenario
 
@@ -1419,7 +1917,7 @@ In Finder (Mac) or File Explorer (Windows), open this lab's data folder from the
 
 ✓ Expected: souls/ lists rafi, lin, farah, ivy and pixel .SOUL.md files.
 
-**Step 2 — One prompt: hire the social team and its group chat (12 min)**
+**Step 2 — One prompt: hire the social team and its group chat (10 min)**
 
 This is the prompt method you will use again for the video team in Activity 5: you describe the team; Mia creates every bot with its role file as its SOUL.md, so you never paste a role file by hand. Each new bot appears in the Bots tab and says hello in its own Bot Chat; the roster may list a bot by its title (Instagram Writer) but it still answers as Ivy. If Mia says she cannot make the group chat from chat, right-click Rafi → Manage groups → create 'Kopi Social Team' inline, then add Lin, Farah, Ivy and Pixel the same way (a group holds 2–6 bots). If a bot says it has no model, open Settings → Providers → Accounts, click that bot under 'Applies to' and sign in with ChatGPT or Codex Subscription: sign-ins are not copied to new bots.
 
@@ -1440,7 +1938,7 @@ Hire my social media team as five bots and put them in one group chat. Workspace
 
 ✓ Expected: A five-row table. The Bots tab lists the five bots, each with a hello in its Bot Chat, and 'Kopi Social Team · 5 bots'.
 
-**Step 3 — Meet your team (5 min)**
+**Step 3 — Meet your team (4 min)**
 
 Click each bot to open its Bot Chat and check that it answers in its own role. Then click Kopi Social Team → Open chat: the room should list all five members. In a group, your message starts up to three rounds of bot turns; bots hand work to each other with @name and ask you with @user.
 
@@ -1452,7 +1950,7 @@ Hi, I'm the founder of Kopi Kaki Co. In two sentences: what is your job on my ma
 
 ✓ Expected: Each bot describes its own role and names AGENTS.md, campaign-brief.md and brand-guide.md.
 
-**Step 4 — Post the brief and watch them hand off (15 min)**
+**Step 4 — Post the brief and watch them hand off (13 min)**
 
 One message briefs the whole team. Rafi researches first; the three writers start when Rafi hands off. Watch the room: who speaks, who passes, who asks you.
 
@@ -1467,7 +1965,7 @@ Never post anything. If you are unsure about a fact, ask me with @user.
 
 ✓ Expected: research.md first, then three platform drafts; anything uncertain comes to you as an @user question.
 
-**Step 5 — Ask Pixel for the images and the gallery (8 min)**
+**Step 5 — Ask Pixel for the images and the gallery (6 min)**
 
 Pixel makes one image per post with the small image tool in your folder and builds one page that shows every post the way it would look on its platform.
 
@@ -1479,7 +1977,7 @@ Prompt — paste into *Hermes Desktop → Kopi Social Team*:
 
 ✓ Expected: gallery.html opens: three platform cards, each with its image, copy and hashtags.
 
-**Step 6 — Review like the founder: APPROVE, EDIT or REJECT (10 min)**
+**Step 6 — Review like the founder: APPROVE, EDIT or REJECT (8 min)**
 
 Check every post against brand-guide.md and compliance-rules.md: price SGD 6.80, launch 1 Mar 2027, SHIOK20 terms if the code appears, no health or halal claims, no competitor bashing. Send one post back with a concrete edit.
 
@@ -1495,7 +1993,7 @@ My decisions:
 
 ✓ Expected: Farah revises; the gallery shows the edited Facebook post; approval-log.md has three rows.
 
-**Step 7 — Reflect: team versus one agent (7 min)**
+**Step 7 — Reflect: team versus one agent (6 min)**
 
 Compare the bots with Mia working alone in Activities 2 and 3.
 
@@ -1574,7 +2072,7 @@ Maintenance is part of feasibility: when a source changes, refresh the index, re
 
 ### Lab 5 — Activity 5 — Your Video Team on a Kanban Board
 
-**Day 2 · 115 min · Agent team on a Kanban board + human gates · LO3** — One prompt hires a video team and builds its Kanban board. Research, script, voice-over, render, review: the board runs it; nothing ships until you approve.
+**Day 2 · 110 min · Agent team on a Kanban board + human gates · LO3** — One prompt hires a video team and builds its Kanban board. Research, script, voice-over, render, review: the board runs it; nothing ships until you approve.
 
 #### Business scenario
 
@@ -1665,7 +2163,7 @@ Build my video production team and its Kanban board. Workspace: Desktop/kopi-kak
 
 ✓ Expected: Two tables: five agents, seven cards with two unassigned HUMAN cards. The agents appear in the Bots tab.
 
-**Step 4 — Watch the board work (8 min)**
+**Step 4 — Watch the board work (15 min)**
 
 Open Kanban in the left sidebar and choose the kopi-video board. A card runs only when every parent is done; your HUMAN card holds everything after it. Open a card to read its run history and output.
 
@@ -1695,7 +2193,7 @@ I have read outputs/video/script.md and APPROVE it as written. Record my approva
 
 ✓ Expected: The voice-over and render cards start.
 
-**Step 7 — Production and voice-over (20 min)**
+**Step 7 — Production and voice-over (35 min, mostly the team rendering)**
 
 The voice-over agent records the narration with Hermes's free text-to-speech; the producer builds the HyperFrames video and adds the narration. Check the real file, not the success message.
 
@@ -1775,7 +2273,7 @@ A cron (scheduled job) starts the team's work without you: every Monday at 9:00 
 
 ### Lab 6 — Activity 6 — Crons Make Next Week's Posts and Video While You Sleep
 
-**Day 2 · 30 min · Scheduled jobs that start the team's work · LO3** — Your team works when you tell it to. A cron makes it work on Monday at 9:00 without you: fresh posts, a new video draft, waiting for your approval.
+**Day 2 · 25 min · Scheduled jobs that start the team's work · LO3** — Your team works when you tell it to. A cron makes it work on Monday at 9:00 without you: fresh posts, a new video draft, waiting for your approval.
 
 #### Business scenario
 
@@ -1825,7 +2323,7 @@ Open Scheduled jobs in the left sidebar and click your Morning email brief. Ever
 
 ✓ Expected: You can point to the frequency, the delivery target, the prompt, Pause and Trigger now.
 
-**Step 2 — Monday 9:00: the week's social drafts (7 min)**
+**Step 2 — Monday 9:00: the week's social drafts (6 min)**
 
 The job starts the work; you still approve. It writes drafts into a dated folder and tells you on Telegram — it never posts.
 
@@ -1839,7 +2337,7 @@ Show me the job when it is saved.
 
 ✓ Expected: 'Weekly social drafts' appears in Scheduled jobs: every Monday 9:00, delivered to Telegram.
 
-**Step 3 — Friday 10:00: a new video draft on the board (7 min)**
+**Step 3 — Friday 10:00: a new video draft on the board (6 min)**
 
 This job does not make the video itself: it starts a new run on the Kanban board, so your two HUMAN gates still hold.
 
@@ -1853,13 +2351,13 @@ Show me the job when it is saved.
 
 ✓ Expected: 'Weekly video draft' appears in Scheduled jobs: every Friday 10:00.
 
-**Step 4 — Test both now with Trigger now (8 min)**
+**Step 4 — Test both now with Trigger now (6 min)**
 
 Do not wait until Monday. In Scheduled jobs open each job and click Trigger now. Check Telegram, the new dated folder in outputs/social/weekly/ and the new cards on the kopi-video board.
 
 ✓ Expected: Two Telegram messages; a dated drafts folder with three posts and a gallery; new kopi-video cards waiting at your HUMAN gate.
 
-**Step 5 — Log it and stay in control (5 min)**
+**Step 5 — Log it and stay in control (4 min)**
 
 Automation you cannot see is automation you cannot trust. Record what each job does, then pause the video job after class so it does not spend model credits while nobody is watching.
 
@@ -1919,7 +2417,7 @@ In Hermes: a read-only Gmail connector, the Telegram approved-users list, @user 
 
 ## Bonus Topic (optional) — Micro-Drama: a 4 to 7 Episode Series with Meta Muse
 
-Your launch needs a story people binge, not another ad. A **micro-drama** is a short series of vertical episodes (9:16, about 10 seconds each). Meta Muse — the Meta AI assistant you joined in Activity 1 — writes the storyboard, draws a character set and films one episode per prompt. You approve every step. To see the format first, watch *The $500 Dinner Date* (Cortexa Films, YouTube Shorts): https://www.youtube.com/shorts/HY3TKF94IW8 and spot its hook, build-up and twist.
+Your launch needs a story people binge, not another ad. A **micro-drama** is a short series of vertical episodes (9:16, about 10 seconds each). Meta Muse — the Meta AI assistant you joined in the Scenario 1 activity — writes the storyboard, draws a character set and films one episode per prompt. You approve every step. To see the format first, watch *The $500 Dinner Date* (Cortexa Films, YouTube Shorts): https://www.youtube.com/shorts/HY3TKF94IW8 and spot its hook, build-up and twist.
 
 ### B.1 Hook, build-up, twist
 
@@ -1949,6 +2447,14 @@ An old man (Uncle Tan, a fictional 78-year-old from Melaka) flies into Singapore
 
 ![A finished character set from our programmer series: body without the head, the back, a close-up of the face](courseware/assets/microdrama/programmer-sheet.jpg)
 *A finished character set from our programmer series: body without the head, the back, a close-up of the face*
+
+### B.4 Story B: film a job changing hands
+
+Your team can film a workplace story instead of the launch. Pick a job you know and invent the person who does it. Over five episodes they stop doing the routine and start running the agent that does it. Episode 4 carries the message: the agent gets one case wrong, and your character catches it.
+
+- Make **two character sets**, one for the person and one for their manager, and attach both to every episode.
+- Use the two **Story B** prompts in the lab below or on the Lab Prompts page.
+- Before the premiere, ask a teammate which task the agent took and which decision your character kept. If they cannot say, film episode 3 again.
 
 > **Note:** Fictional people only: never upload a real colleague's or customer's face. Check every on-screen fact (SGD 6.80, 1 Mar 2027, Tiong Bahru) and that nothing makes a health or halal claim before you share.
 
@@ -2002,7 +2508,7 @@ labs/bonus-micro-drama-meta-muse/ — README.md, LAB-B-Instructions.pdf, COPY-PR
 
 A micro-drama is a series of vertical episodes of about 10 seconds. Each one opens with a HOOK in the first 2 seconds, BUILDS UP the stakes and ends on a TWIST that makes people watch the next one. The series has the same shape: episode 1 hooks, the middle episodes build up, the last one twists. Demo story: Uncle Tan flies into Singapore to find the biggest dream of his life. A million dollars? NO. A big house? NO. A luxury car? NO. A Gula Melaka Cold Brew at Kopi Kaki? YES. To see the format, watch The $500 Dinner Date (Cortexa Films, YouTube Shorts): https://www.youtube.com/shorts/HY3TKF94IW8 and name its hook, build-up and twist.
 
-**Step 2 — Write the storyboard (10 min)**
+**Step 2 — Write the storyboard (12 min)**
 
 Use the demo premise or your own. Keep 4 to 7 episodes. Read every row before you film: cut anything that breaks the brief.
 
@@ -2020,7 +2526,7 @@ Rules: fictional people only; no health or halal claims; no other brands. Return
 
 ✓ Expected: A table: one row per episode, each with a hook, a build-up, a twist, a line of dialogue and short on-screen text.
 
-**Step 3 — Make the character set (8 min)**
+**Step 3 — Make the character set (10 min)**
 
 Run the prompt once per recurring character (Uncle Tan, and the barista if you use one). Save each image: you attach it to every episode.
 
@@ -2057,11 +2563,48 @@ Style: cinematic, warm Singapore daylight, natural colour. No other brands, no h
 
 ✓ Expected: 4 to 7 clips with the same face, hair and clothes in each.
 
-**Step 5 — Review and share (5 min)**
+**Step 5 — Story B, instead of step 3: two character sets for a job redesign**
 
-Play the episodes in order. Check the price (SGD 6.80), the date (1 Mar 2027) and the place (Tiong Bahru) against campaign-brief.md, and that nothing claims health benefits. Share as YouTube Unlisted or a shared folder with your team. If the video tool runs out of time, share the storyboard and the character set instead.
+Rather film a job than a drink? Pick a job you know, such as a receptionist, an accounts clerk or a recruiter, and invent the person who does it. Run this prompt twice: once for that person, once for their manager. Your storyboard is the five-episode list in the next prompt.
 
-**Step 6 — Premiere and vote (5 min)**
+Prompt — paste into *Meta Muse chat*:
+
+```text
+Create a character set of [name, role]: [age, look, hair, clothes].
+One image, three panels on a plain light grey background:
+1. Full body from the neck down, WITHOUT the head, front view.
+2. Full body from the back.
+3. A close-up of the face, front view.
+Same clothes and colours in all three panels. A fictional person. No text.
+```
+
+✓ Expected: Two images, three panels each: the person whose job changes, and their manager.
+
+**Step 6 — Story B, instead of step 4: film the job changing hands**
+
+Attach both character sets, fill the [ ] and generate. Change the episode number and run it again until you have all five.
+
+Prompt — paste into *Meta Muse chat, both character sets attached*:
+
+```text
+Create episode [1] of 5 of the micro-drama '[The Receptionist Who Runs the Front Desk Team]': vertical 9:16, about 10 seconds, in a [Singapore clinic].
+Use the two attached character sets, [name] and [their manager]: same faces, hair and clothes in every episode.
+The five episodes, make only the one I ask for:
+Ep 1: [name] at work today, buried in [the routine task the agent will take].
+Ep 2: the manager says an AI agent will do [that task] from now on; [name] looks worried.
+Ep 3: [name] sets the goal and checks the agent's work: [the decision they now own].
+Ep 4: the agent gets one case wrong; [name] catches it.
+Ep 5: [name] shows the result to the team and signs it off.
+Open with a hook in the first 2 seconds and end on a twist. Fictional people only, no company names or logos.
+```
+
+✓ Expected: Five clips that take one person from doing the routine to owning the result.
+
+**Step 7 — Review and share (5 min)**
+
+Play the episodes in order. Check the price (SGD 6.80), the date (1 Mar 2027) and the place (Tiong Bahru) against campaign-brief.md, and that nothing claims health benefits. Story B: check that no real person, company or logo appears. Share as YouTube Unlisted or a shared folder with your team. If the video tool runs out of time, share the storyboard and the character set instead.
+
+**Step 8 — Premiere and vote (5 min)**
 
 Each team plays its episodes in order on the big screen (about 1 minute per team). Then everyone votes twice: scan the QR on the slide or open https://alfredang.github.io/livepoll/?join=217813 (room 217813). Q1: which micro-drama has the better story, in terms of hooks, escalation and twists? Q2: which micro-drama has the better video quality, with consistent characters and voice-over? Your phone moves to Q2 when the trainer does. More than two teams? The trainer adds Team C and more to both questions; your phone shows the new team at once.
 
@@ -2074,7 +2617,7 @@ Each team plays its episodes in order on the big screen (about 1 minute per team
 > - [ ] storyboard.md has 4 to 7 episodes, each with a hook, a build-up and a twist
 > - [ ] A character set with three panels for every recurring character
 > - [ ] Every episode was made with the set attached; the hero looks the same throughout
-> - [ ] Every on-screen fact matches campaign-brief.md; no health or halal claims
+> - [ ] Every on-screen fact matches campaign-brief.md; no health or halal claims (Story B: no real people, companies or logos)
 > - [ ] Your team played its episodes and the class voted on story (Q1) and video (Q2) in the premiere poll
 
 #### Troubleshooting
@@ -2113,6 +2656,9 @@ Write episode 6: a stranger in the queue asks Uncle Tan what his dream was. Make
 | Human-on-the-loop | A person monitors and can intervene while the agent acts |
 | Desktop bot (Hermes) | A profile presented as a named Bot Mode roster entry |
 | OpenAI dot | A persistent assistant whose actual access, actions and controls must be inspected |
+| Hub and spoke | One coordinator agent splits a request, briefs the specialists and returns one answer |
+| Agent to agent (A2A) | One agent messages another directly and uses the reply in its own work |
+| LahLah OPC | A free desktop app that puts people and AI agents on one org chart and one Kanban board (Scenario 4 activity) |
 | RAG | Retrieval Augmented Generation — retrieve from a curated corpus, then generate |
 | World model | A model that predicts how the world changes after an action |
 | MCP | Model Context Protocol — an open standard for connecting agents to tools and data |

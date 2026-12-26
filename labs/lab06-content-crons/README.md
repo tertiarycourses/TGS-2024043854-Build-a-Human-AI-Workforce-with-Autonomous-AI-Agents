@@ -1,6 +1,6 @@
 # Lab 6 — Activity 6 — Crons Make Next Week's Posts and Video While You Sleep
 
-**Day 2 · Topic 3 · 30 min · Scheduled jobs that start the team's work · LO3**
+**Day 2 · Topic 3 · 25 min · Scheduled jobs that start the team's work · LO3**
 
 > Your team works when you tell it to. A cron makes it work on Monday at 9:00 without you: fresh posts, a new video draft, waiting for your approval.
 
@@ -35,14 +35,14 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 
 | File | What it is |
 |---|---|
-| `AGENTS.md` | Company rulebook: attach this folder with + → Folder… and tell Mia to follow it |
-| `brand-guide.md` | Brand voice, colours, platform formats |
-| `campaign-brief.md` | Gula Melaka Cold Brew campaign brief (offer, KPIs, timeline) |
-| `compliance-rules.md` | C1–C10 brand-safety and escalation rules |
-| `product-catalogue.csv` | 12 products and prices |
-| `assets/brand-palette.png` | Brand image asset |
-| `assets/cold-brew-product-card.png` | Brand image asset |
-| `assets/kopi-kaki-logo.png` | Brand image asset |
+| [`AGENTS.md`](data/AGENTS.md) | Company rulebook: attach this folder with + → Folder… and tell Mia to follow it |
+| [`brand-guide.md`](data/brand-guide.md) | Brand voice, colours, platform formats |
+| [`campaign-brief.md`](data/campaign-brief.md) | Gula Melaka Cold Brew campaign brief (offer, KPIs, timeline) |
+| [`compliance-rules.md`](data/compliance-rules.md) | C1–C10 brand-safety and escalation rules |
+| [`product-catalogue.csv`](data/product-catalogue.csv) | 12 products and prices |
+| [`assets/brand-palette.png`](data/assets/brand-palette.png) | Brand image asset |
+| [`assets/cold-brew-product-card.png`](data/assets/cold-brew-product-card.png) | Brand image asset |
+| [`assets/kopi-kaki-logo.png`](data/assets/kopi-kaki-logo.png) | Brand image asset |
 
 _All company data in this lab (Kopi Kaki Co., people, reviews, comments, metrics, competitors) is fictional and generated for training._
 
@@ -55,7 +55,7 @@ Open Scheduled jobs in the left sidebar and click your Morning email brief. Ever
 
 ✓ **Expected:** You can point to the frequency, the delivery target, the prompt, Pause and Trigger now.
 
-### 2. Monday 9:00: the week's social drafts (7 min)
+### 2. Monday 9:00: the week's social drafts (6 min)
 The job starts the work; you still approve. It writes drafts into a dated folder and tells you on Telegram — it never posts.
 
 **Prompt** — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
@@ -68,7 +68,7 @@ Show me the job when it is saved.
 
 ✓ **Expected:** 'Weekly social drafts' appears in Scheduled jobs: every Monday 9:00, delivered to Telegram.
 
-### 3. Friday 10:00: a new video draft on the board (7 min)
+### 3. Friday 10:00: a new video draft on the board (6 min)
 This job does not make the video itself: it starts a new run on the Kanban board, so your two HUMAN gates still hold.
 
 **Prompt** — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
@@ -81,12 +81,12 @@ Show me the job when it is saved.
 
 ✓ **Expected:** 'Weekly video draft' appears in Scheduled jobs: every Friday 10:00.
 
-### 4. Test both now with Trigger now (8 min)
+### 4. Test both now with Trigger now (6 min)
 Do not wait until Monday. In Scheduled jobs open each job and click Trigger now. Check Telegram, the new dated folder in outputs/social/weekly/ and the new cards on the kopi-video board.
 
 ✓ **Expected:** Two Telegram messages; a dated drafts folder with three posts and a gallery; new kopi-video cards waiting at your HUMAN gate.
 
-### 5. Log it and stay in control (5 min)
+### 5. Log it and stay in control (4 min)
 Automation you cannot see is automation you cannot trust. Record what each job does, then pause the video job after class so it does not spend model credits while nobody is watching.
 
 **Prompt** — paste into *Hermes Desktop — Mia*:

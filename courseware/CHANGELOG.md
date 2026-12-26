@@ -1,5 +1,23 @@
 # Courseware change history
 
+## v3.13 — 27 December 2026
+
+- **Four of the five collaboration scenarios now end with something to do.** Each activity sits straight after its scenario slide in Topic 1, with its own lab folder, instructions PDF and prompts.
+  - Scenario 1, one human and one agent (20 min): Meta Muse makes a 10-second New Year 2027 video, then emails it to a friend through Gmail after the learner types SEND. If Muse cannot attach the clip, the learner attaches it by hand.
+  - Scenario 2, many humans and one agent (5 min): the whole room scans the QR code and messages Tertiary Infotech Academy's WhatsApp Business account.
+  - Scenario 3, one human and many agents (10 min): a first run on the multi-agent simulators. The Day 2 group activity still hunts for the four failure modes.
+  - Scenario 4, many humans and many agents (30 min): install LahLah OPC, import the Kopi Kaki team file, add a neighbour and a finance agent, then run the team by hub and spoke, Kanban and agent to agent.
+  - Scenario 5 (inter-company) keeps its teaching slide.
+- **LahLah OPC set-up guide**: a printable PDF, a stand-alone page with Copy buttons (`prompts/lahlah-opc.html`) and the team file `kopi-kaki-workforce.json`. Screens come from the Windows 4.1.0 app running the course team file with a local open model.
+- **Four animated visuals in Topic 1 on where this is heading** (`anim_future.py`): always-on agents take the routine while people move up; the org chart of an AI-native one-person company (1 human, 259 agents, an illustration); an AI employee with an identity, a role and access rules (Microsoft Entra Agent ID, Google Cloud, Amazon Bedrock AgentCore, Okta); and policies as code, with a refund rule in Cedar that was run in the real engine. They play in the slide show; the PDF and Learner Guide show the finished picture.
+- **The multi-agent simulators now live in this repository** (`simulators/`), published with the lab pages. A new slide shows the five moves every team makes: you ask, the coordinator plans, the team works, the coordinator collects, you decide.
+- **Micro-drama bonus, Story B**, adapted from the ITE edition: film a job redesign in five episodes, with two character sets and two prompts.
+- Lab 1 runs 50 minutes (was 75): joining Muse and connecting Gmail happen in the Scenario 1 activity. Day 1 is re-timed inside LU1; LU hours unchanged. 191 slides (18 added).
+- Simulator prompts re-tested on the live page: the social media and animation requests are shorter (long briefs came back garbled in Demo mode), the notes now say only Ivy reruns after a caption change, and Group 2 is asked why a charged-twice ticket gets a reply about damaged goods.
+- Lab Prompts page: web addresses are clickable, and the scenario labs show pictures and fixes. Scenario 1 shows the invite-code screen only; its video and Gmail screens need a signed-in Muse account and are still to be captured.
+- **Lab times match the timetable:** Lab 4 is 50 min (was 60), Lab 5 is 110 (was 115) and Lab 6 is 25 (was 30) on the lab sheets, the prompts page and in the Learner Guide. The steps of every lab now add up to its header, and the three group-activity runs are marked as happening at once.
+- FG and AP v19: new timetable rows, preparation and facilitation notes. Assessment v8 unchanged.
+
 ## v3.12 — 10 December 2026
 
 - **The micro-drama bonus ends with a two-question premiere vote.** A new slide after the bonus lab: each team plays its episodes, then the class votes in a live poll (https://alfredang.github.io/livepoll/?join=217813, room 217813): Q1 which micro-drama has the better story (hooks, escalation, twists); Q2 which has the better video quality (consistent characters and voice-over). The poll opens with Team A and Team B. The trainer link (https://alfredang.github.io/livepoll/?results=217813) moves every phone from Q1 to Q2, adds Team C and more to both questions with **+ Add option**, and resets the poll to Q1. Projected at full width, the vote page shows its own Scan-to-join QR.

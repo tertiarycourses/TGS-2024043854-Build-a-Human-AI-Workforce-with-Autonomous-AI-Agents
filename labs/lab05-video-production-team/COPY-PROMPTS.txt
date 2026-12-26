@@ -33,7 +33,7 @@ Open outputs/video/research.md for me and pick two claims. For each, show me the
 ------------------------------------------------------------------------
 I have read outputs/video/script.md and APPROVE it as written. Record my approval with today's date in outputs/video/approvals.md, then complete the 'HUMAN: approve the script' card on the kopi-video board for me.
 
-[5] PROMPT — Production and voice-over (20 min)  (paste into: Hermes Desktop — Mia)
+[5] PROMPT — Production and voice-over (35 min, mostly the team rendering)  (paste into: Hermes Desktop — Mia)
 ------------------------------------------------------------------------
 Check outputs/video/final.mp4 for me: does it exist, what are its width, height and duration, and does it have an audio track? Answer in one line per check.
 

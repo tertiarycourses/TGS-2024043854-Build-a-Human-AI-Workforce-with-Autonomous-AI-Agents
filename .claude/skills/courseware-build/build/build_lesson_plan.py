@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import course_data as C
 from data_labs import LABS
 import prodoc
-from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312
+from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313
 
 def _find_repo(start):
     env = os.environ.get("COURSE_REPO")
@@ -33,11 +33,13 @@ KIND_FILL = {"topic": TOPIC_FILL, "activity": TOPIC_FILL, "break": BREAK_FILL, "
              "admin": "F3F5F8", "recap": "F3F5F8", "lab": None}
 
 def rng(a, b): return str(MAP[a]) if MAP[b] - 1 == MAP[a] else f"{MAP[a]}–{MAP[b] - 1}"
-NEXT = {"01": "lab1end", "S2": "lab02", "02": "lab03", "03": "t2close", "GA": "botsgrp", "04": "lab05", "05": "lab06", "06": "t3b", "B": "bonusend"}
+NEXT = {"SC1": "sc2", "SC2": "sc3", "SC3": "sc4", "SC4": "sc5", "01": "lab1end", "S2": "lab02", "02": "lab03", "03": "t2close", "GA": "botsgrp", "04": "lab05", "05": "lab06", "06": "t3b", "B": "bonusend"}
 def slides_for(day, text):
     t = text
     if t.startswith("Welcome"): return rng("admin", "t1a")
-    if t.startswith("Topic 1 (Part A)"): return rng("t1a", "t1b")
+    if t.startswith("Topic 1 (Part A)"): return rng("t1a", "sc1")
+    if t.startswith("Scenarios 1 to 3"): return rng("sc1", "sc4")
+    if t.startswith("Scenarios 4 and 5"): return rng("sc4", "t1b")
     if t.startswith("Topic 1 (Part B)"): return rng("t1b", "lab01")
     if t.startswith("Lab 1:") or t.startswith("Activity 1 checkpoint"): return rng("lab01", "lab1end")
     if t.startswith("Topic 2 (Part A)"): return rng("t2", "t2b")
@@ -45,7 +47,7 @@ def slides_for(day, text):
     if t.startswith("Topic 2 (Part C)"): return rng("t2c", "lab02")
     if t.startswith("Lab 2:"): return rng("lab02", "lab03")
     if t.startswith("Lab 3:"): return rng("lab03", "t2close")
-    if t.startswith("Day 1 recap, Q&A"): return str(MAP["day2"])
+    if t.startswith("Day 1 recap, Q&A"): return "—"   # spoken recap: the slide after Lab 3 already opens Day 2
     if t.startswith("Day 1 recap and AM"): return str(MAP["t3"])
     if t.startswith("Topic 3 (Part A)"): return rng("t3", "labGA")
     if t.startswith("Group activity"): return rng("labGA", "botsgrp")
@@ -65,7 +67,7 @@ normal = doc.styles["Normal"]; normal.font.name = "Arial"; normal.font.size = Pt
 prodoc.style_headings(doc)
 prodoc.add_cover_page(doc, "LESSON PLAN", C.TITLE, C.VERSION.lstrip("v"),
                       org_logo=os.path.join(ASSETS, "tertiary-infotech-logo.png"), course_logo=None, course_code=C.COURSE_CODE)
-prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312])
+prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313])
 prodoc.add_toc(doc)
 H = lambda t, l=1: doc.add_heading(t, level=l)
 
@@ -103,7 +105,7 @@ topic_slides = {1: rng("t1a", "t2"), 2: rng("t2", "t3"), 3: rng("t3", "bonus")}
 for tp in C.TOPICS:
     c = tt.add_row().cells
     set_cell(c[0], f"Topic {tp['num']}: {tp['title']}", bold=True, fill=TOPIC_FILL)
-    set_cell(c[1], "; ".join(tp["items"]) + (".  Activity 1: always-on assistant setup." if tp["num"] == 1 else "."))
+    set_cell(c[1], "; ".join(tp["items"]) + ".")
     set_cell(c[2], topic_slides[tp["num"]])
 prodoc.set_widths(tt, [2.3, 3.6, 0.9])
 
@@ -121,7 +123,7 @@ for u in C.LUS:
 c = lut.add_row().cells
 set_cell(c[0], "Assessment", bold=True, fill=ASSESS_FILL); set_cell(c[1], "WA-SAQ (1 h) + PP (1 h)"); set_cell(c[2], "Day 2, 4:30–6:30 pm")
 set_cell(c[3], "K1–K6, A1–A6"); set_cell(c[4], "2 h")
-prodoc.set_widths(lut, [0.6, 1.8, 2.3, 1.0, 1.0])
+prodoc.set_widths(lut, [1.05, 1.6, 2.1, 1.05, 0.95])
 p = doc.add_paragraph(); r = p.add_run("Scheduled LU allocations: 5 h + 5 h + 4 h, plus 2 h assessment; these include tea. Net instruction/practice is 13 h. Retained 9:30–18:30 timing was confirmed by the trainer."); r.italic = True; r.font.size = Pt(9.5)
 
 # Avoid an isolated table heading/header at the bottom of a page.
@@ -150,10 +152,22 @@ for day in (1, 2):
         set_cell(cells[3], "Assessment" if lu == "ASSESS" else (lu or "—"), fill=fill)
         set_cell(cells[4], "—" if kind in ("break", "lunch") else slides_for(day, text), fill=fill)
         if kind != "lunch": training += mins
-    prodoc.set_widths(tbl, [1.0, 0.75, 3.55, 0.6, 0.95])
+    prodoc.set_widths(tbl, [1.0, 0.9, 3.05, 1.0, 0.85])
     p = doc.add_paragraph(); r = p.add_run(f"Scheduled time excluding lunch: {training} minutes ({training // 60} hours), including tea and any assessment."); r.italic = True
     r.font.size = Pt(9.5); r.font.color.rgb = GREY
     assert training == 480, f"Day {day} training minutes = {training}, expected 480"
+
+# Lab headers and the timetable must agree (QA fail, v3.13: Labs 4 to 6 said 60/115/30 min against 50/110/25 in the timetable)
+import re as _re
+_mins = {}
+for _d in (1, 2):
+    for _r in C.SCHEDULE[_d]:
+        _m = _re.match(r"Lab (\d+):", _r[4])
+        if _m: _mins["%02d" % int(_m[1])] = _mins.get("%02d" % int(_m[1]), 0) + _r[2]
+for L in LABS:
+    # groups 2 and 3 run alongside group 1; an alternative step carries no minutes
+    _steps = sum(int(x) for s in L["steps"] if not _re.match(r"Group [23] ", s["title"]) for x in _re.findall(r"\((\d+) min", s["title"]))
+    assert _steps == L["minutes"] == _mins.get(L["code"], L["minutes"]), f"Lab {L['code']}: header {L['minutes']} min, timetable {_mins.get(L['code'])}, steps {_steps}"
 
 H("Lab Reference")
 lt = doc.add_table(rows=0, cols=5); lt.style = "Table Grid"

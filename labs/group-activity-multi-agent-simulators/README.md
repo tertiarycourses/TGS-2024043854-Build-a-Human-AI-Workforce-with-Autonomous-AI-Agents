@@ -35,10 +35,10 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 
 | File | What it is |
 |---|---|
-| `assets/brand-palette.png` | Brand image asset |
-| `assets/cold-brew-product-card.png` | Brand image asset |
-| `assets/kopi-kaki-logo.png` | Brand image asset |
-| `simulators.md` | The three simulator teams, links and the four failure points |
+| [`assets/brand-palette.png`](data/assets/brand-palette.png) | Brand image asset |
+| [`assets/cold-brew-product-card.png`](data/assets/cold-brew-product-card.png) | Brand image asset |
+| [`assets/kopi-kaki-logo.png`](data/assets/kopi-kaki-logo.png) | Brand image asset |
+| [`simulators.md`](data/simulators.md) | The three simulator teams, links and the four failure points |
 
 _All company data in this lab (Kopi Kaki Co., people, reviews, comments, metrics, competitors) is fictional and generated for training._
 
@@ -47,31 +47,31 @@ Copy-ready prompts: [`COPY-PROMPTS.txt`](COPY-PROMPTS.txt) or the course [Lab Pr
 ## Steps
 
 ### 1. Watch the trainer demo: the social media team (5 min)
-The trainer opens https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/social-media.html and sends the request below. Watch Mia (coordinator) hand the topic to Rafi (research), then Lin, Farah and Ivy write the LinkedIn, Facebook and Instagram posts in parallel while Pixel designs the visuals. Each robot's status chip shows Working, Done or Waiting for you.
+The trainer opens https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/social-media.html and sends the request below. Watch Mia (coordinator) hand the topic to Rafi (research), then Lin, Farah and Ivy write the LinkedIn, Facebook and Instagram posts in parallel while Pixel designs the visuals. Each robot's status chip shows Working, Done or Waiting for you.
 
 **Prompt** — paste into *Social Media Team simulator · chat box*:
 
 ```text
-Launch posts for the Gula Melaka Cold Brew at Kopi Kaki's Tiong Bahru flagship, 1 Mar 2027, SGD 6.80, #ShiokColdBrew. Audience: office workers nearby.
+Launch of Kopi Kaki's Gula Melaka Cold Brew
 ```
 
 ✓ **Expected:** Three platform mock-ups, research notes with sources, then Approve / Request changes / Reject.
 
 ### 2. Open your group's simulator (2 min)
-Scan the QR code on the slide or open https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/ and pick your group's card. Demo mode is on by default: it needs no key and works on slow Wi-Fi. Every robot is one agent with a name, a role and its own rules; the coordinator is the hub.
+Scan the QR code on the slide or open https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/ and pick your group's card. Demo mode is on by default: it needs no key and works on slow Wi-Fi. Every robot is one agent with a name, a role and its own rules; the coordinator is the hub.
 
-### 3. Group 1 · Social media marketing team (10 min)
+### 3. All three groups run now (10 min) · Group 1: social media marketing team
 Run Mia's team on your own angle: change the audience (students, tourists, families) and compare the three posts with the demo run.
 
 **Prompt** — paste into *Social Media Team simulator · chat box*:
 
 ```text
-Launch posts for the Gula Melaka Cold Brew at Kopi Kaki's Tiong Bahru flagship, 1 Mar 2027, SGD 6.80, #ShiokColdBrew. Audience: [students / tourists / families].
+Launch of Kopi Kaki's Gula Melaka Cold Brew for [students / tourists / families]
 ```
 
-✓ **Expected:** Three platform posts written for your audience, with visuals, waiting for your decision.
+✓ **Expected:** Three platform posts with visuals, waiting for your decision. Look for what is missing: no price and no opening date, because nobody told the team.
 
-### 4. Group 2 · Customer support team (10 min)
+### 4. At the same time · Group 2: customer support team
 Tara the triage coordinator routes the ticket; Kai, the knowledge-base agent, finds the policy (a small RAG search you can see); the specialists draft; Joy checks the tone; a refund or an angry customer comes to you.
 
 **Prompt** — paste into *Customer Support Team simulator · chat box*:
@@ -82,13 +82,13 @@ Hi, I pre-ordered 3 Gula Melaka Cold Brews on the app for pick-up at Tiong Bahru
 
 ✓ **Expected:** A drafted reply, the routing decision, the policy it cites and the priority; you Approve, Edit or Escalate.
 
-### 5. Group 3 · Animation studio team (10 min)
+### 5. At the same time · Group 3: animation studio team
 Remy the director hands your idea to Quill (script), Sketch (storyboard), Coco (characters), Echo (sound), Flip (animation) and Splice (editing). When they finish, the short plays in the page.
 
 **Prompt** — paste into *Animation Studio simulator · chat box*:
 
 ```text
-A 30-second animated short: a kopi cup robot learns to make the perfect Gula Melaka Cold Brew for the Tiong Bahru opening.
+A robot barista learns to make the perfect Gula Melaka Cold Brew
 ```
 
 ✓ **Expected:** A script, storyboard panels, a character sheet, then the animated short with captions (play, pause, replay).
@@ -98,8 +98,11 @@ As a group, write notes.md: the coordinator, the specialists, who worked in para
 
 ✓ **Expected:** notes.md with one named failure point and one guard.
 
-### 7. Report back (1 minute per group)
-One speaker per group: what the team did, the riskiest hand-off you saw, and the guard you would add. Then everyone votes in the live poll.
+### 7. Report back (3 min, one per group)
+One speaker per group: what the team did, the riskiest hand-off you saw, and the guard you would add.
+
+### 8. Vote in the live poll (5 min)
+Scan the QR code on the poll slide with your phone: will humans and AI agents work as one team in your workplace by 2027? Vote, then tell the person beside you why.
 
 ## Verification / checkpoint
 - [ ] Your group's simulator ran to the approval step

@@ -10,7 +10,7 @@ Read website-brief.md and tell me in three lines what you will build, for whom, 
 ------------------------------------------------------------------------
 Install these two skills from skills.sh for yourself: frontend-design from github.com/anthropics/skills and web-design-guidelines from github.com/vercel-labs/agent-skills. Read each SKILL.md first and tell me whether it runs any scripts. Then confirm both are installed and available.
 
-[3] PROMPT — Brief Mia like a design agency (15 min)  (paste into: Hermes Desktop — Mia, folder Desktop/kopi-kaki)
+[3] PROMPT — Brief Mia like a design agency (18 min)  (paste into: Hermes Desktop — Mia, folder Desktop/kopi-kaki)
 ------------------------------------------------------------------------
 Use the frontend-design and web-design-guidelines skills. Build the Kopi Kaki Co. one-page website from website-brief.md.
 - Sections: hero (Gula Melaka Cold Brew, SGD 6.80, from 1 Mar 2027), our story (a startup founded in 2026), menu from product-catalogue.csv, pop-ups and the Tiong Bahru flagship, three short taster quotes from customer-reviews.csv (no names), app pre-order button, footer.

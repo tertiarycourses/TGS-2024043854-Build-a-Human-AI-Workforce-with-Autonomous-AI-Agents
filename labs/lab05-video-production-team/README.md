@@ -1,6 +1,6 @@
 # Lab 5 — Activity 5 — Your Video Team on a Kanban Board
 
-**Day 2 · Topic 3 · 115 min · Agent team on a Kanban board + human gates · LO3**
+**Day 2 · Topic 3 · 110 min · Agent team on a Kanban board + human gates · LO3**
 
 > One prompt hires a video team and builds its Kanban board. Research, script, voice-over, render, review: the board runs it; nothing ships until you approve.
 
@@ -37,28 +37,28 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 
 | File | What it is |
 |---|---|
-| `AGENTS.md` | Company rulebook: attach this folder with + → Folder… and tell Mia to follow it |
-| `brand-guide.md` | Brand voice, colours, platform formats |
-| `campaign-brief.md` | Gula Melaka Cold Brew campaign brief (offer, KPIs, timeline) |
-| `compliance-rules.md` | C1–C10 brand-safety and escalation rules |
-| `product-catalogue.csv` | 12 products and prices |
-| `video-qa-checklist.md` | V1–V9 video QA checks |
-| `skills/kopi-brand-voice/SKILL.md` | Agent skill (SKILL.md) |
-| `skills/brand-compliance-audit/SKILL.md` | Agent skill (SKILL.md) |
-| `DESIGN.md` | Visual identity for HyperFrames |
-| `assets/brand-palette.png` | Brand image asset |
-| `assets/cold-brew-product-card.png` | Brand image asset |
-| `assets/kopi-kaki-logo.png` | Brand image asset |
-| `souls/video-researcher.SOUL.md` | Role + rules for one studio profile |
-| `souls/scriptwriter.SOUL.md` | Role + rules for one studio profile |
-| `souls/voice-over.SOUL.md` | Role + rules for one studio profile |
-| `souls/video-producer.SOUL.md` | Role + rules for one studio profile |
-| `souls/video-reviewer.SOUL.md` | Role + rules for one studio profile |
-| `tasks/v1-research.md` | Task brief for one Kanban card |
-| `tasks/v2-script.md` | Task brief for one Kanban card |
-| `tasks/v3-voice.md` | Task brief for one Kanban card |
-| `tasks/v4-produce.md` | Task brief for one Kanban card |
-| `tasks/v5-review.md` | Task brief for one Kanban card |
+| [`AGENTS.md`](data/AGENTS.md) | Company rulebook: attach this folder with + → Folder… and tell Mia to follow it |
+| [`brand-guide.md`](data/brand-guide.md) | Brand voice, colours, platform formats |
+| [`campaign-brief.md`](data/campaign-brief.md) | Gula Melaka Cold Brew campaign brief (offer, KPIs, timeline) |
+| [`compliance-rules.md`](data/compliance-rules.md) | C1–C10 brand-safety and escalation rules |
+| [`product-catalogue.csv`](data/product-catalogue.csv) | 12 products and prices |
+| [`video-qa-checklist.md`](data/video-qa-checklist.md) | V1–V9 video QA checks |
+| [`skills/kopi-brand-voice/SKILL.md`](data/skills/kopi-brand-voice/SKILL.md) | Agent skill (SKILL.md) |
+| [`skills/brand-compliance-audit/SKILL.md`](data/skills/brand-compliance-audit/SKILL.md) | Agent skill (SKILL.md) |
+| [`DESIGN.md`](data/DESIGN.md) | Visual identity for HyperFrames |
+| [`assets/brand-palette.png`](data/assets/brand-palette.png) | Brand image asset |
+| [`assets/cold-brew-product-card.png`](data/assets/cold-brew-product-card.png) | Brand image asset |
+| [`assets/kopi-kaki-logo.png`](data/assets/kopi-kaki-logo.png) | Brand image asset |
+| [`souls/video-researcher.SOUL.md`](data/souls/video-researcher.SOUL.md) | Role + rules for one studio profile |
+| [`souls/scriptwriter.SOUL.md`](data/souls/scriptwriter.SOUL.md) | Role + rules for one studio profile |
+| [`souls/voice-over.SOUL.md`](data/souls/voice-over.SOUL.md) | Role + rules for one studio profile |
+| [`souls/video-producer.SOUL.md`](data/souls/video-producer.SOUL.md) | Role + rules for one studio profile |
+| [`souls/video-reviewer.SOUL.md`](data/souls/video-reviewer.SOUL.md) | Role + rules for one studio profile |
+| [`tasks/v1-research.md`](data/tasks/v1-research.md) | Task brief for one Kanban card |
+| [`tasks/v2-script.md`](data/tasks/v2-script.md) | Task brief for one Kanban card |
+| [`tasks/v3-voice.md`](data/tasks/v3-voice.md) | Task brief for one Kanban card |
+| [`tasks/v4-produce.md`](data/tasks/v4-produce.md) | Task brief for one Kanban card |
+| [`tasks/v5-review.md`](data/tasks/v5-review.md) | Task brief for one Kanban card |
 
 _All company data in this lab (Kopi Kaki Co., people, reviews, comments, metrics, competitors) is fictional and generated for training._
 
@@ -108,7 +108,7 @@ Build my video production team and its Kanban board. Workspace: Desktop/kopi-kak
 
 ✓ **Expected:** Two tables: five agents, seven cards with two unassigned HUMAN cards. The agents appear in the Bots tab.
 
-### 4. Watch the board work (8 min)
+### 4. Watch the board work (15 min)
 Open Kanban in the left sidebar and choose the kopi-video board. A card runs only when every parent is done; your HUMAN card holds everything after it. Open a card to read its run history and output.
 
 ✓ **Expected:** Research runs first, then the script; card 3 (yours) waits.
@@ -135,7 +135,7 @@ I have read outputs/video/script.md and APPROVE it as written. Record my approva
 
 ✓ **Expected:** The voice-over and render cards start.
 
-### 7. Production and voice-over (20 min)
+### 7. Production and voice-over (35 min, mostly the team rendering)
 The voice-over agent records the narration with Hermes's free text-to-speech; the producer builds the HyperFrames video and adds the narration. Check the real file, not the success message.
 
 **Prompt** — paste into *Hermes Desktop — Mia*:

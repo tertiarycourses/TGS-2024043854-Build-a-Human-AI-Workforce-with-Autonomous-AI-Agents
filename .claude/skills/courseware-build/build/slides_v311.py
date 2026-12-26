@@ -5,7 +5,7 @@ Topic 3  After the multi-agent concepts: four ways a multi-agent team fails, a t
 Bonus    A 4 to 7 episode micro-drama with Meta Muse replaces the Paperclip one-person company: hook / build-up / twist,
          a storyboard prompt, a character set (body without the head, the back, a face close-up) and one video prompt per
          episode. Demo story: an old man's biggest dream turns out to be Kopi Kaki's Gula Melaka Cold Brew.
-The simulators live on the ITE edition's public GitHub Page (C.SIM_URL); the poll runs on alfredang.github.io/livepoll.
+The simulators live in this repo's simulators/ folder, served by GitHub Pages (C.SIM_URL); the poll runs on alfredang.github.io/livepoll.
 """
 import io, os
 from pptx.util import Inches, Pt
@@ -29,12 +29,12 @@ TEAMS = [   # (group, page, title, coordinator, specialists, screenshot, icon, s
      ["Rafi · researcher", "Lin · LinkedIn writer", "Farah · Facebook writer", "Ivy · Instagram writer", "Pixel · image creator"],
      "social-working.png", "megaphone", "Six Robots Turn One Topic into Three Launch Posts",
      "Rafi researches, three writers draft in parallel, Pixel designs the visuals, and three platform mock-ups wait for you.",
-     "Ask for one change, such as a shorter Instagram caption: only Ivy and Pixel rerun."),
+     "Ask for one change, such as a shorter Instagram caption: only Ivy reruns."),
     (2, "customer-support.html", "Customer Support Team", "Tara · triage coordinator",
      ["Kai · knowledge base", "Omar · orders and billing", "Dex · technical support", "Joy · tone and QA reviewer"],
      "support-working.png", "chat", "The Ticket Routes Itself; the Refund Waits for You",
      "A double-charged pre-order comes in. Tara routes it, Kai cites the refund policy, Joy checks the tone, and the refund comes to you.",
-     "Watch Kai cite the policy: that is RAG, grounding the reply in your own documents."),
+     "Read the reply against the ticket: charged twice, yet Demo mode apologises for damage. Which of the four failures is that?"),
     (3, "animation.html", "Animation Studio Team", "Remy · director, coordinator",
      ["Quill · scriptwriter", "Coco · character designer", "Sketch · storyboard artist", "Echo · sound and voice", "Flip · animator", "Splice · editor"],
      "animation-working.png", "film", "Seven Robots Make a Short Film You Can Press Play On",
@@ -133,7 +133,7 @@ def sim_demo(D, C):
     s.notes_slide.notes_text_frame.text += (
         "\nTRAINER DEMO (5 min). Open the link, keep Demo mode, type: " + ST.SIM_SOCIAL +
         " Narrate: Mia plans (failure point 1 and 2 live here), hands to Rafi, the three writers run in parallel, Pixel draws, the result waits for you. "
-        "Then Request changes: 'shorter Instagram caption' and show that only Ivy and Pixel rerun.")
+        "Then Request changes: 'shorter Instagram caption' and show that only Ivy reruns.")
     return s
 
 
@@ -155,7 +155,7 @@ def sim_groups(D, C):
     text(s, 10.35, 4.8, 2.25, 0.95, "Scan or click to open the simulators on your phone or laptop.", 11.5, SOFT, align="c", minpt=9)
     t = text(s, 10.3, 5.98, 2.35, 0.45, "simulators/", 12, PEACH, bold=True, font=K.MONO, align="c", anchor="m", autofit=False)
     t.click_action.hyperlink.address = C.SIM_URL
-    tip(D, s, "5 min demo  ·  12 min run  ·  5 min spot the failure (split, intent, agent, context)  ·  3 min report-back  ·  5 min live poll = 30 min.", y=6.72, label="TIMING")
+    tip(D, s, "5 min demo  ·  2 min open + 10 min run  ·  5 min spot the failure (split, intent, agent, context)  ·  3 min report-back  ·  5 min live poll = 30 min.", y=6.72, label="TIMING")
     s.notes_slide.notes_text_frame.text = ("Simulators hub: " + C.SIM_URL + "\n" + "\n".join(f"Group {g} · {t}: {C.SIM_URL}{p}" for g, p, t, *_ in TEAMS) +
         "\nDemo mode needs no key and runs offline. Live mode makes one Claude call per agent with the learner's own Anthropic API key, kept in that browser only.")
     return s
@@ -167,7 +167,7 @@ def sim_team_details(D, C):
 
 
 def live_poll(D, C):
-    s = D.new(dark=True); header(D, s, "Topic 3 · Live poll · 2 min", "Will Humans and AI Agents Work as One Team in Your Workplace by 2027?",
+    s = D.new(dark=True); header(D, s, "Topic 3 · Live poll · 5 min", "Will Humans and AI Agents Work as One Team in Your Workplace by 2027?",
                                  "You have just watched three AI teams work. Vote on your phone; the results build live on the screen.")
     opts = ["Very likely", "Likely", "Not sure", "Unlikely", "Very unlikely"]
     for i, o in enumerate(opts):
@@ -333,6 +333,61 @@ def character_set(D):
     tip(D, s, "Fictional people only: never upload a real colleague's or customer's face to build a character.", y=6.55, label="SAFE")
     s.notes_slide.notes_text_frame.text = "Character set prompt (also on the prompt slide and the Lab Prompts page):\n" + ST.CHARSET_PROMPT.replace("\\n", "\n")
     return s
+
+
+SETS = [("programmer-sheet.jpg", "THE PERSON WHOSE JOB CHANGES", "The programmer: early 30s, short black hair, black rectangular glasses, navy polo and jeans."),
+        ("hr-manager-sheet.jpg", "THE MANAGER WHO BRINGS THE NEWS", "The HR manager: mid-40s, shoulder-length black hair, navy blazer and white blouse.")]
+
+
+def job_redesign(D):
+    """v3.13 (owner, 27 Dec 2026): Story B, the job-redesign micro-drama from the ITE edition: brief, two character sets, prompts."""
+    kick = "Bonus · Micro-drama · Story B"
+    s = D.new(); header(D, s, kick, "Or Film a Job Changing Hands",
+                        "Pick a job you know. In five episodes, one person goes from doing the routine to running the agent that does it.")
+    steps = [("Pick a job", "A receptionist, an accounts clerk, a recruiter. Invent the person: name, age, clothes."),
+             ("Make two character sets", "One for your person, one for their manager."),
+             ("Film five episodes", "Both sets attached, about 10 seconds each, one prompt per episode."),
+             ("Play it at the premiere", "Story B teams compete with the Kopi Kaki teams. Same screen, same vote.")]
+    for i, (t_, d) in enumerate(steps):
+        y = 2.4 + i * 0.98
+        circle(s, 0.6, y + 0.08, 0.54, ACC); text(s, 0.6, y + 0.08, 0.54, 0.54, str(i + 1), 17, WHITE, bold=True, font=SERIF, align="c", anchor="m", autofit=False)
+        text(s, 1.35, y, 4.9, 0.36, t_, 17, INK, bold=True, font=SERIF, minpt=13)
+        text(s, 1.35, y + 0.37, 4.9, 0.52, d, 12.5, MUTED, minpt=10)
+    card(s, 6.6, 2.3, 6.1, 4.05, fill=CHAR)
+    text(s, 6.9, 2.44, 5.5, 0.3, "EXAMPLE · THE RECEPTIONIST WHO RUNS THE FRONT DESK", 11.5, PEACH, bold=True, autofit=False)
+    arc = [("Ep 1", "Forty calls before lunch, and three patients at the counter."), ("Ep 2", "“An AI agent will take the bookings.” Her smile drops."),
+           ("Ep 3", "She writes the rules: which cases the agent books, which come to her."), ("Ep 4", "It gives a patient with chest pain a slot next Tuesday. She catches it."),
+           ("Ep 5", "No queue. She shows the team how, and signs off the rules.")]
+    for i, (e, d) in enumerate(arc):
+        y = 2.86 + i * 0.68
+        text(s, 6.9, y, 0.75, 0.6, e, 14, ACC, bold=True, font=SERIF, anchor="m", autofit=False)
+        text(s, 7.7, y, 4.75, 0.6, d, 14, WHITE, font=SERIF, anchor="m", minpt=11)
+    tip(D, s, "Fictional people only: no colleague's face or name, no company data.", y=6.5, label="SAFE")
+    s.notes_slide.notes_text_frame.text = (
+        "Story B: teams that prefer a workplace story film a job redesign. The receptionist is a made-up example. "
+        "Episode 4 matters most: the agent slips and the person catches it, which shows why the job still needs a person. "
+        "Ask each team: which task moved to the agent, and which decision did your character keep?")
+
+    s = D.new(); header(D, s, kick + " · Two character sets", "Two Characters, Two Sets: Attach Both Every Time",
+                        "This pair carried our programmer series across seven episodes. Your story needs the same two roles.")
+    for i, (img, lab, d) in enumerate(SETS):
+        y = 2.35 + i * 2.15
+        picture(s, asset("microdrama", img), 0.6, y, maxw=6.3, maxh=1.98)
+        s.shapes[-1]._element.nvPicPr.cNvPr.set("descr", "Character set, three panels. " + d)
+        text(s, 7.25, y + 0.3, 5.4, 0.32, lab, 12.5, ACC, bold=True, autofit=False)
+        text(s, 7.25, y + 0.68, 5.4, 1.1, d, 16, INK, font=SERIF, minpt=12)
+    tip(D, s, "Give the two clearly different hair and clothes, or the video tool will mix them up.", y=6.6, label="TIP")
+    s.notes_slide.notes_text_frame.text = "Character set prompt, run once per person:\n" + ST.JOB_SET_PROMPT + "\nThe characters are fictional."
+
+    s = D.new(); header(D, s, kick + " · The prompts", "Two Prompts Take One Job from Routine to Sign-Off",
+                        "Run the left prompt twice, once per character. Then run the right one five times, changing only the episode number.")
+    for x, w, lab, body, dk in ((0.6, 4.6, "1 · CHARACTER SET, TWICE", ST.JOB_SET_PROMPT, True), (5.4, 7.3, "2 · ONE EPISODE AT A TIME", ST.JOB_EPISODES_PROMPT, False)):
+        card(s, x, 2.35, w, 4.05, fill=CHAR if dk else WHITE)
+        text(s, x + 0.28, 2.5, w - 0.55, 0.32, lab, 12, PEACH if dk else ACC, bold=True, autofit=False)
+        text(s, x + 0.28, 2.88, w - 0.55, 3.42, body, 13.5, WHITE if dk else INK, minpt=10, lh=1.08)
+    tip(D, s, "Copy both from the Lab Prompts page, bonus lab, Story B.", y=6.55, label="COPY")
+    s.notes_slide.notes_text_frame.text = ("Both prompts are on the Lab Prompts page and in micro-drama-prompts.md. If the video tool runs out of credits, "
+        "teams share the two character sets and one line per episode instead.")
 
 
 def premiere_vote(D, C):

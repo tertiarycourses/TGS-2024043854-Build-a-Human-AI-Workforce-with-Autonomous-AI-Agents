@@ -6,7 +6,7 @@ Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
 ------------------------------------------------------------------------
 install the kopi pitch deck skill from skills/kopi-pitch-deck in this folder. Read its SKILL.md first and tell me in two lines what it makes you do. Then confirm it is available, and check that python-pptx works in .office-venv.
 
-[2] PROMPT — Brief the deck (15 min)  (paste into: Hermes Desktop — Mia, folder Desktop/kopi-kaki)
+[2] PROMPT — Brief the deck (18 min)  (paste into: Hermes Desktop — Mia, folder Desktop/kopi-kaki)
 ------------------------------------------------------------------------
 Use the kopi-pitch-deck skill and python-pptx (from .office-venv in this folder). Build the Kopi Kaki Co. pitch deck for Friday's meeting with a bank relationship manager.
 - 8-10 slides: title · the problem · Gula Melaka Cold Brew (SGD 6.80, from 1 Mar 2027) · proof from the 60 pop-up tasting reviews (average rating and top themes with review IDs) · market and the 6 competitors · launch plan 15 Feb-14 Mar #ShiokColdBrew · KPIs (2,500 pre-orders, 8% engagement, 40,000 views) · budget SGD 15,000 · the ask (I will fill in the amount).
@@ -14,6 +14,6 @@ Use the kopi-pitch-deck skill and python-pptx (from .office-venv in this folder)
 - Speaker notes: the source file for every number.
 Save outputs/deck/kopi-kaki-pitch.pptx. If LibreOffice is installed, also save outputs/deck/kopi-kaki-pitch.pdf and check every page for clipping or overlap. Write outputs/deck/qa-report.md, then open the deck for me.
 
-[3] PROMPT — One revision, then approve (8 min)  (paste into: Hermes Desktop — Mia)
+[3] PROMPT — One revision, then approve (10 min)  (paste into: Hermes Desktop — Mia)
 ------------------------------------------------------------------------
 Revise the deck: (1) make slide 2's headline state the problem in one sentence; (2) on the reviews slide show the average rating as one big number with the review count; (3) the ask slide: 'SGD 50,000 working capital for the Tiong Bahru flagship'. Re-check every slide, add the changes to qa-report.md, and summarise what changed.

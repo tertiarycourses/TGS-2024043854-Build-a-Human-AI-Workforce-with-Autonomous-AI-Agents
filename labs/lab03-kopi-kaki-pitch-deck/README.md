@@ -34,17 +34,17 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 
 | File | What it is |
 |---|---|
-| `AGENTS.md` | Company rulebook: attach this folder with + → Folder… and tell Mia to follow it |
-| `brand-guide.md` | Brand voice, colours, platform formats |
-| `campaign-brief.md` | Gula Melaka Cold Brew campaign brief (offer, KPIs, timeline) |
-| `compliance-rules.md` | C1–C10 brand-safety and escalation rules |
-| `product-catalogue.csv` | 12 products and prices |
-| `competitors.csv` | 6 fictional competitors |
-| `customer-reviews.csv` | 60 synthetic customer reviews |
-| `assets/brand-palette.png` | Brand image asset |
-| `assets/cold-brew-product-card.png` | Brand image asset |
-| `assets/kopi-kaki-logo.png` | Brand image asset |
-| `skills/kopi-pitch-deck/SKILL.md` | Agent skill (SKILL.md) |
+| [`AGENTS.md`](data/AGENTS.md) | Company rulebook: attach this folder with + → Folder… and tell Mia to follow it |
+| [`brand-guide.md`](data/brand-guide.md) | Brand voice, colours, platform formats |
+| [`campaign-brief.md`](data/campaign-brief.md) | Gula Melaka Cold Brew campaign brief (offer, KPIs, timeline) |
+| [`compliance-rules.md`](data/compliance-rules.md) | C1–C10 brand-safety and escalation rules |
+| [`product-catalogue.csv`](data/product-catalogue.csv) | 12 products and prices |
+| [`competitors.csv`](data/competitors.csv) | 6 fictional competitors |
+| [`customer-reviews.csv`](data/customer-reviews.csv) | 60 synthetic customer reviews |
+| [`assets/brand-palette.png`](data/assets/brand-palette.png) | Brand image asset |
+| [`assets/cold-brew-product-card.png`](data/assets/cold-brew-product-card.png) | Brand image asset |
+| [`assets/kopi-kaki-logo.png`](data/assets/kopi-kaki-logo.png) | Brand image asset |
+| [`skills/kopi-pitch-deck/SKILL.md`](data/skills/kopi-pitch-deck/SKILL.md) | Agent skill (SKILL.md) |
 
 _All company data in this lab (Kopi Kaki Co., people, reviews, comments, metrics, competitors) is fictional and generated for training._
 
@@ -66,7 +66,7 @@ install the kopi pitch deck skill from skills/kopi-pitch-deck in this folder. Re
 ### 2. Optional: compare with a hub PPT skill (3 min)
 Hermes's skills hub also has a general PowerPoint skill. Search 'pptx' in Capabilities → Skills, read it, and install it if you want to compare.
 
-### 3. Brief the deck (15 min)
+### 3. Brief the deck (18 min)
 Start a New session in your kopi-kaki folder. This is the run you will screenshot for PP Task 2.
 
 **Prompt** — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
@@ -84,7 +84,7 @@ Save outputs/deck/kopi-kaki-pitch.pptx. If LibreOffice is installed, also save o
 ### 4. Check it: content errors and layout errors (8 min)
 Open the deck Mia opened (or double-click it in outputs/deck/). Content error = a wrong or unsourced number. Layout error = clipped, overlapping or unreadable text. Check three numbers against the source files yourself and click the chart to confirm it is editable.
 
-### 5. One revision, then approve (8 min)
+### 5. One revision, then approve (10 min)
 Ask for a concrete, testable change, then approve the deck.
 
 **Prompt** — paste into *Hermes Desktop — Mia*:

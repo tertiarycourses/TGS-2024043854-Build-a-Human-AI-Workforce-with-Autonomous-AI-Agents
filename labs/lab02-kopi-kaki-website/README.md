@@ -32,15 +32,15 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 
 | File | What it is |
 |---|---|
-| `AGENTS.md` | Company rulebook: attach this folder with + → Folder… and tell Mia to follow it |
-| `brand-guide.md` | Brand voice, colours, platform formats |
-| `campaign-brief.md` | Gula Melaka Cold Brew campaign brief (offer, KPIs, timeline) |
-| `compliance-rules.md` | C1–C10 brand-safety and escalation rules |
-| `product-catalogue.csv` | 12 products and prices |
-| `assets/brand-palette.png` | Brand image asset |
-| `assets/cold-brew-product-card.png` | Brand image asset |
-| `assets/kopi-kaki-logo.png` | Brand image asset |
-| `website-brief.md` | One-page website brief |
+| [`AGENTS.md`](data/AGENTS.md) | Company rulebook: attach this folder with + → Folder… and tell Mia to follow it |
+| [`brand-guide.md`](data/brand-guide.md) | Brand voice, colours, platform formats |
+| [`campaign-brief.md`](data/campaign-brief.md) | Gula Melaka Cold Brew campaign brief (offer, KPIs, timeline) |
+| [`compliance-rules.md`](data/compliance-rules.md) | C1–C10 brand-safety and escalation rules |
+| [`product-catalogue.csv`](data/product-catalogue.csv) | 12 products and prices |
+| [`assets/brand-palette.png`](data/assets/brand-palette.png) | Brand image asset |
+| [`assets/cold-brew-product-card.png`](data/assets/cold-brew-product-card.png) | Brand image asset |
+| [`assets/kopi-kaki-logo.png`](data/assets/kopi-kaki-logo.png) | Brand image asset |
+| [`website-brief.md`](data/website-brief.md) | One-page website brief |
 
 _All company data in this lab (Kopi Kaki Co., people, reviews, comments, metrics, competitors) is fictional and generated for training._
 
@@ -75,7 +75,7 @@ Install these two skills from skills.sh for yourself: frontend-design from githu
 
 ✓ **Expected:** Both skills installed and listed in Capabilities → Skills.
 
-### 4. Brief Mia like a design agency (15 min)
+### 4. Brief Mia like a design agency (18 min)
 Start a New session in your kopi-kaki folder so the new skills load.
 
 **Prompt** — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:

@@ -32,6 +32,18 @@ PY
 )"
 CW="$REPO/courseware"
 
+# iCloud moves files to the cloud when the disk is low ("dataless"); a slow download then breaks the build
+# half-way and leaves mixed old and new outputs (26-27 Dec 2026). Fetch every input first, or stop.
+echo "==> Fetch any inputs iCloud has moved off this Mac"
+for try in 1 2 3; do
+  bad=0
+  while IFS= read -r -d '' f; do
+    [ "$(cat "$f" 2>/dev/null | wc -c | tr -d ' ')" = "$(stat -f %z "$f")" ] || bad=$((bad+1))
+  done < <(find "$HERE" "$HERE/../fgap" "$CW/assets" "$REPO/labs" "$REPO/prompts" -type f -flags +dataless -print0)
+  [ "$bad" = 0 ] && break; sleep 5
+done
+[ "$bad" = 0 ] || { echo "STOP: $bad input files could not be read from iCloud. Free up disk space or choose Keep Downloaded in Finder."; exit 3; }
+
 echo "==> Generate PPT / LP / LG from the single source"
 python3 "$HERE/build_slides.py"
 python3 "$HERE/build_lesson_plan.py"

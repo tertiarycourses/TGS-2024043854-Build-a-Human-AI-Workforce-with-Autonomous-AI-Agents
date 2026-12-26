@@ -1,6 +1,6 @@
 # Group activity · Three multi-agent simulators
 
-Open https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/
+Open https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/
 
 | Group | Simulator | Coordinator | Specialists |
 |---|---|---|---|

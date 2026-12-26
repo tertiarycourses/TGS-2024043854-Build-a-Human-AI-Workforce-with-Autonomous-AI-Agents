@@ -116,7 +116,7 @@ def act4():
     return lab(
  num=4, code="04", label="Lab 4", day=2, topic=3, slug="lab04-social-media-marketing-team", icon="megaphone",
  title="Activity 4 — Your Social Media Team: Five Bots in One Group Chat",
- short="Social posts · bots + group", minutes=60, paradigm="Multiple named bots in one group chat",
+ short="Social posts · bots + group", minutes=50, paradigm="Multiple named bots in one group chat",
  hook="One prompt to Mia hires five named bots, each with its own role file, and puts them in one group chat. Post one brief: they hand off by @mention; you approve every post.",
  scenario=STORY + " Two weeks to launch. LinkedIn needs a founder story for investors and corporate catering buyers, Facebook needs the "
           "neighbourhood and the pop-up dates, Instagram needs a scroll-stopping image. One agent writing all three sounds the same everywhere, "
@@ -144,7 +144,7 @@ def act5():
     return lab(
  num=5, code="05", label="Lab 5", day=2, topic=3, slug="lab05-video-production-team", icon="video",
  title="Activity 5 — Your Video Team on a Kanban Board",
- short="Video · Kanban team (PP Task 3)", minutes=115, paradigm="Agent team on a Kanban board + human gates",
+ short="Video · Kanban team (PP Task 3)", minutes=110, paradigm="Agent team on a Kanban board + human gates",
  hook="One prompt hires a video team and builds its Kanban board. Research, script, voice-over, render, review: the board runs it; nothing ships until you approve.",
  scenario=STORY + " The launch video is your biggest bet: 40,000 views is the campaign target. Agencies quoted SGD 3,000 and two weeks. "
           "You build a production line instead: a researcher grounds every claim in your source files, a scriptwriter writes the scenes, a "
@@ -172,7 +172,7 @@ def act6():
     return lab(
  num=6, code="06", label="Lab 6", day=2, topic=3, slug="lab06-content-crons", icon="clock",
  title="Activity 6 — Crons Make Next Week\'s Posts and Video While You Sleep",
- short="Content crons", minutes=30, paradigm="Scheduled jobs that start the team's work",
+ short="Content crons", minutes=25, paradigm="Scheduled jobs that start the team's work",
  hook="Your team works when you tell it to. A cron makes it work on Monday at 9:00 without you: fresh posts, a new video draft, waiting for your approval.",
  scenario=STORY + " The launch campaign runs for four weeks. You do not want to brief the team from scratch every Monday, so you schedule the work: "
           "every Monday the social bots draft the week's three posts, and every Friday the video team starts a new 15-second clip. "
@@ -195,7 +195,7 @@ def act6():
  steps=[], verify=[], trouble=[], challenge="")
 
 # ============================================================== v3.11 · Topic 3 group activity: three multi-agent simulators
-SIM_URL = "https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/"
+SIM_URL = "https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/"
 
 def group_sims():
     return lab(

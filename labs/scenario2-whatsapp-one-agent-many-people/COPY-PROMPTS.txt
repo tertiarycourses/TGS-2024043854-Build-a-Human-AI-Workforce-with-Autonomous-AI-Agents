@@ -1,0 +1,7 @@
+SCENARIO 2 ACTIVITY — Scan the QR Code: The Whole Room Messages One WhatsApp Account
+Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
+========================================================================
+
+[1] PROMPT — Ask it something real (2 min)  (paste into: WhatsApp chat with Tertiary Infotech Academy)
+------------------------------------------------------------------------
+Hi! Which AI agent courses are running next month, and which one suits a complete beginner?

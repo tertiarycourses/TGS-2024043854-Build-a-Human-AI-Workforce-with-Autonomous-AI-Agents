@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Animation Studio Team · Multi-Agent Simulator</title>
+<meta name="description" content="Animation Studio Team: a multi-agent simulator showing human–AI collaboration. Demo mode, or live with your own Anthropic API key.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🤖%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/sim.css">
+</head>
+<body>
+<noscript>This simulator needs JavaScript.</noscript>
+<script type="module">
+  import { boot } from "./assets/engine.js";
+  import team from "./assets/teams/animation.js";
+  boot(team);
+</script>
+</body>
+</html>

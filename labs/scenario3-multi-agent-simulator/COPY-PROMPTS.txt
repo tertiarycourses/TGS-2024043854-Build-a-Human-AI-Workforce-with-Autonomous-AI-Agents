@@ -1,0 +1,15 @@
+SCENARIO 3 ACTIVITY — Run Your First AI Team in the Multi-Agent Simulator
+Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
+========================================================================
+
+[1] PROMPT — Social media team: send this (5 min)  (paste into: Social Media Team simulator · chat box)
+------------------------------------------------------------------------
+Launch of Kopi Kaki's Gula Melaka Cold Brew
+
+[2] PROMPT — Or the customer support team  (paste into: Customer Support Team simulator · chat box)
+------------------------------------------------------------------------
+My order KK-1057 arrived with 3 cans leaking. This is unacceptable!!
+
+[3] PROMPT — Or the animation studio  (paste into: Animation Studio simulator · chat box)
+------------------------------------------------------------------------
+A robot barista learns to make the perfect Gula Melaka Cold Brew

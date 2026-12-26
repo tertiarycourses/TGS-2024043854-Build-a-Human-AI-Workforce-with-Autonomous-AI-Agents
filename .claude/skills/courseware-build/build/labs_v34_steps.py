@@ -41,7 +41,7 @@ def act4(L):
     L["steps"] = [
      S("Copy the team files into your company folder (3 min)", COPY + " souls/ holds one role file per bot: who it is, what it writes and the rules it must never break.",
        expect="souls/ lists rafi, lin, farah, ivy and pixel .SOUL.md files."),
-     S("One prompt: hire the social team and its group chat (12 min)",
+     S("One prompt: hire the social team and its group chat (10 min)",
        "This is the prompt method you will use again for the video team in Activity 5: you describe the team; Mia creates every bot with its role file as its SOUL.md, so you never paste a role file by hand. "
        "Each new bot appears in the Bots tab and says hello in its own Bot Chat; the roster may list a bot by its title (Instagram Writer) but it still answers as Ivy. "
        "If Mia says she cannot make the group chat from chat, right-click Rafi → Manage groups → create 'Kopi Social Team' inline, then add Lin, Farah, Ivy and Pixel the same way (a group holds 2–6 bots). "
@@ -54,13 +54,13 @@ def act4(L):
               "4. Show me the team as one table: name, title, role file, in the group (yes/no). Never post anything publicly.",
        expect="A five-row table. The Bots tab lists the five bots, each with a hello in its Bot Chat, and 'Kopi Social Team · 5 bots'.",
        decide="Check the table: five bots, each with the right role file, all five in Kopi Social Team."),
-     S("Meet your team (5 min)",
+     S("Meet your team (4 min)",
        "Click each bot to open its Bot Chat and check that it answers in its own role. Then click Kopi Social Team → Open chat: the room should list all five members. "
        "In a group, your message starts up to three rounds of bot turns; bots hand work to each other with @name and ask you with @user.",
        where="Hermes Desktop → Bots tab → Rafi (then Lin)",
        prompt="Hi, I'm the founder of Kopi Kaki Co. In two sentences: what is your job on my marketing team, and which files in my Desktop/kopi-kaki folder will you read first?",
        expect="Each bot describes its own role and names AGENTS.md, campaign-brief.md and brand-guide.md."),
-     S("Post the brief and watch them hand off (15 min)",
+     S("Post the brief and watch them hand off (13 min)",
        "One message briefs the whole team. Rafi researches first; the three writers start when Rafi hands off. Watch the room: who speaks, who passes, who asks you.",
        where="Hermes Desktop → Kopi Social Team (group chat)",
        prompt="Team, we launch the Gula Melaka Cold Brew on 1 Mar 2027. Work in Desktop/kopi-kaki and follow AGENTS.md, brand-guide.md and compliance-rules.md.\n"
@@ -68,19 +68,19 @@ def act4(L):
               "@lin write outputs/social/linkedin.md, @farah write outputs/social/facebook.md, @ivy write outputs/social/instagram.md — each from research.md and your own role file.\n"
               "Never post anything. If you are unsure about a fact, ask me with @user.",
        expect="research.md first, then three platform drafts; anything uncertain comes to you as an @user question."),
-     S("Ask Pixel for the images and the gallery (8 min)",
+     S("Ask Pixel for the images and the gallery (6 min)",
        "Pixel makes one image per post with the small image tool in your folder and builds one page that shows every post the way it would look on its platform.",
        where="Hermes Desktop → Kopi Social Team",
        prompt="@pixel make one 1080x1350 image for each of linkedin.md, facebook.md and instagram.md with tools/make_post_image.py (Python from .office-venv), save them in outputs/social/images/, then build outputs/social/gallery.html with one card per platform and open it for me.",
        expect="gallery.html opens: three platform cards, each with its image, copy and hashtags."),
-     S("Review like the founder: APPROVE, EDIT or REJECT (10 min)",
+     S("Review like the founder: APPROVE, EDIT or REJECT (8 min)",
        "Check every post against brand-guide.md and compliance-rules.md: price SGD 6.80, launch 1 Mar 2027, SHIOK20 terms if the code appears, no health or halal claims, no competitor bashing. Send one post back with a concrete edit.",
        where="Hermes Desktop → Kopi Social Team",
        prompt="My decisions:\n- LinkedIn: APPROVE\n- Facebook: EDIT — @farah put the first pop-up date in the first line and cut the post to 80 words\n- Instagram: APPROVE\n"
               "@pixel when Farah is done, refresh the gallery and record every decision with today's date and my reason in outputs/social/approval-log.md.",
        expect="Farah revises; the gallery shows the edited Facebook post; approval-log.md has three rows.",
        decide="Which posts are ready, which need a concrete change; nothing is published."),
-     S("Reflect: team versus one agent (7 min)", "Compare the bots with Mia working alone in Activities 2 and 3.",
+     S("Reflect: team versus one agent (6 min)", "Compare the bots with Mia working alone in Activities 2 and 3.",
        where="Hermes Desktop → Mia (your first session)",
        prompt="Compare today's five-bot group chat with you working alone on Day 1: time to first draft, how different the three posts sound, number of my edits, and coordination overhead. Give me a 5-row table and one recommendation: when should Kopi Kaki use a group of bots, and when one agent?",
        expect="A short evidence-based comparison you can discuss in class."),
@@ -126,7 +126,7 @@ def act5(L):
               "   7 HUMAN: approve the exact video · unassigned · parent 6 · only I complete it\n"
               "3. Show me the agents and the cards (ID, assignee, parents) as two tables. Never publish or post the video anywhere.",
        expect="Two tables: five agents, seven cards with two unassigned HUMAN cards. The agents appear in the Bots tab."),
-     S("Watch the board work (8 min)",
+     S("Watch the board work (15 min)",
        "Open Kanban in the left sidebar and choose the kopi-video board. A card runs only when every parent is done; your HUMAN card holds everything after it. Open a card to read its run history and output.",
        expect="Research runs first, then the script; card 3 (yours) waits."),
      S("Check the research — grounding (5 min)",
@@ -139,7 +139,7 @@ def act5(L):
        where="Hermes Desktop — Mia",
        prompt="I have read outputs/video/script.md and APPROVE it as written. Record my approval with today's date in outputs/video/approvals.md, then complete the 'HUMAN: approve the script' card on the kopi-video board for me.",
        expect="The voice-over and render cards start.", decide="Is every word on screen true, on-brand and allowed?"),
-     S("Production and voice-over (20 min)",
+     S("Production and voice-over (35 min, mostly the team rendering)",
        "The voice-over agent records the narration with Hermes's free text-to-speech; the producer builds the HyperFrames video and adds the narration. Check the real file, not the success message.",
        where="Hermes Desktop — Mia",
        prompt="Check outputs/video/final.mp4 for me: does it exist, what are its width, height and duration, and does it have an audio track? Answer in one line per check.",
@@ -178,7 +178,7 @@ def act6(L):
        "Open Scheduled jobs in the left sidebar and click your Morning email brief. Every job has the same parts: a name, a frequency, the next run, where it delivers, and the prompt it runs. "
        "Pause stops it; Trigger now runs it immediately. The Blueprints list shows ready-made jobs (Weekly review, Competitor news watch, Topic news digest …).",
        expect="You can point to the frequency, the delivery target, the prompt, Pause and Trigger now."),
-     S("Monday 9:00: the week's social drafts (7 min)",
+     S("Monday 9:00: the week's social drafts (6 min)",
        "The job starts the work; you still approve. It writes drafts into a dated folder and tells you on Telegram — it never posts.",
        where=f"Hermes Desktop — Mia, folder {WSF}",
        prompt="Create a scheduled job called 'Weekly social drafts' that runs every Monday at 9:00 Asia/Singapore time and delivers to my Telegram.\n"
@@ -186,7 +186,7 @@ def act6(L):
               "make one image per post with tools/make_post_image.py and a gallery.html. Then message me: 'Drafts ready — reply APPROVE, EDIT or REJECT per post'. Never post or publish anything.\n"
               "Show me the job when it is saved.",
        expect="'Weekly social drafts' appears in Scheduled jobs: every Monday 9:00, delivered to Telegram."),
-     S("Friday 10:00: a new video draft on the board (7 min)",
+     S("Friday 10:00: a new video draft on the board (6 min)",
        "This job does not make the video itself: it starts a new run on the Kanban board, so your two HUMAN gates still hold.",
        where=f"Hermes Desktop — Mia, folder {WSF}",
        prompt="Create a scheduled job called 'Weekly video draft' that runs every Friday at 10:00 Asia/Singapore time and delivers to my Telegram.\n"
@@ -194,10 +194,10 @@ def act6(L):
               "Message me when the script is waiting for my approval. Nothing is rendered before I approve the script; nothing is published.\n"
               "Show me the job when it is saved.",
        expect="'Weekly video draft' appears in Scheduled jobs: every Friday 10:00."),
-     S("Test both now with Trigger now (8 min)",
+     S("Test both now with Trigger now (6 min)",
        "Do not wait until Monday. In Scheduled jobs open each job and click Trigger now. Check Telegram, the new dated folder in outputs/social/weekly/ and the new cards on the kopi-video board.",
        expect="Two Telegram messages; a dated drafts folder with three posts and a gallery; new kopi-video cards waiting at your HUMAN gate."),
-     S("Log it and stay in control (5 min)",
+     S("Log it and stay in control (4 min)",
        "Automation you cannot see is automation you cannot trust. Record what each job does, then pause the video job after class so it does not spend model credits while nobody is watching.",
        where="Hermes Desktop — Mia",
        prompt="Write outputs/automation/cron-log.md: one row per scheduled job with name, schedule, what the test run produced, model time used, and what still needs my approval. Then list my scheduled jobs with their next run time.",
@@ -214,12 +214,12 @@ def act6(L):
     L["challenge"] = "Use the Competitor news watch blueprint for Kopi Kaki's six competitors. What should the job do when it finds a price cut: alert you, or draft a response for your approval?"
 
 # ---------------------------------------------------------------- v3.11 · Topic 3 group activity · three multi-agent simulators
-SIM = "https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/"
-SIM_SOCIAL = ("Launch posts for the Gula Melaka Cold Brew at Kopi Kaki's Tiong Bahru flagship, 1 Mar 2027, SGD 6.80, #ShiokColdBrew. "
-              "Audience: office workers nearby.")
+SIM = "https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/"
+# Demo mode builds its posts from a short topic: a long brief with dates and prices comes back garbled (run on the live page, 26 Dec 2026).
+SIM_SOCIAL = "Launch of Kopi Kaki's Gula Melaka Cold Brew"
 SIM_SUPPORT = ("Hi, I pre-ordered 3 Gula Melaka Cold Brews on the app for pick-up at Tiong Bahru on 1 Mar but I was charged twice. "
                "Can I get a refund for the extra charge?")
-SIM_ANIM = "A 30-second animated short: a kopi cup robot learns to make the perfect Gula Melaka Cold Brew for the Tiong Bahru opening."
+SIM_ANIM = "A robot barista learns to make the perfect Gula Melaka Cold Brew"
 
 def group_sims(L):
     L["prereq"] = ["A laptop browser (Chrome, Edge or Safari); nothing to install",
@@ -231,23 +231,23 @@ def group_sims(L):
        "Farah and Ivy write the LinkedIn, Facebook and Instagram posts in parallel while Pixel designs the visuals. Each robot's status chip shows Working, Done or Waiting for you.",
        where="Social Media Team simulator · chat box", prompt=SIM_SOCIAL,
        expect="Three platform mock-ups, research notes with sources, then Approve / Request changes / Reject.",
-       decide="The trainer asks for one change (a shorter Instagram caption): only Ivy and Pixel rerun."),
+       decide="The trainer asks for one change (a shorter Instagram caption): only Ivy reruns."),
      S("Open your group's simulator (2 min)",
        f"Scan the QR code on the slide or open {SIM} and pick your group's card. Demo mode is on by default: it needs no key and works on slow Wi-Fi. "
        "Every robot is one agent with a name, a role and its own rules; the coordinator is the hub."),
-     S("Group 1 · Social media marketing team (10 min)",
+     S("All three groups run now (10 min) · Group 1: social media marketing team",
        "Run Mia's team on your own angle: change the audience (students, tourists, families) and compare the three posts with the demo run.",
        where="Social Media Team simulator · chat box",
-       prompt="Launch posts for the Gula Melaka Cold Brew at Kopi Kaki's Tiong Bahru flagship, 1 Mar 2027, SGD 6.80, #ShiokColdBrew. Audience: [students / tourists / families].",
-       expect="Three platform posts written for your audience, with visuals, waiting for your decision.",
+       prompt="Launch of Kopi Kaki's Gula Melaka Cold Brew for [students / tourists / families]",
+       expect="Three platform posts with visuals, waiting for your decision. Look for what is missing: no price and no opening date, because nobody told the team.",
        decide="Approve one post, request a change to another, reject the third. Who reruns each time?"),
-     S("Group 2 · Customer support team (10 min)",
+     S("At the same time · Group 2: customer support team",
        "Tara the triage coordinator routes the ticket; Kai, the knowledge-base agent, finds the policy (a small RAG search you can see); the specialists draft; "
        "Joy checks the tone; a refund or an angry customer comes to you.",
        where="Customer Support Team simulator · chat box", prompt=SIM_SUPPORT,
        expect="A drafted reply, the routing decision, the policy it cites and the priority; you Approve, Edit or Escalate.",
-       decide="Would you send this reply as is? What must a human always check before a refund goes out?"),
-     S("Group 3 · Animation studio team (10 min)",
+       decide="Would you send this reply as is? Compare it with the ticket: the customer was charged twice, but the Demo reply talks about damaged goods. Which of the four failures is that?"),
+     S("At the same time · Group 3: animation studio team",
        "Remy the director hands your idea to Quill (script), Sketch (storyboard), Coco (characters), Echo (sound), Flip (animation) and Splice (editing). When they finish, the short plays in the page.",
        where="Animation Studio simulator · chat box", prompt=SIM_ANIM,
        expect="A script, storyboard panels, a character sheet, then the animated short with captions (play, pause, replay)."),
@@ -255,8 +255,10 @@ def group_sims(L):
        "As a group, write notes.md: the coordinator, the specialists, who worked in parallel and where you approved. Then pick ONE of the four failure modes "
        "(wrong split, misread intent, wrong assignment, wrong context) that could hit your team on a real job, and the guard that would catch it.",
        expect="notes.md with one named failure point and one guard."),
-     S("Report back (1 minute per group)",
-       "One speaker per group: what the team did, the riskiest hand-off you saw, and the guard you would add. Then everyone votes in the live poll."),
+     S("Report back (3 min, one per group)",
+       "One speaker per group: what the team did, the riskiest hand-off you saw, and the guard you would add."),
+     S("Vote in the live poll (5 min)",
+       "Scan the QR code on the poll slide with your phone: will humans and AI agents work as one team in your workplace by 2027? Vote, then tell the person beside you why."),
     ]
     L["verify"] = ["Your group's simulator ran to the approval step", "You captured the team mid-run with two or more robots working",
                    "notes.md names the coordinator, the parallel agents, the human decision, one failure point and its guard"]
@@ -295,6 +297,24 @@ EPISODE_PROMPT = (
     "Dialogue: '[YES. This is my biggest dream.]'\n"
     "On-screen text: '[Gula Melaka Cold Brew · from 1 Mar]'\n"
     "Style: cinematic, warm Singapore daylight, natural colour. No other brands, no health claims.")
+# Story B (v3.13, from the ITE edition): a job redesign instead of the product launch
+JOB_SET_PROMPT = (
+    "Create a character set of [name, role]: [age, look, hair, clothes].\n"
+    "One image, three panels on a plain light grey background:\n"
+    "1. Full body from the neck down, WITHOUT the head, front view.\n"
+    "2. Full body from the back.\n"
+    "3. A close-up of the face, front view.\n"
+    "Same clothes and colours in all three panels. A fictional person. No text.")
+JOB_EPISODES_PROMPT = (
+    "Create episode [1] of 5 of the micro-drama '[The Receptionist Who Runs the Front Desk Team]': vertical 9:16, about 10 seconds, in a [Singapore clinic].\n"
+    "Use the two attached character sets, [name] and [their manager]: same faces, hair and clothes in every episode.\n"
+    "The five episodes, make only the one I ask for:\n"
+    "Ep 1: [name] at work today, buried in [the routine task the agent will take].\n"
+    "Ep 2: the manager says an AI agent will do [that task] from now on; [name] looks worried.\n"
+    "Ep 3: [name] sets the goal and checks the agent's work: [the decision they now own].\n"
+    "Ep 4: the agent gets one case wrong; [name] catches it.\n"
+    "Ep 5: [name] shows the result to the team and signs it off.\n"
+    "Open with a hook in the first 2 seconds and end on a twist. Fictional people only, no company names or logos.")
 DEMO_EPISODES = [   # (title, hook, build-up, twist) — the trainer's demo story, v3.11
     ("The Arrival", "Uncle Tan, 78, steps out at Changi with an old suitcase.", "A young taxi driver asks why he came.",
      "“To find the biggest dream of my life.”"),
@@ -318,11 +338,11 @@ def bonus(L, raw):
        "TWIST that makes people watch the next one. The series has the same shape: episode 1 hooks, the middle episodes build up, the last one twists. "
        "Demo story: Uncle Tan flies into Singapore to find the biggest dream of his life. A million dollars? NO. A big house? NO. A luxury car? NO. "
        "A Gula Melaka Cold Brew at Kopi Kaki? YES. To see the format, watch The $500 Dinner Date (Cortexa Films, YouTube Shorts): https://www.youtube.com/shorts/HY3TKF94IW8 and name its hook, build-up and twist."),
-     S("Write the storyboard (10 min)", "Use the demo premise or your own. Keep 4 to 7 episodes. Read every row before you film: cut anything that breaks the brief.",
+     S("Write the storyboard (12 min)", "Use the demo premise or your own. Keep 4 to 7 episodes. Read every row before you film: cut anything that breaks the brief.",
        where="Meta Muse chat (attach campaign-brief.md if your app accepts files)", prompt=STORYBOARD_PROMPT,
        expect="A table: one row per episode, each with a hook, a build-up, a twist, a line of dialogue and short on-screen text.",
        decide="Does every twist make you want the next episode? Are the date, price and place right?"),
-     S("Make the character set (8 min)",
+     S("Make the character set (10 min)",
        "Run the prompt once per recurring character (Uncle Tan, and the barista if you use one). Save each image: you attach it to every episode.",
        where="Meta Muse chat", prompt=CHARSET_PROMPT,
        expect="One image with three panels: body without the head, the back, a close-up of the face."),
@@ -332,8 +352,18 @@ def bonus(L, raw):
        where="Meta Muse chat, character set attached", prompt=EPISODE_PROMPT,
        expect="4 to 7 clips with the same face, hair and clothes in each.",
        decide="Same person in every clip? Any wrong fact, logo or claim on screen? Regenerate that episode only."),
+     S("Story B, instead of step 3: two character sets for a job redesign",
+       "Rather film a job than a drink? Pick a job you know, such as a receptionist, an accounts clerk or a recruiter, and invent the person who does it. "
+       "Run this prompt twice: once for that person, once for their manager. Your storyboard is the five-episode list in the next prompt.",
+       where="Meta Muse chat", prompt=JOB_SET_PROMPT,
+       expect="Two images, three panels each: the person whose job changes, and their manager."),
+     S("Story B, instead of step 4: film the job changing hands",
+       "Attach both character sets, fill the [ ] and generate. Change the episode number and run it again until you have all five.",
+       where="Meta Muse chat, both character sets attached", prompt=JOB_EPISODES_PROMPT,
+       expect="Five clips that take one person from doing the routine to owning the result.",
+       decide="Which task did the agent take, and which decision did your character keep? If a viewer cannot tell, film episode 3 again."),
      S("Review and share (5 min)",
-       "Play the episodes in order. Check the price (SGD 6.80), the date (1 Mar 2027) and the place (Tiong Bahru) against campaign-brief.md, and that nothing claims health benefits. "
+       "Play the episodes in order. Check the price (SGD 6.80), the date (1 Mar 2027) and the place (Tiong Bahru) against campaign-brief.md, and that nothing claims health benefits. Story B: check that no real person, company or logo appears. "
        "Share as YouTube Unlisted or a shared folder with your team. If the video tool runs out of time, share the storyboard and the character set instead."),
      S("Premiere and vote (5 min)",
        "Each team plays its episodes in order on the big screen (about 1 minute per team). Then everyone votes twice: "
@@ -348,7 +378,7 @@ def bonus(L, raw):
     L["verify"] = ["storyboard.md has 4 to 7 episodes, each with a hook, a build-up and a twist",
                    "A character set with three panels for every recurring character",
                    "Every episode was made with the set attached; the hero looks the same throughout",
-                   "Every on-screen fact matches campaign-brief.md; no health or halal claims",
+                   "Every on-screen fact matches campaign-brief.md; no health or halal claims (Story B: no real people, companies or logos)",
                    "Your team played its episodes and the class voted on story (Q1) and video (Q2) in the premiere poll"]
     L["trouble"] = [("The face changes between clips", "Attach the character set to every episode and repeat the look in words (hair, clothes, suitcase)."),
                     ("One long clip instead of an episode", "Ask for one episode per prompt, about 10 seconds."),

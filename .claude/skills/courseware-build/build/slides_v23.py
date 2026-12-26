@@ -106,9 +106,9 @@ def cta(D,label,url,y=6.08,icon_name='download'):
  return b
 
 WHATSAPP='https://wa.me/message/YMQB2CFYVGL3I1'
-def whatsapp_try(D):
+def whatsapp_try(D,kick='Topic 1 · Scenario 2 activity · 5 min'):
  """Scenario 2, live: every learner messages the same Tertiary Infotech Academy WhatsApp Business account."""
- s=D.new();header(D,s,'Topic 1 · Try Scenario 2 now','Scan It: One WhatsApp Account, the Whole Room Chatting',
+ s=D.new();header(D,s,kick,'Scan It: One WhatsApp Account, the Whole Room Chatting',
   'Everyone here messages the same Tertiary Infotech Academy account at once. That is Scenario 2 in your pocket.')
  x,y,w,h=picture(s,t1a('whatsapp-qr.png'),.6,2.25,maxw=3.9,maxh=3.7)
  t=text(s,.6,y+h+.12,3.9,.26,'No camera? Click: wa.me/message/YMQB2CFYVGL3I1',10,TEAL,align='c',autofit=False);t.text_frame.paragraphs[0].runs[0].hyperlink.address=WHATSAPP
@@ -126,8 +126,8 @@ def whatsapp_try(D):
 
 MUSE_WEB='https://muse.ai/';MUSE_CODE='H1KWDZ'
 def muse_invite(D,kick):
- """Activity 1A: everyone joins Muse on the web and redeems the trainer's invite code."""
- s=D.new();header(D,s,kick,'Activity 1A · Join Meta Muse and Claim 1 Billion Tokens',
+ """Scenario 1 activity (was Activity 1A until v3.12): everyone joins Muse on the web and redeems the trainer's invite code."""
+ s=D.new();header(D,s,kick,'Join Meta Muse and Claim 1 Billion Tokens',
   'Sign in with Facebook, key in your trainer’s code within 48 hours, and you both get 1 billion Muse tokens.')
  picture(s,t1a('muse-invite.png'),.6,2.2,maxw=3.45,maxh=4.0)
  rx,rw=4.45,8.25
@@ -143,7 +143,7 @@ def muse_invite(D,kick):
  text(s,rx+.35,5.3,4.2,.8,MUSE_CODE,44,ACC,bold=True,font=MONO,autofit=False,anchor='m')
  t=text(s,rx+4.7,5.12,3.3,.9,'muse.ai\nclick to open',20,WHITE,bold=True,font=SERIF,align='r',autofit=False)
  t.click_action.hyperlink.address=MUSE_WEB   # shape-level link keeps the white text styling
- tip(D,s,'Next, connect Gmail and Google Calendar in Settings → Connectors. Keep retrieve-only access and approve every send.',y=6.35)
+ tip(D,s,'Joined already? Help the person next to you. The next slide has the video prompt, and Muse works on it while you wait.',y=6.35)
  tag(D,'CASE',MUSE_WEB+' ; Muse in-app Invite friends card, 30 Oct 2026');return s
 
 def dots_setup(D,kick):
@@ -154,7 +154,7 @@ def dots_setup(D,kick):
  card(s,.6,top,3.7,bot-top,fill=CHAR);text(s,.85,top+.14,3.2,.32,'DO YOU HAVE DOTS?',12,ACC,bold=True,autofit=False)
  for i,(ic,ti,de) in enumerate([('check','Pro · Business Premium','Rolling out now; your first dot is included.'),
    ('building','Enterprise · Edu · Healthcare','Beta, once your workspace admin turns it on.'),
-   ('clock','Free · Go · Plus','Not in the launch rollout. Watch the demo; your Muse from 1A does the lab.')]):
+   ('clock','Free · Go · Plus','Not in the launch rollout. Watch the demo; your Muse does the lab.')]):
   yy=top+.6+i*1.1;icon(s,ic,.85,yy+.02,.42,fill=ACC if i==0 else PANEL)
   text(s,1.4,yy-.04,2.8,.32,ti,13,WHITE,bold=True,font=SERIF,minpt=10.5,autofit=False)
   text(s,1.4,yy+.28,2.8,.75,de,11,SOFT,minpt=9)
@@ -287,11 +287,11 @@ def illustrated(D,k,title,steps,img,tipt,source):
  picture(s,t1a(img),6.1,top,frame=True,maxw=6.6,maxh=bot-top)
  tip(D,s,tipt,y=6.32);tag(D,'ARCH',source);return s
 
-def topic1(D,C,mark):
- """Topic 1 narration: what agents are -> how they work -> where people decide -> where they are used
- -> the always-on agents (one briefing slide each) -> Lab 1 (1A Muse invite, 1B Dots) (the topic ends with its lab)."""
+def topic1(D,C,mark,acts=None):
+ """Topic 1 narration: what agents are -> how they work -> where people decide -> five collaboration scenarios, each of the first four
+ followed by its activity (v3.13, slides_v313.acts) -> use cases -> the always-on agents (one briefing slide each) -> Lab 1."""
  mark('t1a')
- section(D,'Topic 1',C.TOPICS[0]['title'],['Brief history and what an agent is','Under the hood: how agents work','AI does the work; humans decide','Five collaboration scenarios','Use cases and the Big Five always-on agents','Activity 1 · Join Muse, set up a dot'])
+ section(D,'Topic 1',C.TOPICS[0]['title'],['Brief history and what an agent is','Under the hood: how agents work','AI does the work; humans decide','Five collaboration scenarios','Use cases and the Big Five always-on agents','Activity 1 · Your CEO assistant: Muse or a dot'])
  timeline(D,'Topic 1 · Brief history','From Rules to Learning to Action',[
  ('Rules','1950s–80s','Explicit rules and expert systems.'),('Learning','1990s–2010s','Patterns learned from examples.'),('Language','2017–2023','Transformers and chat interfaces.'),('Action','2024 onward','Tool use, feedback and goal-directed work.')],foot='These approaches coexist. A modern agent still uses ordinary software, rules and databases.');tag(D,'MODEL','Attention Is All You Need 2017; ReAct 2022')
  timeline(D,'Topic 1 · Brief history','2023 → 2026: Four Engineering Lenses',[
@@ -312,13 +312,15 @@ def topic1(D,C,mark):
  ('Personal assistant','calendar',['Organises YOUR day: email, schedule, travel.','Success: a source-checked brief and useful draft.','You decide priorities and approve commitments.']),
  ('Digital worker','briefcase',['Performs a BUSINESS role: analyst, coder, bookkeeper.','Success: verified work products and a review trail.','A named owner accepts the result and exceptions.']),tipt='These are work roles, not two different kinds of language model.');tag(D,'MODEL','IBM; BULDRR job-fit framing; course design')
  # Five collaboration scenarios (Scenario 2 is followed by a live WhatsApp try-it): from one person and one agent to agents working across companies.
+ mark('sc1')
  scenario(D,1,'One Human, One AI Agent','Your own chief of staff that never clocks off',
   'One person, one always-on agent. It works through your inbox and calendar overnight and has a brief, a clash and a draft waiting before you wake up.',
-  [('sparkles','Always-on personal assistants','OpenAI Dots, Meta Muse, Grok Bot, Claude Duet and Manus Cue: the Big Five you meet later today.'),
-   ('phone','A morning brief on your phone','Your Hermes agent reads Gmail and sends an 8:00 inbox summary to Telegram before you open your laptop (Activity 2).'),
+  [('sparkles','Always-on personal assistants','OpenAI Dots, Meta Muse, Grok Bot, Claude Duet and Manus Cue: the Big Five you meet before lunch.'),
+   ('phone','A morning brief on your phone','Your Hermes agent reads Gmail and sends an 8:00 inbox summary to Telegram before you open your laptop (Topic 2 setup lab).'),
    ('calendar','A guard on your calendar','It spots the double-booking before you say yes, like the weekend clash in the real chat on the right.')],
   'pattern1.jpg','p1-assistant-chat.png','Real example · names blurred',use='Personal assistant',
   tipt='Let it read your inbox and calendar, but keep the Send button: it drafts, you commit.')
+ acts['SC1']();mark('sc2')
  scenario(D,2,'Multiple Humans, One AI Agent','One chatbot answers every customer at once',
   'Put one agent on the front line and every customer gets an answer, even at 2 am. It clears the routine questions and hands the tricky ones to a person.',
   [('chat','A WhatsApp Business chatbot','Tertiary Infotech Academy answers course questions on one WhatsApp account. You try it on the next slide.'),
@@ -327,7 +329,8 @@ def topic1(D,C,mark):
   'pattern2.jpg','p2-group-chat.png','Real example · names blurred',use='Chatbot & customer service',
   tipt='Give every chatbot an exit: when it cannot answer, it says so and passes the chat to a person.')
  tag(D,'CASE','https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/')
- whatsapp_try(D)
+ acts['SC2']()
+ mark('sc3')
  scenario(D,3,'One Human, Multiple AI Agents','One founder, a whole AI staff',
   'You are the only human on the payroll. Specialist agents do the jobs a startup would hire for, in parallel, while you approve the hand-offs.',
   [('users','A launch team in one group chat','Five named Hermes bots research and write the LinkedIn, Facebook and Instagram posts: Kopi Kaki in Activity 4.'),
@@ -335,12 +338,14 @@ def topic1(D,C,mark):
    ('film','A YouTube channel with no staff','Six Hermes profiles run a channel from research to upload, shown on the right.')],
   'pattern3.jpg','p3-hermes-profiles.png','Real example · Hermes profiles',use='One-person company',
   tipt='One-person does not mean no oversight: you are the Board, and every spend and every post waits for your yes.')
+ acts['SC3']();mark('sc4')
  scenario(D,4,'Multiple Humans, Multiple AI Agents','When a whole organisation runs on agents',
   'Many people, each building and running their own agents, all pointed at shared goals. This is where agents stop being a gadget and become part of the workforce.',
   [('hospital','Singapore public healthcare','80,000+ staff have built 12,000+ AgentSea agents and shared 300+ for colleagues to reuse.'),
    ('flask','Stanford’s virtual biotech','A research team directs 37,000 AI scientist agents across drug-discovery divisions.'),
-   ('kanban','Your department’s shared board','Every card has a human owner and an agent assignee: Day 2 at team scale.')],
+   ('org','Kopi Kaki in LahLah OPC','Four people and six AI agents on one org chart and one board. You staff it in the next 30 minutes.')],
   'pattern4.jpg',tipt='Scale needs governance: named owners, permissions for each role and an audit trail.')
+ acts['SC4']();mark('sc5')
  scenario(D,5,'Inter-Company Collaboration','Your agent negotiates with their agent',
   'Agents start working across the company wall. A buyer’s agent requests quotes, a supplier’s agent checks stock and replies, and people on both sides sign off.',
   [('mail','Agents with their own inbox','Each Grok Bot gets its own @mail.grokbot.com address: an email from another company can start its routine.'),
@@ -364,6 +369,7 @@ def topic1(D,C,mark):
  illustrated(D,'Topic 1 · Future collaboration','Humanoid + Human: A Bounded Physical Task',[
  ('eye','Sense','The robot observes the authorised room and the resident it is helping.'),('brain','Plan','It proposes one bounded task, such as handing over water or a walking aid.'),('user','Authorise','A caregiver confirms the task and keeps the stop control.'),('check','Verify','The caregiver checks the hand-off, the resident’s response and recovery behaviour.')],
  'humanoid-elderly-care.jpg','Prospective design for elderly care. Manufacturer demos are not proof of safe deployment in homes or care facilities.','https://deepmind.google/models/gemini-robotics/')
+ acts['FUTURE']()   # v3.13: four animated visuals, routine -> one-person company -> agent identity -> policies as code
  mark('t1b')
  timeline(D,'Topic 1 · Deployment evolution','OpenClaw → Hermes → Hosted Personal Agents',[
  ('OpenClaw','Configurable harness','Local/server tools and channels.'),('Hermes Agent','Desktop + skills','Local workflow, memory and reusable procedures.'),('Hosted agents','Managed cloud','Dots, Muse, Duet, Grok Bot and Cue.'),('Your choice','Work + control','Access, oversight, cost and data boundaries.')],foot='A teaching progression in deployment choices, not corporate lineage or a claim one product replaced another.');tag(D,'ARCH','Official OpenClaw, Hermes, Meta, Anthropic, xAI and OpenAI docs')
@@ -375,7 +381,7 @@ def topic1(D,C,mark):
  ('Grok Bot','Approval settings; shared cloud logins across bots','Check your plan’s access'),
  ('Duet','Approval before sensitive actions; some actions disallowed','US Pro/Max waitlist preview'),
  ('Cue','Per-agent permissions, wallet budget, review boundaries','Early access; free with invite code')],colw=[1.6,6.3,4.2],size=13,sub='Same always-on idea, different guard-rails. One briefing slide per agent follows, with its official source.',tipt='No universal winner. Verify your current account, region, connector and action controls before delegating.');tag(D,'MODEL',ARTICLE+' ; '+DUET+' ; '+NEWS+' ; '+GROK+' ; '+DOTS);source(D,ARTICLE,'Comparison reference: BULDRR · click to read')
- brief(D,'Meta Muse','Meta · available in Singapore since 27 Oct 2026 · Activity 1A: everyone joins with the trainer’s invite code',[
+ brief(D,'Meta Muse','Meta · available in Singapore since 27 Oct 2026 · the assistant you joined in the Scenario 1 activity',[
   ('check','Does the work','Manages email, coordinates schedules and turns long-term goals into action plans.'),
   ('plug','Connected apps','Gmail, Google Calendar and Instagram; Singapore partners such as Grab, Shopee and Singapore Airlines are rolling out.'),
   ('shield','Asks before acting','Checks with you before sending an email or making a purchase; retrieve-only connectors available.'),

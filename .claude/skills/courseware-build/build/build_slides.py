@@ -75,13 +75,17 @@ cards(D, "Housekeeping", "Ground Rules", [
     ("Stay hands-on", "Follow along with every lab.", "tool")], cols=3, bottom=5.9)
 
 s = D.new(); header(D, s, "Roadmap", "Course Outline", "You are the founder of Kopi Kaki Co. Three topics of agents help you start it; a bonus topic tells the launch as a micro-drama.")
+OUTLINE = [["How an agent works: model, harness, tools, loop", "Four team-ups tried on the spot: Muse video, WhatsApp, simulator, LahLah OPC", "The Big Five always-on agents", "Activity 1 · Your CEO assistant"],
+           ["Hermes Desktop, a model and a Telegram bot", "Tools, skills, Gmail and scheduled jobs", "Activity 2 · Kopi Kaki website", "Activity 3 · Pitch deck (PP Task 2)"],
+           ["Hub-and-spoke teams and four ways they fail", "Group activity · Simulators", "Activity 4 · Five social bots", "Activity 5 · Kanban video team (PP Task 3)", "Activity 6 · Content crons", "AI security, RAG, evaluation"],
+           ["Hook, build-up, twist in every episode", "One storyboard, one character set", "Demo: Uncle Tan's Biggest Dream", "The class votes on story and video"]]   # short on purpose: the full items sit on the section slides
 for i, tp in enumerate(C.TOPICS + [C.BONUS]):
     x = 0.6 + i * 3.08; bonus = tp is C.BONUS
     card(s, x, 2.45, 2.9, 4.35, fill=CHAR if bonus else WHITE)
     circle(s, x + 0.25, 2.65, 0.58, ACC); text(s, x + 0.25, 2.65, 0.58, 0.58, "B" if bonus else str(tp["num"]), 18, WHITE, bold=True, font=SERIF, align="c", anchor="m", autofit=False)
     text(s, x + 0.95, 2.72, 1.85, 0.45, "BONUS · OPTIONAL" if bonus else f"TOPIC {tp['num']}", 10, ACC, bold=True, autofit=False)
     text(s, x + 0.25, 3.35, 2.45, 1.05, tp["short"] if not bonus else "Micro-drama with Meta Muse", 15, WHITE if bonus else INK, bold=True, font=SERIF, minpt=11)
-    text(s, x + 0.25, 4.4, 2.5, 2.3, "\n".join("•  " + it for it in tp["items"]), 10.5, SOFT if bonus else MUTED, lh=1.18, minpt=8.5)
+    text(s, x + 0.25, 4.4, 2.5, 2.3, "\n".join("•  " + it for it in OUTLINE[i]), 12, SOFT if bonus else MUTED, lh=1.15, minpt=11)
 
 cards(D, "What you'll achieve", "Learning Outcomes", [
     ("LO1 · Analyse AI applications", C.LEARNING_OUTCOMES[0].split(": ", 1)[1], "search"),
@@ -96,19 +100,24 @@ table(D, "What you'll achieve", "Learning Units, Topics and Labs", ["LU", "Learn
 for day in (1, 2):
     rows_ = [(f"{a}–{b}", t, "Assess" if lu == "ASSESS" else (lu or "—")) for a, b, m, k, t, lu in C.SCHEDULE[day]]
     table(D, "Roadmap", f"Lesson Plan — Day {day} (9:30 AM – 6:30 PM)", ["Time", "Session", "LU"], rows_,
-          colw=[1.5, 9.7, 0.9], size=10.5 if day == 1 else 9.5, bottom=None if day == 1 else 6.35)
+          colw=[1.5, 9.7, 0.9], size=10 if day == 1 else 9.5, bottom=6.35)
 
-s = D.new(); header(D, s, "Roadmap · Hands-on", "Six Activities, a Group Simulator Run and a Bonus, One Startup Story",
-                    "Day 1: one AI employee builds your website and deck. Day 2: simulators, bots, a Kanban team, crons, then a micro-drama.")
-for i, L in enumerate(LABS):   # v3.11: nine labs in a 5 x 2 grid
-    r, c = divmod(i, 5); x = 0.6 + c * 2.44; y = 2.3 + r * 2.07
+s = D.new(); header(D, s, "Roadmap · Hands-on", "Thirteen Hands-On Runs, One Startup Story",
+                    "Day 1 morning: try four ways people and agents team up. Then six activities start Kopi Kaki Co., with a group run and a bonus.")
+for i, L in enumerate([L for L in LABS if L["code"].startswith("SC")]):   # v3.13: the four scenario activities, one strip
+    x = 0.6 + i * 3.05
+    card(s, x, 2.28, 2.93, 0.86, fill=K.ACC_D, shadow=False); icon(s, L["icon"], x + 0.13, 2.49, 0.44, fill=WHITE, glyph=K.ACC_D)
+    text(s, x + 0.68, 2.33, 2.2, 0.26, f"SCENARIO {i + 1}  ·  {L['minutes']} MIN", 9, WHITE, bold=True, autofit=False)
+    text(s, x + 0.68, 2.58, 2.2, 0.5, L["short"], 13, WHITE, bold=True, font=SERIF, minpt=10)
+for i, L in enumerate([L for L in LABS if not L["code"].startswith("SC")]):   # nine labs in a 5 x 2 grid
+    r, c = divmod(i, 5); x = 0.6 + c * 2.44; y = 3.28 + r * 1.62
     dark = L["day"] == 2
-    card(s, x, y, 2.3, 1.97, fill=CHAR if dark else WHITE)
-    text(s, x + 0.15, y + 0.14, 2.05, 0.3, f"{L['label'].upper()}  ·  DAY {L['day']}", 9, ACC, bold=True, autofit=False)
-    icon(s, L["icon"], x + 0.15, y + 0.5, 0.44, fill=ACC if dark else TEAL)
-    text(s, x + 0.68, y + 0.5, 1.5, 0.55, L["short"], 12.5, WHITE if dark else INK, bold=True, font=SERIF, minpt=9.5, lh=1.0)
-    text(s, x + 0.15, y + 1.12, 2.02, 0.78, L["paradigm"], 9.5, SOFT if dark else MUTED, minpt=8, lh=1.05)
-tip(D, s, "PP evidence: Task 1 = Lab 1 Muse/Dots · Task 2 = Lab 3 Hermes PPT · Task 3 = Lab 5 Kanban + video. The bonus is optional.", y=6.5)
+    card(s, x, y, 2.3, 1.53, fill=CHAR if dark else WHITE)
+    text(s, x + 0.15, y + 0.08, 2.05, 0.3, f"{L['label'].upper()}  ·  DAY {L['day']}", 9, ACC, bold=True, autofit=False)
+    icon(s, L["icon"], x + 0.15, y + 0.4, 0.42, fill=ACC if dark else TEAL)
+    text(s, x + 0.68, y + 0.37, 1.55, 0.5, L["short"], 12.5, WHITE if dark else INK, bold=True, font=SERIF, minpt=9.5, lh=1.0)
+    text(s, x + 0.15, y + 0.92, 2.02, 0.56, L["paradigm"], 9.5, SOFT if dark else MUTED, minpt=8, lh=1.05)
+tip(D, s, "PP evidence: Task 1 = Lab 1 Muse/Dots · Task 2 = Lab 3 Hermes PPT · Task 3 = Lab 5 Kanban + video. The bonus is optional.", y=6.6)
 
 s = D.new(); header(D, s, "Roadmap · Hands-on", "Lab Materials & the Lab Prompts Page",
                     "Everything you need is in the course repo: instructions PDF, mock data, skills and copy-ready prompts for every lab.")
@@ -185,7 +194,7 @@ def prompts_button(s, L):
     from pptx.enum.shapes import MSO_SHAPE as _S
     b = K.box(s, 8.45, 0.14, 4.3, 0.56, fill=K.ACC_D, line=K.WHITE, lw=2.0, shape=_S.ROUNDED_RECTANGLE, radius=0.5, shadow=True)
     b.click_action.hyperlink.address = prompts_link(L)
-    t = text(s, 8.45, 0.14, 4.3, 0.56, f"▶  COPY THE PROMPTS  ·  lab {L['code']}", 15, K.WHITE, bold=True, align="c", anchor="m", autofit=False)
+    t = text(s, 8.45, 0.14, 4.3, 0.56, f"▶  COPY THE PROMPTS  ·  " + ("scenario " + L["code"][2:] if L["code"].startswith("SC") else "lab " + L["code"]), 15, K.WHITE, bold=True, align="c", anchor="m", autofit=False)
     t.click_action.hyperlink.address = prompts_link(L)
 def lab_block(L, n_prompts=2):
     kick = ("Bonus topic" if L["topic"] == 4 else f"Topic {L['topic']}") + f" · {L['label']}"
@@ -216,17 +225,18 @@ def _cmd(L, kick, title, idx, side):
     prompt(D, kick, title, st["cmd"], side=side, label="TERMINAL  ·  copy from the Lab Prompts page")
 
 # --- Lab-specific concept / screenshot slides
-LAB_EXTRAS["01"] = [lambda L,k: V23.muse_invite(D,k), lambda L,k: V23.dots_setup(D,k), lambda L,k: V23.wispr(D,k)]   # Activity 1A / 1B visual slides
+LAB_EXTRAS["01"] = [lambda L,k: V23.dots_setup(D,k), lambda L,k: V23.wispr(D,k)]   # Activity 1B / 1C visual slides (Muse sign-up moved to the Scenario 1 activity in v3.13)
 
 U.swda(D)
-V23.topic1(D,C,mark)
-lab_block(LABS[0])   # Topic 1 ends with its lab (CEO assistant)
+import slides_v313 as SC
+LAB = {L["code"]: L for L in LABS}
+V23.topic1(D,C,mark,SC.acts(D, C, LAB, prompts_button, prompts_link, mark))
+lab_block(LAB["01"])   # Topic 1 ends with its lab (CEO assistant)
 mark("lab1end")
 for k in ("activity", "demo", "consolidation"): mark(k)   # legacy FG keys; v2.6 maps no slides to them
 
 # ====================================================================== TOPIC 2 · YOUR FIRST AI EMPLOYEE
 import slides_v34 as V34, slides_v34_t2 as T2
-LAB = {L["code"]: L for L in LABS}
 T2S = {**U.office(D), **V23.office_extra(D)}   # reuse two reviewed concept slides (skill correction; content vs layout errors)
 mark("t2")
 T2.open_(D, C)
@@ -269,13 +279,14 @@ mark("t3sum"); N.topic3_summary(D)   # v3.12 QA: Topic 3 ends on its summary sli
 # ====================================================================== BONUS · MICRO-DRAMA WITH META MUSE (optional; v3.11 replaces Paperclip)
 N.bonus_open(D, C, mark); N.example_short(D); N.watch_series(D); N.beats(D); N.demo_storyboard(D); N.character_set(D)
 lab_block(LAB["B"], 3)   # intro, flow and the storyboard, character set and episode prompts
+N.job_redesign(D)   # v3.13: Story B from the ITE edition, a job redesign as a micro-drama
 N.premiere_vote(D, C)   # v3.12: the class votes for the best series (live poll, room C.VOTE_CODE)
 mark("bonusend")
 
 mark("wrap")
 section(D, "Wrap-up", "Course Summary & Next Steps", ["What you can now do", "Assessment", "Digital attendance"])
 cards(D, "Wrap-up", "Summary & Q&A", [
-    ("Topic 1", "An always-on CEO assistant checked your schedule and drafted your email; the harness and the human make agents reliable.", "brain"),
+    ("Topic 1", "You tried four ways people and agents team up: a Muse video for a friend, WhatsApp, a simulated team and your own LahLah OPC office. Then an always-on assistant checked your schedule.", "brain"),
     ("Topic 2", "One Hermes agent — Mia — got a model, Telegram, voice, tools, skills, web search, Gmail and a schedule, all from one app, then built the website and the pitch deck.", "robot"),
     ("Topic 3", "Five bots, hired by one prompt, wrote the posts in a group chat, a Kanban team made the video, and crons now start both every week; you approved everything. A group ran three simulated AI teams and named where each could fail. Bonus: the launch became a micro-drama.", "building"),
     ("Your workforce", "Decide per task: agent, agent team or human — and where the human approves.", "handshake")],
@@ -297,7 +308,7 @@ for i, (ic, t, d, dark) in enumerate([
     text(s, x + 0.35, 3.1, 5.3, 2.1, d, 14.5, SOFT if dark else MUTED, lh=1.25)
 tip(D, s, "Take the Assessment digital attendance and submit your answers on the LMS at https://lms-tms.tertiaryinfotech.com/.", y=5.7)
 flow(D, "Assessment", "Assessment Flow", ASSESS_FLOW, sub="On assessment day, follow these five steps in order.")
-s = D.new(dark=True); header(D, s, "Before you go", "Certification, TRAQOM Survey & Digital Attendance")
+s = D.new(dark=True); header(D, s, "Before you go", "Certification, TRAQOM Survey & Digital Attendance (Mandatory)")
 card(s, 0.6, 1.95, 6.0, 4.3, fill=K.PANEL, shadow=False); icon(s, "clipboard", 0.9, 2.25, 0.6)
 text(s, 1.65, 2.3, 4.7, 0.5, "TRAQOM Survey (mandatory)", 18, WHITE, bold=True, font=SERIF)
 text(s, 0.95, 3.15, 5.4, 2.9, "Complete the certification & TRAQOM survey to receive your certificate.\n\nScan the TRAQOM QR code on the LMS.", 15, SOFT, lh=1.25)

@@ -135,6 +135,9 @@ def assets(L, ddir):
         p = root / rel; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(text, encoding="utf-8"); files.append(rel)
     if code == "01":
         files += pack_2026.assets(dict(L, num=1), ddir)
+    if code == "SC4":
+        import opc_team
+        put("kopi-kaki-workforce.json", opc_team.TEAM_JSON)
     if code == "S2":
         name, desc, steps = EMAIL_SKILL
         put(f"skills/{name}/SKILL.md", f"---\nname: {name}\ndescription: {desc}\n---\n# {name}\n\n{steps}\n")
@@ -173,5 +176,7 @@ def assets(L, ddir):
         put("micro-drama-prompts.md", "# Bonus · Micro-drama with Meta Muse\n\n## Demo storyboard: Uncle Tan's Biggest Dream\n\n"
             "| Ep | Title | Hook | Build-up | Twist |\n|---|---|---|---|---|\n" + rows +
             "\n\n## 1. Storyboard prompt\n\n" + _st.STORYBOARD_PROMPT + "\n\n## 2. Character set prompt (one per recurring character)\n\n" + _st.CHARSET_PROMPT +
-            "\n\n## 3. Episode prompt (one per episode, character set attached)\n\n" + _st.EPISODE_PROMPT + "\n")
+            "\n\n## 3. Episode prompt (one per episode, character set attached)\n\n" + _st.EPISODE_PROMPT +
+            "\n\n# Story B · Film a job redesign instead\n\n## Character set prompt (run it twice: the person and their manager)\n\n" + _st.JOB_SET_PROMPT +
+            "\n\n## Episode prompt (one per episode, both character sets attached)\n\n" + _st.JOB_EPISODES_PROMPT + "\n")
     return files

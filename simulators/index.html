@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Human–AI Collaboration · Multi-Agent Simulators</title>
+<meta name="description" content="Three animated multi-agent simulators (social media marketing, customer support, animation studio) that show how a human briefs a coordinator agent, a permanent team of named AI agents does the work, and the human approves.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🤖%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/sim.css">
+<style>
+  body{overflow-y:auto}
+  .wrap{max-width:1180px;margin:0 auto;padding:18px 22px 40px}
+  .hero{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:center;margin:8px 0 18px}
+  .hero h1{font-size:2.3em;line-height:1.1;margin:6px 0 10px}
+  .hero p{font-size:1.06em;color:#3a3833;margin:0 0 10px}
+  .links a{display:inline-block;margin-right:14px;font-weight:600}
+  .flow{display:flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 12px;justify-content:space-between}
+  .flow .st{text-align:center;font-size:.78em;color:var(--grey);width:92px}
+  .flow .st b{display:block;color:var(--ink);font-family:var(--serif);font-size:1.15em}
+  .flow .ic{width:62px;height:66px;margin:0 auto}
+  .flow .ic svg{width:100%;height:100%}
+  .flow .arr{color:var(--orange);font-size:1.4em;animation:nudge 1.4s ease-in-out infinite}
+  @keyframes nudge{50%{transform:translateX(4px)}}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:10px 0 26px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:var(--ink);transition:transform .2s,box-shadow .2s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(0,0,0,.12)}
+  .preview{height:200px;position:relative;background:linear-gradient(#FAF9F5,#F1ECE0);border-bottom:1px solid var(--line);display:flex;align-items:flex-end;justify-content:center;gap:0;padding:0 0 10px;overflow:hidden}
+  .preview::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(33,32,28,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(33,32,28,.05) 1px,transparent 1px);background-size:22px 22px}
+  .preview .node{position:relative;transform:none;width:68px;flex:0 0 68px;left:auto;top:auto}
+  .preview .node .av{width:64px;height:70px}
+  .preview .node .ring{width:72px;height:72px;-webkit-mask:radial-gradient(circle,transparent 32px,#000 33px);mask:radial-gradient(circle,transparent 32px,#000 33px)}
+  .preview .node.coord .av{width:86px;height:92px}
+  .preview .node.coord .ring{width:94px;height:94px;-webkit-mask:radial-gradient(circle,transparent 43px,#000 44px);mask:radial-gradient(circle,transparent 43px,#000 44px)}
+  .preview .node.coord{width:90px;flex:0 0 90px}
+  .preview .nm{font-size:.82em}
+  .preview .chip{font-size:.6em;min-width:0;padding:1px 6px;white-space:nowrap}
+  .preview .tick,.preview .warn{bottom:8px;width:20px;height:20px;line-height:20px;font-size:12px}
+  .card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .card h2{font-size:1.32em}
+  .card .num{font-size:.7em;font-weight:800;letter-spacing:.1em;color:var(--orange);text-transform:uppercase}
+  .card p{margin:0;color:#3a3833;font-size:.95em}
+  .card .team{font-size:.82em;color:var(--grey)}
+  .card .go{margin-top:auto;align-self:flex-start}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .box h3{font-size:1.15em;margin-bottom:6px}
+  .box ul{margin:6px 0 0;padding-left:18px}.box li{margin:4px 0}
+  .keybox{max-width:none}
+  @media (max-width:980px){.hero,.two{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.flow{flex-wrap:wrap;justify-content:center}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="back" href="../index.html">← Course page</a>
+  <div class="titles"><div class="kicker">Build a Human–AI Workforce with Autonomous AI Agents · Topics 1 and 3</div><h1>Multi-Agent Simulators</h1></div>
+  <div class="controls"><a class="btn" href="../prompts/">Lab prompts</a></div>
+</header>
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <div class="kicker">See human–AI collaboration happen</div>
+      <h1>Brief one coordinator. Watch a whole AI team get to work.</h1>
+      <p>You send a request in a chat. The <b>coordinator agent</b> plans the work and briefs a <b>permanent team of named AI agents</b>. Each robot shows what it is doing right now: thinking, working, handing off. Nothing goes out until <b>you approve it</b>.</p>
+      <p>Run any simulator in <b>Demo mode</b> (no key, works offline), or switch to <b>Live</b> to make every agent a real Claude call with your own Anthropic API key.</p>
+      <div class="links"><a href="social-media.html">Social media team →</a><a href="customer-support.html">Support team →</a><a href="animation.html">Animation studio →</a></div>
+    </div>
+    <div class="flow" aria-label="How it works">
+      <div class="st"><div class="ic" id="f-you"></div><b>You</b>send the request</div><span class="arr">→</span>
+      <div class="st"><div class="ic" id="f-coord"></div><b>Coordinator</b>plans and briefs</div><span class="arr">→</span>
+      <div class="st"><div class="ic" id="f-team"></div><b>The team</b>works in parallel</div><span class="arr">→</span>
+      <div class="st"><div class="ic" id="f-ok"></div><b>You</b>approve or change</div>
+    </div>
+  </section>
+
+  <section class="cards" id="cards"></section>
+
+  <section class="two">
+    <div class="box">
+      <h3>What to look for</h3>
+      <ul>
+        <li><b>Hub and spoke:</b> every brief and every deliverable passes through the coordinator (watch the packets fly).</li>
+        <li><b>Parallel vs sequential:</b> independent agents work at the same time; an agent that needs a teammate's output waits for it.</li>
+        <li><b>Only the right agents:</b> in the support team the coordinator calls only the specialists a ticket needs.</li>
+        <li><b>Human in the loop:</b> approve, request changes (only the affected agents redo their part) or reject. Refunds above S$30 and angry customers always reach you.</li>
+        <li><b>Grounding:</b> the support team's knowledge-base agent quotes the policy it used (RAG); the researcher flags claims to verify.</li>
+      </ul>
+    </div>
+    <div class="box" id="keyhost"></div>
+  </section>
+</div>
+<footer class="foot">© Tertiary Infotech Academy Pte Ltd · Build a Human–AI Workforce with Autonomous AI Agents · training simulators, not production systems</footer>
+
+<script type="module">
+  import { robotSVG, humanSVG } from "./assets/robots.js";
+  import { keyBox, esc } from "./assets/engine.js";
+  import social from "./assets/teams/social.js";
+  import support from "./assets/teams/support.js";
+  import animation from "./assets/teams/animation.js";
+
+  keyBox(document.getElementById("keyhost"));
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const nodeHTML = (a, coord) => `<div class="node idle${coord ? " coord" : ""}" style="--c:${a.color}"><div class="av"><div class="ring" style="--p:65"></div>${robotSVG(a.look, a.color)}<div class="think"><i></i><i></i><i></i></div><div class="tick">✓</div><div class="warn">!</div></div><div class="plate"><div class="nm">${esc(a.name)}</div><span class="chip">Idle</span></div></div>`;
+
+  document.getElementById("f-you").innerHTML = humanSVG(62);
+  document.getElementById("f-coord").innerHTML = robotSVG(social.coordinator.look, social.coordinator.color);
+  document.getElementById("f-team").innerHTML = robotSVG(support.agents[0].look, support.agents[0].color);
+  document.getElementById("f-ok").innerHTML = humanSVG(62);
+
+  const teams = [
+    [social, "social-media.html", "Topic research, platform posts and post visuals, written in parallel and designed to match.", "Mia (coordinator) · Rafi · Lin · Farah · Ivy · Pixel"],
+    [support, "customer-support.html", "Triage, a policy knowledge base (RAG), an order database and a QA check, with a clear path to a human.", "Tara (triage) · Kai · Omar · Dex · Joy"],
+    [animation, "animation.html", "From a one-line pitch to a 20-second animated short you can play, with voice-over.", "Remy (director) · Quill · Coco · Sketch · Echo · Flip · Splice"],
+  ];
+  const cards = document.getElementById("cards");
+  teams.forEach(([t, href, blurb, crew], i) => {
+    const pick = [t.agents[0], t.agents[1], t.coordinator, t.agents[2], t.agents[3]].filter(Boolean);
+    cards.insertAdjacentHTML("beforeend", `<a class="card" href="${href}"><div class="preview" data-i="${i}">${pick.map(a => nodeHTML(a, a === t.coordinator)).join("")}</div>
+      <div class="body"><div class="num">Simulator ${i + 1}</div><h2>${esc(t.title)}</h2><p>${esc(blurb)}</p><div class="team">Permanent team · ${esc(crew)}</div><span class="btn primary go">Open simulator →</span></div></a>`);
+  });
+  // cycle the preview robots through their states so the cards feel alive
+  const STATES = [["thinking", "Thinking…"], ["working", "Working"], ["working", "Working"], ["done", "Done ✓"], ["idle", "Idle"], ["waiting", "Your turn"]];
+  const all = ["idle", "thinking", "working", "done", "waiting", "receiving", "handoff"];
+  function tick() {
+    document.querySelectorAll(".preview .node").forEach((n, k) => {
+      const [s, l] = STATES[(Math.floor(Date.now() / 1700) + k * 5) % STATES.length];
+      all.forEach(x => n.classList.remove(x)); n.classList.add(s);
+      n.querySelector(".chip").textContent = l;
+      n.style.setProperty("--p", 20 + (k * 17) % 70);
+    });
+  }
+  tick(); if (!reduced) setInterval(tick, 1700);
+</script>
+</body>
+</html>

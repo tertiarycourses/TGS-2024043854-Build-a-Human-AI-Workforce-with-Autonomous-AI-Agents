@@ -16,7 +16,7 @@ SOURCES = [
  ("Firecrawl pricing (free 1,000 credits/month)", "https://www.firecrawl.dev/pricing"),
  ("skills.sh — the open agent-skills directory", "https://skills.sh/"),
  ("HyperFrames", "https://github.com/heygen-com/hyperframes"), ("Remotion agent skills", "https://github.com/remotion-dev/skills"),
- ("Manim Community", "https://www.manim.community/"), ("Meta AI (Muse)", "https://www.meta.ai/"), ("Multi-agent simulators", "https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/"),
+ ("Manim Community", "https://www.manim.community/"), ("Meta AI (Muse)", "https://www.meta.ai/"), ("Multi-agent simulators", "https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/"),
 ]
 
 COPY_DATA = ("In Finder (Mac) or File Explorer (Windows), open this lab's data folder from the unzipped course files, select everything, "
@@ -35,12 +35,12 @@ def setup(L, raw):
        "Open labs/setup02-hermes-first-ai-employee/data, select everything and drag it into the new kopi-kaki folder. "
        "This folder is your company: AGENTS.md inside it tells every agent who Kopi Kaki is and the rules.",
        expect=f"{WSF} holds AGENTS.md, brand-guide.md, campaign-brief.md, the reviews and competitor files and skills/."),
-     S("Install Hermes Desktop (10 min)",
+     S("Install Hermes Desktop (15 min)",
        "Download the installer from hermes-agent.nousresearch.com/desktop: Hermes-Setup.dmg (Mac, Apple Silicon) or Hermes-Setup.exe (Windows), and run it like any app. "
        "On first run choose 'Choose provider later' (you pick the brain in the next step) and the Basic layout. "
        "Then open Settings → About → Version & updates: it should say you are running the latest version.",
        expect="Hermes Desktop opens; Version & updates shows 'You're running the latest version'."),
-     S("Give Mia a brain: choose your model (10 min)",
+     S("Give Mia a brain: choose your model (15 min)",
        "The model is the agent's brain. Pick ONE route. "
        "This class (recommended): your ChatGPT Plus plan. Settings → Model → Main model → Provider: 'ChatGPT or Codex Subscription' → sign in with your ChatGPT account → pick the model → Apply. "
        "Free: click Sign in next to Nous in the status bar at the bottom of the window and create a free Nous Portal account, then Settings → Model → Provider: Nous Portal → Upstage Solar Mini 4 (FREE). "
@@ -48,22 +48,22 @@ def setup(L, raw):
        where="Hermes Desktop — New session",
        prompt="Say hello in one line as Mia, Kopi Kaki's first AI employee, and tell me which model you are running on.",
        expect="A one-line reply that names the model."),
-     S("Hand Mia the company rulebook and meet her (5 min)",
+     S("Hand Mia the company rulebook and meet her (10 min)",
        f"Start a New session. In the chat box click + (left of Ask anything) → Folder… and choose {WSF}: that hands Mia the company files, including AGENTS.md, the company rulebook. "
        "Then send this prompt. Do the same in every new session: + → Folder… → kopi-kaki, then 'Read AGENTS.md in the attached folder and follow it for this session.' Tip: type @ to point at one file, e.g. @AGENTS.md.",
        where=f"Hermes Desktop — New session",
        prompt="You are Mia, the first AI employee of Kopi Kaki Co. Read AGENTS.md and campaign-brief.md in the attached folder and follow AGENTS.md for this session. In five bullets: who we are, what we launch and when, the price, our KPIs, and the three rules you must never break.",
        expect="Five correct bullets: startup, Gula Melaka Cold Brew on 1 Mar 2027, SGD 6.80, the KPIs and the rules."),
-     S("Let Mia set up her own toolbox (3 min)",
+     S("Let Mia set up her own toolbox (5 min)",
        "Later labs need a few Python libraries (for slides, spreadsheets and images). You do not type any commands: Mia installs them for you and reports back.",
        where=f"Hermes Desktop — Mia, folder {WSF}",
        prompt="Prepare this folder for the next labs: create a Python virtual environment called .office-venv here and install python-pptx, openpyxl and Pillow into it. Do not change anything outside this folder. Then tell me in two lines what you installed and whether it works.",
        expect="Mia confirms .office-venv exists with python-pptx, openpyxl and Pillow."),
-     S("Put Mia on Telegram: the quick way (5 min)",
+     S("Put Mia on Telegram: the quick way (10 min)",
        "Left sidebar → Messaging → Telegram → Quick setup → Create with QR. Scan the code with the Telegram app on your phone, or open the link on this computer (it expires in 30 minutes), and confirm in Telegram. "
        "Hermes creates the bot and detects your Telegram user ID. Switch Telegram to Enabled and click Save changes.",
        expect="Telegram shows Connected and you are the only approved user. Send 'hi' to your bot — Mia replies. Then send /sethome in that chat so scheduled results arrive there."),
-     S("Or the manual way: create the bot with BotFather (10 min)",
+     S("Or the manual way: create the bot with BotFather (use instead of step 6)",
        "Use this if the QR code does not work, or to see what it does for you. "
        "Step 1 — talk to BotFather: open Telegram, search for BotFather (look for the blue verification tick), tap Start and send /newbot. "
        "Step 2 — name your bot: a display name (e.g. Mia · Kopi Kaki), then a unique username ending in bot or _bot (e.g. kopikaki_mia_bot); if it is taken, BotFather asks for another. "
@@ -74,7 +74,7 @@ def setup(L, raw):
        "Settings → Voice. Speech to text: switch it on (Live Transcription shows your words as you speak). Text to speech: provider Edge (free, no key), pick a voice such as en-US-AriaNeural, and switch on Read Responses Aloud. "
        "Then use the microphone in the chat and ask Mia a question out loud. Wispr Flow from Activity 1C works here too.",
        expect="Mia hears your question and reads her answer aloud."),
-     S("Check Mia's tools (5 min)",
+     S("Check Mia's tools (10 min)",
        "Capabilities → Tools shows every toolset Mia can use: web, files, terminal, browser, images, voice, schedules and more. Switch on only what the job needs (Principle 2: permission control). "
        "Mia uses the terminal tool for you — that is how she installed the toolbox — so you never have to.",
        where="Hermes Desktop — Mia",
@@ -104,7 +104,7 @@ def setup(L, raw):
        where="Hermes Desktop — Mia",
        prompt="Draft a reply to the supplier tasting email confirming Thursday 3 pm at the Tiong Bahru flagship. Show me the exact To, Subject and Body. Wait for my SEND. After I say SEND, send it once with the Gmail connector to the trainer-approved test address and confirm it is in Sent.",
        expect="One sent message — nothing sent before your SEND.", decide="Approve the exact recipient, subject and body."),
-     S("Schedule the daily 8:00 email summary (10 min)",
+     S("Schedule the daily 8:00 email summary (15 min)",
        "A scheduled job (cron) makes Mia start work without being asked. Open Scheduled jobs and look at the Blueprints (Morning briefing, Important-mail monitor …). "
        "Then create your own by asking Mia. Finally open the job in Scheduled jobs and click Trigger now to test it — do not wait until tomorrow.",
        where="Hermes Desktop — Mia",
@@ -139,7 +139,7 @@ def act2(L):
        where="Hermes Desktop — Mia",
        prompt="Install these two skills from skills.sh for yourself: frontend-design from github.com/anthropics/skills and web-design-guidelines from github.com/vercel-labs/agent-skills. Read each SKILL.md first and tell me whether it runs any scripts. Then confirm both are installed and available.",
        expect="Both skills installed and listed in Capabilities → Skills."),
-     S("Brief Mia like a design agency (15 min)",
+     S("Brief Mia like a design agency (18 min)",
        "Start a New session in your kopi-kaki folder so the new skills load.",
        where=f"Hermes Desktop — Mia, folder {WSF}",
        prompt="Use the frontend-design and web-design-guidelines skills. Build the Kopi Kaki Co. one-page website from website-brief.md.\n"
@@ -175,7 +175,7 @@ def act3(L):
        prompt="install the kopi pitch deck skill from skills/kopi-pitch-deck in this folder. Read its SKILL.md first and tell me in two lines what it makes you do. Then confirm it is available, and check that python-pptx works in .office-venv.",
        expect="'Installed and verified the kopi-pitch-deck skill … readiness status available' and python-pptx works."),
      S("Optional: compare with a hub PPT skill (3 min)", "Hermes's skills hub also has a general PowerPoint skill. Search 'pptx' in Capabilities → Skills, read it, and install it if you want to compare."),
-     S("Brief the deck (15 min)", "Start a New session in your kopi-kaki folder. This is the run you will screenshot for PP Task 2.",
+     S("Brief the deck (18 min)", "Start a New session in your kopi-kaki folder. This is the run you will screenshot for PP Task 2.",
        where=f"Hermes Desktop — Mia, folder {WSF}",
        prompt="Use the kopi-pitch-deck skill and python-pptx (from .office-venv in this folder). Build the Kopi Kaki Co. pitch deck for Friday's meeting with a bank relationship manager.\n"
               "- 8-10 slides: title · the problem · Gula Melaka Cold Brew (SGD 6.80, from 1 Mar 2027) · proof from the 60 pop-up tasting reviews (average rating and top themes with review IDs) · market and the 6 competitors · launch plan 15 Feb-14 Mar #ShiokColdBrew · KPIs (2,500 pre-orders, 8% engagement, 40,000 views) · budget SGD 15,000 · the ask (I will fill in the amount).\n"
@@ -186,7 +186,7 @@ def act3(L):
      S("Check it: content errors and layout errors (8 min)",
        "Open the deck Mia opened (or double-click it in outputs/deck/). Content error = a wrong or unsourced number. Layout error = clipped, overlapping or unreadable text. "
        "Check three numbers against the source files yourself and click the chart to confirm it is editable."),
-     S("One revision, then approve (8 min)", "Ask for a concrete, testable change, then approve the deck.",
+     S("One revision, then approve (10 min)", "Ask for a concrete, testable change, then approve the deck.",
        where="Hermes Desktop — Mia",
        prompt="Revise the deck: (1) make slide 2's headline state the problem in one sentence; (2) on the reviews slide show the average rating as one big number with the review count; (3) the ask slide: 'SGD 50,000 working capital for the Tiong Bahru flagship'. Re-check every slide, add the changes to qa-report.md, and summarise what changed.",
        expect="Updated PPTX and qa-report.md.", decide="Are the numbers right and the story convincing? Approve or ask for one more change."),

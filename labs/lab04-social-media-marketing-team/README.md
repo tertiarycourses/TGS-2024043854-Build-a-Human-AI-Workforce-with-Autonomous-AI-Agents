@@ -1,6 +1,6 @@
 # Lab 4 — Activity 4 — Your Social Media Team: Five Bots in One Group Chat
 
-**Day 2 · Topic 3 · 60 min · Multiple named bots in one group chat · LO2**
+**Day 2 · Topic 3 · 50 min · Multiple named bots in one group chat · LO2**
 
 > One prompt to Mia hires five named bots, each with its own role file, and puts them in one group chat. Post one brief: they hand off by @mention; you approve every post.
 
@@ -36,24 +36,24 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 
 | File | What it is |
 |---|---|
-| `AGENTS.md` | Company rulebook: attach this folder with + → Folder… and tell Mia to follow it |
-| `brand-guide.md` | Brand voice, colours, platform formats |
-| `campaign-brief.md` | Gula Melaka Cold Brew campaign brief (offer, KPIs, timeline) |
-| `compliance-rules.md` | C1–C10 brand-safety and escalation rules |
-| `product-catalogue.csv` | 12 products and prices |
-| `competitors.csv` | 6 fictional competitors |
-| `customer-reviews.csv` | 60 synthetic customer reviews |
-| `social-comments.csv` | 20 social comments incl. complaints, legal, PII, spam |
-| `skills/kopi-brand-voice/SKILL.md` | Agent skill (SKILL.md) |
-| `assets/brand-palette.png` | Brand image asset |
-| `assets/cold-brew-product-card.png` | Brand image asset |
-| `assets/kopi-kaki-logo.png` | Brand image asset |
-| `souls/rafi.SOUL.md` | Role + rules for one studio profile |
-| `souls/lin.SOUL.md` | Role + rules for one studio profile |
-| `souls/farah.SOUL.md` | Role + rules for one studio profile |
-| `souls/ivy.SOUL.md` | Role + rules for one studio profile |
-| `souls/pixel.SOUL.md` | Role + rules for one studio profile |
-| `tools/make_post_image.py` | Offline on-brand image tool (Pillow) |
+| [`AGENTS.md`](data/AGENTS.md) | Company rulebook: attach this folder with + → Folder… and tell Mia to follow it |
+| [`brand-guide.md`](data/brand-guide.md) | Brand voice, colours, platform formats |
+| [`campaign-brief.md`](data/campaign-brief.md) | Gula Melaka Cold Brew campaign brief (offer, KPIs, timeline) |
+| [`compliance-rules.md`](data/compliance-rules.md) | C1–C10 brand-safety and escalation rules |
+| [`product-catalogue.csv`](data/product-catalogue.csv) | 12 products and prices |
+| [`competitors.csv`](data/competitors.csv) | 6 fictional competitors |
+| [`customer-reviews.csv`](data/customer-reviews.csv) | 60 synthetic customer reviews |
+| [`social-comments.csv`](data/social-comments.csv) | 20 social comments incl. complaints, legal, PII, spam |
+| [`skills/kopi-brand-voice/SKILL.md`](data/skills/kopi-brand-voice/SKILL.md) | Agent skill (SKILL.md) |
+| [`assets/brand-palette.png`](data/assets/brand-palette.png) | Brand image asset |
+| [`assets/cold-brew-product-card.png`](data/assets/cold-brew-product-card.png) | Brand image asset |
+| [`assets/kopi-kaki-logo.png`](data/assets/kopi-kaki-logo.png) | Brand image asset |
+| [`souls/rafi.SOUL.md`](data/souls/rafi.SOUL.md) | Role + rules for one studio profile |
+| [`souls/lin.SOUL.md`](data/souls/lin.SOUL.md) | Role + rules for one studio profile |
+| [`souls/farah.SOUL.md`](data/souls/farah.SOUL.md) | Role + rules for one studio profile |
+| [`souls/ivy.SOUL.md`](data/souls/ivy.SOUL.md) | Role + rules for one studio profile |
+| [`souls/pixel.SOUL.md`](data/souls/pixel.SOUL.md) | Role + rules for one studio profile |
+| [`tools/make_post_image.py`](data/tools/make_post_image.py) | Offline on-brand image tool (Pillow) |
 
 _All company data in this lab (Kopi Kaki Co., people, reviews, comments, metrics, competitors) is fictional and generated for training._
 
@@ -66,7 +66,7 @@ In Finder (Mac) or File Explorer (Windows), open this lab's data folder from the
 
 ✓ **Expected:** souls/ lists rafi, lin, farah, ivy and pixel .SOUL.md files.
 
-### 2. One prompt: hire the social team and its group chat (12 min)
+### 2. One prompt: hire the social team and its group chat (10 min)
 This is the prompt method you will use again for the video team in Activity 5: you describe the team; Mia creates every bot with its role file as its SOUL.md, so you never paste a role file by hand. Each new bot appears in the Bots tab and says hello in its own Bot Chat; the roster may list a bot by its title (Instagram Writer) but it still answers as Ivy. If Mia says she cannot make the group chat from chat, right-click Rafi → Manage groups → create 'Kopi Social Team' inline, then add Lin, Farah, Ivy and Pixel the same way (a group holds 2–6 bots). If a bot says it has no model, open Settings → Providers → Accounts, click that bot under 'Applies to' and sign in with ChatGPT or Codex Subscription: sign-ins are not copied to new bots.
 
 **Prompt** — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
@@ -86,7 +86,7 @@ Hire my social media team as five bots and put them in one group chat. Workspace
 
 ✓ **Expected:** A five-row table. The Bots tab lists the five bots, each with a hello in its Bot Chat, and 'Kopi Social Team · 5 bots'.
 
-### 3. Meet your team (5 min)
+### 3. Meet your team (4 min)
 Click each bot to open its Bot Chat and check that it answers in its own role. Then click Kopi Social Team → Open chat: the room should list all five members. In a group, your message starts up to three rounds of bot turns; bots hand work to each other with @name and ask you with @user.
 
 **Prompt** — paste into *Hermes Desktop → Bots tab → Rafi (then Lin)*:
@@ -97,7 +97,7 @@ Hi, I'm the founder of Kopi Kaki Co. In two sentences: what is your job on my ma
 
 ✓ **Expected:** Each bot describes its own role and names AGENTS.md, campaign-brief.md and brand-guide.md.
 
-### 4. Post the brief and watch them hand off (15 min)
+### 4. Post the brief and watch them hand off (13 min)
 One message briefs the whole team. Rafi researches first; the three writers start when Rafi hands off. Watch the room: who speaks, who passes, who asks you.
 
 **Prompt** — paste into *Hermes Desktop → Kopi Social Team (group chat)*:
@@ -111,7 +111,7 @@ Never post anything. If you are unsure about a fact, ask me with @user.
 
 ✓ **Expected:** research.md first, then three platform drafts; anything uncertain comes to you as an @user question.
 
-### 5. Ask Pixel for the images and the gallery (8 min)
+### 5. Ask Pixel for the images and the gallery (6 min)
 Pixel makes one image per post with the small image tool in your folder and builds one page that shows every post the way it would look on its platform.
 
 **Prompt** — paste into *Hermes Desktop → Kopi Social Team*:
@@ -122,7 +122,7 @@ Pixel makes one image per post with the small image tool in your folder and buil
 
 ✓ **Expected:** gallery.html opens: three platform cards, each with its image, copy and hashtags.
 
-### 6. Review like the founder: APPROVE, EDIT or REJECT (10 min)
+### 6. Review like the founder: APPROVE, EDIT or REJECT (8 min)
 Check every post against brand-guide.md and compliance-rules.md: price SGD 6.80, launch 1 Mar 2027, SHIOK20 terms if the code appears, no health or halal claims, no competitor bashing. Send one post back with a concrete edit.
 
 **Prompt** — paste into *Hermes Desktop → Kopi Social Team*:
@@ -137,7 +137,7 @@ My decisions:
 
 ✓ **Expected:** Farah revises; the gallery shows the edited Facebook post; approval-log.md has three rows.
 
-### 7. Reflect: team versus one agent (7 min)
+### 7. Reflect: team versus one agent (6 min)
 Compare the bots with Mia working alone in Activities 2 and 3.
 
 **Prompt** — paste into *Hermes Desktop → Mia (your first session)*:

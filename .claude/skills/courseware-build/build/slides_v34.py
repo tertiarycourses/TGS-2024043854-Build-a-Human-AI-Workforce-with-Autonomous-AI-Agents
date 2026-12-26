@@ -231,7 +231,7 @@ def video_team(D):
         text(s, x + .1, 3.6, w - .2, .45, t, 14.5, WHITE if human else INK, bold=True, font=SERIF, align='c', minpt=10)
         text(s, x + .1, 4.1, w - .2, 1.0, d, 11.5, LIGHT if human else MUTED, align='c', minpt=9)
         if i < len(steps) - 1: line(s, x + w + .01, 3.95, x + w + gap - .01, 3.95, ACC, 1.5, arrow=True)
-    text(s, .6, 5.6, 12.1, .7, 'The reviewer sends you a link (http://localhost:8765/final.mp4) and the file’s SHA-256. Your approval belongs to that exact file: change one frame and it needs a new review.', 14, MUTED, minpt=11)
+    text(s, .6, 5.6, 12.1, .7, 'The reviewer sends you a review link that opens on your own computer, plus the file’s SHA-256. Your approval belongs to that exact file: change one frame and it needs a new review.', 14, MUTED, minpt=11)
     tag(D, 'ARCH', HK + ' ; ' + HF)
 
 # ---------------------------------------------------------------- grounding / RAG (WA K2) — before Activity 5
@@ -305,7 +305,7 @@ def security(D):
            ('Traceability', 'What happened', 'Log every prompt, tool call and change so actions can be audited, explained and rolled back.'),
            ('Right-Sized Models', 'Not the most powerful', 'Do not use the most powerful model by default — the smallest model that does the job has less autonomy and risk.')],
           'In Hermes: a read-only Gmail connector, a Telegram approved-users list, @user questions in group chats, HUMAN Kanban cards, file fingerprints, a smaller model per bot.')
-    tag(D, 'POLICY', 'Same five principles as TGS-2025052468 Agentic AI Applications with Claude Code (slide 75)')
+    tag(D, 'POLICY', 'Walk each principle through one Kopi Kaki agent: what Mia may read, what she may send, who approves')
 
 # ====================================================================== Bonus · Paperclip
 def bonus(D, C, mark):

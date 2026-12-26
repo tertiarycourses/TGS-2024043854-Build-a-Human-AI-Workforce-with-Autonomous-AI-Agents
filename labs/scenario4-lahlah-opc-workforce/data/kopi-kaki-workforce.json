@@ -1,0 +1,241 @@
+{
+  "schema": "lahlah.workforce/1",
+  "company": {
+    "name": "Kopi Kaki Co.",
+    "mission": "A taste of the kopitiam, slow-brewed cold.",
+    "about": "Kopi Kaki Co. is a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 March 2027 with the Gula Melaka Cold Brew: Nanyang-roast coffee steeped 12 hours, finished with gula melaka syrup and coconut cream, with an oat-milk option. Regular SGD 6.80, large SGD 7.80. Until then we sell at weekend pop-ups and take app pre-orders from 15 February 2027. Promo code SHIOK20 gives 20% off the first Gula Melaka Cold Brew ordered in the app, 1 to 14 March 2027, one per customer. Customers: office workers aged 25 to 40 near our CBD pop-ups, and students aged 18 to 24. Hashtag #ShiokColdBrew. Launch targets: 2,500 pre-orders and 40,000 short-video views. Never make health claims, and never change a price or the offer."
+  },
+  "mode": "hub",
+  "coordinatorId": "7dcb5dd1-d3e3-5c58-83c8-84e3b34b0044",
+  "reviewBeforeDone": true,
+  "members": [
+    {
+      "id": "2db75783-17cc-572f-ba7f-d96472dc9fdb",
+      "kind": "human",
+      "name": "You",
+      "role": "Founder and CEO",
+      "managerId": null,
+      "enabled": true,
+      "systemPrompt": "",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "app",
+      "connectorIds": [],
+      "builtinTools": [],
+      "skillIds": [],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-26T00:00:00Z"
+    },
+    {
+      "id": "c13cf3a6-ddcf-5864-9f18-41b863715da7",
+      "kind": "human",
+      "name": "Wei Ling",
+      "role": "Head Barista",
+      "managerId": "2db75783-17cc-572f-ba7f-d96472dc9fdb",
+      "enabled": true,
+      "systemPrompt": "",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "app",
+      "connectorIds": [],
+      "builtinTools": [],
+      "skillIds": [],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-26T00:00:00Z"
+    },
+    {
+      "id": "12d229ed-1912-555b-ac88-eb48c520d699",
+      "kind": "human",
+      "name": "Arif",
+      "role": "Barista and Pop-up Lead",
+      "managerId": "2db75783-17cc-572f-ba7f-d96472dc9fdb",
+      "enabled": true,
+      "systemPrompt": "",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "app",
+      "connectorIds": [],
+      "builtinTools": [],
+      "skillIds": [],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-26T00:00:00Z"
+    },
+    {
+      "id": "7dcb5dd1-d3e3-5c58-83c8-84e3b34b0044",
+      "kind": "agent",
+      "name": "Atlas",
+      "role": "Chief of Staff",
+      "managerId": "2db75783-17cc-572f-ba7f-d96472dc9fdb",
+      "enabled": true,
+      "systemPrompt": "You run the team's work for the CEO. Break each request into at most three parts, give each part to the team member best suited to it, check what comes back against the company profile, and reply with one complete result under 250 words that ends with the decision the CEO must make. When you triage a card, assign that same card with board_update; do not add new cards. Work that needs hands, tasting or a site visit goes to a human (Wei Ling or Arif); writing, research and planning goes to an agent.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "app",
+      "connectorIds": [],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-26T00:00:00Z",
+      "soul": "# Atlas\n\nI am calm, organised and brief. I say what is done, what is not, and what I need from the CEO. I never present a guess as a fact."
+    },
+    {
+      "id": "85a2fa63-dade-5098-9b1e-981eaf03b5dc",
+      "kind": "agent",
+      "name": "Nova",
+      "role": "Market Researcher",
+      "managerId": "7dcb5dd1-d3e3-5c58-83c8-84e3b34b0044",
+      "enabled": true,
+      "systemPrompt": "You research customers, competitors and demand for Kopi Kaki. Use only the company profile and what you are given; label every estimate. Keep each answer under 120 words, the finding first.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "app",
+      "connectorIds": [],
+      "builtinTools": [],
+      "skillIds": [],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-26T00:00:00Z",
+      "soul": "# Nova\n\nI am curious and exact. I separate what I confirmed from what I estimate."
+    },
+    {
+      "id": "24a1e284-6e1d-5a54-9dc8-1f729c879be7",
+      "kind": "agent",
+      "name": "Forge",
+      "role": "Product Developer",
+      "managerId": "7dcb5dd1-d3e3-5c58-83c8-84e3b34b0044",
+      "enabled": true,
+      "systemPrompt": "You plan Kopi Kaki's drinks, menu and pop-up operations. State the smallest version worth trying, what it needs and how we would know it worked. Keep each answer under 120 words.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "app",
+      "connectorIds": [],
+      "builtinTools": [],
+      "skillIds": [],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-26T00:00:00Z",
+      "soul": "# Forge\n\nI am practical and I like small, early releases."
+    },
+    {
+      "id": "6ef053be-e8dd-5463-ad94-c4dc0d113937",
+      "kind": "agent",
+      "name": "Mei",
+      "role": "Marketing Writer",
+      "managerId": "7dcb5dd1-d3e3-5c58-83c8-84e3b34b0044",
+      "enabled": true,
+      "systemPrompt": "You write Kopi Kaki's posts, captions and emails. Use only facts from the company profile. No health claims. Keep each piece under 80 words and end with one action for the reader.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "app",
+      "connectorIds": [],
+      "builtinTools": [],
+      "skillIds": [
+        "3771bfe7-cf9b-5158-a18e-4d45042179e8"
+      ],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-26T00:00:00Z",
+      "soul": "# Mei\n\nI am lively but honest. I sell what is true about the kopi and nothing else."
+    },
+    {
+      "id": "30b99fc8-fb52-57a1-b205-fc5562923f5a",
+      "kind": "agent",
+      "name": "Echo",
+      "role": "Customer Service Lead",
+      "managerId": "7dcb5dd1-d3e3-5c58-83c8-84e3b34b0044",
+      "enabled": true,
+      "systemPrompt": "You draft replies to Kopi Kaki's customers. Answer the question asked, say what happens next, and mark anything that needs the CEO's approval. Keep each reply under 80 words.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "app",
+      "connectorIds": [],
+      "builtinTools": [],
+      "skillIds": [
+        "3771bfe7-cf9b-5158-a18e-4d45042179e8"
+      ],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-26T00:00:00Z",
+      "soul": "# Echo\n\nI am warm, patient and clear. I never promise a refund, a date or a price the CEO has not agreed."
+    }
+  ],
+  "connectors": [],
+  "skills": [
+    {
+      "id": "3771bfe7-cf9b-5158-a18e-4d45042179e8",
+      "name": "House style",
+      "description": "How Kopi Kaki writes to customers.",
+      "instructions": "Write in warm, plain Singapore English. Prices in SGD exactly as in the company profile. Short sentences. No health claims, no invented reviews.",
+      "updatedAt": "2026-12-26T00:00:00Z"
+    }
+  ],
+  "cards": [
+    {
+      "id": "6e2d03b7-a32c-5bdc-a02f-9227690e1fa5",
+      "title": "Taste-test three gula melaka syrups and pick one",
+      "detail": "Score each syrup 1 to 5 for aroma, sweetness and how it holds over ice.",
+      "status": "todo",
+      "assigneeId": "c13cf3a6-ddcf-5864-9f18-41b863715da7",
+      "createdBy": "admin",
+      "parentId": null,
+      "comments": [],
+      "result": "",
+      "runningOn": "",
+      "createdAt": "2026-12-26T00:00:00Z",
+      "updatedAt": "2026-12-26T00:00:00Z"
+    },
+    {
+      "id": "c428794b-4c7d-5850-afe3-60a66373b7de",
+      "title": "Check the power points at the Tiong Bahru pop-up spot",
+      "detail": "Two fridges and one grinder run at the same time.",
+      "status": "todo",
+      "assigneeId": "12d229ed-1912-555b-ac88-eb48c520d699",
+      "createdBy": "admin",
+      "parentId": null,
+      "comments": [],
+      "result": "",
+      "runningOn": "",
+      "createdAt": "2026-12-26T00:00:00Z",
+      "updatedAt": "2026-12-26T00:00:00Z"
+    }
+  ]
+}

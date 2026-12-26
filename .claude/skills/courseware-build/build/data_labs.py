@@ -757,3 +757,6 @@ labs_v23.apply(LABS)
 
 import labs_v34   # v3.4: one founder story, Activities 1-5 + Topic 2 setup + bonus Paperclip
 labs_v34.apply(LABS, RAW_LABS)
+
+import labs_v313   # v3.13: an activity straight after collaboration scenarios 1-4 (Muse video, WhatsApp, simulators, LahLah OPC)
+labs_v313.apply(LABS)

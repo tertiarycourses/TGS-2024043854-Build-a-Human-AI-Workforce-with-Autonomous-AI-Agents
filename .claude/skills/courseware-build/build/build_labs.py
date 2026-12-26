@@ -7,8 +7,9 @@ Prompts page   -> prompts/index.html  (self-contained; works offline from file:/
 
 PDFs are printed from generated HTML with headless Google Chrome.
 """
-import html, os, shutil, subprocess, sys, tempfile
+import html, os, re, shutil, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+from urllib.parse import quote
 import course_data as C
 import mock_data as M
 from data_labs import LABS, SOULS, TASKS, DESIGN_MD
@@ -27,6 +28,8 @@ LABS_DIR = os.path.join(REPO, "labs")
 CHROME = os.environ.get("CHROME", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
 def TOPIC(L): return 'Bonus topic' if L['topic'] == 4 else f"Topic {L['topic']}"
 FOOT = f"Part of the WSQ course <b>{C.TITLE}</b> ({C.COURSE_CODE}) · © 2026 {C.ORG} · www.tertiarycourses.com.sg"
+PAGES = "https://tertiarycourses.github.io/" + C.REPO_URL.rstrip("/").split("/")[-1] + "/"
+SHOTS = os.path.join(REPO, "courseware", "assets")
 SYNTH = "All company data in this lab (Kopi Kaki Co., people, reviews, comments, metrics, competitors) is fictional and generated for training."
 
 # ------------------------------------------------------------------ brand images
@@ -78,11 +81,12 @@ def write(path, content):
 
 def data_pack(L, ddir, assets_src):
     files = []
+    if L["code"].startswith("SC") and L["code"] != "SC4": return files      # the scenario activities use live apps, no data pack
     for key in L["data"]:
         rel, fn = M.FILES[key]; write(os.path.join(ddir, rel), fn()); files.append(rel)
     if L["code"] == "05":
         write(os.path.join(ddir, "DESIGN.md"), DESIGN_MD); files.append("DESIGN.md")
-    if L["code"] != "01":
+    if L["code"] != "01" and not L["code"].startswith("SC"):
         shutil.copytree(assets_src, os.path.join(ddir, "assets"), dirs_exist_ok=True)
         files += [f"assets/{f}" for f in sorted(os.listdir(assets_src))]
     files += pack_v34.assets(L, ddir)
@@ -96,6 +100,7 @@ DESCR = {
  "sales-by-outlet.csv": "Weekly sales for 12 outlets", "video-qa-checklist.md": "V1–V9 video QA checks", "DESIGN.md": "Visual identity for HyperFrames",
  "paperclip-company-setup.md": "Values for the Paperclip company set-up", "paperclip-org-plan.md": "Reference hiring plan",
  "paperclip-backlog.csv": "7 launch issues with dependencies", "paperclip-routine-weekly-kopi-short.md": "Routine spec", "agent-scorecard.csv": "Month-1 agent scorecard (mock)",
+ "kopi-kaki-workforce.json": "The Kopi Kaki team for LahLah OPC: 3 people, 5 AI agents and 2 cards. No key inside",
  "simulators.md": "The three simulator teams, links and the four failure points", "micro-drama-prompts.md": "Demo storyboard and the storyboard, character set and episode prompts", "website-brief.md": "One-page website brief",
  "approved-test-send.md": "Procedure for the one approved test email", "make_post_image.py": "Offline on-brand image tool (Pillow)",
 }
@@ -117,18 +122,20 @@ def readme(L, files):
          "## You will deliver"] + [f"- {d}" for d in L["deliverables"]] + ["",
          "## Who does what", f"- **Agents:** {L['agents']}", f"- **You (the human):** {L['human']}", "",
          "## Before you start"] + [f"- {x}" for x in L.get("prereq", [])] + ["",
-         "## Concepts in action"] + [f"- {c}" for c in L["concepts"]] + ["",
-         "## Lab files (`data/`)", "", "| File | What it is |", "|---|---|"] + \
-        [f"| `{f}` | {describe(f)} |" for f in files] + ["", f"_{SYNTH}_", "",
+         "## Concepts in action"] + [f"- {c}" for c in L["concepts"]] + [""] + \
+        ((["## Lab files (`data/`)", "", "| File | What it is |", "|---|---|"] +
+          [f"| [`{f}`](data/{f}) | {describe(f)} |" for f in files] + ["", f"_{SYNTH}_", ""]) if files else []) + [
          "Copy-ready prompts: [`COPY-PROMPTS.txt`](COPY-PROMPTS.txt) or the course [Lab Prompts page](../../prompts/index.html). "
          f"Printable instructions: [`LAB-{L['code']}-Instructions.pdf`](LAB-{L['code']}-Instructions.pdf).", "", "## Steps", ""]
     for i, st in enumerate(L["steps"], 1):
         o.append(f"### {i}. {st['title']}")
         if st.get("body"): o += [st["body"], ""]
+        if st.get("link"): o += [f"[{st['link'][0]}]({st['link'][1]})", ""]
         if st.get("cmd"): o += ["```bash", st["cmd"], "```", ""]
         if st.get("prompt"):
             o += [f"**Prompt** — paste into *{st.get('where', 'Hermes chat')}*:", "", "```text", st["prompt"], "```", ""]
         if st.get("expect"): o += [f"✓ **Expected:** {st['expect']}", ""]
+        if st.get("img"): o += [f"![{st['img'][1]}](images/{os.path.basename(st['img'][0])})", f"*{st['img'][1]}*", ""]
     o += ["## Verification / checkpoint"] + [f"- [ ] {v}" for v in L["verify"]] + ["", f"**Checkpoint:** {L['check']}", "",
           "## Troubleshooting", "", "| Symptom | Fix |", "|---|---|"] + [f"| {a} | {b} |" for a, b in L["trouble"]] + ["",
           "## Stretch challenge", L["challenge"], "", f"<sub>{FOOT.replace('<b>', '**').replace('</b>', '**')}</sub>", ""]
@@ -158,13 +165,18 @@ h1,h2,h3{font-family:Cambria,Caladea,Georgia,serif;line-height:1.2}h1{font-size:
 pre{background:var(--code);color:var(--codefg);padding:12px 14px;border-radius:10px;white-space:pre-wrap;overflow-wrap:anywhere;font:13.5px/1.5 ui-monospace,Menlo,Consolas,monospace;margin:8px 0}
 table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}th{background:#21201C;color:#fff;text-align:left}th,td{border:1px solid var(--rule);padding:6px 8px;vertical-align:top}
 .exp{color:var(--teal);font-weight:600}.foot{color:var(--muted);font-size:12px;border-top:1px solid var(--rule);margin-top:30px;padding-top:10px}
-a{color:var(--accd)}
+a{color:var(--accd);overflow-wrap:anywhere}figure{margin:10px 0 18px}figure img{max-width:100%;max-height:520px;border:1px solid var(--rule);border-radius:10px;display:block}figcaption{color:var(--muted);font-size:13px;margin-top:5px}
 """
 PRINT_CSS = """@page{size:A4;margin:16mm 15mm 18mm}body{background:#fff;font-size:12.5px}.wrap{max-width:none}pre{font-size:11px;break-inside:avoid}
-h2{break-after:avoid}.step{break-inside:avoid}.cover{background:#21201C;color:#fff;padding:22px 26px;border-radius:14px;margin-bottom:14px}
+h2{break-after:avoid}.step{break-inside:avoid}figure img{max-height:66mm;max-width:100%}figure img[src*='muse-invite']{max-height:42mm}tr,.keep{break-inside:avoid}figcaption{font-size:11px}.cover{background:#21201C;color:#fff;padding:22px 26px;border-radius:14px;margin-bottom:14px}
 .cover h1{color:#fff}.cover .meta{color:#C9C4B9}"""
 
 def e(t): return html.escape(str(t))
+def ln(t):
+    """Escape, then make web addresses clickable (trailing punctuation stays outside the link)."""
+    return re.sub(r"https?://[^\s<]*[^\s<.,;:)]", lambda m: f"<a href='{m.group(0)}'>{m.group(0)}</a>", e(t))
+def fig(st, src):
+    return f"<figure><img loading='lazy' src='{src}' alt='{e(st['img'][1])}'><figcaption>{e(st['img'][1])}</figcaption></figure>" if st.get("img") else ""
 
 def lab_html(L, files):
     p = [f"<!doctype html><html lang='en'><head><meta charset='utf-8'><title>{L['label']} — {e(L['title'])}</title>",
@@ -175,34 +187,89 @@ def lab_html(L, files):
          f"<h2>The business scenario</h2><p>{e(L['scenario'])}</p>",
          "<h2>You will deliver</h2><ul>" + "".join(f"<li>{e(d)}</li>" for d in L["deliverables"]) + "</ul>",
          f"<div class='card'><b>Agents:</b> {e(L['agents'])}<br><b>You (the human):</b> {e(L['human'])}<br><b>Goal:</b> {e(L['objective'])}</div>",
-         "<h2>Before you start</h2><ul>" + "".join(f"<li>{e(x)}</li>" for x in L.get("prereq", [])) + "</ul>",
-         "<h2>Lab files (data/)</h2><table><tr><th>File</th><th>What it is</th></tr>" +
-         "".join(f"<tr><td><code>{e(f)}</code></td><td>{e(describe(f))}</td></tr>" for f in files) + "</table>",
-         f"<p class='meta'><i>{e(SYNTH)}</i></p><h2>Steps</h2>"]
+         "<h2>Before you start</h2><ul>" + "".join(f"<li>{ln(x)}</li>" for x in L.get("prereq", [])) + "</ul>",
+         ("<div class='keep'><h2>Lab files (data/)</h2><table><tr><th>File</th><th>What it is</th></tr>" +
+          "".join(f"<tr><td><code>{e(f)}</code></td><td>{e(describe(f))}</td></tr>" for f in files) + "</table>"
+          f"<p class='meta'><i>{e(SYNTH)}</i></p></div>") if files else "",
+         f"<p class='meta'>Copy every prompt from <a href='{PAGES}prompts/#lab-{L['code']}'>{PAGES}prompts/#lab-{L['code']}</a></p>" if L["code"].startswith("SC") else "",
+         "<h2>Steps</h2>"]
     for i, st in enumerate(L["steps"], 1):
         p.append(f"<div class='step'><h3>{i}. {e(st['title'])}</h3>")
-        if st.get("body"): p.append(f"<p>{e(st['body'])}</p>")
+        if st.get("body"): p.append(f"<p>{ln(st['body'])}</p>")
+        if st.get("link"): p.append(f"<p><b>{e(st['link'][0])}:</b> <a href='{PAGES}labs/{L['slug']}/{st['link'][1]}'>{PAGES}labs/{L['slug']}/{st['link'][1]}</a></p>")
         if st.get("cmd"): p.append(f"<p class='k'>Terminal</p><pre>{e(st['cmd'])}</pre>")
         if st.get("prompt"): p.append(f"<p class='k'>Prompt — paste into {e(st.get('where', 'Hermes chat'))}</p><pre>{e(st['prompt'])}</pre>")
         if st.get("expect"): p.append(f"<p class='exp'>✓ Expected: {e(st['expect'])}</p>")
+        if st.get("img"): p.append(fig(st, "file://" + quote(os.path.join(SHOTS, st["img"][0]))))
         p.append("</div>")
     p += ["<h2>Verification / checkpoint</h2><ul>" + "".join(f"<li>☐ {e(v)}</li>" for v in L["verify"]) + "</ul>",
           f"<div class='card dark'><b>Checkpoint:</b> {e(L['check'])}</div>",
-          "<h2>Troubleshooting</h2><table><tr><th>Symptom</th><th>Fix</th></tr>" +
-          "".join(f"<tr><td>{e(a)}</td><td>{e(b)}</td></tr>" for a, b in L["trouble"]) + "</table>",
+          "<div class='keep'><h2>Troubleshooting</h2><table><tr><th>Symptom</th><th>Fix</th></tr>" +
+          "".join(f"<tr><td>{e(a)}</td><td>{ln(b)}</td></tr>" for a, b in L["trouble"]) + "</table></div>",
           f"<h2>Stretch challenge</h2><p>{e(L['challenge'])}</p><p class='foot'>{FOOT}</p></div></body></html>"]
     return "".join(p)
 
 def to_pdf(html_text, out_pdf):
     with tempfile.TemporaryDirectory() as td:
-        src = os.path.join(td, "page.html"); open(src, "w", encoding="utf-8").write(html_text)
-        subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
-                        f"--print-to-pdf={out_pdf}", "file://" + src], check=True, capture_output=True)
+        src = os.path.join(td, "page.html")
+        for zoom in (1, .97, .94, .91):   # shrink slightly when the last page would hold only a line or two
+            open(src, "w", encoding="utf-8").write(html_text.replace("</style>", f".wrap{{zoom:{zoom}}}</style>", 1) if zoom != 1 else html_text)
+            subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
+                            f"--print-to-pdf={out_pdf}", "file://" + src], check=True, capture_output=True)
+            pages = subprocess.run(["pdftotext", str(out_pdf), "-"], check=True, capture_output=True, text=True).stdout.rstrip("\f").split("\f")
+            if len(pages) == 1 or len(pages[-1].split()) >= 60: break
         subprocess.run(["python3", str(__import__("pathlib").Path.home() / ".claude/skills/wsq-courseware/scripts/pdf_compat.py"), "--fix", str(out_pdf)], check=True, capture_output=True)   # Chrome prints PDF 1.4, unlinearised; learners get linearised 1.5 (TGS-2024042309 QA, 1 Dec 2026)
 
 # ------------------------------------------------------------------ prompts page
-SECTIONS = [(1, "Topic 1 · Your always-on CEO assistant"), (2, "Topic 2 · Your first AI employee: one Hermes agent"),
+SECTIONS = [(1, "Topic 1 · Four ways to team up, then your always-on CEO assistant"), (2, "Topic 2 · Your first AI employee: one Hermes agent"),
             (3, "Topic 3 · Your AI marketing teams: social media and video"), (4, "Bonus topic (optional) · Micro-drama with Meta Muse: an old man's biggest dream")]
+def section_html(L, heading=True):
+    """One lab as a section with Copy buttons; shared by the course page and the stand-alone LahLah OPC page."""
+    rel = f"../labs/{L['slug']}"; blocks = []; n = 0
+    for step_number, st in enumerate(L["steps"], 1):
+        blocks.append(f"<h3>{step_number}. {e(st['title'])}</h3>")
+        if st.get("body"): blocks.append(f"<p class='step-explanation'>{ln(st['body'])}</p>")
+        if st.get("link"): blocks.append(f"<p><a class='btn' href='{rel}/{st['link'][1]}' download>{e(st['link'][0])}</a></p>")
+        for kind in ("cmd", "prompt"):
+            if not st.get(kind): continue
+            n += 1; label = "Terminal" if kind == "cmd" else "Prompt"
+            where = "your terminal" if kind == "cmd" else st.get("where", "Hermes chat")
+            blocks.append(f"<div class='prompt'><header><div><b>{n}. {e(st['title'])}</b><span class='ptool'>{label} · paste into {e(where)}</span></div>"
+                          f"<button class='copy' type='button'>Copy</button></header><pre>{e(st[kind])}</pre>"
+                          + (f"<p class='exp'>✓ {e(st['expect'])}</p>" if st.get("expect") and kind == ("prompt" if st.get("prompt") else "cmd") else "") + "</div>")
+        if st.get("expect") and not (st.get("cmd") or st.get("prompt")): blocks.append(f"<p class='exp'>✓ {e(st['expect'])}</p>")
+        if st.get("img"): blocks.append(fig(st, f"{rel}/images/{os.path.basename(st['img'][0])}"))
+    data = f" · <a href='{rel}/data/'>Data folder</a>" if os.path.isdir(os.path.join(LABS_DIR, L["slug"], "data")) else ""
+    own = " · <a href='lahlah-opc.html'>This activity on its own page</a>" if L["code"] == "SC4" and heading else ""
+    head = (f"<p class='k'>{e(L['label'])} · Day {L['day']} · {TOPIC(L)} · {L['minutes']} min · {e(L['paradigm'])}</p>"
+            f"<h2>{e(L['title'])}</h2><p class='hook'>{e(L['hook'])}</p>") if heading else ""
+    trouble = ("<details><summary>If something goes wrong</summary><table><tr><th>Symptom</th><th>Fix</th></tr>" +
+               "".join(f"<tr><td>{e(a)}</td><td>{ln(b)}</td></tr>" for a, b in L["trouble"]) + "</table></details>") if L["code"].startswith("SC") else ""
+    return (f"<section class='lab' id='lab-{L['code']}'>{head}"
+            f"<p class='files'><a href='{rel}/LAB-{L['code']}-Instructions.pdf'>Instructions PDF</a> · <a href='{rel}/README.md'>README</a> · "
+            f"<a href='{rel}/COPY-PROMPTS.txt'>All prompts (.txt)</a>{data}{own}</p>"
+            f"<details><summary>Scenario & deliverables</summary><p>{e(L['scenario'])}</p><ul>" +
+            "".join(f"<li>{e(d)}</li>" for d in L["deliverables"]) + f"</ul><p><b>You:</b> {e(L['human'])}</p></details>" +
+            (("<details><summary>Before you start</summary><ul>" + "".join(f"<li>{ln(x)}</li>" for x in L["prereq"]) + "</ul></details>") if L.get("prereq") else "") +
+            "".join(blocks) + trouble + f"<p class='check'><b>Checkpoint:</b> {e(L['check'])}</p>" +
+            ("<p><a href='#top'>↑ Back to labs</a></p>" if heading else "") + "</section>")
+
+def opc_page(course_page):
+    """prompts/lahlah-opc.html: only the LahLah OPC set-up, for learners who open one link. Styles and script come from the course page."""
+    from labs_v313 import OPC_WIN, OPC_MAC, OR_KEYS
+    L = next(x for x in LABS if x["code"] == "SC4"); rel = f"../labs/{L['slug']}"
+    style = course_page[course_page.index("<style>"):course_page.index("</style>") + 8]
+    script = course_page[course_page.index("<script>"):course_page.index("</script>") + 9]
+    return (f"<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'>"
+            f"<title>Set up your LahLah OPC workforce | {e(C.SHORT_TITLE)}</title>{style}</head><body><main class='wrap' id='top'>"
+            f"<p class='k'>{C.COURSE_CODE} · {e(L['label'])} · {L['minutes']} min · {C.VERSION}</p><h1>Three people, five AI agents, one office: set up LahLah OPC</h1>"
+            f"<p class='hook'>{e(L['hook'])}</p>"
+            f"<div class='pick'><b>Get these first</b><p><a class='btn' href='{OPC_WIN}'>Windows installer</a> <a class='btn' href='{OPC_MAC}'>Mac app</a> "
+            f"<a class='btn' href='{rel}/data/kopi-kaki-workforce.json' download>Kopi Kaki team file</a> <a class='btn' href='{OR_KEYS}'>Free OpenRouter key</a> "
+            f"<a class='btn' href='{rel}/LAB-SC4-Instructions.pdf'>Printable PDF</a></p></div>"
+            f"{section_html(L, heading=False)}<p><a href='index.html#lab-SC4'>All course labs and prompts</a></p>"
+            f"<p class='foot'>{FOOT}<br>{e(SYNTH)}</p></main><div id='status' role='status' aria-live='polite'></div>{script}</body></html>")
+
 def prompts_page():
     nav = "".join(f"<a href='#lab-{L['code']}'>{e(L['label'])}</a>" for L in LABS)
     picks = ""
@@ -210,30 +277,7 @@ def prompts_page():
         picks += f"<h3>{e(name)}</h3><ul>" + "".join(
             f"<li><a href='#lab-{L['code']}'>{e(L['label'])} · {e(L['title'])}</a> <span class='meta'>· Day {L['day']} · {L['minutes']} min</span></li>"
             for L in LABS if L["topic"] == tp) + "</ul>"
-    secs = []
-    for L in LABS:
-        rel = f"../labs/{L['slug']}"
-        blocks = []
-        n = 0
-        for step_number, st in enumerate(L["steps"], 1):
-            blocks.append(f"<h3>{step_number}. {e(st['title'])}</h3>")
-            if st.get("body"): blocks.append(f"<p class='step-explanation'>{e(st['body'])}</p>")
-            for kind in ("cmd", "prompt"):
-                if not st.get(kind): continue
-                n += 1; label = "Terminal" if kind == "cmd" else "Prompt"
-                where = "your terminal" if kind == "cmd" else st.get("where", "Hermes chat")
-                blocks.append(f"<div class='prompt'><header><div><b>{n}. {e(st['title'])}</b><span class='ptool'>{label} · paste into {e(where)}</span></div>"
-                              f"<button class='copy' type='button'>Copy</button></header><pre>{e(st[kind])}</pre>"
-                              + (f"<p class='exp'>✓ {e(st['expect'])}</p>" if st.get("expect") and kind == ("prompt" if st.get("prompt") else "cmd") else "") + "</div>")
-            if st.get("expect") and not (st.get("cmd") or st.get("prompt")): blocks.append(f"<p class='exp'>✓ {e(st['expect'])}</p>")
-        secs.append(f"<section class='lab' id='lab-{L['code']}'><p class='k'>{e(L['label'])} · Day {L['day']} · {TOPIC(L)} · {L['minutes']} min · {e(L['paradigm'])}</p>"
-                    f"<h2>{e(L['title'])}</h2><p class='hook'>{e(L['hook'])}</p>"
-                    f"<p class='files'><a href='{rel}/LAB-{L['code']}-Instructions.pdf'>Instructions PDF</a> · <a href='{rel}/README.md'>README</a> · "
-                    f"<a href='{rel}/COPY-PROMPTS.txt'>All prompts (.txt)</a> · <a href='{rel}/data/'>Data folder</a></p>"
-                    f"<details><summary>Scenario & deliverables</summary><p>{e(L['scenario'])}</p><ul>" +
-                    "".join(f"<li>{e(d)}</li>" for d in L["deliverables"]) + f"</ul><p><b>You:</b> {e(L['human'])}</p></details>" +
-                    (("<details><summary>Before you start</summary><ul>" + "".join(f"<li>{e(x)}</li>" for x in L["prereq"]) + "</ul></details>") if L.get("prereq") else "") +
-                    "".join(blocks) + f"<p class='check'><b>Checkpoint:</b> {e(L['check'])}</p><p><a href='#top'>↑ Back to labs</a></p></section>")
+    secs = [section_html(L) for L in LABS]
     page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lab Prompts | {e(C.TITLE)}</title><style>{CSS}
 .wrap{{max-width:900px;margin:auto;padding:24px 16px 70px}}nav{{position:sticky;top:0;z-index:2;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--rule);display:flex;gap:6px;flex-wrap:wrap}}
@@ -244,16 +288,17 @@ details{{background:var(--panel);border:1px solid var(--rule);border-radius:10px
 .prompt header{{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px}}.ptool{{display:block;font-size:13px;color:var(--muted)}}
 .prompt pre{{margin:0 14px 12px}}.prompt .exp{{margin:0 14px 12px;font-size:14px}}
 .copy{{font:inherit;font-weight:700;padding:8px 18px;min-height:40px;border:0;border-radius:8px;background:var(--acc);color:#fff;cursor:pointer;flex:none}}.copy.done{{background:#3A7D7B}}
+.btn{{display:inline-block;margin:4px 6px 4px 0;padding:8px 16px;border-radius:8px;background:#3A7D7B;color:#fff;text-decoration:none;font-weight:700}}
 .check{{background:#21201C;color:#E8E5DE;padding:10px 14px;border-radius:10px}}
 #status{{position:fixed;bottom:16px;right:16px;background:#21201C;color:#fff;padding:8px 14px;border-radius:8px;opacity:0;transition:opacity .2s}}#status.on{{opacity:1}}
 @media(max-width:600px){{nav{{flex-wrap:nowrap;overflow:auto}}nav a{{flex:none}}h1{{font-size:26px}}pre{{font-size:12.5px}}}}
 </style></head><body><main class="wrap" id="top">
 <p class="k">{C.COURSE_CODE} · {e(C.SHORT_TITLE)} · {C.VERSION}</p><h1>Lab Steps & Copyable Prompts</h1>
-<p class="meta">{e(C.TITLE)} — you are the founder of Kopi Kaki Co., a Singapore kopi startup, and AI agents help you start it: a CEO assistant, your first AI employee, a team of bots, a Kanban video team, content crons and, as a bonus, a micro-drama made with Meta Muse. Every step below has its instructions and a <b>Copy</b> button: copy, paste into the named place, and verify every result.
+<p class="meta">{e(C.TITLE)} — you are the founder of Kopi Kaki Co., a Singapore kopi startup, and AI agents help you start it. First you try four ways people and agents team up; then you hire a CEO assistant, your first AI employee, a team of bots, a Kanban video team, content crons and, as a bonus, a micro-drama made with Meta Muse. Every step below has its instructions and a <b>Copy</b> button: copy, paste into the named place, and verify every result.
 This page works offline: open <code>prompts/index.html</code> from the downloaded course folder.</p>
-<div class="pick"><b>One connected story: start Kopi Kaki Co.</b><p>Day 1: always-on CEO assistant (Muse or Dots) → Hermes Desktop setup (model, Telegram, voice, tools, skills, Firecrawl, Gmail, scheduled jobs) → one agent builds the website → one agent builds the pitch deck.<br>Day 2: multi-agent failure modes → group activity on three agent-team simulators (<a href="https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/">open them</a>) → five bots in a group chat write the posts → one prompt builds a Kanban video team → crons make next week's content → AI security → bonus: a micro-drama with Meta Muse. No terminal needed: every step is a click in Hermes Desktop or a prompt.</p><p><a href="https://www.myskillsfuture.gov.sg/content/portal/en/career-resources/career-resources/education-career-personal-development/redeem-ai-subscription.html">Official SWDA free AI subscription steps</a> · <a href="resources.html">Sources and further reading</a> · <a href="{C.REPO_URL}/archive/refs/heads/main.zip">Download course ZIP</a></p></div>
+<div class="pick"><b>One connected story: start Kopi Kaki Co.</b><p>Day 1: four collaboration scenarios (a New Year video with Meta Muse, one WhatsApp account for the whole room, the agent simulators, and a mixed team of people and agents in <a href="lahlah-opc.html">LahLah OPC</a>) → always-on CEO assistant (Muse or Dots) → Hermes Desktop setup (model, Telegram, voice, tools, skills, Firecrawl, Gmail, scheduled jobs) → one agent builds the website → one agent builds the pitch deck.<br>Day 2: multi-agent failure modes → group activity on three agent-team simulators (<a href="https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/">open them</a>) → five bots in a group chat write the posts → one prompt builds a Kanban video team → crons make next week's content → AI security → bonus: a micro-drama with Meta Muse. No terminal needed: every step is a click or a prompt.</p><p><a href="https://www.myskillsfuture.gov.sg/content/portal/en/career-resources/career-resources/education-career-personal-development/redeem-ai-subscription.html">Official SWDA free AI subscription steps</a> · <a href="resources.html">Sources and further reading</a> · <a href="{C.REPO_URL}/archive/refs/heads/main.zip">Download course ZIP</a></p></div>
 <nav aria-label="Labs">{nav}</nav>
-<div class="pick"><b>How it fits together:</b> Lab 1 uses the trainer-assigned Google account. From the Topic 2 setup on, everything happens in one company folder, <code>kopi-kaki</code> on your Desktop: drag each lab's <code>data/</code> folder into it as you go (Finder or File Explorer), and each lab saves to <code>kopi-kaki/outputs/</code> (website, deck, social, video).{picks}</div>
+<div class="pick"><b>How it fits together:</b> the four scenario activities each stand alone. Lab 1 uses the trainer-assigned Google account. From the Topic 2 setup on, everything happens in one company folder, <code>kopi-kaki</code> on your Desktop: drag each lab's <code>data/</code> folder into it as you go (Finder or File Explorer), and each lab saves to <code>kopi-kaki/outputs/</code> (website, deck, social, video).{picks}</div>
 {''.join(secs)}
 <p class="foot">{FOOT}<br>{e(SYNTH)}<br>Powered by <a href="https://www.tertiaryinfotech.com/">Tertiary Infotech Academy Pte Ltd</a></p></main><div id="status" role="status" aria-live="polite"></div>
 <script>
@@ -270,9 +315,9 @@ document.querySelectorAll('.copy').forEach(function(b){{b.addEventListener('clic
 def labs_index():
     o = [f"# Labs — {C.TITLE}", "",
          "**The story:** you are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup opening its Tiong Bahru flagship on 1 Mar 2027. "
-         "AI agents help you start it — three mandatory topics, a group activity on three multi-agent simulators and one bonus topic (a micro-drama with Meta Muse), one workspace (`~/kopi-kaki`).", "",
-         "**Copy-ready prompts:** open the [Lab Prompts page](../prompts/index.html) (also online on the course GitHub Page) — pick a lab, click **Copy**.", "",
-         "Each folder contains `README.md`, `LAB-<code>-Instructions.pdf` (printable, every step and prompt), `COPY-PROMPTS.txt` and `data/` (mock company files, skills, role files and tools).", ""]
+         "AI agents help you start it — three mandatory topics, four short scenario activities, a group activity on three multi-agent simulators and one bonus topic (a micro-drama with Meta Muse), one workspace (a `kopi-kaki` folder on your Desktop).", "",
+         "**Copy-ready prompts:** open the [Lab Prompts page](../prompts/index.html) (also online on the course GitHub Page) — pick a lab, click **Copy**. The LahLah OPC set-up also has [a page of its own](../prompts/lahlah-opc.html).", "",
+         "Each folder contains `README.md`, `LAB-<code>-Instructions.pdf` (printable, every step and prompt), `COPY-PROMPTS.txt` and, where the lab needs files, `data/` (mock company files, skills, role files and tools).", ""]
     for tp, name in SECTIONS:
         o += [f"## {name}", "", "| Lab | Title | How agents work | Time | Instructions |", "|---|---|---|---|---|"]
         for L in LABS:
@@ -284,9 +329,10 @@ def labs_index():
           "- Task 3: TWO screenshots — your Hermes Kanban board and the video it produced (Lab 5).", "",
           "## Conventions", "- Prompts are plain English: paste them into Hermes Desktop or the agent's chat, never a terminal.",
           "- Hermes: in the chat box click + → Folder… and choose your kopi-kaki folder, then ask Mia to read and follow `AGENTS.md`.",
+          "- LahLah OPC: use the fictional Kopi Kaki team only, and never put a key in a prompt or a screenshot.",
           "- Nothing public is ever posted or sent without your explicit APPROVE.",
           "- Platforms move fast — if a screen looks different on your version, check the official docs "
-          "([Hermes](https://hermes-agent.nousresearch.com/docs/) · [Simulators](https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-ITE/simulators/) · [Meta AI](https://www.meta.ai/) · [OpenAI Dots](https://learn.chatgpt.com/docs/dots/getting-started)).", "",
+          "([Hermes](https://hermes-agent.nousresearch.com/docs/) · [Simulators](https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/) · [Meta AI](https://www.meta.ai/) · [OpenAI Dots](https://learn.chatgpt.com/docs/dots/getting-started)).", "",
           f"<sub>{FOOT.replace('<b>', '**').replace('</b>', '**')}</sub>", ""]
     return "\n".join(o)
 
@@ -296,14 +342,20 @@ def main():
         ld = os.path.join(LABS_DIR, L["slug"])
         os.makedirs(ld, exist_ok=True)
         files = data_pack(L, os.path.join(ld, "data"), tmp_assets)
+        shots = [st["img"][0] for st in L["steps"] if st.get("img")]
+        if shots:
+            os.makedirs(os.path.join(ld, "images"), exist_ok=True)
+            for sh in shots: shutil.copy(os.path.join(SHOTS, sh), os.path.join(ld, "images", os.path.basename(sh)))
         data_links = "".join(f"<li><a href=\"{e(f)}\">{e(f)}</a> — {e(describe(f))}</li>" for f in files)
-        write(os.path.join(ld,"data","index.html"),f"<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>{L['label']} data files</title><body style=\"font:18px system-ui;max-width:900px;margin:40px auto;padding:20px\"><h1>{L['label']}: Data and tools</h1><p>Download the course ZIP for the full folder structure. These files contain synthetic training data only.</p><ul>{data_links}</ul><a href=\"../../../prompts/index.html#lab-{L['code']}\">Back to lab steps</a></body></html>")
+        if files: write(os.path.join(ld,"data","index.html"),f"<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>{L['label']} data files</title><body style=\"font:18px system-ui;max-width:900px;margin:40px auto;padding:20px\"><h1>{L['label']}: Data and tools</h1><p>Download the course ZIP for the full folder structure. These files contain synthetic training data only.</p><ul>{data_links}</ul><a href=\"../../../prompts/index.html#lab-{L['code']}\">Back to lab steps</a></body></html>")
         write(os.path.join(ld, "README.md"), readme(L, files))
         write(os.path.join(ld, "COPY-PROMPTS.txt"), copy_prompts(L))
         to_pdf(lab_html(L, files), os.path.join(ld, f"LAB-{L['code']}-Instructions.pdf"))
         print(L["label"], "->", L["slug"], f"({len(files)} data files)")
     write(os.path.join(LABS_DIR, "README.md"), labs_index())
-    write(os.path.join(REPO, "prompts", "index.html"), prompts_page())
+    page = prompts_page()
+    write(os.path.join(REPO, "prompts", "index.html"), page)
+    write(os.path.join(REPO, "prompts", "lahlah-opc.html"), opc_page(page))
     shutil.copy(os.path.join(tmp_assets, "kopi-kaki-logo.png"), os.path.join(REPO, "courseware", "assets", "logos", "kopi-kaki.png"))
     print("labs/README.md + prompts/index.html written")
 
