@@ -12,11 +12,8 @@ concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
@@ -26,11 +23,22 @@ jobs:
           cp index.html site-release/
           cp -R prompts labs simulators site-release/
           touch site-release/.nojekyll
+          test -f site-release/prompts/index.html
+          test -f site-release/prompts/lahlah-opc.html
+          test -f site-release/simulators/index.html
+          test -d site-release/labs/scenario4-lahlah-opc-workforce
           if find site-release -type f | grep -Ei '(^|/)(\.env|assessment|trainer-only|reference)(/|$)|/(FG_|Assessment_Plan_|Answer to )'; then
             echo 'Private material in publication tree'; exit 1
           fi
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: site-release
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
