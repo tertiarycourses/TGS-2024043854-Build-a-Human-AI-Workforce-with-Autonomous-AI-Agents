@@ -1,6 +1,6 @@
 # Learner Guide — Build a Human-AI Workforce with Autonomous AI Agents
 
-**TGS-2024043854 · Version 3.13 · 27 December 2026 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
+**TGS-2024043854 · Version 3.14 · 27 December 2026 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
 
 > Markdown mirror of `courseware/LG-Human-AI Workforce with Autonomous AI Agents.docx` — generated from the same source.
 
@@ -27,7 +27,7 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 | Provider | Tertiary Infotech Academy Pte Ltd (UEN: 201200696W) |
 | Course scenario | Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Mar 2027 (#ShiokColdBrew) — all company data is fictional |
 | Course repository | https://github.com/tertiarycourses/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents |
-| Trainer deck | Human-AI Workforce with Autonomous AI Agents-v3.13.pptx (191 slides). Slide numbers refer to this deck. |
+| Trainer deck | Human-AI Workforce with Autonomous AI Agents-v3.14.pptx (193 slides). Slide numbers refer to this deck. |
 
 ### Learning Outcomes
 
@@ -39,7 +39,7 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 
 | Topic | Day | What you do |
 |---|---|---|
-| 1 · Human–AI Collaboration & Always-On AI Agents | Day 1 AM | Brief AI history and what agentic AI is; Under the hood: the model in a harness, tools, skills and the agentic loop; humans decide; Five collaboration scenarios, four of them tried on the spot: a Muse New Year 2027 video, WhatsApp, the multi-agent simulators and a LahLah OPC workforce; Where this is heading, animated: agents take the routine, one person runs a company of agents, agents carry staff passes, policies become code; Use cases and the Big Five always-on agents; Activity 1 · Muse or an OpenAI Dot checks your schedule and drafts your email |
+| 1 · Human–AI Collaboration & Always-On AI Agents | Day 1 AM | Brief AI history and what agentic AI is; Under the hood: the model in a harness, tools, skills and the agentic loop; humans decide; Five collaboration scenarios, four of them tried on the spot: a Muse New Year 2027 video, WhatsApp, the multi-agent simulators and a LahLah OPC workforce; Inside Scenario 1, the Big Six always-on agents: Meta Muse, OpenAI Dots, Gemini Spark, Grok Bot, Claude Duet and Manus Cue; Where this is heading, animated: agents take the routine, one person runs a company of agents, agents carry staff passes, policies become code; Business use cases and AI for Science; Activity 1 · Muse or an OpenAI Dot checks your schedule and drafts your email |
 | 2 · Hermes Agent — Your First AI Employee: Setup, Tools, Skills & Schedules | Day 1 PM | Topic 2 setup in Hermes Desktop (model, Telegram QR, voice, tools, skills, Firecrawl, Gmail connector, scheduled jobs) + Activity 2 website + Activity 3 pitch deck, each by a single agent (PP Task 2) |
 | 3 · Hermes Teams — Bots, Group Chats, Kanban & Crons for Marketing and Video | Day 2 | Four ways an AI team fails; group activity on three multi-agent simulators and a live poll; Activity 4 five bots in a group chat + Activity 5 Kanban video team (PP Task 3) + Activity 6 content crons, AI security; bonus: micro-drama with Meta Muse |
 
@@ -77,7 +77,16 @@ Check the official MySkillsFuture 'Free AI sub' label and your own eligibility. 
 
 ### 1.1 Brief history of AI
 
-Begin with rules and expert systems, then learning from data, Transformers/chat and tool-using systems. These coexist: a 2026 agent still uses ordinary rules, databases and deterministic software. The following years are overlapping teaching lenses, not invention dates.
+AI arrived in four generations. In each one, people specify less and the machine works out more.
+
+| Generation | When | How it works | You have met it in |
+|---|---|---|---|
+| Rule-Based AI | 1950s–80s | People write every if-then rule by hand | MYCIN, a 1970s Stanford system that suggested antibiotics |
+| Machine Learning | 1990s–2000s | The computer finds the pattern in examples | Spam filters and credit scoring |
+| Neural Networks | 2012 onward | Deep layers learn from raw images and speech | AlexNet, which won the ImageNet contest in 2012; face unlock |
+| LLM (large language model) | 2017 onward | Transformers learn language at scale | GPT-3 in 2020, ChatGPT in November 2022 |
+
+Give an LLM tools and a goal and it starts to act: that is an agent. The generations coexist. A 2026 agent still uses ordinary rules, databases and deterministic software, and the years mark when each approach took off, not when it was invented.
 
 #### AI application categories: different inputs, different work
 
@@ -105,6 +114,10 @@ In late May 2026 Synapxe, Singapore's national healthtech agency, launched Agent
 | 2024 Context Engineering | Relevant facts and constraints | Selected source records |
 | 2025 Harness Engineering | Tools, state, checks and limits | Real tool results and approval controls |
 | 2026 AI Agents | Delegate work and inspect results | Verified artifacts and human decisions |
+
+#### From OpenClaw to hosted agents
+
+Always-on agents reached people in three forms. **OpenClaw** is a harness you configure on your own computer or server. **Hermes Agent** puts the same idea in a desktop app with memory and reusable skills. **Hosted agents** (Muse, Dots, Gemini Spark, Grok Bot, Duet and Cue) run in the maker's cloud. This is a teaching order, not corporate lineage. A local agent stops when its computer stops; a hosted agent can keep working while your device is off, within its current limits.
 
 ### 1.2 Agentic AI and always-on AI agents
 
@@ -161,15 +174,133 @@ People and agents team up in five scenarios. Each step down the list adds more p
 
 | Scenario | How it works | Where you see it today |
 |---|---|---|
-| 1 · One human, one AI agent | Use case: personal assistant. Your own chief of staff that never clocks off. It works through your inbox and calendar overnight and has a brief, a clash and a draft ready by morning. Let it read and draft; you keep the Send button. | Meta Muse making and emailing your New Year 2027 video (Scenario 1 activity); always-on assistants: OpenAI Dots, Meta Muse, Grok Bot, Claude Duet, Manus Cue (Activity 1); your Hermes agent's 8:00 inbox summary on Telegram (Topic 2 setup lab); an assistant that flags a calendar clash before you accept. |
-| 2 · Multiple humans, one AI agent | Use case: chatbot and customer service. One agent on the front line answers every customer at once, clears the routine questions and hands the tricky ones to a person. | Tertiary Infotech Academy's WhatsApp Business account (Scenario 2 activity); Klarna's AI assistant, 2.3 million chats in its first month, two-thirds of its customer service chats (Klarna, 27 Feb 2024); a helpdesk bot in a staff group chat. |
+| 1 · One human, one AI agent | Use case: personal assistant. Your own chief of staff that never clocks off. It works through your inbox and calendar overnight and has a brief, a clash and a draft ready by morning. Let it read and draft; you keep the Send button. | Meta Muse making and emailing your New Year 2027 video (Scenario 1 activity); the Big Six always-on agents: Meta Muse, OpenAI Dots, Gemini Spark, Grok Bot, Claude Duet and Manus Cue (section 1.6); your Hermes agent's 8:00 inbox summary on Telegram (Topic 2 setup lab); an assistant that flags a calendar clash before you accept. |
+| 2 · Multiple humans, one AI agent | Use case: chatbot and customer service. One agent on the front line answers every customer at once, clears the routine questions and hands the tricky ones to a person. | Tertiary Infotech Academy's WhatsApp Business account (Scenario 2 activity) and the agents that serve its trainers, finance and admin teams; Klarna's AI assistant, 2.3 million chats in its first month, two-thirds of its customer service chats (Klarna, 27 Feb 2024); a helpdesk bot in a staff group chat. |
 | 3 · One human, multiple AI agents | Use case: one-person company. You are the only human on the payroll; specialist agents do the jobs a startup would hire for and work in parallel while you approve the hand-offs. | The three multi-agent simulators (Scenario 3 activity, and the group activity in Topic 3: a social media team, a support desk and an animation studio, each run by a coordinator); five Hermes agents making the Day 2 video on a Kanban board (Activity 5); six Hermes profiles running a YouTube channel. |
 | 4 · Multiple humans, multiple AI agents | A whole organisation runs on agents: many people build and run their own, all aimed at shared goals. | Singapore public healthcare: 80,000+ staff built 12,000+ AgentSea agents; Stanford's virtual biotech of 37,000 AI scientist agents; Kopi Kaki Co. in LahLah OPC, where three people and five agents share one org chart and one Kanban board (Scenario 4 activity). |
 | 5 · Inter-company collaboration | Your agent negotiates with their agent. Requests, quotes and data cross the company wall, and people on both sides sign off. | Grok Bots with their own @mail.grokbot.com inbox, where an outside company's email can start a routine; Meta Muse working with Singapore partners such as Grab and Singapore Airlines; Manus Cue agents with their own email, phone and wallet dealing with outside businesses. |
 
 Real examples shown in class: an assistant flagging a weekend schedule clash (scenario 1), an OpenClaw agent in a trainers' group chat reassigning a course run and reporting a blocker (scenario 2), and six Hermes profiles running a YouTube channel (scenario 3). Third-party names in these screenshots are blurred. As scenarios scale, govern them with named owners, permissions for each role and an audit trail, and treat anything from another company's agent as untrusted until a person verifies it.
 
-Scenarios 1 to 4 each have an activity, and you do it as soon as the scenario has been introduced. The four activities follow. Scenario 5 is taught through the examples in the table.
+Scenarios 1 to 4 each have an activity, and you do it as soon as the scenario has been introduced. Scenario 1 starts with the six agents you can hire today (1.6); the four activities follow. Scenario 5 is taught through the examples in the table.
+
+### 1.6 Scenario 1 up close: the Big Six always-on agents
+
+Six makers will rent you a personal agent that keeps working between messages. Choose by the job you want done, then check three things: who controls it, who can get it, and what it costs. This is a task-selection view, not a performance ranking.
+
+**The Big Six side by side.** Models, prices and access were read on each maker's own pages on 27 December 2026. Makers change them without notice, so check again before you rely on one.
+
+| Agent (maker) | Model inside | Use it for | One agent or a team | Pricing |
+|---|---|---|---|---|
+| Meta Muse (Meta) | Muse Spark, plus helper models trained with Muse Wonder (since 6 Nov 2026) | Personal email, schedules and goals; errands with Singapore partners such as Grab, Shopee and Singapore Airlines as they roll out | Single agent; through Muse Network it can sort out logistics with a friend's Muse | Free up to a usage limit; Power US$20 and Maximum US$100 a month are a limited test |
+| OpenAI Dots (OpenAI) | GPT-6 Astra, plus GPT-6.1 Terra since 3 Nov 2026 | Ongoing goals inside ChatGPT, Slack and Teams; hands coding work to Codex | Single agent; OpenAI plans teams of dots | Paid: ChatGPT Plus, Pro and Business; on by default in Enterprise |
+| Gemini Spark, now Tasks in Gemini (Google) | Gemini Helium; Pro adds Neon, Ultra adds Carbon | Gmail, Calendar and Docs jobs, on a schedule or when an email arrives | Single agent; up to 15 tasks at once | Free in Singapore, 18+; paid plans add stronger models |
+| Grok Bot (SpaceXSI, formerly xAI) | No fixed model: Grok Bot picks one for each task and does not show which | A team of named bots (Research, Sales, Ops) sharing one cloud computer | Multi-agent: a primary bot coordinates the others | Paid: Grok Premium US$30, Super US$100 or Ultra US$200 a month |
+| Claude Duet (Anthropic) | Claude Opus 5.5; Opus 5.6 and Sonnet 5.6 are rolling out | A morning brief, business inbox, invoices and follow-ups; asks before it buys or emails | Not stated by Anthropic | Paid: Pro, Max, Ultra or Team |
+| Manus Cue (Manus) | Not published; it runs on the Manus 2.0 harness | Agents with their own email, phone and wallet: calls, bookings and payments within a budget | Multi-agent: agents share a group chat and a goal | Free for now: early access with an invite code |
+
+| Agent | What it checks with you | Who can use it today |
+|---|---|---|
+| Meta Muse | Asks before an email or a purchase; connectors can be read-only | Singapore since 27 October 2026 |
+| OpenAI Dots | Permissions for each connection, your own rules, an Activity view | ChatGPT Plus, Pro and Business since December 2026; not Free or Go |
+| Gemini Spark | Asks you to confirm; you can take over its browser | Free in 190+ countries, Singapore included (not the EEA, UK, Switzerland or Nigeria); 18+ with a personal Google Account |
+| Grok Bot | Auto Review and Ask first rules; your bots share one set of logins | Grok Premium, Super or Ultra; not Free or Plus |
+| Claude Duet | Asks before it buys or emails; some actions stay off-limits | Pro, Max, Ultra or Team billed in one of 153 countries (not the EEA, UK or Switzerland); no waitlist since 10 December 2026 |
+| Manus Cue | Permissions for each agent, a wallet budget, review points | Early access; free with an invite code |
+
+#### Meta Muse (you join it in the next activity)
+
+**What it can do:** manages email, schedules and long-term goals; connects to Gmail, Google Calendar and Instagram; checks with you before it sends or buys. Its Secure VM keeps passwords and payment methods out of the agent's view. Singapore partner features (Shopee, Lazada, Grab, Singapore Airlines, Agoda, Klook, Trip.com, ShopBack) arrive in stages. Muse Network, new on 21 December 2026, lets your Muse sort out logistics with other people's Muses.
+
+<sub>Muse in Singapore: https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/ ; connectors: https://www.meta.com/help/superintelligence/1687253048996149/ ; plans: https://www.meta.com/help/subscriptions/1021145227643680/ ; Muse Wonder models: https://about.fb.com/news/2026/10/introducing-muse-wonder-models/ ; Muse Network: https://muse.ai/blog/how-we-built-muse-network</sub>
+
+<sub>Apps: iOS https://apps.apple.com/sg/app/muse-from-meta/id6760173601 ; Android https://play.google.com/store/apps/details?gl=sg&id=com.facebook.aura</sub>
+
+<sub>Video (YouTube Short): 10 ways to use Muse — https://www.youtube.com/shorts/zuAAjV5dNMA</sub>
+
+#### OpenAI Dots (you set one up in Activity 1B)
+
+**What it can do:** holds several ongoing responsibilities; works on its own cloud computer, or yours if you allow it; reaches 4,000+ apps through plugins; talks to you in ChatGPT, Slack, Teams or by voice; hands parts to ChatGPT Work or Codex; runs on schedules and event triggers, with an Activity view.
+
+**How to set it up:**
+
+- Step 1 — Open dots in the ChatGPT mobile app, desktop app or a desktop browser (mobile web is not supported) and follow the introduction.
+- Step 2 — Name your dot and choose its appearance; both can change later.
+- Step 3 — Connect plugins for email, calendar and files, authorising each one.
+- Step 4 — Optional: open the dot’s profile and select Add to connect a contact method such as Slack. A messaging channel does not grant inbox or computer access.
+- Step 5 — Describe an ongoing responsibility, its sources and which decisions need you. Ending a conversation does not necessarily stop assigned work; check Activity.
+
+<sub>Plans: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/ ; model: https://openai.com/index/introducing-dots/ ; getting started: https://learn.chatgpt.com/docs/dots/getting-started</sub>
+
+<sub>Video (YouTube Short): How to set up your first OpenAI dot — https://www.youtube.com/shorts/gdHwOn2kvT8</sub>
+
+#### Gemini Spark, now called Tasks in Gemini (reference; free in Singapore)
+
+**What it can do:** runs a job once, on a schedule, or when something happens, such as an email arriving; handles up to 15 tasks at once; works in Gmail, Calendar, Drive, Docs and Keep; uses skills for jobs you repeat; browses websites in a remote browser that you can take over; asks you to confirm sensitive steps. Google launched it as Gemini Spark in May 2026 and has since renamed it, so the button in the app says **Task**.
+
+**How to set it up:**
+
+- Step 1 — Open gemini.google.com, the Gemini mobile app or the Mac app with a personal Google Account (18+).
+- Step 2 — Check that your Gemini history setting is on. Tasks do not work without it.
+- Step 3 — Click Task below the text box. Type “get started” for a guided set-up.
+- Step 4 — Describe the result you want, the apps to use and when to run it. Submit.
+- Step 5 — To switch it off, go to Settings → Task settings → Turn off.
+
+> **Note:** Google's separate always-on “Gemini agent” (Agent tab, 14 December 2026) is free in the United States, Canada, Australia and South Korea only. It has not reached Singapore yet.
+
+<sub>Google Help: https://support.google.com/gemini/answer/17094507 ; models by plan: https://support.google.com/gemini/answer/18648722 ; free roll-out: https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/ ; Gemini agent: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/</sub>
+
+<sub>Video (YouTube Short, Google Gemini): Tasks are expanding free of charge across 190 countries — https://www.youtube.com/shorts/CSuKCvzs40U</sub>
+
+#### Grok Bot (reference; paid Grok plan)
+
+**What it can do:** gives your bots a persistent cloud computer with a browser, command line and files; lets a primary bot coordinate the others; connects Gmail, Calendar, Sheets, Slack, Notion and MCP servers; takes mail at its own @mail.grokbot.com address; lets you watch live, or take over for a sign-in. Auto Review and Ask first rules decide what waits for you.
+
+**How to set it up:**
+
+- Step 1 — Start at x.ai/bot; install the desktop or mobile app and sign in.
+- Step 2 — Create a bot: sidebar + → Create a Bot → name it → Create.
+- Step 3 — Open Connect apps (mobile: avatar → Connect apps) and add Gmail.
+- Step 4 — Finish the Google login in the browser; repeat for Google Calendar.
+- Step 5 — Confirm both appear under Installed. “Added” does not mean signed in; choose Authenticate if an app shows Needs auth.
+
+All bots on one account share a cloud computer, browser logins and connected apps. The bot's own inbox is not your Gmail.
+
+<sub>Grok docs: https://docs.grok.com/grok-bot/computer-and-apps ; https://docs.grok.com/grok-bot/how-grok-bot-works ; plans and models: https://docs.grok.com/grok-bot/faq</sub>
+
+<sub>Video (YouTube Short): 3 steps to set up Grok Bot — https://www.youtube.com/shorts/Gm_dlNAVOGI</sub>
+
+#### Claude Duet (reference; paid Claude plan)
+
+**What it can do:** sends a morning brief across your connected apps, then checks them every few hours and messages only when something needs you; works in its own cloud browser, which you can take over; reaches 15,000+ connectors and plugins (Gmail, Slack, QuickBooks, Stripe, HubSpot, Docusign and more); shows work in progress in the Tasks tab and finished work in the Make tab; asks before it buys or emails.
+
+**How to set it up:**
+
+- Step 1 — Check your plan: Pro, Max, Ultra or Team, billed in a supported country.
+- Step 2 — Open claude.ai/duet, or the Claude app on iPhone, Android or Mac.
+- Step 3 — Memory, skills and connected apps carry over from your Claude account.
+- Step 4 — Add connectors such as Gmail, Calendar or Slack.
+- Step 5 — Tell it what to watch and how often. Some actions stay off-limits even with your approval.
+
+<sub>Claude Help: https://support.claude.com/en/articles/17631495-get-started-with-claude-duet ; waitlist lifted: https://claude.com/resources/articles/claude-duet-waitlist-lifted ; new models: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</sub>
+
+<sub>Video (YouTube Short): Claude Duet is here — https://www.youtube.com/shorts/7G5hOD6oF4M</sub>
+
+#### Manus Cue (reference; early access)
+
+**What it can do:** gives each agent its own email, phone number, wallet and computer; takes forwarded calls; pays within budgets you set; lets agents work together in a group chat; connects to Gmail, Trip.com and more; repeats your steps as routines; creates an agent from a QR code.
+
+**How to set it up:**
+
+- Step 1 — Use cue.im on the web, the desktop app or Android; the iOS app is pending review.
+- Step 2 — Sign up with an invite code from your trainer or an existing user during early access.
+- Step 3 — Create an agent and give it one responsibility and the context it needs.
+- Step 4 — Choose its email, phone, wallet and computer; set wallet budgets and which actions need your approval.
+- Step 5 — Connect Gmail or other services, then define routines for steps you repeat. Keep budgets small and require approval for payments, calls and messages.
+
+<sub>Cue by Manus: https://cue.im/ ; Manus 2.0: https://manus.im/blog/introducing-manus-2-0</sub>
+
+<sub>Video (YouTube Short): Meet Manus Cue — https://www.youtube.com/shorts/ZW7gCKTLtpo</sub>
 
 ### Scenario 1 Activity — Meta Muse Makes a New Year 2027 Video and Emails It to a Friend
 
@@ -371,6 +502,15 @@ Did you both get the same answer? Which replies came back instantly, and which w
 
 Write the one sentence your own company's bot should say when it does not know the answer.
 
+#### The same pattern inside our own office
+
+Tertiary Infotech Academy uses Scenario 2 behind the counter too. The agent you have just messaged serves learners. A **trainer agent** serves the trainers. A **finance agent** helps the finance team create and edit invoices, receipts and expenses. An **admin agent** helps the admin team manage classes. In every case several people share one agent, and a person still confirms the step that moves money or changes a class.
+
+![One agent for each team; the requests are examples. In the slides this picture is animated](courseware/assets/future/office.png)
+*One agent for each team; the requests are examples. In the slides this picture is animated*
+
+**Think about it.** Which team in your company answers the same questions all week? Name its agent and its first three jobs.
+
 ### Scenario 3 Activity — Run Your First AI Team in the Multi-Agent Simulator
 
 **Day 1 · 10 min · One human, multiple AI agents · LO1** — Type one request and watch a coordinator brief a room full of robots. No key, no install, no risk: it all runs in your browser.
@@ -505,6 +645,7 @@ Set up a mixed team of people and AI agents, run it three ways (hub and spoke, K
 #### You will deliver
 
 - LahLah OPC running with the Kopi Kaki team: your neighbour and a finance agent added
+- PP Task 1 evidence: ONE screenshot of your own org chart in LahLah OPC
 - One plan from the hub, one agent card you approved from Review to Done, one card waiting for a person
 - Your team saved as a file (Export team file)
 
@@ -553,9 +694,9 @@ Sign up at https://openrouter.ai, open https://openrouter.ai/settings/keys, crea
 
 **Step 4 — Put your neighbour and a finance agent on the org chart (4 min)**
 
-Open Team → Add human (Mac: Add person). Type your neighbour's first name and a role, choose Reports to: You, and Save. Then Add from a template… → Finance: an agent called Ledger appears. Click Ledger, set Provider to OpenRouter and Model to openrouter/free, then Save; the template starts on a paid model. Open Org chart to see everyone.
+Open Team → Add human (Mac: Add person). Type your neighbour's first name and a role, choose Reports to: You, and Save. Then Add from a template… → Finance: an agent called Ledger appears. Click Ledger, set Provider to OpenRouter and Model to openrouter/free, then Save; the template starts on a paid model. Open Org chart to see everyone, and take ONE screenshot of it. PP Task 1 asks for that picture and for what your OPC does: its business, and the job of each person and agent.
 
-✓ Expected: Ten members: four people and six AI agents.
+✓ Expected: Ten members: four people and six AI agents. One screenshot of your own org chart, saved for PP Task 1.
 
 ![Four people and six AI agents on one org chart. Priya is the neighbour in our run](courseware/assets/lahlah-opc/org-chart.jpg)
 *Four people and six AI agents on one org chart. Priya is the neighbour in our run*
@@ -631,6 +772,7 @@ Write one Facebook post for the 1 March 2027 opening. Before you answer, message
 > **✓ Test it:** Your org chart shows people and agents together, at least one agent card moved from Review to Done by a person, and you checked the caption against the SHIOK20 dates.
 >
 > - [ ] The org chart shows four people and six agents
+> - [ ] Your PP Task 1 screenshot shows your own org chart, with no key on screen
 > - [ ] The Hub & Spoke run lists hand-offs to Nova, Forge and Mei
 > - [ ] A person moved Mei's card from Review to Done
 > - [ ] Wei Ling's card is still in To do
@@ -657,7 +799,7 @@ Build your own department: a coordinator, three agents and two real colleagues. 
 
 <sub>OpenRouter free models and limits (checked 26 Dec 2026): https://openrouter.ai/docs/guides/routing/routers/free-router ; https://openrouter.ai/docs/api/reference/limits</sub>
 
-### 1.6 Use cases and product development
+### 1.7 Use cases and product development
 
 Five business use cases show where agents already help organisations. In each, the agent prepares the work and a person keeps the decision that carries business risk.
 
@@ -726,39 +868,11 @@ Worked example: Kopi Kaki Co. launches a new iced oat latte. At every stage the 
 | 4 Launch | Posts the approved content and sorts incoming feedback into a queue. | Complaints and anything sensitive. |
 | 5 Measure + improve | Compares week-1 sales with the target and suggests what to change. | Keep, change or stop the product. |
 
-### 1.7 Always-on agents: the Big Five
+### 1.8 Activity 1: three parts and the checks
 
-OpenClaw → Hermes → hosted agents such as Dots, Muse, Duet, Grok Bot and Cue is a teaching progression through deployment/work choices, not corporate lineage. Local agents stop when their runtime stops; a managed cloud agent can keep working while your device is off, within its current limits. A list of avatars is not proof of multi-agent execution; verify actual worker runs, owned outputs and hand-offs.
+Activity 1 has three parts. **1A, everyone:** give Meta Muse your Google Calendar as well as Gmail; you joined Muse and redeemed the invite code in the Scenario 1 activity. **1B, if your ChatGPT plan is Plus, Pro or Business:** set up an OpenAI Dot and give it a standing job. **1C, everyone:** install Wispr Flow and speak your prompts instead of typing them. Use only the trainer-assigned Google account, and connect Gmail and Google Calendar separately. The other four agents in 1.6 are for reference.
 
-Compare the agents with a job-fit, control, access and limits framework (BULDRR). It was updated on 22 October 2026; newer official vendor information takes precedence. This is a task-selection framework, not an independent performance benchmark or a universal ranking.
-
-**The Big Five side by side.** The model decides how the agent thinks; the use case decides whether it fits your job. Models below were checked on 31 October 2026 against each maker's own announcement; vendors change models without notice, so check again before you rely on one.
-
-| Agent (maker) | Model inside | Use it for | Single or multi-agent | Pricing |
-|---|---|---|---|---|
-| Meta Muse (Meta) | Muse Spark; Meta says Muse Wonder will power Muse soon, subscribers first | Personal email, schedules and goals; errands with Singapore partners such as Grab, Shopee and Singapore Airlines as they roll out | Single agent only | Free: core use in Singapore |
-| OpenAI Dots (OpenAI) | GPT-6 Astra | Ongoing goals inside ChatGPT, Slack and Teams; hands coding work to Codex | Single agent only | Paid: ChatGPT Pro or Business Premium |
-| Grok Bot (xAI) | Launched on Grok 4.6; Grok 4.7 (21 Sep 2026) is trained for the Grok Bot harness | A team of named bots (Research, Sales, Ops) sharing one cloud computer | Multi-agent: named bots work as a team | Paid: included from Premium (US$30 a month); the free Grok plan covers chat only |
-| Claude Duet (Anthropic) | Claude Opus 5.5 | A morning brief, business inbox, invoices and follow-ups; asks before it sends, pays, signs or deletes | Unknown: Anthropic has not said | Paid: Pro or Max (US), waitlist |
-| Manus Cue (Manus) | Runs on the Manus 2.0 Cascade agent harness; Manus does not publish the model | Agents with their own email, phone and wallet: calls, bookings and payments within a budget | Multi-agent: agents share a group chat and a goal | Free for now: early access with an invite code |
-
-<sub>Models: Meta — https://ai.meta.com/blog/introducing-muse-spark-msl/ and https://research.meta.ai/blog/muse-wonder ; OpenAI — https://openai.com/index/introducing-dots/ ; xAI — https://x.ai/news/grok-4-7 ; Anthropic — https://claude.com/resources/articles/claude-duet ; Manus — https://manus.im/blog/introducing-manus-2-0</sub>
-
-| Agent | Human control to inspect | Access checkpoint |
-|---|---|---|
-| Meta Muse | Connector permissions + sensitive-action approval | Singapore since 27 Oct; free core use |
-| OpenAI Dots | Connection permissions, custom rules and review | Pro, Business Premium; Enterprise beta |
-| Grok Bot | Approval settings; shared cloud logins across bots | Check your plan's access |
-| Claude Duet | Approval before sensitive actions; some actions disallowed | US Pro/Max waitlist preview |
-| Manus Cue | Per-agent permissions, wallet budget, review boundaries | Early access; free with invite code |
-
-Activity 1 has three parts. **1A, everyone:** give Meta Muse your Google Calendar as well as Gmail; you joined Muse and redeemed the invite code in the Scenario 1 activity. **1B, if your ChatGPT plan includes dots:** set up an OpenAI Dot and give it a standing job. **1C, everyone:** install Wispr Flow and speak your prompts instead of typing them. Grok Bot, Claude Duet (US Pro/Max research preview) and Manus Cue (early access, invite code) are shown for reference. Use only the trainer-assigned Google account and connect Gmail and Google Calendar separately.
-
-#### Meta Muse (Activity 1A: everyone)
-
-**What it can do** (Singapore since 27 Oct 2026; free for most needs): Manages email, schedules and goals; Gmail, Google Calendar and Instagram connectors; Singapore partners (Shopee, Lazada, Grab, Singapore Airlines, Agoda, Klook, Trip.com, ShopBack) rolling out; checks before sending or buying; Muse Secure VM keeps passwords and payment methods out of the agent's view.
-
-**You already joined Muse in the Scenario 1 activity.** Pick up from there:
+**1A — pick up Muse where Scenario 1 left it:**
 
 - Open Settings → Connectors and check which Google account Gmail shows. It must be the trainer-assigned one: this activity reads Kopi Kaki mail only.
 - Press Connect beside Google Calendar and finish the Google login in the browser, or just ask “Connect my Google Calendar”.
@@ -767,89 +881,7 @@ Activity 1 has three parts. **1A, everyone:** give Meta Muse your Google Calenda
 
 **Activity 1C — speak, don't type.** Install Wispr Flow (https://wisprflow.ai; Mac, Windows, iPhone and Android; free for 2,000 words a week) and speak your prompts to Muse, Dots and Hermes instead of typing. Hold the Flow shortcut, talk, release: the tidied text lands in the app you are using. Talking makes it natural to give the goal, context, constraints and what done looks like, which is exactly what an agent needs. Wispr says Flow is 4x faster than typing (a vendor claim). Do not dictate passwords or personal data.
 
-<sub>Muse connector steps: https://www.meta.com/help/superintelligence/1687253048996149/</sub>
-
-<sub>Video (YouTube Short): 10 ways to use Muse — https://www.youtube.com/shorts/zuAAjV5dNMA</sub>
-
-Meta's announcement of 27 October 2026 confirms Singapore availability, Gmail/Google Calendar/Instagram connections, sensitive-action approval and free core use with optional subscriptions. Local partner features roll out progressively.
-
-<sub>Meta Singapore launch: https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/</sub>
-
-<sub>Official iOS Singapore listing: https://apps.apple.com/sg/app/muse-from-meta/id6760173601 ; Android Singapore listing: https://play.google.com/store/apps/details?gl=sg&id=com.facebook.aura</sub>
-
-#### OpenAI Dots (Activity 1B: Pro or Business Premium)
-
-**What it can do** (rolling out to ChatGPT Pro and Business Premium; Enterprise, Edu and Healthcare beta once the workspace admin enables it. Free, Go and Plus are not in the launch rollout): Several ongoing responsibilities per dot; its own cloud computer, optionally your computer; plugins for email, calendar and files; contact methods such as Slack; delegates to ChatGPT Work or Codex; schedules, event triggers and an Activity view.
-
-**How to set it up:**
-
-- Step 1 — Open dots in the ChatGPT mobile app, desktop app or a desktop browser (mobile web is not supported) and follow the introduction.
-- Step 2 — Name your dot and choose its appearance; both can change later.
-- Step 3 — Connect plugins for email, calendar and files, authorising each one.
-- Step 4 — Optional: open the dot’s profile and select Add to connect a contact method such as Slack. A messaging channel does not grant inbox or computer access.
-- Step 5 — Describe an ongoing responsibility, its sources and which decisions need you. Ending a conversation does not necessarily stop assigned work; check Activity.
-
-<sub>Dots getting started: https://learn.chatgpt.com/docs/dots/getting-started ; plans: https://openai.com/index/introducing-dots/</sub>
-
-<sub>Video (YouTube Short): How to set up your first OpenAI dot — https://www.youtube.com/shorts/gdHwOn2kvT8</sub>
-
-#### Grok Bot (reference — eligible account)
-
-**What it can do** (Check your plan's access): Persistent cloud computer (browser, command line, files) shared by your bots; watch live or take over for sign-ins; Gmail, Calendar, Sheets, Slack, Notion and MCP servers; its own @mail.grokbot.com address; Vault/1Password sign-ins and Auto Review.
-
-**How to set it up:**
-
-- Step 1 — Start at x.ai/bot; install the desktop or mobile app and sign in.
-- Step 2 — Create a bot: sidebar + → Create a Bot → name it → Create.
-- Step 3 — Open Connect apps (mobile: avatar → Connect apps) and add Gmail.
-- Step 4 — Finish the Google login in the browser; repeat for Google Calendar.
-- Step 5 — Confirm both appear under Installed. “Added” does not mean signed in; choose Authenticate if an app shows Needs auth.
-
-All bots on one account share a cloud computer, browser logins and connected apps. A @mail.grokbot.com address is the bot’s own inbox, not your Gmail.
-
-<sub>Grok Bot computer and apps: https://docs.x.ai/grok-bot/computer-and-apps</sub>
-
-<sub>Video (YouTube Short): 3 steps to set up Grok Bot — https://www.youtube.com/shorts/Gm_dlNAVOGI</sub>
-
-#### Claude Duet (reference — US research preview)
-
-**What it can do** (Research preview, US Pro/Max via waitlist): Morning brief across connected apps; checks accounts every few hours and messages only when something needs you; own virtual machine and browser; 6,000+ connectors (Gmail, Slack, QuickBooks, Stripe, HubSpot, Docusign…); shows exactly what it will send, pay, sign or delete and waits for approval.
-
-**How to set it up:**
-
-- Step 1 — Have a Pro or Max plan and join the Claude Duet waitlist on claude.com.
-- Step 2 — Once invited, open the Claude Duet app (iOS / Android) or claude.ai.
-- Step 3 — Memory, skills and connected apps carry over from your Claude account.
-- Step 4 — Add connectors such as Gmail, Calendar or Slack from the Claude Marketplace.
-- Step 5 — Tell it what to watch and how often. It asks before it sends, pays, signs or deletes; some actions stay off-limits even with approval.
-
-<sub>Introducing Claude Duet: https://claude.com/resources/articles/claude-duet</sub>
-
-<sub>Video (YouTube Short): Claude Duet is here — https://www.youtube.com/shorts/7G5hOD6oF4M</sub>
-
-#### Manus Cue (reference — early access)
-
-**What it can do** (Early access, free with an invite code): Each agent has its own email, phone number, wallet and computer; takes forwarded calls; pays within budgets you set; agents collaborate in a group chat; connectors (Gmail, Trip.com…) and routines; scan a QR code to create an agent.
-
-**How to set it up:**
-
-- Step 1 — Use cue.im on the web, the desktop app or Android; the iOS app is pending review.
-- Step 2 — Sign up with an invite code from your trainer or an existing user during early access.
-- Step 3 — Create an agent and give it one responsibility and the context it needs.
-- Step 4 — Choose its email, phone, wallet and computer; set wallet budgets and which actions need your approval.
-- Step 5 — Connect Gmail or other services, then define routines for steps you repeat. Keep budgets small and require approval for payments, calls and messages.
-
-<sub>Cue by Manus: https://cue.im/</sub>
-
-<sub>Video (YouTube Short): Meet Manus Cue — https://www.youtube.com/shorts/ZW7gCKTLtpo</sub>
-
-<sub>Requested comparison: https://buldrr.com/claude-duet-vs-muse-vs-grokbot-vs-dots</sub>
-
-<sub>Official product checks: https://claude.com/resources/articles/claude-duet ; https://docs.x.ai/grok-bot/computer-and-apps ; https://learn.chatgpt.com/docs/dots/getting-started</sub>
-
-### 1.8 Activity 1 checks and PP Task 1 evidence
-
-Check the schedule in Asia/Singapore against actual source events, draft a reply, correct one detail and inspect the real task stop/pause state. Closing a chat need not stop an ongoing responsibility. A store/install screen, generic chatbot or trainer demonstration is not your executed work. PP Task 1 needs ONE readable screenshot of your own Meta Muse or OpenAI Dots request and its result (a schedule check or a drafted email), with credentials and unrelated private data hidden.
+Check the schedule in Asia/Singapore against actual source events, draft a reply, correct one detail and inspect the real task stop/pause state. Closing a chat need not stop an ongoing responsibility. A store/install screen, generic chatbot or trainer demonstration is not your executed work. Keep one screenshot of your own request and its result, with credentials and unrelated private data hidden. PP Task 1 uses a different picture: your LahLah OPC org chart from the Scenario 4 activity.
 
 ### Lab 1 — Activity 1 — Your Always-On CEO Assistant: Meta Muse or OpenAI Dots
 
@@ -861,14 +893,14 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 
 #### Goal
 
-Inspect one always-on agent’s real access, actions, strengths and limitations; retain own-work evidence for PP Task 1 (LO1).
+Inspect one always-on agent’s real access, actions, strengths and limitations; keep evidence of your own work (LO1).
 
 #### Before you start
 
 - Trainer seeds synthetic Kopi Kaki meetings and emails in an assigned training Google account, supplied privately
 - Muse available in Singapore from 27 October 2026; check installed app, age/account eligibility and connector availability
 - Muse joined and the invite code redeemed in the Scenario 1 activity; if you missed it, do that first
-- Dots rolls out to ChatGPT Pro and Business Premium (Enterprise, Edu and Healthcare once the admin enables the beta); no purchase in class
+- Dots is on ChatGPT Plus, Pro and Business, and on by default in Enterprise (checked 27 December 2026); no purchase in class
 - Everyone executes 1A in Muse; 1B is a second route for eligible plans. Watching the trainer demo is not your own execution.
 
 ![Activity 1 workflow model — design diagram, not executed learner evidence](courseware/assets/workflows/activity-01.png)
@@ -905,7 +937,7 @@ You joined Muse and connected Gmail in the Scenario 1 activity. Now open Setting
 
 **Step 2 — Activity 1B — Set up an OpenAI Dot if your plan has one (10 min)**
 
-Dots is rolling out to ChatGPT Pro and Business Premium users (Enterprise, Edu and Healthcare once the workspace admin enables the beta): https://openai.com/index/introducing-dots/ . If your plan has it, open https://chatgpt.com/dots in the ChatGPT app or a desktop browser, create and name a dot, connect the Gmail and Google Calendar plugins separately to the assigned account, then give it a standing job such as “Every weekday at 8 am, check my calendar for Kopi Kaki meetings and flag any clash.” Inspect what each connection can read and change; keep review on for sensitive actions. On Free, Go or Plus, watch the trainer’s demo and continue in Muse. Official steps: https://learn.chatgpt.com/docs/dots/getting-started . Short setup video: https://www.youtube.com/shorts/gdHwOn2kvT8 .
+Dots is on ChatGPT Plus, Pro and Business, and on by default in Enterprise: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/ . If your plan has it, open https://chatgpt.com/dots in the ChatGPT app or a desktop browser, create and name a dot, connect the Gmail and Google Calendar plugins separately to the assigned account, then give it a standing job such as “Every weekday at 8 am, check my calendar for Kopi Kaki meetings and flag any clash.” Inspect what each connection can read and change; keep review on for sensitive actions. On Free or Go, watch the trainer’s demo and continue in Muse. Official steps: https://learn.chatgpt.com/docs/dots/getting-started . Short setup video: https://www.youtube.com/shorts/gdHwOn2kvT8 .
 
 ✓ Expected: A real dot with two verified connections and one standing job, or Muse only (plan without dots recorded).
 
@@ -937,18 +969,18 @@ Pick one Kopi Kaki meeting you verified and draft a concise reply about it, usin
 
 **Step 6 — Inspect ongoing work and capture evidence (10 min)**
 
-Inspect active tasks/responsibilities and pause or stop the specific task using the product’s actual controls. Leaving chat is not proof that ongoing work stopped. Save setup-check.md locally with selected route, actual reads, errors, source checks and stop state. Capture ONE readable own request/result screenshot for PP Task 1; hide identifiers and unrelated mail. If no route executed, record incomplete and arrange an executed attempt; a sample screenshot is not evidence.
+Inspect active tasks/responsibilities and pause or stop the specific task using the product’s actual controls. Leaving chat is not proof that ongoing work stopped. Save setup-check.md locally with selected route, actual reads, errors, source checks and stop state. Capture ONE readable own request/result screenshot; hide identifiers and unrelated mail. If no route executed, record incomplete and arrange an executed attempt; a sample screenshot is not evidence.
 
-✓ Expected: Your PP Task 1 screenshot, local draft and verified task state.
+✓ Expected: Your screenshot, local draft and verified task state.
 
 #### Test it
 
-> **✓ Test it:** Muse reads the assigned Gmail and Calendar (plus a dot if your plan has one); real source evidence, reviewed draft and stop check; PP Task 1 screenshot saved.
+> **✓ Test it:** Muse reads the assigned Gmail and Calendar (plus a dot if your plan has one); real source evidence, reviewed draft and stop check; your own screenshot saved.
 >
 > - [ ] Chosen agent actually reads an assigned event or message and returns a substantive result
 > - [ ] Calendar time/offset and email draft facts match independently opened source records
 > - [ ] No message sent or meeting changed; actual task stop/pause state checked
-> - [ ] Your PP Task 1 screenshot is own executed work, not App Store, generic chat, mockup or trainer-only demo
+> - [ ] Your screenshot is own executed work, not App Store, generic chat, mockup or trainer-only demo
 
 #### Troubleshooting
 
@@ -956,7 +988,7 @@ Inspect active tasks/responsibilities and pause or stop the specific task using 
 |---|---|
 | Muse is not set up yet | Do steps 1 and 4 of the Scenario 1 activity first: join with the invite code, then connect Gmail. |
 | Muse connector absent | Update official app, inspect Singapore account availability and actual Connectors list. Use another provisioned route; report this route unavailable. |
-| No dots in ChatGPT | Dots is on Pro and Business Premium at launch. Do the lab in Muse and watch the trainer’s dot demo; do not buy a plan in class. |
+| No dots in ChatGPT | Dots needs ChatGPT Plus, Pro or Business; Free and Go do not have it yet. Do the lab in Muse and watch the trainer’s dot demo; do not buy a plan in class. |
 | Wrong Google account | Disconnect that service and reauthorize the assigned training account; verify Calendar and Gmail separately. |
 | No sources found | Check seeded event/date/query and inspect actual service error; empty output does not prove no appointments. |
 
@@ -2636,7 +2668,7 @@ Write episode 6: a stranger in the queue asks Uncle Tan what his dream was. Make
 ## Assessment Preparation
 
 - Written Assessment (WA) — Short-Answer Questions (SAQ), 1 hour, open book.
-- Practical Performance (PP) — three tasks plus written analysis, 1 hour, open book. Task 1: ONE Meta Muse or OpenAI Dots screenshot (Activity 1). Task 2: ONE Hermes Desktop/dashboard screenshot of the professional PPT (Activity 3). Task 3: TWO screenshots — the Hermes Kanban board and the video it produced (Activity 5).
+- Practical Performance (PP) — three tasks plus written analysis, 1 hour, open book. Task 1: ONE screenshot of the learner’s own LahLah OPC org chart, with a description of what their OPC does (Scenario 4 Activity). Task 2: ONE Hermes Desktop/dashboard screenshot of the professional PPT (Activity 3). Task 3: TWO screenshots — the Hermes Kanban board and the video it produced (Activity 5).
 - Open book: slides, this Learner Guide and approved materials only.
 - On the day: TRAQOM survey → Assessment digital attendance → WA then PP → submit on the LMS → sign the Assessment Summary Record.
 

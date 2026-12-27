@@ -11,7 +11,7 @@ Plan, Learner Guide, labs/ folder, lab PDFs and the Lab Prompts page.
 TITLE        = "Build a Human-AI Workforce with Autonomous AI Agents"
 SHORT_TITLE  = "Human-AI Workforce with Autonomous AI Agents"   # used in output filenames
 COURSE_CODE  = "TGS-2024043854"
-VERSION      = "v3.13"
+VERSION      = "v3.14"
 VERSION_DATE = "27 December 2026"
 ORG          = "Tertiary Infotech Academy Pte Ltd"
 UEN          = "UEN: 201200696W"
@@ -39,7 +39,7 @@ LEARNING_OUTCOMES = [
 
 # ------------------------------------------------------------------ topics
 TOPICS = [
- dict(num=1,code="01",weighting="30%",title="Human–AI Collaboration & Always-On AI Agents",short="Landscape & Always-On",items=["Brief AI history and what agentic AI is", "Under the hood: the model in a harness, tools, skills and the agentic loop; humans decide", "Five collaboration scenarios, four of them tried on the spot: a Muse New Year 2027 video, WhatsApp, the multi-agent simulators and a LahLah OPC workforce", "Where this is heading, animated: agents take the routine, one person runs a company of agents, agents carry staff passes, policies become code", "Use cases and the Big Five always-on agents", "Activity 1 · Muse or an OpenAI Dot checks your schedule and drafts your email"]),
+ dict(num=1,code="01",weighting="30%",title="Human–AI Collaboration & Always-On AI Agents",short="Landscape & Always-On",items=["Brief AI history and what agentic AI is", "Under the hood: the model in a harness, tools, skills and the agentic loop; humans decide", "Five collaboration scenarios, four of them tried on the spot: a Muse New Year 2027 video, WhatsApp, the multi-agent simulators and a LahLah OPC workforce", "Inside Scenario 1, the Big Six always-on agents: Meta Muse, OpenAI Dots, Gemini Spark, Grok Bot, Claude Duet and Manus Cue", "Where this is heading, animated: agents take the routine, one person runs a company of agents, agents carry staff passes, policies become code", "Business use cases and AI for Science", "Activity 1 · Muse or an OpenAI Dot checks your schedule and drafts your email"]),
  dict(num=2,code="02",weighting="35%",title="Hermes Agent — Your First AI Employee: Setup, Tools, Skills & Schedules",short="Hermes Agent",items=["What an AI agent is, part by part; what Hermes Agent is; install Hermes Desktop and point it at your kopi-kaki folder", "Provider and model: Nous Portal free (Upstage Solar Mini 4) or your ChatGPT Plus plan; Telegram bot by QR code or BotFather", "Tools and skills: the difference, then Gmail, web design and PPTX; Firecrawl web search; scheduled jobs", "Activity 2 · One agent + UX skills build the Kopi Kaki website", "Activity 3 · One agent + PPT tool and skill build the Kopi Kaki deck (PP Task 2)"]),
  dict(num=3,code="03",weighting="35%",title="Hermes Teams — Bots, Group Chats, Kanban & Crons for Marketing and Video",short="Hermes Teams",items=["Multiple agents: hub-and-spoke, task decomposition and subagents", "Four ways an AI team fails: wrong split, misread intent, wrong agent, wrong context", "Group activity: three multi-agent simulators, then a live poll", "Activity 4 · One prompt hires five bots and their group chat to write the posts", "Activity 5 · One prompt builds a Kanban video team (PP Task 3)", "Activity 6 · Crons draft next week’s posts and video, behind your approval", "Five principles of AI security"]),
 ]
@@ -52,7 +52,7 @@ CONTACT_TIME_NOTE = "9:30 am–6:30 pm both days. 16 scheduled course hours excl
 LUS = [
     dict(lu="LU1", hours=5, codes=["K1", "K6", "A1", "A3"], lo=0,
          title="Foundations of autonomous AI agents and single-agent LLM applications",
-         covers="Topic 1 history, harness, five collaboration scenarios with four short activities (Muse video, WhatsApp, simulators, LahLah OPC) and the Big Five + Activity 1 always-on assistant + Topic 2 Part A: what an AI agent is, Hermes Agent, Desktop and the company folder, provider and model (Nous free Solar Mini 4 or ChatGPT Plus) and a Telegram bot (QR or BotFather)"),
+         covers="Topic 1 history, harness, five collaboration scenarios with four short activities (Muse video, WhatsApp, simulators, LahLah OPC) and the Big Six always-on agents + Activity 1 always-on assistant + Topic 2 Part A: what an AI agent is, Hermes Agent, Desktop and the company folder, provider and model (Nous free Solar Mini 4 or ChatGPT Plus) and a Telegram bot (QR or BotFather)"),
     dict(lu="LU2", hours=5, codes=["K4", "K5", "A2", "A6"], lo=1,
          title="Agent and multi-agent design for efficiency, with humans in the loop",
          covers="Topic 2 Parts B–C: voice, tools vs skills, Firecrawl, then Gmail (connector + scheduled brief), web design and PPTX + Activities 2–3 (single-agent website and PPT) + Topic 3 multi-agent design, four failure modes, the simulator group activity, bots and group chats + Activity 4 social media bots"),
@@ -66,12 +66,13 @@ LUS = [
 SCHEDULE = {
  1: [
   ("9:30", "9:50", 20, "admin", "Welcome, attendance, outcomes and official SWDA AI subscription redemption steps", "LU1"),
-  ("9:50", "10:15", 25, "topic", "Topic 1 (Part A) — AI history; what agentic AI is; under the hood (brain-and-body analogy, the agentic loop); humans decide; assistant vs digital worker", "LU1"),
-  ("10:15", "10:55", 40, "activity", "Scenarios 1 to 3, each tried straight away — one human, one agent: Meta Muse makes a New Year 2027 video and emails it to a friend (20 min); many humans, one agent: the WhatsApp QR code (5 min); one human, many agents: the multi-agent simulators (10 min)", "LU1"),
+  ("9:50", "10:15", 25, "topic", "Topic 1 (Part A) — AI history (rule-based, machine learning, neural networks, LLM); OpenClaw to hosted agents; what agentic AI is; under the hood (brain-and-body analogy, the agentic loop); humans decide; assistant vs digital worker", "LU1"),
+  ("10:15", "10:55", 40, "activity", "Scenario 1, one human and one agent — the Big Six always-on agents compared, then one briefing slide each with a setup video: Meta Muse, OpenAI Dots, Gemini Spark, Grok Bot, Claude Duet, Manus Cue (20 min); activity: Meta Muse makes a New Year 2027 video and emails it to a friend (20 min)", "LU1"),
   ("10:55", "11:10", 15, "break", "Tea break (included in scheduled LU time)", "LU1"),
-  ("11:10", "12:00", 50, "activity", "Scenarios 4 and 5 — many humans, many agents: install LahLah OPC and set up its workforce of people and agents (30 min); inter-company agents; use cases, AI for Science, humanoid elderly care; where this is heading, in four animated visuals (agents take the routine, the AI-native one-person company, agent identity and access, policies as code)", "LU1"),
-  ("12:00", "12:30", 30, "topic", "Topic 1 (Part B) — deployment evolution (OpenClaw → Hermes → hosted agents); the Big Five and one briefing slide each (Muse, Dots, Grok Bot, Duet, Cue) with embedded setup videos", "LU1"),
-  ("12:30", "13:20", 50, "lab", "Lab 1: Activity 1 — 1A add Google Calendar to Meta Muse; 1B set up an OpenAI Dot (Pro/Business Premium); 1C speak prompts with Wispr Flow; Kopi Kaki schedule check and email draft (PP Task 1)", "LU1"),
+  ("11:10", "11:35", 25, "activity", "Scenarios 2 and 3 — many humans, one agent: the WhatsApp QR code (5 min), then an animated look at the agents that serve trainers, finance and admin; one human, many agents: the multi-agent simulators (10 min)", "LU1"),
+  ("11:35", "12:15", 40, "activity", "Scenarios 4 and 5 — many humans, many agents: install LahLah OPC and set up its workforce of people and agents (30 min; PP Task 1 org chart); inter-company agents", "LU1"),
+  ("12:15", "12:30", 15, "topic", "Topic 1 (Part B) — business use cases, AI for Science, humanoid elderly care; where this is heading, in four animated visuals (agents take the routine, the AI-native one-person company, agent identity and access, policies as code)", "LU1"),
+  ("12:30", "13:20", 50, "lab", "Lab 1: Activity 1 — 1A add Google Calendar to Meta Muse; 1B set up an OpenAI Dot (ChatGPT Plus, Pro or Business); 1C speak prompts with Wispr Flow; Kopi Kaki schedule check and email draft", "LU1"),
   ("13:20", "13:30", 10, "activity", "Activity 1 checkpoint and results review — source accuracy, approval controls, limits and actual stop state", "LU1"),
   ("13:30", "14:30", 60, "lunch", "Lunch break", ""),
   ("14:30", "15:30", 60, "topic", "Topic 2 (Part A) — meet Kopi Kaki Co.; what an AI agent is (its components); what Hermes Agent is; install Hermes Desktop and point it at the kopi-kaki folder; provider and model (Nous free Solar Mini 4 or ChatGPT Plus); a Telegram bot (Create with QR, or manually with BotFather)", "LU1"),
@@ -104,6 +105,6 @@ SCHEDULE = {
 
 ASSESSMENT = dict(
     written="Written Assessment (WA) — Short-Answer Questions (SAQ), 1 hour, open book.",
-    practical="Practical Performance (PP) — three tasks plus written analysis, 1 hour, open book. Task 1: ONE Meta Muse or OpenAI Dots screenshot (Activity 1). Task 2: ONE Hermes Desktop/dashboard screenshot of the professional PPT (Activity 3). Task 3: TWO screenshots — the Hermes Kanban board and the video it produced (Activity 5).",
+    practical="Practical Performance (PP) — three tasks plus written analysis, 1 hour, open book. Task 1: ONE screenshot of the learner’s own LahLah OPC org chart, with a description of what their OPC does (Scenario 4 Activity). Task 2: ONE Hermes Desktop/dashboard screenshot of the professional PPT (Activity 3). Task 3: TWO screenshots — the Hermes Kanban board and the video it produced (Activity 5).",
     note="A minimum of 75% attendance is required to be eligible for assessment and funding.",
 )

@@ -19,7 +19,7 @@ import workflow_visuals
 workflow_visuals.build()
 import prodoc
 import labs_v34_steps as _ST
-from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313
+from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314
 
 def _find_repo(start):
     env = os.environ.get("COURSE_REPO")
@@ -133,7 +133,13 @@ note("Redemption follows eligible attendance. It is not a Day 1 prerequisite. Co
 p(C.CONTACT_TIME_NOTE)
 h1("Topic 1 — " + C.TOPICS[0]["title"])
 h2("1.1 Brief history of AI")
-p("Begin with rules and expert systems, then learning from data, Transformers/chat and tool-using systems. These coexist: a 2026 agent still uses ordinary rules, databases and deterministic software. The following years are overlapping teaching lenses, not invention dates.")
+p("AI arrived in four generations. In each one, people specify less and the machine works out more.")
+table(["Generation","When","How it works","You have met it in"],[
+ ("Rule-Based AI","1950s–80s","People write every if-then rule by hand","MYCIN, a 1970s Stanford system that suggested antibiotics"),
+ ("Machine Learning","1990s–2000s","The computer finds the pattern in examples","Spam filters and credit scoring"),
+ ("Neural Networks","2012 onward","Deep layers learn from raw images and speech","AlexNet, which won the ImageNet contest in 2012; face unlock"),
+ ("LLM (large language model)","2017 onward","Transformers learn language at scale","GPT-3 in 2020, ChatGPT in November 2022")])
+p("Give an LLM tools and a goal and it starts to act: that is an agent. The generations coexist. A 2026 agent still uses ordinary rules, databases and deterministic software, and the years mark when each approach took off, not when it was invented.")
 h3("AI application categories: different inputs, different work")
 p("Organisations use several categories of AI application side by side. Each takes a different input, performs a different operation and needs a different human check.")
 table(["Category","Typical input → operation → output","Key capability","Human check"],[("LLM / generative","Text brief → generate draft → proposed reply","Understand and produce natural language","Facts, tone and intent"),("Computer vision","Images → detect patterns → defect flags","Analyse images and video for inspection and classification","Validated inspection labels"),("Predictive analytics","Historical rows → fit/forecast → demand estimate","Forecast outcomes from historical data","Error against held-out actuals"),("Autonomous agent","Goal + tools → act/observe → verified artifact","Pursue a goal through the agentic loop with tools, memory and skills","Access, action and result"),("Scientific AI","Evidence → propose/rank → hypotheses","Generate and rank hypotheses or designs at scale","Experimental validation")])
@@ -142,6 +148,8 @@ p("In late May 2026 Synapxe, Singapore's national healthtech agency, launched Ag
 src("The Straits Times, 24 Aug 2026: https://www.straitstimes.com/tech/new-platform-to-create-ai-agents-available-to-all-public-healthcare-professionals")
 h3("2023 → 2026: four engineering lenses")
 table(["Course lens","Focus","Observable mechanism"],[("2023 Prompt Engineering","Goal, audience and output","Specific instruction"),("2024 Context Engineering","Relevant facts and constraints","Selected source records"),("2025 Harness Engineering","Tools, state, checks and limits","Real tool results and approval controls"),("2026 AI Agents","Delegate work and inspect results","Verified artifacts and human decisions")])
+h3("From OpenClaw to hosted agents")
+p("Always-on agents reached people in three forms. **OpenClaw** is a harness you configure on your own computer or server. **Hermes Agent** puts the same idea in a desktop app with memory and reusable skills. **Hosted agents** (Muse, Dots, Gemini Spark, Grok Bot, Duet and Cue) run in the maker's cloud. This is a teaching order, not corporate lineage. A local agent stops when its computer stops; a hosted agent can keep working while your device is off, within its current limits.")
 h2("1.2 Agentic AI and always-on AI agents")
 p("Agentic AI describes goal-directed systems that plan, act and use feedback; a system may contain one agent or a coordinated team. In this course we focus on an always-on AI agent as a persistent, 24/7-capable agentic system that can work between messages. This is the deployment focus of the course, not a universal definition of all AI agents or an uptime promise. A running host, access, budget and service availability are still required.")
 h2("1.3 Under the hood: how agents work")
@@ -164,17 +172,76 @@ h2("1.5 Five collaboration scenarios")
 p("People and agents team up in five scenarios. Each step down the list adds more people or more agents, and with them more hand-offs, permissions and ownership to get right.")
 img(os.path.join(SHOTS, "topic1", "patterns-strip.jpg"), "The five collaboration scenarios, from one human with one agent (left) to inter-company collaboration (right)", 6.3)
 table(["Scenario","How it works","Where you see it today"],[
- ("1 · One human, one AI agent","Use case: personal assistant. Your own chief of staff that never clocks off. It works through your inbox and calendar overnight and has a brief, a clash and a draft ready by morning. Let it read and draft; you keep the Send button.","Meta Muse making and emailing your New Year 2027 video (Scenario 1 activity); always-on assistants: OpenAI Dots, Meta Muse, Grok Bot, Claude Duet, Manus Cue (Activity 1); your Hermes agent's 8:00 inbox summary on Telegram (Topic 2 setup lab); an assistant that flags a calendar clash before you accept."),
- ("2 · Multiple humans, one AI agent","Use case: chatbot and customer service. One agent on the front line answers every customer at once, clears the routine questions and hands the tricky ones to a person.","Tertiary Infotech Academy's WhatsApp Business account (Scenario 2 activity); Klarna's AI assistant, 2.3 million chats in its first month, two-thirds of its customer service chats (Klarna, 27 Feb 2024); a helpdesk bot in a staff group chat."),
+ ("1 · One human, one AI agent","Use case: personal assistant. Your own chief of staff that never clocks off. It works through your inbox and calendar overnight and has a brief, a clash and a draft ready by morning. Let it read and draft; you keep the Send button.","Meta Muse making and emailing your New Year 2027 video (Scenario 1 activity); the Big Six always-on agents: Meta Muse, OpenAI Dots, Gemini Spark, Grok Bot, Claude Duet and Manus Cue (section 1.6); your Hermes agent's 8:00 inbox summary on Telegram (Topic 2 setup lab); an assistant that flags a calendar clash before you accept."),
+ ("2 · Multiple humans, one AI agent","Use case: chatbot and customer service. One agent on the front line answers every customer at once, clears the routine questions and hands the tricky ones to a person.","Tertiary Infotech Academy's WhatsApp Business account (Scenario 2 activity) and the agents that serve its trainers, finance and admin teams; Klarna's AI assistant, 2.3 million chats in its first month, two-thirds of its customer service chats (Klarna, 27 Feb 2024); a helpdesk bot in a staff group chat."),
  ("3 · One human, multiple AI agents","Use case: one-person company. You are the only human on the payroll; specialist agents do the jobs a startup would hire for and work in parallel while you approve the hand-offs.","The three multi-agent simulators (Scenario 3 activity, and the group activity in Topic 3: a social media team, a support desk and an animation studio, each run by a coordinator); five Hermes agents making the Day 2 video on a Kanban board (Activity 5); six Hermes profiles running a YouTube channel."),
  ("4 · Multiple humans, multiple AI agents","A whole organisation runs on agents: many people build and run their own, all aimed at shared goals.","Singapore public healthcare: 80,000+ staff built 12,000+ AgentSea agents; Stanford's virtual biotech of 37,000 AI scientist agents; Kopi Kaki Co. in LahLah OPC, where three people and five agents share one org chart and one Kanban board (Scenario 4 activity)."),
  ("5 · Inter-company collaboration","Your agent negotiates with their agent. Requests, quotes and data cross the company wall, and people on both sides sign off.","Grok Bots with their own @mail.grokbot.com inbox, where an outside company's email can start a routine; Meta Muse working with Singapore partners such as Grab and Singapore Airlines; Manus Cue agents with their own email, phone and wallet dealing with outside businesses.")])
 p("Real examples shown in class: an assistant flagging a weekend schedule clash (scenario 1), an OpenClaw agent in a trainers' group chat reassigning a course run and reporting a blocker (scenario 2), and six Hermes profiles running a YouTube channel (scenario 3). Third-party names in these screenshots are blurred. As scenarios scale, govern them with named owners, permissions for each role and an audit trail, and treat anything from another company's agent as untrusted until a person verifies it.")
-p("Scenarios 1 to 4 each have an activity, and you do it as soon as the scenario has been introduced. The four activities follow. Scenario 5 is taught through the examples in the table.")
+p("Scenarios 1 to 4 each have an activity, and you do it as soon as the scenario has been introduced. Scenario 1 starts with the six agents you can hire today (1.6); the four activities follow. Scenario 5 is taught through the examples in the table.")
+h2("1.6 Scenario 1 up close: the Big Six always-on agents")
+p("Six makers will rent you a personal agent that keeps working between messages. Choose by the job you want done, then check three things: who controls it, who can get it, and what it costs. This is a task-selection view, not a performance ranking.")
+p("**The Big Six side by side.** Models, prices and access were read on each maker's own pages on 27 December 2026. Makers change them without notice, so check again before you rely on one.")
+table(["Agent (maker)","Model inside","Use it for","One agent or a team","Pricing"],[
+ ("Meta Muse (Meta)","Muse Spark, plus helper models trained with Muse Wonder (since 6 Nov 2026)","Personal email, schedules and goals; errands with Singapore partners such as Grab, Shopee and Singapore Airlines as they roll out","Single agent; through Muse Network it can sort out logistics with a friend's Muse","Free up to a usage limit; Power US$20 and Maximum US$100 a month are a limited test"),
+ ("OpenAI Dots (OpenAI)","GPT-6 Astra, plus GPT-6.1 Terra since 3 Nov 2026","Ongoing goals inside ChatGPT, Slack and Teams; hands coding work to Codex","Single agent; OpenAI plans teams of dots","Paid: ChatGPT Plus, Pro and Business; on by default in Enterprise"),
+ ("Gemini Spark, now Tasks in Gemini (Google)","Gemini Helium; Pro adds Neon, Ultra adds Carbon","Gmail, Calendar and Docs jobs, on a schedule or when an email arrives","Single agent; up to 15 tasks at once","Free in Singapore, 18+; paid plans add stronger models"),
+ ("Grok Bot (SpaceXSI, formerly xAI)","No fixed model: Grok Bot picks one for each task and does not show which","A team of named bots (Research, Sales, Ops) sharing one cloud computer","Multi-agent: a primary bot coordinates the others","Paid: Grok Premium US$30, Super US$100 or Ultra US$200 a month"),
+ ("Claude Duet (Anthropic)","Claude Opus 5.5; Opus 5.6 and Sonnet 5.6 are rolling out","A morning brief, business inbox, invoices and follow-ups; asks before it buys or emails","Not stated by Anthropic","Paid: Pro, Max, Ultra or Team"),
+ ("Manus Cue (Manus)","Not published; it runs on the Manus 2.0 harness","Agents with their own email, phone and wallet: calls, bookings and payments within a budget","Multi-agent: agents share a group chat and a goal","Free for now: early access with an invite code")])
+table(["Agent","What it checks with you","Who can use it today"],[
+ ("Meta Muse","Asks before an email or a purchase; connectors can be read-only","Singapore since 27 October 2026"),
+ ("OpenAI Dots","Permissions for each connection, your own rules, an Activity view","ChatGPT Plus, Pro and Business since December 2026; not Free or Go"),
+ ("Gemini Spark","Asks you to confirm; you can take over its browser","Free in 190+ countries, Singapore included (not the EEA, UK, Switzerland or Nigeria); 18+ with a personal Google Account"),
+ ("Grok Bot","Auto Review and Ask first rules; your bots share one set of logins","Grok Premium, Super or Ultra; not Free or Plus"),
+ ("Claude Duet","Asks before it buys or emails; some actions stay off-limits","Pro, Max, Ultra or Team billed in one of 153 countries (not the EEA, UK or Switzerland); no waitlist since 10 December 2026"),
+ ("Manus Cue","Permissions for each agent, a wallet budget, review points","Early access; free with an invite code")])
+h3("Meta Muse (you join it in the next activity)")
+p("**What it can do:** manages email, schedules and long-term goals; connects to Gmail, Google Calendar and Instagram; checks with you before it sends or buys. Its Secure VM keeps passwords and payment methods out of the agent's view. Singapore partner features (Shopee, Lazada, Grab, Singapore Airlines, Agoda, Klook, Trip.com, ShopBack) arrive in stages. Muse Network, new on 21 December 2026, lets your Muse sort out logistics with other people's Muses.")
+src("Muse in Singapore: https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/ ; connectors: https://www.meta.com/help/superintelligence/1687253048996149/ ; plans: https://www.meta.com/help/subscriptions/1021145227643680/ ; Muse Wonder models: https://about.fb.com/news/2026/10/introducing-muse-wonder-models/ ; Muse Network: https://muse.ai/blog/how-we-built-muse-network")
+src("Apps: iOS https://apps.apple.com/sg/app/muse-from-meta/id6760173601 ; Android https://play.google.com/store/apps/details?gl=sg&id=com.facebook.aura")
+src("Video (YouTube Short): 10 ways to use Muse — https://www.youtube.com/shorts/zuAAjV5dNMA")
+h3("OpenAI Dots (you set one up in Activity 1B)")
+p("**What it can do:** holds several ongoing responsibilities; works on its own cloud computer, or yours if you allow it; reaches 4,000+ apps through plugins; talks to you in ChatGPT, Slack, Teams or by voice; hands parts to ChatGPT Work or Codex; runs on schedules and event triggers, with an Activity view.")
+p("**How to set it up:**")
+bullets(['Step 1 — Open dots in the ChatGPT mobile app, desktop app or a desktop browser (mobile web is not supported) and follow the introduction.', 'Step 2 — Name your dot and choose its appearance; both can change later.', 'Step 3 — Connect plugins for email, calendar and files, authorising each one.', 'Step 4 — Optional: open the dot’s profile and select Add to connect a contact method such as Slack. A messaging channel does not grant inbox or computer access.', 'Step 5 — Describe an ongoing responsibility, its sources and which decisions need you. Ending a conversation does not necessarily stop assigned work; check Activity.'])
+src("Plans: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/ ; model: https://openai.com/index/introducing-dots/ ; getting started: https://learn.chatgpt.com/docs/dots/getting-started")
+src("Video (YouTube Short): How to set up your first OpenAI dot — https://www.youtube.com/shorts/gdHwOn2kvT8")
+h3("Gemini Spark, now called Tasks in Gemini (reference; free in Singapore)")
+p("**What it can do:** runs a job once, on a schedule, or when something happens, such as an email arriving; handles up to 15 tasks at once; works in Gmail, Calendar, Drive, Docs and Keep; uses skills for jobs you repeat; browses websites in a remote browser that you can take over; asks you to confirm sensitive steps. Google launched it as Gemini Spark in May 2026 and has since renamed it, so the button in the app says **Task**.")
+p("**How to set it up:**")
+bullets(['Step 1 — Open gemini.google.com, the Gemini mobile app or the Mac app with a personal Google Account (18+).', 'Step 2 — Check that your Gemini history setting is on. Tasks do not work without it.', 'Step 3 — Click Task below the text box. Type “get started” for a guided set-up.', 'Step 4 — Describe the result you want, the apps to use and when to run it. Submit.', 'Step 5 — To switch it off, go to Settings → Task settings → Turn off.'])
+note("Google's separate always-on “Gemini agent” (Agent tab, 14 December 2026) is free in the United States, Canada, Australia and South Korea only. It has not reached Singapore yet.")
+src("Google Help: https://support.google.com/gemini/answer/17094507 ; models by plan: https://support.google.com/gemini/answer/18648722 ; free roll-out: https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/ ; Gemini agent: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/")
+src("Video (YouTube Short, Google Gemini): Tasks are expanding free of charge across 190 countries — https://www.youtube.com/shorts/CSuKCvzs40U")
+h3("Grok Bot (reference; paid Grok plan)")
+p("**What it can do:** gives your bots a persistent cloud computer with a browser, command line and files; lets a primary bot coordinate the others; connects Gmail, Calendar, Sheets, Slack, Notion and MCP servers; takes mail at its own @mail.grokbot.com address; lets you watch live, or take over for a sign-in. Auto Review and Ask first rules decide what waits for you.")
+p("**How to set it up:**")
+bullets(['Step 1 — Start at x.ai/bot; install the desktop or mobile app and sign in.', 'Step 2 — Create a bot: sidebar + → Create a Bot → name it → Create.', 'Step 3 — Open Connect apps (mobile: avatar → Connect apps) and add Gmail.', 'Step 4 — Finish the Google login in the browser; repeat for Google Calendar.', 'Step 5 — Confirm both appear under Installed. “Added” does not mean signed in; choose Authenticate if an app shows Needs auth.'])
+p("All bots on one account share a cloud computer, browser logins and connected apps. The bot's own inbox is not your Gmail.")
+src("Grok docs: https://docs.grok.com/grok-bot/computer-and-apps ; https://docs.grok.com/grok-bot/how-grok-bot-works ; plans and models: https://docs.grok.com/grok-bot/faq")
+src("Video (YouTube Short): 3 steps to set up Grok Bot — https://www.youtube.com/shorts/Gm_dlNAVOGI")
+h3("Claude Duet (reference; paid Claude plan)")
+p("**What it can do:** sends a morning brief across your connected apps, then checks them every few hours and messages only when something needs you; works in its own cloud browser, which you can take over; reaches 15,000+ connectors and plugins (Gmail, Slack, QuickBooks, Stripe, HubSpot, Docusign and more); shows work in progress in the Tasks tab and finished work in the Make tab; asks before it buys or emails.")
+p("**How to set it up:**")
+bullets(['Step 1 — Check your plan: Pro, Max, Ultra or Team, billed in a supported country.', 'Step 2 — Open claude.ai/duet, or the Claude app on iPhone, Android or Mac.', 'Step 3 — Memory, skills and connected apps carry over from your Claude account.', 'Step 4 — Add connectors such as Gmail, Calendar or Slack.', 'Step 5 — Tell it what to watch and how often. Some actions stay off-limits even with your approval.'])
+src("Claude Help: https://support.claude.com/en/articles/17631495-get-started-with-claude-duet ; waitlist lifted: https://claude.com/resources/articles/claude-duet-waitlist-lifted ; new models: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6")
+src("Video (YouTube Short): Claude Duet is here — https://www.youtube.com/shorts/7G5hOD6oF4M")
+h3("Manus Cue (reference; early access)")
+p("**What it can do:** gives each agent its own email, phone number, wallet and computer; takes forwarded calls; pays within budgets you set; lets agents work together in a group chat; connects to Gmail, Trip.com and more; repeats your steps as routines; creates an agent from a QR code.")
+p("**How to set it up:**")
+bullets(['Step 1 — Use cue.im on the web, the desktop app or Android; the iOS app is pending review.', 'Step 2 — Sign up with an invite code from your trainer or an existing user during early access.', 'Step 3 — Create an agent and give it one responsibility and the context it needs.', 'Step 4 — Choose its email, phone, wallet and computer; set wallet budgets and which actions need your approval.', 'Step 5 — Connect Gmail or other services, then define routines for steps you repeat. Keep budgets small and require approval for payments, calls and messages.'])
+src("Cue by Manus: https://cue.im/ ; Manus 2.0: https://manus.im/blog/introducing-manus-2-0")
+src("Video (YouTube Short): Meet Manus Cue — https://www.youtube.com/shorts/ZW7gCKTLtpo")
 for _c in ("SC1", "SC2", "SC3", "SC4"):
     lab_section(LAB[_c])
     for _t in SC_SRC.get(_c, []): src(_t)
-h2("1.6 Use cases and product development")
+    if _c == "SC2":
+        h3("The same pattern inside our own office")
+        p("Tertiary Infotech Academy uses Scenario 2 behind the counter too. The agent you have just messaged serves learners. A **trainer agent** serves the trainers. A **finance agent** helps the finance team create and edit invoices, receipts and expenses. An **admin agent** helps the admin team manage classes. In every case several people share one agent, and a person still confirms the step that moves money or changes a class.")
+        img(os.path.join(SHOTS, "future", "office.png"), "One agent for each team; the requests are examples. In the slides this picture is animated", 6.3)
+        p("**Think about it.** Which team in your company answers the same questions all week? Name its agent and its first three jobs.")
+h2("1.7 Use cases and product development")
 p("Five business use cases show where agents already help organisations. In each, the agent prepares the work and a person keeps the decision that carries business risk.")
 table(["Use case","What the agent does","What the human decides"],[("Customer service operations","Classifies requests, looks up the account and past conversations, drafts a reply and suggests the next action; may complete simple cases within approved limits","Complex or sensitive cases; the limits on what it may complete"),("IT service management","Collects technical details, checks known issues, creates tickets and routes them to the right support group","Technician fixes the problem; access changes are approved"),("Finance operations","Reads invoices and payment queries, matches them with internal records, flags missing details and prepares items for approval","Payments and high-risk actions under clear approval rules"),("Sales operations","Updates customer records, prepares meeting notes, checks account history and creates follow-up tasks","The salesperson owns the customer relationship"),("Procurement and supply chain","Monitors orders, reviews supplier information, flags delays and gathers facts from several systems","The operations manager decides the response"),("AI + scientist","Generates and critiques hypotheses","Scientist validates experimentally"),("Humanoid + caregiver","Bounded elderly-care task such as handing over water or a walking aid","Caregiver authorises the task, keeps the stop control and checks the hand-off; future design scenario")])
 src("Business use cases: Genic Solutions, 30 Sep 2026 — https://www.genicsolutions.com/ai-agents-for-business-use-cases-and-implementation/")
@@ -201,53 +268,12 @@ src("Sources, read 27 December 2026: Microsoft Entra Agent ID https://learn.micr
 h3("Product development: agents across the lifecycle")
 p("Worked example: Kopi Kaki Co. launches a new iced oat latte. At every stage the agent does the work and a person makes the decision that carries business risk.")
 table(["Stage","What the agent does","What the human decides"],[("1 Discovery","Reads 200 customer reviews and competitor menus; lists the top requests with review IDs.","Which customer problem to solve."),("2 Design + build","Drafts the drink spec, menu card, poster and a short launch video script.","Recipe, price and brand wording."),("3 Test + QA","Auditor agent re-checks prices, allergens and claims against the source sheet.","Fix flagged errors; sign off release."),("4 Launch","Posts the approved content and sorts incoming feedback into a queue.","Complaints and anything sensitive."),("5 Measure + improve","Compares week-1 sales with the target and suggests what to change.","Keep, change or stop the product.")])
-h2("1.7 Always-on agents: the Big Five")
-p("OpenClaw → Hermes → hosted agents such as Dots, Muse, Duet, Grok Bot and Cue is a teaching progression through deployment/work choices, not corporate lineage. Local agents stop when their runtime stops; a managed cloud agent can keep working while your device is off, within its current limits. A list of avatars is not proof of multi-agent execution; verify actual worker runs, owned outputs and hand-offs.")
-p("Compare the agents with a job-fit, control, access and limits framework (BULDRR). It was updated on 22 October 2026; newer official vendor information takes precedence. This is a task-selection framework, not an independent performance benchmark or a universal ranking.")
-p("**The Big Five side by side.** The model decides how the agent thinks; the use case decides whether it fits your job. Models below were checked on 31 October 2026 against each maker's own announcement; vendors change models without notice, so check again before you rely on one.")
-table(["Agent (maker)","Model inside","Use it for","Single or multi-agent","Pricing"],[("Meta Muse (Meta)","Muse Spark; Meta says Muse Wonder will power Muse soon, subscribers first","Personal email, schedules and goals; errands with Singapore partners such as Grab, Shopee and Singapore Airlines as they roll out","Single agent only","Free: core use in Singapore"),("OpenAI Dots (OpenAI)","GPT-6 Astra","Ongoing goals inside ChatGPT, Slack and Teams; hands coding work to Codex","Single agent only","Paid: ChatGPT Pro or Business Premium"),("Grok Bot (xAI)","Launched on Grok 4.6; Grok 4.7 (21 Sep 2026) is trained for the Grok Bot harness","A team of named bots (Research, Sales, Ops) sharing one cloud computer","Multi-agent: named bots work as a team","Paid: included from Premium (US$30 a month); the free Grok plan covers chat only"),("Claude Duet (Anthropic)","Claude Opus 5.5","A morning brief, business inbox, invoices and follow-ups; asks before it sends, pays, signs or deletes","Unknown: Anthropic has not said","Paid: Pro or Max (US), waitlist"),("Manus Cue (Manus)","Runs on the Manus 2.0 Cascade agent harness; Manus does not publish the model","Agents with their own email, phone and wallet: calls, bookings and payments within a budget","Multi-agent: agents share a group chat and a goal","Free for now: early access with an invite code")])
-src("Models: Meta — https://ai.meta.com/blog/introducing-muse-spark-msl/ and https://research.meta.ai/blog/muse-wonder ; OpenAI — https://openai.com/index/introducing-dots/ ; xAI — https://x.ai/news/grok-4-7 ; Anthropic — https://claude.com/resources/articles/claude-duet ; Manus — https://manus.im/blog/introducing-manus-2-0")
-table(["Agent","Human control to inspect","Access checkpoint"],[("Meta Muse","Connector permissions + sensitive-action approval","Singapore since 27 Oct; free core use"),("OpenAI Dots","Connection permissions, custom rules and review","Pro, Business Premium; Enterprise beta"),("Grok Bot","Approval settings; shared cloud logins across bots","Check your plan's access"),("Claude Duet","Approval before sensitive actions; some actions disallowed","US Pro/Max waitlist preview"),("Manus Cue","Per-agent permissions, wallet budget, review boundaries","Early access; free with invite code")])
-p("Activity 1 has three parts. **1A, everyone:** give Meta Muse your Google Calendar as well as Gmail; you joined Muse and redeemed the invite code in the Scenario 1 activity. **1B, if your ChatGPT plan includes dots:** set up an OpenAI Dot and give it a standing job. **1C, everyone:** install Wispr Flow and speak your prompts instead of typing them. Grok Bot, Claude Duet (US Pro/Max research preview) and Manus Cue (early access, invite code) are shown for reference. Use only the trainer-assigned Google account and connect Gmail and Google Calendar separately.")
-h3("Meta Muse (Activity 1A: everyone)")
-p("**What it can do** (Singapore since 27 Oct 2026; free for most needs): Manages email, schedules and goals; Gmail, Google Calendar and Instagram connectors; Singapore partners (Shopee, Lazada, Grab, Singapore Airlines, Agoda, Klook, Trip.com, ShopBack) rolling out; checks before sending or buying; Muse Secure VM keeps passwords and payment methods out of the agent's view.")
-p("**You already joined Muse in the Scenario 1 activity.** Pick up from there:")
+h2("1.8 Activity 1: three parts and the checks")
+p("Activity 1 has three parts. **1A, everyone:** give Meta Muse your Google Calendar as well as Gmail; you joined Muse and redeemed the invite code in the Scenario 1 activity. **1B, if your ChatGPT plan is Plus, Pro or Business:** set up an OpenAI Dot and give it a standing job. **1C, everyone:** install Wispr Flow and speak your prompts instead of typing them. Use only the trainer-assigned Google account, and connect Gmail and Google Calendar separately. The other four agents in 1.6 are for reference.")
+p("**1A — pick up Muse where Scenario 1 left it:**")
 bullets(['Open Settings → Connectors and check which Google account Gmail shows. It must be the trainer-assigned one: this activity reads Kopi Kaki mail only.', 'Press Connect beside Google Calendar and finish the Google login in the browser, or just ask “Connect my Google Calendar”.', 'Choose retrieve-only where Muse offers it, and keep approval on for sends and invites. You can disconnect any time on the same page.', 'Missed Scenario 1? Do its first and fourth steps now, then come back.'])
 p("**Activity 1C — speak, don't type.** Install Wispr Flow (https://wisprflow.ai; Mac, Windows, iPhone and Android; free for 2,000 words a week) and speak your prompts to Muse, Dots and Hermes instead of typing. Hold the Flow shortcut, talk, release: the tidied text lands in the app you are using. Talking makes it natural to give the goal, context, constraints and what done looks like, which is exactly what an agent needs. Wispr says Flow is 4x faster than typing (a vendor claim). Do not dictate passwords or personal data.")
-src("Muse connector steps: https://www.meta.com/help/superintelligence/1687253048996149/")
-src("Video (YouTube Short): 10 ways to use Muse — https://www.youtube.com/shorts/zuAAjV5dNMA")
-p("Meta's announcement of 27 October 2026 confirms Singapore availability, Gmail/Google Calendar/Instagram connections, sensitive-action approval and free core use with optional subscriptions. Local partner features roll out progressively.")
-src("Meta Singapore launch: https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/")
-src("Official iOS Singapore listing: https://apps.apple.com/sg/app/muse-from-meta/id6760173601 ; Android Singapore listing: https://play.google.com/store/apps/details?gl=sg&id=com.facebook.aura")
-h3("OpenAI Dots (Activity 1B: Pro or Business Premium)")
-p("**What it can do** (rolling out to ChatGPT Pro and Business Premium; Enterprise, Edu and Healthcare beta once the workspace admin enables it. Free, Go and Plus are not in the launch rollout): Several ongoing responsibilities per dot; its own cloud computer, optionally your computer; plugins for email, calendar and files; contact methods such as Slack; delegates to ChatGPT Work or Codex; schedules, event triggers and an Activity view.")
-p("**How to set it up:**")
-bullets(['Step 1 — Open dots in the ChatGPT mobile app, desktop app or a desktop browser (mobile web is not supported) and follow the introduction.', 'Step 2 — Name your dot and choose its appearance; both can change later.', 'Step 3 — Connect plugins for email, calendar and files, authorising each one.', 'Step 4 — Optional: open the dot’s profile and select Add to connect a contact method such as Slack. A messaging channel does not grant inbox or computer access.', 'Step 5 — Describe an ongoing responsibility, its sources and which decisions need you. Ending a conversation does not necessarily stop assigned work; check Activity.'])
-src("Dots getting started: https://learn.chatgpt.com/docs/dots/getting-started ; plans: https://openai.com/index/introducing-dots/")
-src("Video (YouTube Short): How to set up your first OpenAI dot — https://www.youtube.com/shorts/gdHwOn2kvT8")
-h3("Grok Bot (reference — eligible account)")
-p("**What it can do** (Check your plan's access): Persistent cloud computer (browser, command line, files) shared by your bots; watch live or take over for sign-ins; Gmail, Calendar, Sheets, Slack, Notion and MCP servers; its own @mail.grokbot.com address; Vault/1Password sign-ins and Auto Review.")
-p("**How to set it up:**")
-bullets(['Step 1 — Start at x.ai/bot; install the desktop or mobile app and sign in.', 'Step 2 — Create a bot: sidebar + → Create a Bot → name it → Create.', 'Step 3 — Open Connect apps (mobile: avatar → Connect apps) and add Gmail.', 'Step 4 — Finish the Google login in the browser; repeat for Google Calendar.', 'Step 5 — Confirm both appear under Installed. “Added” does not mean signed in; choose Authenticate if an app shows Needs auth.'])
-p("All bots on one account share a cloud computer, browser logins and connected apps. A @mail.grokbot.com address is the bot’s own inbox, not your Gmail.")
-src("Grok Bot computer and apps: https://docs.x.ai/grok-bot/computer-and-apps")
-src("Video (YouTube Short): 3 steps to set up Grok Bot — https://www.youtube.com/shorts/Gm_dlNAVOGI")
-h3("Claude Duet (reference — US research preview)")
-p("**What it can do** (Research preview, US Pro/Max via waitlist): Morning brief across connected apps; checks accounts every few hours and messages only when something needs you; own virtual machine and browser; 6,000+ connectors (Gmail, Slack, QuickBooks, Stripe, HubSpot, Docusign…); shows exactly what it will send, pay, sign or delete and waits for approval.")
-p("**How to set it up:**")
-bullets(['Step 1 — Have a Pro or Max plan and join the Claude Duet waitlist on claude.com.', 'Step 2 — Once invited, open the Claude Duet app (iOS / Android) or claude.ai.', 'Step 3 — Memory, skills and connected apps carry over from your Claude account.', 'Step 4 — Add connectors such as Gmail, Calendar or Slack from the Claude Marketplace.', 'Step 5 — Tell it what to watch and how often. It asks before it sends, pays, signs or deletes; some actions stay off-limits even with approval.'])
-src("Introducing Claude Duet: https://claude.com/resources/articles/claude-duet")
-src("Video (YouTube Short): Claude Duet is here — https://www.youtube.com/shorts/7G5hOD6oF4M")
-h3("Manus Cue (reference — early access)")
-p("**What it can do** (Early access, free with an invite code): Each agent has its own email, phone number, wallet and computer; takes forwarded calls; pays within budgets you set; agents collaborate in a group chat; connectors (Gmail, Trip.com…) and routines; scan a QR code to create an agent.")
-p("**How to set it up:**")
-bullets(['Step 1 — Use cue.im on the web, the desktop app or Android; the iOS app is pending review.', 'Step 2 — Sign up with an invite code from your trainer or an existing user during early access.', 'Step 3 — Create an agent and give it one responsibility and the context it needs.', 'Step 4 — Choose its email, phone, wallet and computer; set wallet budgets and which actions need your approval.', 'Step 5 — Connect Gmail or other services, then define routines for steps you repeat. Keep budgets small and require approval for payments, calls and messages.'])
-src("Cue by Manus: https://cue.im/")
-src("Video (YouTube Short): Meet Manus Cue — https://www.youtube.com/shorts/ZW7gCKTLtpo")
-src("Requested comparison: https://buldrr.com/claude-duet-vs-muse-vs-grokbot-vs-dots")
-src("Official product checks: https://claude.com/resources/articles/claude-duet ; https://docs.x.ai/grok-bot/computer-and-apps ; https://learn.chatgpt.com/docs/dots/getting-started")
-h2("1.8 Activity 1 checks and PP Task 1 evidence")
-p("Check the schedule in Asia/Singapore against actual source events, draft a reply, correct one detail and inspect the real task stop/pause state. Closing a chat need not stop an ongoing responsibility. A store/install screen, generic chatbot or trainer demonstration is not your executed work. PP Task 1 needs ONE readable screenshot of your own Meta Muse or OpenAI Dots request and its result (a schedule check or a drafted email), with credentials and unrelated private data hidden.")
+p("Check the schedule in Asia/Singapore against actual source events, draft a reply, correct one detail and inspect the real task stop/pause state. Closing a chat need not stop an ongoing responsibility. A store/install screen, generic chatbot or trainer demonstration is not your executed work. Keep one screenshot of your own request and its result, with credentials and unrelated private data hidden. PP Task 1 uses a different picture: your LahLah OPC org chart from the Scenario 4 activity.")
 
 
 lab_section(LAB["01"])   # Topic 1 ends with its lab
@@ -539,7 +565,7 @@ normal = doc.styles["Normal"]; normal.font.name = "Arial"; normal.font.size = Pt
 prodoc.style_headings(doc)
 prodoc.add_cover_page(doc, "Learner Guide", C.TITLE, C.VERSION.lstrip("v"),
                       org_logo=os.path.join(ASSETS, "tertiary-infotech-logo.png"), course_logo=None, course_code=C.COURSE_CODE)
-prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313])
+prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314])
 prodoc.add_toc(doc)
 
 def add_md_runs(par, text, size=None, color=None):
@@ -567,7 +593,15 @@ for b in B:
     elif k == "bullets":
         for x in b[1]: add_md_runs(doc.add_paragraph(style="List Bullet"), x)
     elif k == "numbered":
-        for x in b[1]: add_md_runs(doc.add_paragraph(style="List Number"), x)
+        # Each list starts at 1: Word otherwise carries the count on from the previous "List Number" list (v3.14)
+        nb = doc.part.numbering_part.element
+        nid = doc.styles["List Number"].element.pPr.numPr.numId.val
+        absid = next(n for n in nb.num_lst if n.numId == nid).abstractNumId.val
+        num = nb.add_num(absid); num.add_lvlOverride(ilvl=0).add_startOverride(1)
+        for x in b[1]:
+            par = doc.add_paragraph(style="List Number"); pr = par._p.get_or_add_pPr().get_or_add_numPr()
+            pr.get_or_add_ilvl().val = 0; pr.get_or_add_numId().val = num.numId
+            add_md_runs(par, x)
     elif k == "code":
         for line in b[1].split("\n"):
             par = doc.add_paragraph(); par.paragraph_format.space_after = Pt(0); par.paragraph_format.left_indent = Inches(0.15)
@@ -599,6 +633,9 @@ for b in B:
         for i, h in enumerate(head):
             c = t.rows[0].cells[i]; c.text = ""; r = c.paragraphs[0].add_run(h); r.bold = True; r.font.size = Pt(9.5)
             r.font.color.rgb = RGBColor(0xFF, 0xFF, 0xFF); prodoc._shade_cell(c, "1F6FEB")
+        # The header row repeats on every page and never sits alone at the foot of one (v3.14 QA)
+        hp = t.rows[0]._tr.get_or_add_trPr(); hp.append(OxmlElement("w:cantSplit")); hp.append(OxmlElement("w:tblHeader"))
+        for c in t.rows[0].cells: c.paragraphs[0].paragraph_format.keep_with_next = True
         for row in rows:
             tr = t.add_row(); cells = tr.cells
             tr._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))   # a row never breaks across two pages

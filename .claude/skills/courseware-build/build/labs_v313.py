@@ -167,6 +167,19 @@ def sc3():
  challenge="Which one human job in your week could be split between a coordinator and three specialists? Name the four.")
 
 
+def _own_work(L):
+    """PP Task 1 moved from Lab 1 to the Scenario 4 activity (owner, 27 Dec 2026): Lab 1 keeps its screenshot as own work, not as assessment evidence."""
+    fix = lambda t: (t.replace("PP Task 1 evidence: ONE own", "ONE own").replace("retain own-work evidence for PP Task 1 (LO1)", "keep evidence of your own work (LO1)")
+                      .replace("screenshot for PP Task 1;", "screenshot;").replace("Your PP Task 1 screenshot", "Your screenshot").replace("PP Task 1 screenshot", "screenshot"))
+    def walk(o):
+        if isinstance(o, str): return fix(o)
+        if isinstance(o, list): return [walk(x) for x in o]
+        if isinstance(o, tuple): return tuple(walk(x) for x in o)
+        if isinstance(o, dict): return {k: walk(v) for k, v in o.items()}
+        return o
+    L.update(walk(L)); assert "PP Task 1" not in repr(L), "Lab 1 still names PP Task 1"
+
+
 def sc4():
     return lab(
  num=14, code="SC4", label="Scenario 4 Activity", day=1, topic=1, slug="scenario4-lahlah-opc-workforce", icon="org", lo="LO1",
@@ -177,6 +190,7 @@ def sc4():
           "Wei Ling and Arif keep the work that needs hands, Atlas and four specialists do the writing and planning, and you approve.",
  objective="Set up a mixed team of people and AI agents, run it three ways (hub and spoke, Kanban, agent to agent) and keep a person in charge of what is finished (LO1).",
  deliverables=["LahLah OPC running with the Kopi Kaki team: your neighbour and a finance agent added",
+               "PP Task 1 evidence: ONE screenshot of your own org chart in LahLah OPC",
                "One plan from the hub, one agent card you approved from Review to Done, one card waiting for a person",
                "Your team saved as a file (Export team file)"],
  agents="Atlas (chief of staff), Nova (research), Forge (product), Mei (marketing), Echo (customer service), plus Ledger (finance)",
@@ -207,8 +221,9 @@ def sc4():
     expect="OpenRouter shows Key set (Mac: API key saved on this device).") | {"img": (IMG + "key.jpg", "Settings → AI models → More providers → OpenRouter, after Save")},
   S("Put your neighbour and a finance agent on the org chart (4 min)",
     "Open Team → Add human (Mac: Add person). Type your neighbour's first name and a role, choose Reports to: You, and Save. Then Add from a template… → Finance: an agent called Ledger appears. "
-    "Click Ledger, set Provider to OpenRouter and Model to openrouter/free, then Save; the template starts on a paid model. Open Org chart to see everyone.",
-    expect="Ten members: four people and six AI agents.") | {"img": (IMG + "org-chart.jpg", "Four people and six AI agents on one org chart. Priya is the neighbour in our run")},
+    "Click Ledger, set Provider to OpenRouter and Model to openrouter/free, then Save; the template starts on a paid model. Open Org chart to see everyone, and take ONE screenshot of it. "
+    "PP Task 1 asks for that picture and for what your OPC does: its business, and the job of each person and agent.",
+    expect="Ten members: four people and six AI agents. One screenshot of your own org chart, saved for PP Task 1.") | {"img": (IMG + "org-chart.jpg", "Four people and six AI agents on one org chart. Priya is the neighbour in our run")},
   S("Hub & Spoke: brief the chief of staff (5 min)",
     "Open Work and keep Hub & Spoke selected. Paste the task and click Send. The first time, read the notice about sending data to a model provider and click Agree. "
     "Atlas hands parts to Nova, Forge and Mei, then writes one plan. It usually takes a minute or two. If the answer runs off the right edge, maximise the window or scroll sideways.",
@@ -229,7 +244,7 @@ def sc4():
     where="LahLah OPC → Work → A2A · Goes to: Mei", prompt=A2A_PROMPT, expect="A message to Echo, Echo's reply, then Mei's post. One exported team file.",
     decide="Did Echo's answer change what Mei wrote?") | {"img": (IMG + "a2a.jpg", "Mei messages Echo, reads the reply, then writes the post")},
  ],
- verify=["The org chart shows four people and six agents", "The Hub & Spoke run lists hand-offs to Nova, Forge and Mei", "A person moved Mei's card from Review to Done",
+ verify=["The org chart shows four people and six agents", "Your PP Task 1 screenshot shows your own org chart, with no key on screen", "The Hub & Spoke run lists hand-offs to Nova, Forge and Mei", "A person moved Mei's card from Review to Done",
          "Wei Ling's card is still in To do", "You checked the caption for the SHIOK20 offer: the code works in the app from 1 to 14 March 2027, so it must not promise a discount at a 27 February pop-up"],
  trouble=[("Windows protected your PC", "The installer is not signed yet. If it came from the link above, choose More info → Run anyway. If your company blocks it, pair up."),
           ("A run fails with 401", "The key is wrong or incomplete. Create a new one at " + OR_KEYS + " and save it again in Settings → AI models → More providers → OpenRouter."),
@@ -261,7 +276,8 @@ def apply(labs):
     a1["trouble"] = [("Muse is not set up yet", "Do steps 1 and 4 of the Scenario 1 activity first: join with the invite code, then connect Gmail.") if t[0] == "Invite code rejected" else t for t in a1["trouble"]]
     a1["flow"] = [("tool", "Connect", "Calendar in Muse; a dot if eligible.", "human"), ("calendar", "Read", "Check the schedule with sources.", "agent"),
                   ("mail", "Draft", "Propose a reply; do not send.", "agent"), ("user", "Review", "Correct, stop and capture own evidence.", "human")]
-    a1["check"] = "Muse reads the assigned Gmail and Calendar (plus a dot if your plan has one); real source evidence, reviewed draft and stop check; PP Task 1 screenshot saved."
+    a1["check"] = "Muse reads the assigned Gmail and Calendar (plus a dot if your plan has one); real source evidence, reviewed draft and stop check; your own screenshot saved."
+    _own_work(a1)
     labs[:] = [sc1(), sc2(), sc3(), sc4()] + labs
 
 

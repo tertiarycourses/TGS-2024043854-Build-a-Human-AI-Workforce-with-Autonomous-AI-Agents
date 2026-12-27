@@ -1,9 +1,11 @@
-"""The four animated "where this is heading" visuals of Topic 1 (v3.13, owner request 27 Dec 2026).
+"""The animated visuals of Topic 1: four on where this is heading (v3.13) and one after Scenario 2 (v3.14), owner requests of 27 Dec 2026.
 
 shift   always-on agents take the routine, the human moves to higher-value work
 opc     an AI-native one-person company: one human, 259 agents on one org chart
 iam     an enterprise agent with a staff pass, a role and access rules
 policy  policies as code: a written rule becomes a gate on every action (the Cedar rule was run in the Cedar engine: 4 results as drawn)
+
+office  one agent for each team at the academy: learners, trainers, finance and admin (Scenario 2)
 
 Run by hand when a drawing changes:  python3 anim_future.py [name ...]
 Writes courseware/assets/future/<name>.gif (loops in PowerPoint) and <name>.png (the finished picture, for the Learner Guide).
@@ -29,7 +31,11 @@ def _robots():
              "a": [{"head": "square", "antenna": "single", "eyes": "led"}, "#3A7D7B"],
              "b": [{"head": "round", "antenna": "double", "eyes": "visor"}, "#C9603A"],
              "c": [{"head": "hex", "antenna": "dish", "eyes": "big"}, "#7A5AA8"],
-             "atlas": [{"head": "tall", "antenna": "single", "eyes": "round", "acc": ["bowtie"]}, "#D97757"]}
+             "atlas": [{"head": "tall", "antenna": "single", "eyes": "round", "acc": ["bowtie"]}, "#D97757"],
+             "chat": [{"head": "dome", "antenna": "single", "eyes": "round", "acc": ["headset"]}, "#3F6FA3"],
+             "coach": [{"head": "round", "antenna": "double", "eyes": "big"}, "#3A7D7B"],
+             "fin": [{"head": "square", "antenna": "single", "eyes": "led", "acc": ["bowtie"]}, "#D97757"],
+             "adm": [{"head": "tall", "antenna": "dish", "eyes": "round"}, "#7A5AA8"]}
     with tempfile.TemporaryDirectory() as td:
         src = open(os.path.join(REPO, "simulators", "assets", "robots.js"), encoding="utf-8").read()
         open(os.path.join(td, "robots.mjs"), "w").write(src)
@@ -191,7 +197,38 @@ def policy(t):
         o += [R(x, 336, 392, 56, PANEL, 10, op=.4 + .6 * k), T(x + 16, 358, a, 13.5, PEACH, b=True, op=.3 + .7 * k), T(x + 16, 380, b, 16.5, WHITE, op=.3 + .7 * k)]
     return "".join(o)
 
-SCENES = {"shift": (shift, 11.6), "opc": (opc, 12.8), "iam": (iam, 13.4), "policy": (policy, 13.6)}
+# ---------------------------------------------------------------- Scenario 2 · one agent for each team
+OFFICE = [("chat", "Learner agent", "for our learners", "#3F6FA3", ("When is the next class?", "Send me the brochure", "Is there parking?"), "Not sure? A person replies."),
+          ("coach", "Trainer agent", "for our trainers", TEAL, ("Which class is mine next?", "Find the latest slides", "I can’t teach on Friday"), "A person confirms the swap."),
+          ("fin", "Finance agent", "for our finance team", ACC_D, ("Create an invoice", "Edit this receipt", "Record my expenses"), "A person approves the money."),
+          ("adm", "Admin agent", "for our admin team", "#7A5AA8", ("Open a new class", "Update the class list", "Remind the learners"), "A person confirms the change.")]
+SKIN = ["#E9B58F", "#C98A62", "#8D5B3E"]; HAIR = ["#2B2320", "#4A2F22", "#17130F"]; TOP = ["#D9A441", "#5F87A6", "#B65C4A"]
+def person(x, y, k, op=1):
+    return (f'<g opacity="{op:.3f}"><path d="M{x-17} {y+25} a17 17 0 0 1 34 0 z" fill="{TOP[k]}"/><circle cx="{x}" cy="{y-3}" r="10.5" fill="{SKIN[k]}"/>'
+            f'<path d="M{x-11} {y-4} a11 11 0 0 1 22 0 q-5 -5 -11 -5 t-11 5 z" fill="{HAIR[k]}"/></g>')
+def office(t):
+    o = [R(0, 0, W, H, IVORY, 0)]
+    cw, gap = 294, 11.3
+    for c, (art, name, who, col, asks, gate) in enumerate(OFFICE):
+        x = c * (cw + gap); a = pr(t, .1 + c * .2, .4)
+        ask = [1.2 + r * 2.5 + c * .45 for r in range(3)]                # each person asks in turn, columns slightly apart
+        busy = any(s + .7 < t < s + 1.5 for s in ask)
+        o += [R(x, 4, cw, 392, WHITE, 14, LIGHT), R(x, 4, cw, 118, CHAR, 14), R(x, 100, cw, 22, CHAR, 0), R(x, 118, cw, 5, col, 0)]
+        if busy: o.append(C(x + 56, 64, 47, col, .55))
+        o += [bot(art, x + 12, 14 + (3 if busy and int(t * 5) % 2 else 0), 96, a), T(x + 112, 58, name, 23, WHITE, "Cambria", True, op=a), T(x + 112, 84, who, 14.5, SOFT, op=a)]
+        for r, q in enumerate(asks):
+            y = 134 + r * 66; s = ask[r]; k = pr(t, s, .3); d = pr(t, s + 1.75, .25)
+            o += [person(x + 28, y + 25, (r + c) % 3), R(x + 54, y, 230, 54, "#F4F1EA", 10, op=1 - k), R(x + 54, y, 230, 54, WHITE, 10, col, 2, op=k),
+                  T(x + 68, y + 33, q, 16.5, INK, b=True, op=k)]
+            up, dn = (t - s - .3) / .45, (t - s - 1.35) / .45             # request up to the agent, answer back down
+            if 0 < up < 1: o.append(C(mix(x + 240, x + 62, up), mix(y + 26, 78, up), 8, col))
+            if 0 < dn < 1: o.append(C(mix(x + 62, x + 266, dn), mix(78, y + 27, dn), 8, "#2F7D4F"))
+            if d > .02: o += [C(x + 266, y + 27, 11.5, "#2F7D4F", d), tick(x + 265, y + 27, s=.95) if d > .5 else ""]
+        g = pr(t, 9.3 + c * .25, .4)
+        o += [R(x + 10, 338, cw - 20, 46, "#FBE9E1", 9, op=g), person(x + 36, 358, (c + 1) % 3, g), T(x + 62, 367, gate, 16.5, ACC_D, b=True, op=g)]
+    return "".join(o)
+
+SCENES = {"office": (office, 11.0), "shift": (shift, 11.6), "opc": (opc, 12.8), "iam": (iam, 13.4), "policy": (policy, 13.6)}
 
 # ---------------------------------------------------------------- render
 def _fontconf(td):

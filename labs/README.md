@@ -40,7 +40,7 @@ Each folder contains `README.md`, `LAB-<code>-Instructions.pdf` (printable, ever
 | Bonus Lab | [Micro-Drama: a 4 to 7 Episode Series with Meta Muse](bonus-micro-drama-meta-muse/README.md) | One storyboard, one character set, one prompt per episode | 60 min | [PDF](bonus-micro-drama-meta-muse/LAB-B-Instructions.pdf) |
 
 ## Assessment evidence (Practical Performance)
-- Task 1: ONE Meta Muse or OpenAI Dots screenshot (Lab 1).
+- Task 1: ONE screenshot of your own org chart in LahLah OPC, and what your OPC does (Scenario 4 Activity).
 - Task 2: ONE Hermes Desktop/dashboard screenshot of your professional PPT (Lab 3).
 - Task 3: TWO screenshots — your Hermes Kanban board and the video it produced (Lab 5).
 

@@ -324,7 +324,7 @@ def labs_index():
             if L["topic"] == tp:
                 o.append(f"| {L['label']} | [{L['title']}]({L['slug']}/README.md) | {L['paradigm']} | {L['minutes']} min | [PDF]({L['slug']}/LAB-{L['code']}-Instructions.pdf) |")
         o.append("")
-    o += ["## Assessment evidence (Practical Performance)", "- Task 1: ONE Meta Muse or OpenAI Dots screenshot (Lab 1).",
+    o += ["## Assessment evidence (Practical Performance)", "- Task 1: ONE screenshot of your own org chart in LahLah OPC, and what your OPC does (Scenario 4 Activity).",
           "- Task 2: ONE Hermes Desktop/dashboard screenshot of your professional PPT (Lab 3).",
           "- Task 3: TWO screenshots — your Hermes Kanban board and the video it produced (Lab 5).", "",
           "## Conventions", "- Prompts are plain English: paste them into Hermes Desktop or the agent's chat, never a terminal.",

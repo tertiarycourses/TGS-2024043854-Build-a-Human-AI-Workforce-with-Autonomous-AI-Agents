@@ -38,7 +38,9 @@ def main():
 
     # 2) page text from the rendered PDF
     reader = PdfReader(pdf_path)
-    pages = [norm(pg.extract_text() or "") for pg in reader.pages]
+    raw = [pg.extract_text() or "" for pg in reader.pages]
+    pages = [norm(t) for t in raw]
+    lines = [{norm(l) for l in t.splitlines()} for t in raw]
 
     # 3) map each heading -> first page (>= cursor) whose text contains it
     entries = []
@@ -57,6 +59,19 @@ def main():
                     page = i + 1
                     break
         entries.append((lvl, text, page or 1))
+
+    # backward pass (9 Dec 2026, TGS-2025060034 LP): headings are in document order, so each heading sits
+    # on or before the next heading's page. Take the LAST page up to that bound where the heading stands
+    # alone on a line. A short heading ("Assessment") otherwise matches body text or a wrapped table cell
+    # on an earlier page and the TOC points one page too early.
+    toc_pages = {i for i, t in enumerate(raw) if "tableofcontents" in norm(t)}
+    bound = len(pages) - 1
+    for k in range(len(entries) - 1, -1, -1):
+        lvl, text, pg = entries[k]
+        hits = [i for i in range(0, bound + 1) if i not in toc_pages and norm(text) in lines[i]]
+        if hits:
+            entries[k] = (lvl, text, hits[-1] + 1)
+        bound = max(0, entries[k][2] - 1)
 
     # 3b) a multi-page static TOC pushes every body page down between passes
     #     (the pass-1 PDF was measured with the ~1-page placeholder). Offset by
@@ -86,6 +101,7 @@ def main():
     def _fld(run, kind):
         fc = OxmlElement("w:fldChar"); fc.set(qn("w:fldCharType"), kind); run._r.append(fc)
     paras = []
+    compact = len(entries) > 30   # long TOC: tighter rows so it stays on one page (TGS-2023037472 v46)
     for lvl, text, page in entries:
         new_p = anchor.makeelement(qn('w:p'), {})
         anchor.addprevious(new_p)
@@ -95,9 +111,9 @@ def main():
         pf.tab_stops.add_tab_stop(Inches(6.3), WD_TAB_ALIGNMENT.RIGHT, WD_TAB_LEADER.DOTS)
         if lvl >= 2:
             pf.left_indent = Inches(0.3)
-        pf.space_after = Pt(3)
+        pf.space_after = Pt(1 if compact else 3)
         r = para.add_run(text + "\t" + str(page))
-        r.font.size = Pt(11 if lvl == 1 else 10.5)
+        r.font.size = Pt((10 if lvl == 1 else 9.5) if compact else (11 if lvl == 1 else 10.5))
         r.font.name = "Arial"
         r.bold = (lvl == 1)
         r.font.color.rgb = GREY
@@ -113,7 +129,18 @@ def main():
         for rr in (b_run, it_run, s_run):           # move the field start before the visible text
             first_run._r.addprevious(rr._r)
         e_run = paras[-1].add_run(); _fld(e_run, "end")
+    nxt = anchor.getnext()
     anchor.getparent().remove(anchor)
+    # A TOC that exactly fills its page pushes the trailing "page break" paragraph onto a page of its own,
+    # leaving a BLANK page and every TOC number one short (QA v43 LG p5). Replace that paragraph with
+    # page-break-before on the first body paragraph so the break can never spill.
+    if nxt is not None and nxt.tag == qn("w:p"):
+        from docx.text.paragraph import Paragraph
+        bp = Paragraph(nxt, placeholder._parent)
+        if not bp.text.strip() and 'w:type="page"' in nxt.xml:
+            body = nxt.getnext(); nxt.getparent().remove(nxt)
+            while body is not None and body.tag != qn("w:p"): body = body.getnext()
+            if body is not None: Paragraph(body, placeholder._parent).paragraph_format.page_break_before = True
 
     doc.save(docx_path)
     print(f"  [inject_toc] {docx_path}: wrote {len(entries)} TOC entries "

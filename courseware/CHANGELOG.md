@@ -1,5 +1,17 @@
 # Courseware change history
 
+## v3.14 — 27 December 2026
+
+- **About the Trainer** shows all four Claude certifications (CCAR-P, CCAR-F, CCDV-F, CCAO-F), drawn from the shared trainer profile.
+- **AI history in four generations:** Rule-Based AI → Machine Learning → Neural Networks → LLM. The OpenClaw → Hermes → hosted agents slide now follows the 2023 → 2026 slide.
+- **The always-on agents move into Scenario 1**, between its slide and its activity: the comparison, the guard-rails table and one briefing slide per agent.
+- **Gemini Spark joins, so the Big Five become the Big Six.** Google now calls it Tasks in Gemini; the button in the app says Task. It is free in Singapore.
+- **All six agents re-checked on the makers' own pages (27 December 2026).** OpenAI Dots is on ChatGPT Plus, Pro and Business (it was Pro and Business Premium only). Claude Duet is open without a waitlist on Pro, Max, Ultra and Team. Grok Bot has no fixed model: it picks one per task, and its maker is now SpaceXSI. Muse is free up to a usage limit, with paid plans in a limited test.
+- **Scenario 2 gains an animated visual** straight after the WhatsApp activity: the agents that serve learners, trainers, finance and admin at Tertiary Infotech Academy (`anim_future.py office`; the requests shown are examples).
+- Activity 1B, its lab sheet and the prompts page now open Dots to ChatGPT Plus learners.
+- Learner Guide 1.1, 1.5, 1.6 and 1.8 follow the new order. Day 1 re-timed inside LU1: Scenario 1 and the Big Six 40 min, Scenarios 2 and 3 25 min, Scenarios 4 and 5 40 min, use cases and outlook 15 min. LU hours unchanged. 193 slides (2 added).
+- FG and AP v20: new timetable rows and slide ranges, notes for the six agents and the office visual. Assessment v8 unchanged.
+
 ## v3.13 — 27 December 2026
 
 - **Four of the five collaboration scenarios now end with something to do.** Each activity sits straight after its scenario slide in Topic 1, with its own lab folder, instructions PDF and prompts.

@@ -97,8 +97,17 @@ def add_version_control(doc, rows):
         cells = t.add_row().cells
         for i, val in enumerate(row):
             cells[i].text = ""; rr = cells[i].paragraphs[0].add_run(str(val)); rr.font.size = Pt(9.5)
-    set_widths(t, [0.8, 1.15, 3.85, 1.0])
+    set_widths(t, [0.8, 1.15, 3.85, 1.0]); whole_rows(t)
     doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
+
+def whole_rows(t):
+    """No row splits across two pages; the header row repeats on each page and stays with the first row."""
+    for i, row in enumerate(t.rows):
+        pr = row._tr.get_or_add_trPr(); pr.append(OxmlElement("w:cantSplit"))
+        if i == 0:
+            pr.append(OxmlElement("w:tblHeader"))
+            for c in row.cells:
+                for p in c.paragraphs: p.paragraph_format.keep_with_next = True
 
 def set_widths(t, inches):
     """Fixed table layout + tblGrid + per-cell widths (LibreOffice ignores cell widths alone)."""

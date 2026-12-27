@@ -1,4 +1,4 @@
-"""Visual Day 1: history -> collaboration -> always-on -> Big Five -> real setup.
+"""Visual Day 1: history -> collaboration -> Scenario 1 with the Big Six always-on agents -> real setup.
 All diagrams are editable teaching models, not simulated execution screenshots.
 """
 from ccdeck import *
@@ -8,7 +8,18 @@ from labs_v23 import NEWS,IOS,ANDROID
 ARTICLE='https://buldrr.com/claude-duet-vs-muse-vs-grokbot-vs-dots'
 METAHELP='https://www.meta.com/help/superintelligence/1687253048996149/'
 DUET='https://claude.com/resources/articles/claude-duet'
-GROK='https://docs.x.ai/grok-bot/computer-and-apps'
+GROK='https://docs.grok.com/grok-bot/computer-and-apps'
+GROK_HOW='https://docs.grok.com/grok-bot/how-grok-bot-works'
+GROK_FAQ='https://docs.grok.com/grok-bot/faq'
+GROK_PRICE='https://docs.grok.com/x-subscription/pricing'
+DUET_HELP='https://support.claude.com/en/articles/17631495-get-started-with-claude-duet'
+DUET_OPEN='https://claude.com/resources/articles/claude-duet-waitlist-lifted'
+DOTS_MORE='https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/'
+SPARK='https://support.google.com/gemini/answer/17094507'
+SPARK_MODELS='https://support.google.com/gemini/answer/18648722'
+SPARK_FREE='https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/'
+MUSE_PLANS='https://www.meta.com/help/subscriptions/1021145227643680/'
+MUSE_NET='https://muse.ai/blog/how-we-built-muse-network'
 DOTS='https://learn.chatgpt.com/docs/dots/getting-started'
 MANUS='https://manus.im/blog/introducing-manus-2-0'
 CUE='https://cue.im/'
@@ -29,6 +40,7 @@ MUSE_VIDEO='https://www.youtube.com/shorts/zuAAjV5dNMA'
 GROK_VIDEO='https://www.youtube.com/shorts/Gm_dlNAVOGI'
 CUE_VIDEO='https://www.youtube.com/shorts/ZW7gCKTLtpo'
 DUET_VIDEO='https://www.youtube.com/shorts/7G5hOD6oF4M'
+SPARK_VIDEO='https://www.youtube.com/shorts/CSuKCvzs40U'
 
 def _narrow_header(s,w=10.55):
  """Keep kicker/title/subtitle clear of a header-right image."""
@@ -47,7 +59,7 @@ def online_video(s,url,poster,x,y,w,h,name='Online video'):
 
 def brief(D,name,sub_,feats,steps,tipt,refs,logo=None,step=3.05,video=None):
  """One briefing slide per always-on agent: what it can do | how to set it up | embedded setup video; app logo top right."""
- s=D.new();header(D,s,'Topic 1 · '+name,name+': What It Does and How to Set It Up',sub_)
+ s=D.new();header(D,s,'Topic 1 · Scenario 1 · '+name,name+': What It Does and How to Set It Up',sub_)
  if logo:_narrow_header(s);s.shapes.add_picture(t1a(logo),Inches(11.42),Inches(.5),Inches(1.28),Inches(1.28))
  top,bot=2.3,6.32
  if video:   # three columns: features 4.55 | setup 4.95 | 9:16 player 2.2
@@ -149,12 +161,12 @@ def muse_invite(D,kick):
 def dots_setup(D,kick):
  """Activity 1B: learners whose ChatGPT plan includes dots set one up; everyone else watches the demo."""
  s=D.new();header(D,s,kick,'Activity 1B · Give Your Own OpenAI Dot Its First Job',
-  'On ChatGPT Pro or Business Premium? Set up a dot that keeps working after you close the chat.')
+  'On ChatGPT Plus, Pro or Business? Set up a dot that keeps working after you close the chat.')
  top,bot=2.2,6.2
  card(s,.6,top,3.7,bot-top,fill=CHAR);text(s,.85,top+.14,3.2,.32,'DO YOU HAVE DOTS?',12,ACC,bold=True,autofit=False)
- for i,(ic,ti,de) in enumerate([('check','Pro · Business Premium','Rolling out now; your first dot is included.'),
-   ('building','Enterprise · Edu · Healthcare','Beta, once your workspace admin turns it on.'),
-   ('clock','Free · Go · Plus','Not in the launch rollout. Watch the demo; your Muse does the lab.')]):
+ for i,(ic,ti,de) in enumerate([('check','Plus · Pro · Business','Yes, in Singapore too, since December 2026.'),
+   ('building','Enterprise','On by default; your workspace admin can switch it off.'),
+   ('clock','Free · Go','Not yet. Watch the demo; your Muse does the lab.')]):
   yy=top+.6+i*1.1;icon(s,ic,.85,yy+.02,.42,fill=ACC if i==0 else PANEL)
   text(s,1.4,yy-.04,2.8,.32,ti,13,WHITE,bold=True,font=SERIF,minpt=10.5,autofit=False)
   text(s,1.4,yy+.28,2.8,.75,de,11,SOFT,minpt=9)
@@ -170,8 +182,8 @@ def dots_setup(D,kick):
  vh=bot-top-.36;vw=vh*9/16;vx=12.7-.1-vw
  card(s,vx-.06,top-.06,vw+.12,vh+.12,fill=INK);online_video(s,DOTS_VIDEO,t1a('video-dots.jpg'),vx,top,vw,vh,name='OpenAI Dots setup video')
  tip(D,s,'Closing the chat does not stop a dot. Open Activity to see what it is doing, and pause it when class ends.',y=6.35)
- tag(D,'CASE','https://openai.com/index/introducing-dots/ ; '+DOTS)
- links(D,[('OpenAI: Introducing dots (plans) · click','https://openai.com/index/introducing-dots/'),('ChatGPT Learn: Get started with your dot · click',DOTS)],y=6.8,step=4.2)
+ tag(D,'CASE',DOTS_MORE+' ; '+DOTS)
+ links(D,[('OpenAI: Dots for more people (plans) · click',DOTS_MORE),('ChatGPT Learn: Get started with your dot · click',DOTS)],y=6.8,step=4.2)
  return s
 
 WISPR='https://wisprflow.ai/'
@@ -289,13 +301,18 @@ def illustrated(D,k,title,steps,img,tipt,source):
 
 def topic1(D,C,mark,acts=None):
  """Topic 1 narration: what agents are -> how they work -> where people decide -> five collaboration scenarios, each of the first four
- followed by its activity (v3.13, slides_v313.acts) -> use cases -> the always-on agents (one briefing slide each) -> Lab 1."""
+ followed by its activity (v3.13, slides_v313.acts); Scenario 1 also carries the Big Six always-on agents (v3.14) -> use cases -> Lab 1."""
  mark('t1a')
- section(D,'Topic 1',C.TOPICS[0]['title'],['Brief history and what an agent is','Under the hood: how agents work','AI does the work; humans decide','Five collaboration scenarios','Use cases and the Big Five always-on agents','Activity 1 · Your CEO assistant: Muse or a dot'])
+ section(D,'Topic 1',C.TOPICS[0]['title'],['Brief history and what an agent is','Under the hood: how agents work','AI does the work; humans decide','Scenario 1 and the Big Six always-on agents','Scenarios 2 to 5, use cases and what comes next','Activity 1 · Your CEO assistant: Muse or a dot'])
  timeline(D,'Topic 1 · Brief history','From Rules to Learning to Action',[
- ('Rules','1950s–80s','Explicit rules and expert systems.'),('Learning','1990s–2010s','Patterns learned from examples.'),('Language','2017–2023','Transformers and chat interfaces.'),('Action','2024 onward','Tool use, feedback and goal-directed work.')],foot='These approaches coexist. A modern agent still uses ordinary software, rules and databases.');tag(D,'MODEL','Attention Is All You Need 2017; ReAct 2022')
+ ('Rule-Based AI','1950s–80s','People write every if-then rule by hand. MYCIN suggested antibiotics this way in the 1970s.'),
+ ('Machine Learning','1990s–2000s','The computer finds the pattern in examples: spam filters, credit scoring.'),
+ ('Neural Networks','2012 onward','Deep layers learn from raw images and speech. AlexNet wins the ImageNet contest in 2012.'),
+ ('LLM','2017 onward','Transformers learn language at scale: GPT-3 in 2020, ChatGPT in November 2022.')],sub='Four generations, one trend: people specify less, and the machine works out more.',foot='Give an LLM tools and a goal and it starts to act: that is an agent. The older methods still run beside it.');tag(D,'MODEL','MYCIN, Stanford 1970s; AlexNet 2012; Attention Is All You Need 2017; GPT-3 2020; ChatGPT, 30 Nov 2022')
  timeline(D,'Topic 1 · Brief history','2023 → 2026: Four Engineering Lenses',[
  ('Prompt Engineering','2023','Specify goal, audience and output.'),('Context Engineering','2024','Provide relevant facts and instructions.'),('Harness Engineering','2025','Connect tools, state and checks.'),('AI Agents','2026','Delegate outcomes and inspect results.')],foot='Course framing: overlapping priorities, not invention dates or exclusive eras.');tag(D,'MODEL','Trainer-requested teaching sequence; agent and context engineering literature')
+ timeline(D,'Topic 1 · Deployment evolution','OpenClaw → Hermes → Hosted Personal Agents',[
+ ('OpenClaw','Configurable harness','Local/server tools and channels.'),('Hermes Agent','Desktop + skills','Local workflow, memory and reusable procedures.'),('Hosted agents','Managed cloud','Muse, Dots, Gemini Spark, Grok Bot, Duet and Cue.'),('Your choice','Work + control','Access, oversight, cost and data boundaries.')],foot='A teaching progression in deployment choices, not corporate lineage or a claim one product replaced another.');tag(D,'ARCH','Official OpenClaw, Hermes, Meta, Google, Anthropic, SpaceXSI and OpenAI docs')
  agentsea(D)
  compare(D,'Topic 1 · Agents and agentic AI','Agentic AI Is the System. An Agent Does the Work.',
  ('Agentic AI','network',['Goal-directed planning, action and feedback.','May contain one agent or a coordinated team.','The harness controls access, state and execution.']),
@@ -315,11 +332,12 @@ def topic1(D,C,mark,acts=None):
  mark('sc1')
  scenario(D,1,'One Human, One AI Agent','Your own chief of staff that never clocks off',
   'One person, one always-on agent. It works through your inbox and calendar overnight and has a brief, a clash and a draft waiting before you wake up.',
-  [('sparkles','Always-on personal assistants','OpenAI Dots, Meta Muse, Grok Bot, Claude Duet and Manus Cue: the Big Five you meet before lunch.'),
+  [('sparkles','Always-on personal assistants','Meta Muse, OpenAI Dots, Gemini Spark, Grok Bot, Claude Duet and Manus Cue: meet all six on the next slides.'),
    ('phone','A morning brief on your phone','Your Hermes agent reads Gmail and sends an 8:00 inbox summary to Telegram before you open your laptop (Topic 2 setup lab).'),
    ('calendar','A guard on your calendar','It spots the double-booking before you say yes, like the weekend clash in the real chat on the right.')],
   'pattern1.jpg','p1-assistant-chat.png','Real example · names blurred',use='Personal assistant',
   tipt='Let it read your inbox and calendar, but keep the Send button: it drafts, you commit.')
+ big_six(D,mark)   # v3.14: the managed agents sit inside Scenario 1, before its activity
  acts['SC1']();mark('sc2')
  scenario(D,2,'Multiple Humans, One AI Agent','One chatbot answers every customer at once',
   'Put one agent on the front line and every customer gets an answer, even at 2 am. It clears the routine questions and hands the tricky ones to a person.',
@@ -353,6 +371,7 @@ def topic1(D,C,mark,acts=None):
    ('phone','Agents with their own identity','Manus Cue agents with their own email, phone and wallet, calling and paying outside businesses.')],
   'pattern5.jpg',tipt='Treat anything from another company’s agent as untrusted until a person verifies it.')
  # Five business use cases (Genic Solutions, 30 Sep 2026); AI for Science and the humanoid task follow.
+ mark('t1b')
  cases=[
  ('Customer service operations','Incoming requests + account history','Classify, look up the account, draft a reply, suggest next step','Complex or sensitive cases; limits on what it may complete','Prepared response + next action','Less time spent searching for information','Digital worker · customer service'),
  ('IT service management','Access, account, device and software requests','Collect details, check known issues, create and route tickets','Technician fixes; approves access changes','Triage-ready ticket with details','Repeat requests routed to the right group','Digital worker · IT support'),
@@ -370,33 +389,41 @@ def topic1(D,C,mark,acts=None):
  ('eye','Sense','The robot observes the authorised room and the resident it is helping.'),('brain','Plan','It proposes one bounded task, such as handing over water or a walking aid.'),('user','Authorise','A caregiver confirms the task and keeps the stop control.'),('check','Verify','The caregiver checks the hand-off, the resident’s response and recovery behaviour.')],
  'humanoid-elderly-care.jpg','Prospective design for elderly care. Manufacturer demos are not proof of safe deployment in homes or care facilities.','https://deepmind.google/models/gemini-robotics/')
  acts['FUTURE']()   # v3.13: four animated visuals, routine -> one-person company -> agent identity -> policies as code
- mark('t1b')
- timeline(D,'Topic 1 · Deployment evolution','OpenClaw → Hermes → Hosted Personal Agents',[
- ('OpenClaw','Configurable harness','Local/server tools and channels.'),('Hermes Agent','Desktop + skills','Local workflow, memory and reusable procedures.'),('Hosted agents','Managed cloud','Dots, Muse, Duet, Grok Bot and Cue.'),('Your choice','Work + control','Access, oversight, cost and data boundaries.')],foot='A teaching progression in deployment choices, not corporate lineage or a claim one product replaced another.');tag(D,'ARCH','Official OpenClaw, Hermes, Meta, Anthropic, xAI and OpenAI docs')
- big_five_compare(D)
- table(D,'Topic 1 · The Big Five','Before You Connect Anything: Who Asks First, Who Can Get In',
- ['Product','Human control to inspect','Access checkpoint'],[
- ('Muse','Connector permissions + sensitive-action approval','Singapore since 27 Oct; free core use'),
- ('Dots','Connection permissions, custom rules and review','Pro, Business Premium; Enterprise beta'),
- ('Grok Bot','Approval settings; shared cloud logins across bots','Check your plan’s access'),
- ('Duet','Approval before sensitive actions; some actions disallowed','US Pro/Max waitlist preview'),
- ('Cue','Per-agent permissions, wallet budget, review boundaries','Early access; free with invite code')],colw=[1.6,6.3,4.2],size=13,sub='Same always-on idea, different guard-rails. One briefing slide per agent follows, with its official source.',tipt='No universal winner. Verify your current account, region, connector and action controls before delegating.');tag(D,'MODEL',ARTICLE+' ; '+DUET+' ; '+NEWS+' ; '+GROK+' ; '+DOTS);source(D,ARTICLE,'Comparison reference: BULDRR · click to read')
- brief(D,'Meta Muse','Meta · available in Singapore since 27 Oct 2026 · the assistant you joined in the Scenario 1 activity',[
+
+MUSE_SPARK='https://ai.meta.com/blog/introducing-muse-spark-msl/'
+MUSE_WONDER='https://about.fb.com/news/2026/10/introducing-muse-wonder-models/'
+DOTS_NEWS='https://openai.com/index/introducing-dots/'
+GROK47='https://spacexsi.com/news/grok-4-7'
+CLAUDE56='https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6'
+BIG6='Topic 1 · Scenario 1 · The Big Six'
+def big_six(D,mark):
+ """Scenario 1's always-on agents, before its activity: comparison, guard-rails, one briefing slide each (facts read on the makers' pages, 27 Dec 2026)."""
+ mark('big6')
+ big_six_compare(D)
+ table(D,BIG6,'Before You Connect Anything: Who Asks First, Who Can Get In',
+ ['Agent','What it checks with you','Who can use it today'],[
+ ('Meta Muse','Asks before an email or a purchase; connectors can be read-only','Singapore since 27 Oct; free up to a usage limit'),
+ ('OpenAI Dots','Permissions for each connection, your own rules, an Activity view','ChatGPT Plus, Pro and Business; on by default in Enterprise'),
+ ('Gemini Spark','Asks you to confirm; you can take over its browser','Free in Singapore; 18+, personal Google Account'),
+ ('Grok Bot','Auto Review and Ask first rules; your bots share one set of logins','Grok Premium, Super or Ultra; not Free or Plus'),
+ ('Claude Duet','Asks before it buys or emails; some actions stay off-limits','Pro, Max, Ultra or Team; no waitlist since 10 Dec'),
+ ('Manus Cue','Permissions for each agent, a wallet budget, review points','Early access; free with an invite code')],colw=[1.7,5.7,4.7],size=13,sub='Same always-on idea, different guard-rails. One briefing slide per agent follows, with its official source.',tipt='No universal winner. Check your own account, country and approval settings before you hand over an inbox.');tag(D,'MODEL',' ; '.join([MUSE_PLANS,DOTS_MORE,SPARK,GROK_FAQ,DUET_OPEN,CUE]))
+ brief(D,'Meta Muse','Meta · free in Singapore up to a usage limit · you join it in the activity after these briefings',[
   ('check','Does the work','Manages email, coordinates schedules and turns long-term goals into action plans.'),
   ('plug','Connected apps','Gmail, Google Calendar and Instagram; Singapore partners such as Grab, Shopee and Singapore Airlines are rolling out.'),
-  ('shield','Asks before acting','Checks with you before sending an email or making a purchase; retrieve-only connectors available.'),
-  ('lock','Secure and mostly free','Muse Secure VM keeps passwords and payment methods out of the agent’s view; iOS, Android and muse.ai.')],
+  ('shield','Asks before acting','Checks with you before sending an email or making a purchase; read-only connectors available.'),
+  ('users','Talks to other Muses','Muse Network, new on 21 Dec 2026: your Muse sorts out logistics with a friend’s Muse.')],
   [('Install','Muse from Meta (iOS / Android) or muse.ai.'),
    ('Sign in','Complete onboarding; link your Meta accounts.'),
    ('Connect Gmail','Settings → Connectors → Connect beside Gmail → Continue.'),
    ('Authorise','Finish the Google login in the browser; repeat for Google Calendar.'),
-   ('Approvals','Keep retrieve-only where offered; approve every send or invite.')],
-  'Shortcut: ask “Connect my Gmail”. Partner features roll out progressively; no bookings or purchases in class.',
-  [('Meta Newsroom: Muse in SG · click',NEWS),('Meta Help: Connectors · click',METAHELP),('Muse iOS (SG) · click',IOS),('Muse Android (SG) · click',ANDROID),('YouTube: 10 ways to use Muse',MUSE_VIDEO)],logo='logo-muse.png',video=(MUSE_VIDEO,'video-muse.jpg'),step=2.44)
- brief(D,'OpenAI Dots','OpenAI · rolling out to ChatGPT Pro and Business Premium · Activity 1B if your plan has it',[
+   ('Approvals','Keep read-only where offered; approve every send or invite.')],
+  'Shortcut: ask “Connect my Gmail”. Paid plans (US$20 and US$100 a month) only raise the limits, and are still a limited test.',
+  [('Meta Newsroom: Muse in SG · click',NEWS),('Meta Help: Connectors · click',METAHELP),('Meta Help: plans · click',MUSE_PLANS),('Muse Network · click',MUSE_NET),('YouTube: 10 ways to use Muse',MUSE_VIDEO)],logo='logo-muse.png',video=(MUSE_VIDEO,'video-muse.jpg'),step=2.44)
+ brief(D,'OpenAI Dots','OpenAI · on ChatGPT Plus, Pro and Business since December 2026 · you set one up in Activity 1B',[
   ('target','Ongoing responsibilities','Give one dot several long-running jobs instead of one-off chats.'),
   ('server','Its own cloud computer','Works in its own browser; optionally on your computer while the ChatGPT app is open.'),
-  ('puzzle','Plugins and channels','Email, calendar and files through plugins; Slack and other contact methods for messages.'),
+  ('puzzle','4,000+ apps through plugins','Email, calendar and files; talk to it in ChatGPT, Slack, Teams or by voice.'),
   ('clock','Delegates and schedules','Hands parts to ChatGPT Work or Codex; fixed schedules, event triggers and an Activity view.')],
   [('Open dots','ChatGPT mobile app, desktop app or desktop browser (not mobile web).'),
    ('Create a dot','Follow the intro; name it and pick its look (changeable later).'),
@@ -404,31 +431,43 @@ def topic1(D,C,mark,acts=None):
    ('Channels','Optional: profile → Add a contact method such as Slack.'),
    ('Assign work','Describe an ongoing responsibility, its sources and your decisions.')],
   'A messaging channel does not grant inbox access. Ending a chat does not stop assigned work: check Activity.',
-  [('ChatGPT Learn: Get started with your dot · click',DOTS),('YouTube: How to set up your first dot (Short) · click',DOTS_VIDEO)],logo='logo-dots.png',video=(DOTS_VIDEO,'video-dots.jpg'),step=4.2)
- brief(D,'Grok Bot','xAI · Grok Bot documentation, updated 28 Oct 2026 · check your plan’s access',[
+  [('OpenAI: Dots for more people · click',DOTS_MORE),('ChatGPT Learn: Get started with your dot · click',DOTS),('YouTube: Set up your first dot (Short) · click',DOTS_VIDEO)],logo='logo-dots.png',video=(DOTS_VIDEO,'video-dots.jpg'),step=4.0)
+ brief(D,'Gemini Spark','Google · the button now says Task, because Google renamed Spark “Tasks in Gemini” · free in Singapore',[
+  ('clock','Runs on your timetable','Do it once, repeat it on a schedule, or start when an email arrives; up to 15 tasks at once.'),
+  ('mail','At home in Google apps','Gmail, Calendar, Drive, Docs and Keep, plus skills for jobs you repeat.'),
+  ('server','Its own remote browser','Works through websites for you; take over the screen when it needs a sign-in.'),
+  ('shield','Stops for your yes','Asks you to confirm before it goes ahead with a sensitive step.')],
+  [('Open Gemini','gemini.google.com, mobile or Mac app; personal account, 18+.'),
+   ('Check history','Tasks work only while your Gemini history setting is on.'),
+   ('Click Task','It sits below the text box. Type “get started” for a guided set-up.'),
+   ('Describe the job','Say the result you want, which apps to use and when to run. Submit.'),
+   ('Know the off switch','Settings → Task settings → Turn off.')],
+  'Reference route, not assessed. Not the always-on “Gemini agent” of 14 Dec 2026, which has yet to reach Singapore.',
+  [('Google Help: Tasks in Gemini · click',SPARK),('Google: Tasks go free · click',SPARK_FREE),('YouTube: Tasks in 190 countries (Short) · click',SPARK_VIDEO)],logo='logo-spark.png',video=(SPARK_VIDEO,'video-spark.jpg'),step=4.0)
+ brief(D,'Grok Bot','SpaceXSI, formerly xAI · Grok Premium US$30, Super US$100 or Ultra US$200 a month · reference route',[
   ('server','Persistent cloud computer','Browser, command line and files; keeps working while your laptop is closed.'),
-  ('users','Several bots, one computer','Each bot has its own screen; sessions, files and logins are shared across your bots.'),
+  ('users','A lead bot and its team','Your primary bot coordinates the others; all of them share one computer, its files and logins.'),
   ('mail','Apps, MCP and its own email','Gmail, Calendar, Sheets, Slack and Notion; mail to name@mail.grokbot.com can start routines.'),
-  ('eye','Watch, take over, review','Live computer view; take control for a sign-in or CAPTCHA; Auto Review gates sends.')],
+  ('eye','Watch, take over, review','Live computer view; take control for a sign-in; Auto Review and Ask first rules gate sends.')],
   [('Install','Start at x.ai/bot; get the desktop or mobile app and sign in.'),
    ('Create a bot','Sidebar + → Create a Bot → name it → Create.'),
    ('Connect apps','Open Connect apps (mobile: avatar → Connect apps); add Gmail.'),
    ('Authorise','Finish the Google login in the browser; repeat for Google Calendar.'),
    ('Verify','Both show under Installed; “Added” is not signed in, so fix “Needs auth”.')],
-  'All bots on one account share a cloud computer and logins. The bot’s @mail.grokbot.com inbox is not your Gmail.',
-  [('xAI docs: Grok Bot computer and apps · click',GROK),('YouTube: 3 steps to set up Grok Bot (Short) · click',GROK_VIDEO)],logo='logo-grok.png',video=(GROK_VIDEO,'video-grok.jpg'),step=4.2)
- brief(D,'Claude Duet','Anthropic research preview · 21 Oct 2026 · US Pro/Max via waitlist · reference route',[
+  'You never choose its model: Grok Bot picks one for each task. Its @mail.grokbot.com inbox is not your Gmail.',
+  [('Grok docs: computer and apps · click',GROK),('Grok docs: how Grok Bot works · click',GROK_HOW),('YouTube: 3 steps to set up Grok Bot (Short) · click',GROK_VIDEO)],logo='logo-grok.png',video=(GROK_VIDEO,'video-grok.jpg'),step=4.0)
+ brief(D,'Claude Duet','Anthropic · open to Pro, Max, Ultra and Team since 10 Dec 2026, no waitlist · reference route',[
   ('calendar','Morning brief, then watching','A daily brief, then checks every few hours; messages you only when something needs you.'),
-  ('server','Works while you are away','Its own virtual machine and browser: meetings, dashboards, forecasts, prototypes and web apps.'),
-  ('puzzle','6,000+ connectors','Gmail, Slack, QuickBooks, Stripe, HubSpot, Docusign, Canva, Shopify and more.'),
-  ('shield','You approve actions','Shows exactly what it will send, pay, sign or delete and waits; some actions stay off-limits.')],
-  [('Get access','Pro or Max plan; join the Claude Duet waitlist on claude.com.'),
-   ('Install','Open the Claude Duet app (iOS / Android) or claude.ai once invited.'),
+  ('server','Works while you are away','Its own cloud browser, which you can take over; finished work waits in the Make tab.'),
+  ('puzzle','15,000+ connectors and plugins','Gmail, Slack, QuickBooks, Stripe, HubSpot, Docusign, Canva, Shopify and more.'),
+  ('shield','You approve actions','Asks before it buys or emails; some actions stay off-limits even with your approval.')],
+  [('Check your plan','Pro, Max, Ultra or Team; not in the UK, Switzerland or EEA.'),
+   ('Open it','claude.ai/duet, or the iPhone, Android or Mac app.'),
    ('Carry context','Memory, skills and apps carry over from your Claude account.'),
-   ('Connect apps','Add Gmail, Calendar, Slack or others from the Claude Marketplace.'),
-   ('Set the brief','Tell it what to watch and how often; approve every send or payment.')],
-  'Reference route, not assessed. Background checks use your plan limits; some actions stay off-limits even with approval.',
-  [('Anthropic: Introducing Claude Duet · click',DUET),('YouTube: Claude Duet is here (Short) · click',DUET_VIDEO)],logo='logo-duet.png',video=(DUET_VIDEO,'video-duet.jpg'),step=4.2)
+   ('Connect apps','Add Gmail, Calendar, Slack or others.'),
+   ('Set the brief','Tell it what to watch and how often; follow the work in the Tasks tab.')],
+  'Reference route, not assessed. Its background checks count towards your plan limits.',
+  [('Claude Help: Get started with Duet · click',DUET_HELP),('Anthropic: The waitlist is lifted · click',DUET_OPEN),('YouTube: Claude Duet is here (Short) · click',DUET_VIDEO)],logo='logo-duet.png',video=(DUET_VIDEO,'video-duet.jpg'),step=4.0)
  brief(D,'Manus Cue','Manus · early access since 28 Sep 2026 · free with an invite code · reference route',[
   ('user','Agent identity','Each agent has its own email address, phone number, wallet and computer.'),
   ('phone','Calls, messages, payments','Takes forwarded calls, emails from its own address and pays within the budget you set.'),
@@ -442,44 +481,42 @@ def topic1(D,C,mark,acts=None):
   'Reference route, not assessed. Keep wallet budgets small; require approval for payments, calls and messages.',
   [('Cue by Manus: cue.im · click',CUE),('YouTube: Meet Manus Cue (Short) · click',CUE_VIDEO)],logo='logo-cue.png',video=(CUE_VIDEO,'video-cue.jpg'),step=4.2)
 
-MUSE_SPARK='https://ai.meta.com/blog/introducing-muse-spark-msl/'
-MUSE_WONDER='https://research.meta.ai/blog/muse-wonder'
-DOTS_NEWS='https://openai.com/index/introducing-dots/'
-GROK47='https://x.ai/news/grok-4-7'
-def big_five_compare(D):
- """The Big Five side by side: maker, the model inside, what to hand it, single or multi-agent and pricing (v3.8) (models checked 31 Oct 2026)."""
- s=D.new(dark=True);header(D,s,'Topic 1 · The Big Five','Same Always-On Idea, Five Different Brains',
+def big_six_compare(D):
+ """The Big Six side by side: maker, the model inside, what to hand it, single or multi-agent and pricing (v3.14, read on the makers' pages 27 Dec 2026)."""
+ s=D.new(dark=True);header(D,s,BIG6,'Same Always-On Idea, Six Different Brains',
   'The model decides how it thinks; the use case decides whether it fits your job. Pick by the job, then check who can get it.')
- five=[('logo-muse.png','Meta Muse','Meta','Muse Spark','Muse Wonder coming soon, subscribers first',
-        'Personal email, schedules and goals; errands with Grab, Shopee and SIA as partners roll out',('Single agent only','one assistant works for you'),('Free','core use, Singapore')),
-       ('logo-dots.png','OpenAI Dots','OpenAI','GPT-6 Astra','its own cloud computer, 24/7',
-        'Ongoing goals inside ChatGPT, Slack and Teams; hands code to Codex',('Single agent only','one agent per goal'),('Paid','ChatGPT Pro · Business Premium')),
-       ('logo-grok.png','Grok Bot','xAI','Grok 4.6 → 4.7','4.7 is trained for the Grok Bot harness',
-        'A team of named bots (Research, Sales, Ops) on one shared cloud computer',('Multi-agent','named bots work as a team'),('Paid','Premium from US$30/mo')),
-       ('logo-duet.png','Claude Duet','Anthropic','Claude Opus 5.5','chosen for judgement: what needs you',
-        'A morning brief, business inbox, invoices and follow-ups; asks before it sends, pays or signs',('Unknown','Anthropic has not said'),('Paid','US Pro/Max · waitlist')),
-       ('logo-cue.png','Manus Cue','Manus','Manus 2.0 harness','model not published by Manus',
-        'Agents with their own email, phone and wallet: calls, bookings, capped payments',('Multi-agent','agents share a group chat and a goal'),('Free for now','early access · invite code'))]
- w=2.36;gap=.07
- for k,(logo,name,maker,model,note,use,kk,acc) in enumerate(five):
+ six=[('logo-muse.png','Meta Muse','Meta','Muse Spark','plus helpers trained with Muse Wonder',
+        'Personal email, schedules and goals; errands with Grab, Shopee and SIA as partners roll out',('Single agent','can talk to a friend’s Muse'),('Free','up to a usage limit')),
+       ('logo-dots.png','OpenAI Dots','OpenAI','GPT-6 Astra','plus GPT-6.1 Terra since 3 Nov',
+        'Ongoing goals inside ChatGPT, Slack and Teams; hands code to Codex',('Single agent','teams of dots planned'),('Paid','ChatGPT Plus, Pro, Business')),
+       ('logo-spark.png','Gemini Spark','Google','Gemini Helium','Neon on Pro, Carbon on Ultra',
+        'Gmail, Calendar and Docs jobs on a schedule, or when an email arrives',('Single agent','up to 15 tasks at once'),('Free','in Singapore, age 18+')),
+       ('logo-grok.png','Grok Bot','SpaceXSI (was xAI)','No fixed model','it picks one for each task',
+        'A team of named bots (Research, Sales, Ops) on one shared cloud computer',('Multi-agent','a lead bot runs the others'),('Paid','US$30, 100 or 200 a month')),
+       ('logo-duet.png','Claude Duet','Anthropic','Claude Opus 5.5','Opus 5.6, Sonnet 5.6 rolling out',
+        'A morning brief, business inbox, invoices and follow-ups; asks before it buys or emails',('Not stated','by Anthropic'),('Paid','Pro, Max, Ultra, Team')),
+       ('logo-cue.png','Manus Cue','Manus','Not published','runs on the Manus 2.0 harness',
+        'Agents with their own email, phone and wallet: calls, bookings, capped payments',('Multi-agent','one group chat, one goal'),('Free for now','with an invite code'))]
+ w=1.96;gap=.068
+ for k,(logo,name,maker,model,note,use,kk,acc) in enumerate(six):
   x=.6+k*(w+gap)
   card(s,x,2.3,w,4.35,fill=K.PANEL,shadow=False)
-  s.shapes.add_picture(t1a(logo),Inches(x+.15),Inches(2.42),Inches(.55),Inches(.55))
-  text(s,x+.78,2.4,w-.85,.34,name,14,WHITE,bold=True,font=SERIF,minpt=11)
-  text(s,x+.78,2.72,w-.85,.26,maker,10.5,SOFT,autofit=False)
-  text(s,x+.15,3.12,w-.3,.22,'MODEL INSIDE',9,ACC,bold=True,autofit=False)
-  text(s,x+.15,3.34,w-.3,.38,model,15.5,WHITE,bold=True,font=SERIF,minpt=11)
-  text(s,x+.15,3.72,w-.3,.36,note,9.5,SOFT,minpt=8)
-  text(s,x+.15,4.12,w-.3,.22,'USE IT FOR',9,ACC,bold=True,autofit=False)
-  text(s,x+.15,4.34,w-.3,.8,use,10.5,LIGHT,minpt=8.5)
-  text(s,x+.15,5.12,w-.3,.22,'SINGLE OR MULTI-AGENT',9,ACC,bold=True,autofit=False)
-  text(s,x+.15,5.32,w-.3,.3,kk[0],14,WHITE if kk[0]!='Unknown' else SOFT,bold=True,font=SERIF,minpt=11)
-  text(s,x+.15,5.62,w-.3,.24,kk[1],9.5,SOFT,minpt=8)
-  text(s,x+.15,5.9,w-.3,.22,'PRICING',9,ACC,bold=True,autofit=False)
-  text(s,x+.15,6.1,w-.3,.3,acc[0],14,TEAL if acc[0].startswith('Free') else WHITE,bold=True,font=SERIF,minpt=11)
-  text(s,x+.15,6.38,w-.3,.24,acc[1],9.5,SOFT,minpt=8)
- text(s,.6,6.72,12.1,.24,'Models checked 31 Oct, pricing 1 Nov 2026, from Meta, OpenAI, xAI, Anthropic and Manus; vendors change both without notice. Comparison: BULDRR, 22 Oct 2026.',9.5,SOFT,autofit=False)
- tag(D,'EVIDENCE',' ; '.join([MUSE_SPARK,MUSE_WONDER,DOTS_NEWS,GROK47,'https://x.ai/bot',DUET,MANUS,ARTICLE]))
+  s.shapes.add_picture(t1a(logo),Inches(x+.12),Inches(2.42),Inches(.5),Inches(.5))
+  text(s,x+.67,2.4,w-.7,.32,name,13,WHITE,bold=True,font=SERIF,minpt=10)
+  text(s,x+.67,2.7,w-.7,.25,maker,9.5,SOFT,autofit=False)
+  text(s,x+.12,3.1,w-.2,.22,'MODEL INSIDE',9,ACC,bold=True,autofit=False)
+  text(s,x+.12,3.31,w-.2,.34,model,13.5,WHITE,bold=True,font=SERIF,minpt=10)
+  text(s,x+.12,3.63,w-.2,.38,note,9.5,SOFT,minpt=9)
+  text(s,x+.12,4.05,w-.2,.22,'USE IT FOR',9,ACC,bold=True,autofit=False)
+  text(s,x+.12,4.26,w-.2,.88,use,10,LIGHT,minpt=9)
+  text(s,x+.12,5.16,w-.2,.22,'ONE AGENT OR A TEAM',9,ACC,bold=True,autofit=False)
+  text(s,x+.12,5.36,w-.2,.3,kk[0],13,WHITE if kk[0]!='Not stated' else SOFT,bold=True,font=SERIF,minpt=10)
+  text(s,x+.12,5.64,w-.2,.24,kk[1],9.5,SOFT,minpt=9)
+  text(s,x+.12,5.92,w-.2,.22,'PRICING',9,ACC,bold=True,autofit=False)
+  text(s,x+.12,6.11,w-.2,.3,acc[0],13,TEAL if acc[0].startswith('Free') else WHITE,bold=True,font=SERIF,minpt=10)
+  text(s,x+.12,6.38,w-.2,.24,acc[1],9.5,SOFT,minpt=9)
+ text(s,.6,6.72,12.1,.24,'Models and prices read on the makers’ own pages, 27 Dec 2026; they change without notice. Gemini Spark is now called Tasks in Gemini.',9.5,SOFT,autofit=False)
+ tag(D,'EVIDENCE',' ; '.join([MUSE_SPARK,MUSE_WONDER,MUSE_PLANS,DOTS_NEWS,DOTS_MORE,SPARK_MODELS,SPARK_FREE,GROK_FAQ,GROK_PRICE,GROK47,DUET_OPEN,CLAUDE56,MANUS]))
 
 def agent_components(D,kick):
  """What makes an AI agent (moved from Topic 1 to open Topic 2 in v3.6, trainer order)."""

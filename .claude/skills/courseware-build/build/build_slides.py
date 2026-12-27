@@ -8,6 +8,9 @@ Topic 1 concept slides below (sources cited on the slides / in the LG).
 """
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+_TB = os.path.expanduser("~/.claude/skills/tertiary-ppt-design")   # the canonical trainer profile; the copy beside this file is the fallback
+if os.path.isfile(os.path.join(_TB, "trainer_badges.py")): sys.path.insert(0, _TB)
+import trainer_badges as TB
 import course_data as C
 from data_labs import LABS
 import ccdeck as K
@@ -56,9 +59,9 @@ trainer(D, "Introduction", "Dr. Alfred Ang", "AI Trainer & Engineer\nTertiary In
         [("grad", "Qualifications", "PhD-qualified trainer specialising in AI, automation and software engineering."),
          ("robot", "Expertise", "Builds autonomous AI agents and multi-agent workflows with Hermes Agent and OpenAI Dots."),
          ("users", "Experience", "Trains professionals across Singapore on practical, project-based AI skills."),
-         ("medal", "Certifications", "Claude Certified Associate (Foundations), PMP, AWS, Microsoft, CompTIA, CKA, CKAD."),
+         ("medal", "Certifications", TB.CERT_LINE),
          ("linkedin", "Profile", "linkedin.com/in/angchewhoe   ·   github.com/alfredang")],
-        badge=asset("claude-certified-associate.png"))
+        badge=TB)
 
 s = D.new(dark=True); header(D, s, "Introduction", "Let's Know Each Other", "Take a minute to introduce yourself to the class:")
 for i, (ic, t) in enumerate([("user", "Your name & role"), ("briefcase", "What you do day to day"),
@@ -75,7 +78,7 @@ cards(D, "Housekeeping", "Ground Rules", [
     ("Stay hands-on", "Follow along with every lab.", "tool")], cols=3, bottom=5.9)
 
 s = D.new(); header(D, s, "Roadmap", "Course Outline", "You are the founder of Kopi Kaki Co. Three topics of agents help you start it; a bonus topic tells the launch as a micro-drama.")
-OUTLINE = [["How an agent works: model, harness, tools, loop", "Four team-ups tried on the spot: Muse video, WhatsApp, simulator, LahLah OPC", "The Big Five always-on agents", "Activity 1 · Your CEO assistant"],
+OUTLINE = [["How an agent works: model, harness, tools, loop", "Four team-ups tried on the spot: Muse video, WhatsApp, simulator, LahLah OPC", "The Big Six always-on agents", "Activity 1 · Your CEO assistant"],
            ["Hermes Desktop, a model and a Telegram bot", "Tools, skills, Gmail and scheduled jobs", "Activity 2 · Kopi Kaki website", "Activity 3 · Pitch deck (PP Task 2)"],
            ["Hub-and-spoke teams and four ways they fail", "Group activity · Simulators", "Activity 4 · Five social bots", "Activity 5 · Kanban video team (PP Task 3)", "Activity 6 · Content crons", "AI security, RAG, evaluation"],
            ["Hook, build-up, twist in every episode", "One storyboard, one character set", "Demo: Uncle Tan's Biggest Dream", "The class votes on story and video"]]   # short on purpose: the full items sit on the section slides
@@ -98,7 +101,11 @@ table(D, "What you'll achieve", "Learning Units, Topics and Labs", ["LU", "Learn
       [("Assess", "WA-SAQ (1 h) + Practical Performance (1 h)", "Day 2, 4:30–6:30 PM", "K1–K6 · A1–A6", "2 h")],
       colw=[0.9, 3.6, 4.6, 1.8, 0.9], size=12, sub="Approved Course Proposal: TSC ICT-TEM-4034-1.1 Artificial Intelligence Application in Product Development — 16 hours.")
 for day in (1, 2):
-    rows_ = [(f"{a}–{b}", t, "Assess" if lu == "ASSESS" else (lu or "—")) for a, b, m, k, t, lu in C.SCHEDULE[day]]
+    # Slide-only short rows: the full Day 1 wording (LP, FG) ran the table over the footer (v3.14). Keep each to one line, about 130 characters.
+    SHORT = {(1, "9:50"): "Topic 1 (Part A) — AI history, from rules to LLMs; OpenClaw to hosted agents; under the hood; humans decide",
+             (1, "11:10"): "Scenarios 2 and 3 — the WhatsApp QR code (5 min); the agents that serve our own office; the multi-agent simulators (10 min)",
+             (1, "12:15"): "Topic 1 (Part B) — business use cases, AI for Science, elderly care; where this is heading, in four animated visuals"}
+    rows_ = [(f"{a}–{b}", SHORT.get((day, a), t), "Assess" if lu == "ASSESS" else (lu or "—")) for a, b, m, k, t, lu in C.SCHEDULE[day]]
     table(D, "Roadmap", f"Lesson Plan — Day {day} (9:30 AM – 6:30 PM)", ["Time", "Session", "LU"], rows_,
           colw=[1.5, 9.7, 0.9], size=10 if day == 1 else 9.5, bottom=6.35)
 
@@ -117,7 +124,7 @@ for i, L in enumerate([L for L in LABS if not L["code"].startswith("SC")]):   # 
     icon(s, L["icon"], x + 0.15, y + 0.4, 0.42, fill=ACC if dark else TEAL)
     text(s, x + 0.68, y + 0.37, 1.55, 0.5, L["short"], 12.5, WHITE if dark else INK, bold=True, font=SERIF, minpt=9.5, lh=1.0)
     text(s, x + 0.15, y + 0.92, 2.02, 0.56, L["paradigm"], 9.5, SOFT if dark else MUTED, minpt=8, lh=1.05)
-tip(D, s, "PP evidence: Task 1 = Lab 1 Muse/Dots · Task 2 = Lab 3 Hermes PPT · Task 3 = Lab 5 Kanban + video. The bonus is optional.", y=6.6)
+tip(D, s, "PP evidence: Task 1 = Scenario 4 LahLah OPC org chart · Task 2 = Lab 3 Hermes PPT · Task 3 = Lab 5 Kanban + video. The bonus is optional.", y=6.6)
 
 s = D.new(); header(D, s, "Roadmap · Hands-on", "Lab Materials & the Lab Prompts Page",
                     "Everything you need is in the course repo: instructions PDF, mock data, skills and copy-ready prompts for every lab.")
@@ -301,7 +308,7 @@ mark("assess")
 s = D.new(); header(D, s, "Assessment", "Final Assessment")
 for i, (ic, t, d, dark) in enumerate([
         ("pen", "Written Assessment (WA)", "Short-Answer Questions — 1 hour, open book. Six questions on the knowledge from Topics 1–3.", False),
-        ("tool", "Practical Performance (PP)", "Three tasks — Task 1: ONE Muse or Dots screenshot (Activity 1). Task 2: ONE Hermes PPT screenshot (Activity 3). Task 3: TWO screenshots, the Kanban board and the video (Activity 5). Written analysis; 1 hour, open book.", True)]):
+        ("tool", "Practical Performance (PP)", "Three tasks — Task 1: ONE screenshot of your LahLah OPC org chart, and what your OPC does (Scenario 4). Task 2: ONE Hermes PPT screenshot (Activity 3). Task 3: TWO screenshots, the Kanban board and the video (Activity 5). Written analysis; 1 hour, open book.", True)]):
     x = 0.6 + i * 6.15; card(s, x, 1.95, 5.95, 3.4, fill=CHAR if dark else WHITE)
     icon(s, ic, x + 0.3, 2.25, 0.6)
     text(s, x + 1.05, 2.3, 4.7, 0.5, t, 19, WHITE if dark else INK, bold=True, font=SERIF)

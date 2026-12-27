@@ -78,6 +78,14 @@ def sc1(D, L, pb, link, mark):
 def sc2(D, L, pb, link, mark):
     mark("labSC2i")
     s = V23.whatsapp_try(D); pb(s, L)
+    mark("sc2team")   # v3.14, owner request: the same pattern inside the company
+    _anim(D, 0, "Every Team at Our Office Has an Agent on Call", "You just met the one that serves learners. Trainers, finance and admin each share one of their own.", "office",
+          "Animation: four AI agents at Tertiary Infotech Academy, one each for learners, trainers, finance and admin, answer several people at once and pass the sensitive step to a person",
+          "Which team in your company asks the same questions all week? Name its agent and its first three jobs.",
+          "Scenario 2 inside Tertiary Infotech Academy: many people share one agent. The learner agent is the WhatsApp account the class has just messaged; the trainer agent serves trainers; the finance agent creates and edits "
+          "invoices, receipts and expenses; the admin agent helps the admin team manage classes. The requests on screen are examples, not live records. The last line in each column is the point: money, "
+          "class changes and awkward questions still go past a person.",
+          kick="Topic 1 · Scenario 2 · Inside our own office")
 
 
 # ====================================================================== Scenario 3 · simulators
@@ -160,13 +168,14 @@ def sc4(D, L, pb, link, mark):
             ("A PERSON", "Team → Add human (Mac: Add person). Name, role, Reports to: You. No model, no key: people bring their own brain.", "add-human.jpg", "Add human form", TEAL),
             ("AN AGENT", "Team → Add from a template… → Finance. Open Ledger, set Provider to OpenRouter and Model to openrouter/free. Save.", "model.jpg", "Agent form with OpenRouter and openrouter/free", ACC))):
         x = 0.6 + i * 6.15
-        card(s, x, 2.4, 5.95, 4.2, fill=PANEL, shadow=False); box(s, x, 2.4, 5.95, 0.07, fill=col)
+        card(s, x, 2.4, 5.95, 3.95, fill=PANEL, shadow=False); box(s, x, 2.4, 5.95, 0.07, fill=col)
         text(s, x + 0.25, 2.56, 2.2, 0.3, hd, 12, PEACH if i else "7FB8B6", bold=True, autofit=False)
-        text(s, x + 0.25, 2.9, 2.1, 3.5, body, 13, WHITE, minpt=10, lh=1.2)
-        picture(s, opc(f), x + 2.5, 2.7, maxw=3.25, maxh=3.65); _alt(s, alt)
+        text(s, x + 0.25, 2.9, 2.1, 3.3, body, 13, WHITE, minpt=10, lh=1.2)
+        picture(s, opc(f), x + 2.5, 2.65, maxw=3.25, maxh=3.5); _alt(s, alt)
+    tip(D, s, "Open Org chart and take ONE screenshot. PP Task 1 asks for it, and for what your OPC does: its business and everyone’s job.", y=6.55, label="KEEP THIS")
     pb(s, L)
     s.notes_slide.notes_text_frame.text = ("The Finance template starts on a paid Claude model; without the change to OpenRouter / openrouter/free, Ledger asks for a Claude key. "
-                                           "Priya in the screenshot is a made-up neighbour.")
+                                           "Priya in the screenshot is a made-up neighbour. Stop here until everyone has saved a screenshot of their own org chart: PP Task 1 needs it (assessment PP v9). Learners who shared a laptop each build and capture their own chart.")
     # 4 · hub and spoke
     st = _step(L, "Hub & Spoke")
     s = D.new(); header(D, s, kick, "One Message to Atlas Puts Three Specialists to Work",
@@ -218,8 +227,8 @@ ENTRA = "https://learn.microsoft.com/en-us/entra/agent-id/"; GCP_ID = "https://d
 AWS_ID = "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/identity.html"; OKTA = "https://www.okta.com/solutions/secure-ai/"
 CEDAR = "https://docs.cedarpolicy.com/"; OPA = "https://www.openpolicyagent.org/docs/latest/"; AWS_POL = "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy.html"
 
-def _anim(D, n, title, sub_, gif, alt, tip_, note, dark=False, refs=()):
-    s = D.new(dark=dark); header(D, s, f"Topic 1 · Where this is heading · {n} of 4", title, sub_)
+def _anim(D, n, title, sub_, gif, alt, tip_, note, dark=False, refs=(), kick=None):
+    s = D.new(dark=dark); header(D, s, kick or f"Topic 1 · Where this is heading · {n} of 4", title, sub_)
     picture(s, asset("future", gif + ".gif"), 0.62, 2.28, w=12.1, h=4.0, frame=False); _alt(s, alt)
     tip(D, s, tip_, y=6.36, label="TRY IT")
     for i, (lab, url) in enumerate(refs):

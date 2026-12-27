@@ -12,6 +12,7 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 
 ## You will deliver
 - LahLah OPC running with the Kopi Kaki team: your neighbour and a finance agent added
+- PP Task 1 evidence: ONE screenshot of your own org chart in LahLah OPC
 - One plan from the hub, one agent card you approved from Review to Done, one card waiting for a person
 - Your team saved as a file (Export team file)
 
@@ -66,9 +67,9 @@ Sign up at https://openrouter.ai, open https://openrouter.ai/settings/keys, crea
 *Settings → AI models → More providers → OpenRouter, after Save*
 
 ### 4. Put your neighbour and a finance agent on the org chart (4 min)
-Open Team → Add human (Mac: Add person). Type your neighbour's first name and a role, choose Reports to: You, and Save. Then Add from a template… → Finance: an agent called Ledger appears. Click Ledger, set Provider to OpenRouter and Model to openrouter/free, then Save; the template starts on a paid model. Open Org chart to see everyone.
+Open Team → Add human (Mac: Add person). Type your neighbour's first name and a role, choose Reports to: You, and Save. Then Add from a template… → Finance: an agent called Ledger appears. Click Ledger, set Provider to OpenRouter and Model to openrouter/free, then Save; the template starts on a paid model. Open Org chart to see everyone, and take ONE screenshot of it. PP Task 1 asks for that picture and for what your OPC does: its business, and the job of each person and agent.
 
-✓ **Expected:** Ten members: four people and six AI agents.
+✓ **Expected:** Ten members: four people and six AI agents. One screenshot of your own org chart, saved for PP Task 1.
 
 ![Four people and six AI agents on one org chart. Priya is the neighbour in our run](images/org-chart.jpg)
 *Four people and six AI agents on one org chart. Priya is the neighbour in our run*
@@ -136,6 +137,7 @@ Write one Facebook post for the 1 March 2027 opening. Before you answer, message
 
 ## Verification / checkpoint
 - [ ] The org chart shows four people and six agents
+- [ ] Your PP Task 1 screenshot shows your own org chart, with no key on screen
 - [ ] The Hub & Spoke run lists hand-offs to Nova, Forge and Mei
 - [ ] A person moved Mei's card from Review to Done
 - [ ] Wei Ling's card is still in To do

@@ -525,16 +525,17 @@ def hub(D, kicker, title, center, spokes, sub=None, foot=None, dark=False):
     return s
 
 def trainer(D, kicker, name, role, rows_, template=False, badge=None):
-    """badge: optional certification badge image, shown under the role (card content shifts up)."""
+    """badge: the trainer_badges module; its canonical badge row is drawn under the role (card content shifts up)."""
     s = D.new(); header(D, s, kicker, "About the Trainer")
     card(s, 0.9, 1.95, 3.6, 3.9, fill=CHAR)
+    s.shapes[-1].name = "trainer card"
     dy = -0.2 if badge else 0
     circle(s, 2.25, 2.35 + dy, 0.9, ACC)
     text(s, 2.25, 2.35 + dy, 0.9, 0.9, "?" if template else "AA", 22, WHITE, bold=True, font=SERIF, align="c", anchor="m", autofit=False)
     text(s, 1.05, 3.4 + dy, 3.3, 0.6, name, 20, WHITE, bold=True, font=SERIF, align="c")
     text(s, 1.05, 3.95 + dy, 3.3, 0.75 if badge else 1.2, role, 12.5, ACC, align="c")
     if badge:
-        s.shapes.add_picture(badge, Inches(2.7 - 0.6), Inches(4.5), Inches(1.2), Inches(1.2))
+        badge.add_badges(s, 0.9, 1.95, 3.6, h=3.9, cy=5.05)
     n = len(rows_); rh = 4.6 / n
     for i, (ic, lab, val) in enumerate(rows_):
         y = 1.95 + i * rh
