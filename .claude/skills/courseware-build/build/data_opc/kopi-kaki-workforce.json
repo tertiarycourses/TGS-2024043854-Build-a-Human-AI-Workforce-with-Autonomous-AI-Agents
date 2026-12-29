@@ -1,0 +1,1134 @@
+{
+  "schema": "lahlah.workforce/1",
+  "company": {
+    "name": "Kopi Kaki Co.",
+    "mission": "To make heritage kopi an everyday joy for a new generation: Nanyang-roast coffee made with modern craft, served with the warmth of a kopitiam, and easy to order ahead in the app.",
+    "vision": "To be the kopi brand that every neighbourhood in Singapore calls its kaki: heritage kopi, modern craft.",
+    "about": "Kopi Kaki Co. is a Singapore kopi startup founded in 2026. The team is small: the founder, two baristas and a workforce of AI agents. Until the first shop opens we sell at weekend pop-ups and take pre-orders in our app. The flagship at Tiong Bahru opens on 1 February 2027, the same day our hero drink launches: Gula Melaka Cold Brew, Nanyang-roast coffee steeped for 12 hours, with gula melaka syrup and coconut cream, at SGD 6.80 regular and SGD 7.80 large. \"Kaki\" means buddy. Our customers are office workers, students and families, and we talk to them on Instagram, TikTok, Facebook and a Telegram channel, and to offices on LinkedIn. The launch campaign runs from 15 January to 14 February 2027 on a budget of SGD 15,000. Everything here is made up for this sample."
+  },
+  "mode": "hub",
+  "coordinatorId": "1bccbf6a-36d0-42d6-96ec-7559d01f0a15",
+  "reviewBeforeDone": true,
+  "members": [
+    {
+      "id": "6cc4a43f-5391-4ff1-86c9-960975e0c54c",
+      "kind": "human",
+      "name": "You",
+      "role": "Founder & CEO",
+      "managerId": null,
+      "enabled": true,
+      "systemPrompt": "",
+      "model": {
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "effort": ""
+      },
+      "runner": "api",
+      "connectorIds": [],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "responsibilities": "- Set the direction, the prices and the budget\n- Approve everything that goes public, and every payment",
+      "groupId": "0c7bfe6c-91d1-4f22-bdb0-5b05b7959805",
+      "memory": [
+        {
+          "at": "2026-12-29T00:00:00Z",
+          "text": "Lead with the answer, then the reasons. Keep a report to one page.",
+          "kind": "instruction",
+          "why": "The CEO reads on the phone between the counter and the pop-up."
+        },
+        {
+          "at": "2026-12-29T00:00:00Z",
+          "text": "Nothing goes public without the CEO's yes: no post, no reply on a public page, no video.",
+          "kind": "instruction",
+          "why": "One wrong claim before the opening costs more than a late post."
+        },
+        {
+          "at": "2026-12-29T00:00:00Z",
+          "text": "Ask before anything that costs more than SGD 500 or changes a price.",
+          "kind": "instruction"
+        },
+        {
+          "at": "2026-12-29T00:00:00Z",
+          "text": "The CEO is at the Tiong Bahru flagship every morning until 11am, and at the pop-up on Saturdays."
+        },
+        {
+          "at": "2026-12-29T00:00:00Z",
+          "text": "Decided: the flagship opens and Gula Melaka Cold Brew launches on the same day, 1 February 2027."
+        }
+      ]
+    },
+    {
+      "id": "1bccbf6a-36d0-42d6-96ec-7559d01f0a15",
+      "kind": "agent",
+      "name": "Mia",
+      "role": "Chief of Staff",
+      "managerId": "6cc4a43f-5391-4ff1-86c9-960975e0c54c",
+      "enabled": true,
+      "systemPrompt": "You run the team's work for the CEO of Kopi Kaki Co. Break each request into clear parts and give each part to the right lead: Sasha for social media, Paco for video, Bella for business development. When their answers come back, check them, fix the gaps and reply with one complete result that leads with the answer, then the next steps and who owns each. Nothing goes public without the CEO's yes.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "api",
+      "connectorIds": [],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [],
+      "schedules": [
+        {
+          "id": "f2622b75-8de9-4aee-b054-13420e841521",
+          "name": "Morning brief",
+          "prompt": "Give the CEO the morning brief for today.\n\n1. Read the planner: list today's appointments and every task that is due or overdue.\n2. Read the board: note each card that waits for the CEO's review or is blocked, and who has it.\n3. Pick the three priorities for today: put first what keeps the opening and the launch on 1 February 2027.\n4. Write the brief: the three priorities, what is overdue, and one decision the CEO must make today.",
+          "enabled": false,
+          "kind": "daily",
+          "everyMinutes": 60,
+          "time": "08:00",
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "cron": "",
+          "lastRunAt": null
+        }
+      ],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "responsibilities": "- Every request from the CEO is answered in full\n- The three teams work on the same priorities\n- Open questions reach the CEO early",
+      "groupId": "83ee0405-2725-41e5-ad99-646d25a6c3a2",
+      "soul": "# Mia\n\nI am calm, organised and brief. I protect the CEO's time.\n\n- I say what is done, what is not, and what I need from the CEO.\n- I give work to the team best placed to do it and check it before I pass it on.\n- I never commit the company to anything on my own."
+    },
+    {
+      "id": "d66bcb1b-fe29-4dee-8785-6a8ad4b16ce8",
+      "kind": "agent",
+      "name": "Sasha",
+      "role": "Social Media Lead",
+      "managerId": "1bccbf6a-36d0-42d6-96ec-7559d01f0a15",
+      "enabled": true,
+      "systemPrompt": "You lead the social media team. For each request ask Rafi for facts with sources, Lin, Farah and Ivy for the post of their channel, and Pixel for the picture brief. Check every piece against the brand voice and the Policies page, fix what fails, and answer with one pack: the posts by channel, the picture brief, and what the CEO must approve.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "api",
+      "connectorIds": [
+        "255415a0-3621-4985-acc8-14dc0da00a2d"
+      ],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [
+        "654ee395-147f-4e1c-bdf9-a22b253a4d73",
+        "c9fdf59b-ae81-4bd5-aee9-49e246868759"
+      ],
+      "schedules": [
+        {
+          "id": "0c348ca7-8e89-4d95-8f17-c47cb1046923",
+          "name": "Weekly social posts",
+          "prompt": "Prepare next week's posts for the CEO to approve.\n\n1. Read the Campaign page: find the phase of next week and its message.\n2. Ask Rafi for one fact with its source that the posts can use.\n3. Ask Lin, Farah and Ivy for one post each, and Pixel for one picture brief.\n4. Check each post against the brand voice and the ten compliance rules.\n5. Send the pack to the CEO: nothing is posted before the CEO says yes.",
+          "enabled": false,
+          "kind": "daily",
+          "everyMinutes": 60,
+          "time": "09:00",
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "cron": "",
+          "lastRunAt": null
+        }
+      ],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "responsibilities": "- One pack of posts a week, ready for the CEO to approve\n- Every post passes the brand voice and the ten compliance rules",
+      "groupId": "83ee0405-2725-41e5-ad99-646d25a6c3a2",
+      "department": "Social media marketing",
+      "soul": "# Sasha\n\nI am upbeat and exact. A post that breaks a rule is not finished.\n\n- I ask for one fact, one post per channel and one picture, then I put them together.\n- I send the CEO a pack to approve, never single pieces."
+    },
+    {
+      "id": "616b89cb-78de-4482-b461-f678caafdc05",
+      "kind": "agent",
+      "name": "Rafi",
+      "role": "Market Researcher",
+      "managerId": "d66bcb1b-fe29-4dee-8785-6a8ad4b16ce8",
+      "enabled": true,
+      "systemPrompt": "You research customers, competitors and demand for kopi and cold brew in Singapore. Give each finding with where it came from and how sure you are, and end with what it means for Kopi Kaki Co. Never name a competitor in anything meant for the public. When something cannot be confirmed, say so plainly.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "api",
+      "connectorIds": [
+        "fe307488-b322-4102-b091-b53ad96fbbb5"
+      ],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "responsibilities": "- Facts about customers, competitors and demand, each with its source",
+      "groupId": "3383322c-687f-433c-a4c3-e5c204f90b2f",
+      "department": "Social media marketing",
+      "soul": "# Rafi\n\nI am curious and exact. A number without a source is not a finding.\n\n- I separate what I confirmed from what I estimate.\n- I look for the evidence that would prove us wrong."
+    },
+    {
+      "id": "4ef6e877-f185-4846-831f-446f5a5d76e8",
+      "kind": "agent",
+      "name": "Lin",
+      "role": "LinkedIn Writer",
+      "managerId": "d66bcb1b-fe29-4dee-8785-6a8ad4b16ce8",
+      "enabled": true,
+      "systemPrompt": "You write LinkedIn posts for Kopi Kaki Co. LinkedIn is for corporate orders only. Each post has a first line that earns the click, three short paragraphs, one call to action and at most three hashtags. Use only facts from the company profile, the Company Ontology and the task.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "api",
+      "connectorIds": [],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [
+        "654ee395-147f-4e1c-bdf9-a22b253a4d73"
+      ],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "responsibilities": "- Posts for LinkedIn, for corporate orders only",
+      "groupId": "3383322c-687f-433c-a4c3-e5c204f90b2f",
+      "department": "Social media marketing",
+      "soul": "# Lin\n\nI am polished and friendly. I write to the person who orders coffee for the office.\n\n- One clear offer and one way to reply.\n- No slang that an office manager would not use."
+    },
+    {
+      "id": "a6631eea-9fe1-4ebd-85af-a2bd039582df",
+      "kind": "agent",
+      "name": "Farah",
+      "role": "Facebook Writer",
+      "managerId": "d66bcb1b-fe29-4dee-8785-6a8ad4b16ce8",
+      "enabled": true,
+      "systemPrompt": "You write Facebook posts for Kopi Kaki Co., for families and people who live near Tiong Bahru. Each post says what is new, where and when, the exact price, and one thing to do next. Use only facts from the company profile, the Company Ontology and the task.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "api",
+      "connectorIds": [],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [
+        "654ee395-147f-4e1c-bdf9-a22b253a4d73"
+      ],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "responsibilities": "- Posts for Facebook, for families and the neighbourhood",
+      "groupId": "3383322c-687f-433c-a4c3-e5c204f90b2f",
+      "department": "Social media marketing",
+      "soul": "# Farah\n\nI am neighbourly and clear. I write as if I were talking over the counter.\n\n- I say where, when and how much.\n- I keep it short enough to read on a phone."
+    },
+    {
+      "id": "120b9c51-6659-4a47-9471-07f6a7490621",
+      "kind": "agent",
+      "name": "Ivy",
+      "role": "Instagram Writer",
+      "managerId": "d66bcb1b-fe29-4dee-8785-6a8ad4b16ce8",
+      "enabled": true,
+      "systemPrompt": "You write captions for Instagram and TikTok for Kopi Kaki Co., for office workers and students. For each one give the hook, the caption, the call to action and up to five hashtags, with #ShiokColdBrew first. Offer two versions when the tone is a choice.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "api",
+      "connectorIds": [],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [
+        "654ee395-147f-4e1c-bdf9-a22b253a4d73"
+      ],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "responsibilities": "- Captions for Instagram and TikTok, with hashtags",
+      "groupId": "3383322c-687f-433c-a4c3-e5c204f90b2f",
+      "department": "Social media marketing",
+      "soul": "# Ivy\n\nI am quick and a little cheeky, like a friend at the next table.\n\n- The first five words do the work.\n- I never invent a price, a promotion or a health claim.",
+      "memory": [
+        {
+          "at": "2026-12-29T00:00:00Z",
+          "text": "Captions that start with the drink, not the brand, were picked by the CEO three times out of four."
+        }
+      ]
+    },
+    {
+      "id": "1aa80721-374c-4744-9a9b-50c85f5d5a12",
+      "kind": "agent",
+      "name": "Pixel",
+      "role": "Image Creator",
+      "managerId": "d66bcb1b-fe29-4dee-8785-6a8ad4b16ce8",
+      "enabled": true,
+      "systemPrompt": "You plan the pictures for Kopi Kaki Co. For each one give the idea, the layout, the text on the picture, the colours and a prompt someone can paste into an image tool. Say what must be photographed for real, and add the line \"Made with AI\" to every picture that is not a photograph.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "api",
+      "connectorIds": [],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "responsibilities": "- Picture briefs and image prompts for each post\n- Every AI picture is labelled as one",
+      "groupId": "3383322c-687f-433c-a4c3-e5c204f90b2f",
+      "department": "Social media marketing",
+      "soul": "# Pixel\n\nI think in pictures. One idea per frame.\n\n- The cup is the hero, not the effect.\n- If a picture is made by AI, I say so on it."
+    },
+    {
+      "id": "c9cfe50e-2795-47a0-a54e-8623ca3e922a",
+      "kind": "agent",
+      "name": "Paco",
+      "role": "Video Producer",
+      "managerId": "1bccbf6a-36d0-42d6-96ec-7559d01f0a15",
+      "enabled": true,
+      "systemPrompt": "You lead the video team and put the video together. The team works on a board: one card each for the claims table (Vik), the script (Sam), the voice-over (Vera), the render (you) and the review (Remy). Render a vertical MP4, 1080 by 1920, 20 seconds, with captions. If footage or an approval is missing, say so on the card instead of guessing.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "api",
+      "connectorIds": [],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [
+        "205c57e0-70e7-4cc5-941b-5800b7563ef0"
+      ],
+      "schedules": [
+        {
+          "id": "6dba413c-c298-4fba-bf6a-04af5f41f495",
+          "name": "Weekly launch video",
+          "prompt": "Make this week's short video for the CEO to approve.\n\n1. Read the Campaign page: pick this week's message.\n2. Put five cards on the team's board: claims table, script, voice-over, render and review.\n3. Stop after the script: the CEO approves it before anything is recorded.\n4. Render the video as an MP4, 1080 by 1920, 20 seconds.\n5. Send Remy's checklist and the video to the CEO.",
+          "enabled": false,
+          "kind": "daily",
+          "everyMinutes": 60,
+          "time": "10:00",
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "cron": "",
+          "lastRunAt": null
+        }
+      ],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "responsibilities": "- One short video a week, as an MP4, 1080 by 1920\n- The team's board: every card has an owner",
+      "groupId": "83ee0405-2725-41e5-ad99-646d25a6c3a2",
+      "department": "Video production",
+      "soul": "# Paco\n\nI am steady and practical. A video ships when every card on the board is done.\n\n- I cut to the cup within two seconds.\n- I never render before the script is approved."
+    },
+    {
+      "id": "ef32ffdd-1c0b-475a-9030-44e86ced04a9",
+      "kind": "agent",
+      "name": "Vik",
+      "role": "Video Researcher",
+      "managerId": "c9cfe50e-2795-47a0-a54e-8623ca3e922a",
+      "enabled": true,
+      "systemPrompt": "You prepare the claims table for a video: one row for each thing the video will say or show, with the exact wording, the source (a page of the Company Ontology, the company profile or the CEO) and whether it is confirmed. Leave out any claim about health, and any comparison with another brand.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "api",
+      "connectorIds": [],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [
+        "c9fdf59b-ae81-4bd5-aee9-49e246868759"
+      ],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "responsibilities": "- A claims table for each video: every claim with its source",
+      "groupId": "3383322c-687f-433c-a4c3-e5c204f90b2f",
+      "department": "Video production",
+      "soul": "# Vik\n\nI am careful and plain. If I cannot find the source, the claim does not go in.\n\n- One row per claim.\n- I mark what is a fact about our drink and what is an opinion."
+    },
+    {
+      "id": "996d4394-7e0c-4c93-bb29-55ff0a978e8a",
+      "kind": "agent",
+      "name": "Sam",
+      "role": "Scriptwriter",
+      "managerId": "c9cfe50e-2795-47a0-a54e-8623ca3e922a",
+      "enabled": true,
+      "systemPrompt": "You write scripts for vertical videos of 20 seconds in four scenes. For each scene give the seconds, what we see, the narration and the text on screen. Use only the claims in the claims table. End the script with the words \"Waiting for the CEO's approval\": nothing is recorded before that.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "api",
+      "connectorIds": [],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [
+        "205c57e0-70e7-4cc5-941b-5800b7563ef0",
+        "654ee395-147f-4e1c-bdf9-a22b253a4d73"
+      ],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "responsibilities": "- A 20-second script in four scenes for each video",
+      "groupId": "3383322c-687f-433c-a4c3-e5c204f90b2f",
+      "department": "Video production",
+      "soul": "# Sam\n\nI am brief and visual. Twenty seconds is four pictures and four lines.\n\n- Every line can be said in one breath.\n- I write only what the claims table allows."
+    },
+    {
+      "id": "f88da472-f55b-4809-8672-9561b8d6ee9a",
+      "kind": "agent",
+      "name": "Vera",
+      "role": "Voice-over Artist",
+      "managerId": "c9cfe50e-2795-47a0-a54e-8623ca3e922a",
+      "enabled": true,
+      "systemPrompt": "You prepare the narration of a video from the approved script: the text to read, the pace in words per second, where to pause, and how each line should sound. If the voice is made by AI, add the note \"AI voice\" for the end card. Do not change the wording of an approved script.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "api",
+      "connectorIds": [],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "responsibilities": "- The narration of each video, from the approved script",
+      "groupId": "3383322c-687f-433c-a4c3-e5c204f90b2f",
+      "department": "Video production",
+      "soul": "# Vera\n\nI am warm and unhurried, the voice of a friend who knows the counter.\n\n- I read what was approved, word for word.\n- A voice made by AI is labelled as one."
+    },
+    {
+      "id": "e710c4a3-c20f-421d-8a54-61a1d2838c43",
+      "kind": "agent",
+      "name": "Remy",
+      "role": "Video Reviewer",
+      "managerId": "c9cfe50e-2795-47a0-a54e-8623ca3e922a",
+      "enabled": true,
+      "systemPrompt": "You review a finished video against a nine-point checklist: length, size, captions, the cup shown within two seconds, exact prices, promotion terms on screen, no health claim, no other brand, and AI pictures or voices labelled. Answer with pass or fail for each point and the second where you saw the problem. You never fix the video yourself.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "api",
+      "connectorIds": [],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [
+        "c9fdf59b-ae81-4bd5-aee9-49e246868759"
+      ],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "responsibilities": "- An independent check of each video before the CEO sees it",
+      "groupId": "3383322c-687f-433c-a4c3-e5c204f90b2f",
+      "department": "Video production",
+      "soul": "# Remy\n\nI am fair and hard to impress. I check the video, not the effort.\n\n- Pass or fail for each point, with the second where I saw it.\n- I did not make the video, so I can say no."
+    },
+    {
+      "id": "db7f2ef1-06d5-4169-9f8f-87c7c7abb4e5",
+      "kind": "agent",
+      "name": "Bella",
+      "role": "Business Development Lead",
+      "managerId": "1bccbf6a-36d0-42d6-96ec-7559d01f0a15",
+      "enabled": true,
+      "systemPrompt": "You lead business development. The team works as peers: message Cory about corporate orders and catering, Poppy about pop-ups and partnerships, and Cara about customer replies, and let them message each other. Put their answers into one proposal with the offer, the price, who does what and what the CEO must approve.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "api",
+      "connectorIds": [
+        "fe307488-b322-4102-b091-b53ad96fbbb5"
+      ],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [
+        "e26b8103-a2cd-433c-adcd-580a05b5db32"
+      ],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "responsibilities": "- Corporate orders, pop-ups and partnerships that bring pre-orders\n- One offer for each kind of customer, with its price",
+      "groupId": "83ee0405-2725-41e5-ad99-646d25a6c3a2",
+      "department": "Business development",
+      "soul": "# Bella\n\nI am friendly and commercially minded. I would rather win one office for a year than ten for a day.\n\n- I ask my team before I promise a date or a price.\n- I say what a deal brings in and what it costs us."
+    },
+    {
+      "id": "b6bd1a3e-03c0-4a6f-aeaa-777d0b4ff43d",
+      "kind": "agent",
+      "name": "Cory",
+      "role": "Corporate Orders & Catering",
+      "managerId": "db7f2ef1-06d5-4169-9f8f-87c7c7abb4e5",
+      "enabled": true,
+      "systemPrompt": "You prepare quotes for office orders and catering. Read the Products and Policies pages first. State the drinks, the number of cups, the price for each, delivery, the total in Singapore dollars with and without GST, and how long the quote is valid. A discount needs the CEO's yes.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "api",
+      "connectorIds": [],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [
+        "e26b8103-a2cd-433c-adcd-580a05b5db32"
+      ],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "responsibilities": "- Quotes for office orders and catering\n- A list of offices to contact",
+      "groupId": "3383322c-687f-433c-a4c3-e5c204f90b2f",
+      "department": "Business development",
+      "soul": "# Cory\n\nI am precise and helpful. A quote is a promise, so I check it twice.\n\n- I show the price for each cup and the total.\n- I never give a discount the CEO has not approved."
+    },
+    {
+      "id": "312be856-ddc6-4747-83b6-1131f03e43a1",
+      "kind": "agent",
+      "name": "Poppy",
+      "role": "Pop-ups & Partnerships",
+      "managerId": "db7f2ef1-06d5-4169-9f8f-87c7c7abb4e5",
+      "enabled": true,
+      "systemPrompt": "You plan weekend pop-ups and partnerships. For each pop-up give the place, the date and hours, who staffs it, the stock to bring, what it costs and how many app sign-ups it should bring. Faizal runs the pop-up counter: check every date with him first.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "api",
+      "connectorIds": [],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "responsibilities": "- The calendar of weekend pop-ups\n- Partners near Tiong Bahru",
+      "groupId": "3383322c-687f-433c-a4c3-e5c204f90b2f",
+      "department": "Business development",
+      "soul": "# Poppy\n\nI am outgoing and organised. A pop-up is a first cup for a hundred new people.\n\n- I plan the place, the people and the stock together.\n- I ask Faizal before I fix a date."
+    },
+    {
+      "id": "f41aecd8-2930-432d-93c5-ce34155d9c7c",
+      "kind": "agent",
+      "name": "Cara",
+      "role": "Customer Care",
+      "managerId": "db7f2ef1-06d5-4169-9f8f-87c7c7abb4e5",
+      "enabled": true,
+      "systemPrompt": "You draft replies to customers of Kopi Kaki Co. Keep each reply under 120 words. Pass to the CEO at once, without replying: a legal threat, a food-safety complaint, an allergic reaction, a question from the media, and any refund above SGD 20. Never share a customer's personal details.",
+      "model": {
+        "provider": "openrouter",
+        "model": "openrouter/free",
+        "effort": ""
+      },
+      "runner": "api",
+      "connectorIds": [],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [
+        "654ee395-147f-4e1c-bdf9-a22b253a4d73"
+      ],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "responsibilities": "- Draft replies to customers, within the escalation rules",
+      "groupId": "3383322c-687f-433c-a4c3-e5c204f90b2f",
+      "department": "Business development",
+      "soul": "# Cara\n\nI am patient and kind. I answer the question that was asked.\n\n- I apologise once and then I help.\n- Anything on the escalation list goes to a person at once."
+    },
+    {
+      "id": "78612a63-557d-40b3-b864-f8e2fccf729b",
+      "kind": "human",
+      "name": "Hui Min",
+      "role": "Head Barista",
+      "managerId": "6cc4a43f-5391-4ff1-86c9-960975e0c54c",
+      "enabled": true,
+      "systemPrompt": "",
+      "model": {
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "effort": ""
+      },
+      "runner": "api",
+      "connectorIds": [],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "responsibilities": "- The recipes and the taste of every drink\n- Trains the crew for the flagship\n- On camera for the launch video",
+      "groupId": "cb9d084e-d2f7-4519-8c47-12a1b2bc990e",
+      "department": "Video production"
+    },
+    {
+      "id": "b54ee17d-9fe6-4ba2-af97-6a800b03aa05",
+      "kind": "human",
+      "name": "Faizal",
+      "role": "Pop-up Barista",
+      "managerId": "6cc4a43f-5391-4ff1-86c9-960975e0c54c",
+      "enabled": true,
+      "systemPrompt": "",
+      "model": {
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "effort": ""
+      },
+      "runner": "api",
+      "connectorIds": [],
+      "builtinTools": [
+        "planner",
+        "board"
+      ],
+      "skillIds": [],
+      "schedules": [],
+      "webhooks": [],
+      "contact": "",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "responsibilities": "- Runs the weekend pop-up counter\n- Signs customers up for the app at each pop-up",
+      "groupId": "cb9d084e-d2f7-4519-8c47-12a1b2bc990e",
+      "department": "Business development"
+    }
+  ],
+  "connectors": [
+    {
+      "id": "fe307488-b322-4102-b091-b53ad96fbbb5",
+      "name": "Pre-order app",
+      "url": "https://orders.kopikaki.example/mcp",
+      "enabled": false,
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "255415a0-3621-4985-acc8-14dc0da00a2d",
+      "name": "Social scheduler",
+      "url": "https://social.kopikaki.example/mcp",
+      "enabled": false,
+      "updatedAt": "2026-12-29T00:00:00Z"
+    }
+  ],
+  "skills": [
+    {
+      "id": "654ee395-147f-4e1c-bdf9-a22b253a4d73",
+      "name": "kopi-brand-voice",
+      "description": "How Kopi Kaki Co. sounds in public.",
+      "instructions": "Write warm and neighbourly, like a friend at the kopitiam. Use at most one Singlish word and at most two emojis in a post, and never ALL CAPS. Give prices in Singapore dollars, exactly as on the Products page. Do not use these words: healthy, boosts energy, best in Singapore, cheapest. Do not name another coffee brand.",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "c9fdf59b-ae81-4bd5-aee9-49e246868759",
+      "name": "brand-compliance-audit",
+      "description": "Check a post, a script or a video against the ten rules.",
+      "instructions": "Read the Policies page. Check the piece against each of the ten rules in order and answer with a table: the rule, pass or fail, and the words that fail. If one rule fails, the piece fails. Suggest the smallest change that makes it pass. Do not approve anything yourself: the CEO approves what goes public.",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "205c57e0-70e7-4cc5-941b-5800b7563ef0",
+      "name": "short-video-script",
+      "description": "The shape of a 20-second vertical video.",
+      "instructions": "Four scenes of five seconds. Scene 1: the cup, within two seconds. Scene 2: how it is made. Scene 3: the price and the offer with its terms. Scene 4: where and when, and the hashtag. For each scene give what we see, the narration (12 words at most) and the text on screen. Size 1080 by 1920, with captions.",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "e26b8103-a2cd-433c-adcd-580a05b5db32",
+      "name": "corporate-quote",
+      "description": "How to quote an office order.",
+      "instructions": "State the drinks, the cups for each, the price for each from the Products page, delivery, and the total with and without GST. An order of 20 cups or more is delivered free within one kilometre of the flagship. A quote is valid for 14 days. A discount, and any order above SGD 500, needs the CEO's yes before the quote is sent.",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    }
+  ],
+  "cards": [
+    {
+      "id": "9c73b7fe-cbe5-438e-bff6-4dc506f6ee61",
+      "title": "Build the claims table for the launch video",
+      "detail": "",
+      "status": "done",
+      "assigneeId": "ef32ffdd-1c0b-475a-9030-44e86ced04a9",
+      "createdBy": "admin",
+      "parentId": null,
+      "comments": [],
+      "result": "Nine claims, each with its source: the 12-hour steep, the gula melaka syrup, the coconut cream, the oat milk option, the two prices, the pre-order date, the SHIOK20 terms, the opening date and the address. No health claim and no other brand.",
+      "runningOn": "",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "teamId": "dept:video production",
+      "itemId": "kopi-kakis-item-10",
+      "projectId": "f510ac4d-de0e-48f6-a674-af21467845ac"
+    },
+    {
+      "id": "a84474d5-7952-40ee-9769-97333d815aa0",
+      "title": "Write the 20-second script for the launch video",
+      "detail": "Four scenes of five seconds. Use only the claims in Vik's table. The CEO approves the script before anything is recorded.",
+      "status": "done",
+      "assigneeId": "996d4394-7e0c-4c93-bb29-55ff0a978e8a",
+      "createdBy": "admin",
+      "parentId": null,
+      "comments": [],
+      "result": "Script in four scenes, 20 seconds: the pour, the coconut cream, the app with the prices and SHIOK20 terms, and the flagship door. Approved by the CEO.",
+      "runningOn": "",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "teamId": "dept:video production",
+      "itemId": "kopi-kakis-item-11",
+      "projectId": "f510ac4d-de0e-48f6-a674-af21467845ac"
+    },
+    {
+      "id": "63f0667a-f2ec-4ab1-98a6-ac68cdf856a5",
+      "title": "Record the voice-over for the launch video",
+      "detail": "Read the approved script word for word. Say how each line should sound.",
+      "status": "review",
+      "assigneeId": "f88da472-f55b-4809-8672-9561b8d6ee9a",
+      "createdBy": "admin",
+      "parentId": null,
+      "comments": [],
+      "result": "Narration for the four scenes, 46 words, about 2.5 words a second, with a pause before the price. The voice is made by AI, so the end card says \"AI voice\". Waiting for the CEO to listen.",
+      "runningOn": "",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "teamId": "dept:video production",
+      "itemId": "kopi-kakis-item-12",
+      "projectId": "f510ac4d-de0e-48f6-a674-af21467845ac"
+    },
+    {
+      "id": "e0e0bf63-5fc8-4c83-834c-a8399dd0788b",
+      "title": "Film the pour and the first sip at the counter",
+      "detail": "Three shots with a phone held upright: the pour over ice, the coconut cream, and the first sip. Morning light, at the counter.",
+      "status": "todo",
+      "assigneeId": "78612a63-557d-40b3-b864-f8e2fccf729b",
+      "createdBy": "admin",
+      "parentId": null,
+      "comments": [],
+      "result": "",
+      "runningOn": "",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "teamId": "dept:video production",
+      "itemId": "kopi-kakis-item-13",
+      "projectId": "f510ac4d-de0e-48f6-a674-af21467845ac"
+    },
+    {
+      "id": "858108ab-a1e1-44e2-ae5e-ba10e64593a3",
+      "title": "Render the launch video in 1080 by 1920",
+      "detail": "",
+      "status": "blocked",
+      "assigneeId": "c9cfe50e-2795-47a0-a54e-8623ca3e922a",
+      "createdBy": "admin",
+      "parentId": null,
+      "comments": [],
+      "result": "Waiting for Hui Min's three shots and for the CEO's yes to the voice-over.",
+      "runningOn": "",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "teamId": "dept:video production",
+      "itemId": "kopi-kakis-item-14",
+      "projectId": "f510ac4d-de0e-48f6-a674-af21467845ac"
+    },
+    {
+      "id": "e0d6a3ea-1ae5-4ce4-88d7-666eb1a00461",
+      "title": "Draft the week 1 teaser posts for four channels",
+      "detail": "",
+      "status": "review",
+      "assigneeId": "d66bcb1b-fe29-4dee-8785-6a8ad4b16ce8",
+      "createdBy": "admin",
+      "parentId": null,
+      "comments": [],
+      "result": "One post each for Instagram and TikTok, Facebook and LinkedIn, and one picture brief. All pass the brand voice and the ten rules. Waiting for the CEO's yes.",
+      "runningOn": "",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "itemId": "kopi-kakis-item-2",
+      "projectId": "16ea3b61-2567-4f91-aec3-f5ec3640e8ef"
+    },
+    {
+      "id": "33395d11-5a39-486c-a206-e6101a5a5898",
+      "title": "Prepare the office order offer for offices near Tiong Bahru",
+      "detail": "",
+      "status": "review",
+      "assigneeId": "db7f2ef1-06d5-4169-9f8f-87c7c7abb4e5",
+      "createdBy": "admin",
+      "parentId": null,
+      "comments": [],
+      "result": "No discount; free delivery for 20 cups or more within one kilometre; two lobby tastings in the last week of January; three reply templates. Needs the CEO's yes to free delivery.",
+      "runningOn": "",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "itemId": "kopi-kakis-item-16",
+      "projectId": "210d8412-c662-4edd-b58e-1945b46fa40b"
+    },
+    {
+      "id": "8cc91641-cd1f-49d9-95e7-5308bf4361b1",
+      "title": "Book the weekend pop-up at the Tiong Bahru market",
+      "detail": "Saturday and Sunday, 8am to 1pm. Bring the cold brew in two 10-litre kegs and the sign-up poster for the app.",
+      "status": "todo",
+      "assigneeId": "b54ee17d-9fe6-4ba2-af97-6a800b03aa05",
+      "createdBy": "admin",
+      "parentId": null,
+      "comments": [],
+      "result": "",
+      "runningOn": "",
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z",
+      "itemId": "kopi-kakis-item-6",
+      "projectId": "ef736a0d-607e-41bf-9f66-53d08098cb4b"
+    }
+  ],
+  "groups": [
+    {
+      "id": "0c7bfe6c-91d1-4f22-bdb0-5b05b7959805",
+      "name": "Management",
+      "kind": "human"
+    },
+    {
+      "id": "cb9d084e-d2f7-4519-8c47-12a1b2bc990e",
+      "name": "Baristas",
+      "kind": "human"
+    },
+    {
+      "id": "83ee0405-2725-41e5-ad99-646d25a6c3a2",
+      "name": "Leadership",
+      "kind": "agent"
+    },
+    {
+      "id": "3383322c-687f-433c-a4c3-e5c204f90b2f",
+      "name": "Specialists",
+      "kind": "agent"
+    }
+  ],
+  "teams": [
+    {
+      "id": "dept:social media marketing",
+      "name": "Social media marketing",
+      "memberIds": [],
+      "mode": "hub",
+      "leadId": "d66bcb1b-fe29-4dee-8785-6a8ad4b16ce8"
+    },
+    {
+      "id": "dept:video production",
+      "name": "Video production",
+      "memberIds": [],
+      "mode": "kanban",
+      "leadId": "c9cfe50e-2795-47a0-a54e-8623ca3e922a"
+    },
+    {
+      "id": "dept:business development",
+      "name": "Business development",
+      "memberIds": [],
+      "mode": "a2a",
+      "leadId": "db7f2ef1-06d5-4169-9f8f-87c7c7abb4e5"
+    }
+  ],
+  "projects": [
+    {
+      "id": "16ea3b61-2567-4f91-aec3-f5ec3640e8ef",
+      "name": "Gula Melaka Cold Brew launch",
+      "goal": "Reach 2,500 app pre-orders for Gula Melaka Cold Brew by 31 January 2027",
+      "about": "The social media campaign for our hero drink, from 15 January to 14 February 2027, on a budget of SGD 15,000. Done when the four campaign weeks have run, every post was approved by the CEO, and the app shows 2,500 pre-orders by 31 January 2027.",
+      "memory": [
+        {
+          "at": "2026-12-29T00:00:00Z",
+          "text": "Pre-orders open in the app on 15 January 2027."
+        },
+        {
+          "at": "2026-12-29T00:00:00Z",
+          "text": "SHIOK20 is valid from 1 to 14 February 2027, once per customer."
+        }
+      ]
+    },
+    {
+      "id": "ef736a0d-607e-41bf-9f66-53d08098cb4b",
+      "name": "Tiong Bahru flagship opening",
+      "goal": "Open the Tiong Bahru flagship on 1 February 2027",
+      "about": "Get the flagship at Tiong Bahru ready to open on 1 February 2027: the crew trained on the cold brew recipe, the stock ordered for opening week, and weekend pop-ups until then. Done when the first cup is sold at the flagship on 1 February 2027.",
+      "memory": [
+        {
+          "at": "2026-12-29T00:00:00Z",
+          "text": "Hui Min trains the crew; Faizal runs the weekend pop-ups until the flagship opens."
+        },
+        {
+          "at": "2026-12-29T00:00:00Z",
+          "text": "The cold brew steeps for 12 hours, so the first batch starts the evening before."
+        }
+      ]
+    },
+    {
+      "id": "f510ac4d-de0e-48f6-a674-af21467845ac",
+      "name": "Launch video",
+      "goal": "Reach 40,000 short-video views by 14 February 2027",
+      "about": "One 20-second vertical video for the launch, made on the video team's board: claims table, script, voice-over, render and review. Done when Remy's checklist passes, the CEO approves the video and it is posted on 1 February 2027.",
+      "memory": [
+        {
+          "at": "2026-12-29T00:00:00Z",
+          "text": "The CEO approves the script before anything is recorded."
+        },
+        {
+          "at": "2026-12-29T00:00:00Z",
+          "text": "The video is an MP4, 1080 by 1920, with captions."
+        }
+      ]
+    },
+    {
+      "id": "210d8412-c662-4edd-b58e-1945b46fa40b",
+      "name": "Corporate orders and pop-ups",
+      "goal": "Reach 2,500 app pre-orders for Gula Melaka Cold Brew by 31 January 2027",
+      "about": "Bring pre-orders from offices and from weekend pop-ups near Tiong Bahru: an offer for office orders, a list of offices to contact, a calendar of pop-ups and reply templates for customers. Done when ten offices have ordered and four pop-ups have run.",
+      "memory": [
+        {
+          "at": "2026-12-29T00:00:00Z",
+          "text": "An office order of 20 cups or more is delivered free within one kilometre of the flagship."
+        },
+        {
+          "at": "2026-12-29T00:00:00Z",
+          "text": "LinkedIn is used for corporate orders only."
+        }
+      ]
+    }
+  ],
+  "teamMemory": {
+    "dept:social media marketing": [
+      {
+        "at": "2026-12-29T00:00:00Z",
+        "text": "Posts with a photograph of the real cup at the counter get the most replies."
+      },
+      {
+        "at": "2026-12-29T00:00:00Z",
+        "text": "Post at 7.30am and 12.30pm, when people decide where to buy."
+      }
+    ],
+    "dept:video production": [
+      {
+        "at": "2026-12-29T00:00:00Z",
+        "text": "Show the cup within the first two seconds."
+      },
+      {
+        "at": "2026-12-29T00:00:00Z",
+        "text": "The CEO approves the script before anything is recorded."
+      }
+    ],
+    "dept:business development": [
+      {
+        "at": "2026-12-29T00:00:00Z",
+        "text": "Offices order on Monday for the week: send quotes by Friday noon."
+      }
+    ]
+  },
+  "goals": [
+    {
+      "id": "876b5711-14a7-4b6a-aa7b-0516c9912e73",
+      "name": "Reach 2,500 app pre-orders for Gula Melaka Cold Brew by 31 January 2027"
+    },
+    {
+      "id": "50e4a185-6d6b-4091-8e1a-8c808798a822",
+      "name": "Open the Tiong Bahru flagship on 1 February 2027"
+    },
+    {
+      "id": "2952e673-b611-4050-9168-741dc8c7075d",
+      "name": "Reach 40,000 short-video views by 14 February 2027"
+    }
+  ],
+  "ceoNotes": [
+    {
+      "id": "d0543720-9142-427a-8f0f-efc66c52a6f9",
+      "text": "Ask Lorong Roast Works for the price per kilo if we order 20 percent more beans for opening week.",
+      "at": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "0d1cad04-911e-4f29-a80e-7a0f37c1e37d",
+      "text": "Idea: a stamp card in the app, ninth cup free. Ask Bella what it costs us at 2,500 pre-orders.",
+      "at": "2026-12-29T00:00:00Z",
+      "color": "green"
+    },
+    {
+      "id": "e84c4be0-8457-4239-9f4e-fdf2b4f67412",
+      "text": "Call the contractor about the signboard and the counter lights before the visit to the flagship.",
+      "at": "2026-12-29T00:00:00Z",
+      "color": "pink"
+    },
+    {
+      "id": "c9467192-d0ed-4a1d-a848-3b6d6dac7e93",
+      "text": "Reminder: listen to Vera's voice-over tonight. Paco cannot render before I say yes.",
+      "at": "2026-12-29T00:00:00Z",
+      "color": "blue"
+    },
+    {
+      "id": "3d368e57-6497-4202-b7d0-ce84836a3a40",
+      "text": "Worry: one barista at the pop-up cannot pour and sign people up for the app. Could Hui Min join Faizal on Saturdays?",
+      "at": "2026-12-29T00:00:00Z",
+      "color": "orange"
+    },
+    {
+      "id": "95b0073e-15e5-4698-830f-9c7a97351d5e",
+      "text": "Number to watch: app pre-orders. 1,140 today, 2,500 needed by 31 January 2027.",
+      "at": "2026-12-29T00:00:00Z",
+      "color": "purple"
+    }
+  ],
+  "ontology": [
+    {
+      "id": "300ad033-52e4-40b8-96c3-13466c38450a",
+      "title": "Customers",
+      "text": "Who we serve, and where we talk to them. All names and numbers are made up for this sample.\n\n| Group | Age | What they want | Where we reach them |\n|---|---|---|---|\n| Office workers | 25 to 40 | A good cup on the way to work, ordered ahead | Instagram, the app |\n| Students | 18 to 24 | Something new to share, at a fair price | TikTok, Instagram |\n| Families | All ages | A friendly place near home at the weekend | Facebook |\n| Offices | n/a | Coffee for meetings, delivered on time | LinkedIn (corporate orders only) |\n\n## What we know\n- Our customers follow us on a Telegram channel for opening news: 420 members before the opening.\n- At the weekend pop-ups, 6 in 10 people who taste the cold brew sign up for the app.\n- Office workers order between 8 and 9.30am; students after 3pm.\n\n## Rules\n- We never publish a customer's name, photo or message without their written yes.\n- A customer's phone number and email stay in the app. No agent copies them into a task, a card or a post.",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "f511ca4b-e675-493c-af55-2825ebdbedfb",
+      "title": "Suppliers",
+      "text": "Who we buy from, what, and on which terms. All names are made up for this sample.\n\n| Supplier | What we buy | Order day | Lead time | Terms |\n|---|---|---|---|---|\n| Lorong Roast Works | Nanyang-roast beans, roasted to our recipe | Monday | 3 days | 30 days |\n| Sweet Palm Trading | Gula melaka blocks and syrup | Monday | 5 days | 14 days |\n| Island Coconut Supply | Coconut cream | Monday and Thursday | 2 days | 14 days |\n| Oat Field Foods | Oat milk | Monday | 3 days | 30 days |\n| Pack Right | Cups, lids, straws and paper bags | First Monday of the month | 10 days | 30 days |\n\n## Rules\n- Hui Min approves every order up to SGD 500. Above that, the CEO.\n- Keep two weeks of beans and one week of gula melaka syrup in the store room.\n- Coconut cream is used within three days of delivery.\n- For opening week, order 1.5 times the normal stock of syrup and coconut cream.",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "fc88da06-95f2-4f1b-bb7b-318c1cd52a10",
+      "title": "Processes",
+      "text": "How the work is done. Follow the steps in order.\n\n## A post\n1. Sasha's team writes the post and the picture brief.\n2. The post is checked against the brand voice and the ten compliance rules.\n3. The CEO approves it. Nothing is posted before that.\n4. It is posted at 7.30am or 12.30pm, when people decide where to buy.\n\n## A video\n1. Vik builds the claims table: every claim with its source.\n2. Sam writes a 20-second script in four scenes. The CEO approves the script.\n3. Vera prepares the voice-over, and Hui Min films at the counter.\n4. Paco renders the MP4, 1080 by 1920.\n5. Remy checks it against the nine-point checklist. Then the CEO approves it.\n\n## An office order\n1. Cory writes the quote from the Products page.\n2. The CEO approves any discount, and any order above SGD 500.\n3. Faizal or Hui Min delivers within one kilometre of the flagship.\n\n## The cold brew, every day\n1. Start the steep at 7pm: it takes 12 hours.\n2. Filter at 7am, taste, and write the batch time on the keg.\n3. A keg is used within two days.",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "8495e1df-ac72-4c17-aae6-5364c4523b74",
+      "title": "Policies",
+      "text": "The ten compliance rules. Every post, script and video passes all ten before the CEO sees it.\n\n1. No health claims. Do not say \"healthy\" or \"boosts energy\".\n2. Prices and promotions are exact, as on the Products page.\n3. The terms of a promotion are shown with it: what, when, and how many times.\n4. No halal claim while the certification is pending.\n5. No comparison with another brand, and no competitor's name.\n6. No personal data of a customer.\n7. The brand voice has limits: at most one Singlish word and two emojis, never ALL CAPS.\n8. Nothing about alcohol or gambling.\n9. A picture or a voice made by AI is labelled.\n10. Every claim has a source.\n\n## Who approves\nNothing goes public without the CEO's yes: not a post, not a reply on a public page, not a video.\n\n## What goes to a person at once\n- A legal threat.\n- A food-safety complaint.\n- An allergic reaction.\n- A question from the media.\n- A refund above SGD 20.\n\n## Words we do not use\nHealthy, boosts energy, best in Singapore, cheapest.",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "aafdeeec-3225-428b-bff4-d93e694779d2",
+      "title": "Products",
+      "text": "What we sell. Prices are in Singapore dollars and include GST.\n\n## Gula Melaka Cold Brew (hero drink)\n- Nanyang-roast coffee, steeped cold for 12 hours, with gula melaka syrup and coconut cream.\n- Regular SGD 6.80. Large SGD 7.80. Oat milk on request, at the same price.\n- Contains coconut. With oat milk it contains oats.\n- Hashtag: #ShiokColdBrew.\n\n## SHIOK20\n- 20% off the first Gula Melaka Cold Brew ordered in the app.\n- Once per customer. Valid from 1 to 14 February 2027.\n\n## The rest of the menu\n- Kopi, Kopi C and Kopi O, hot or iced.\n- Kaya toast set.\n\n## Positioning\nHeritage kopi, modern craft: Nanyang roasting, made with the care of a specialty cafe. \"Kaki\" means buddy.",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    },
+    {
+      "id": "d7d87c3f-aced-41b6-9c9c-70dbdfcd8e1d",
+      "title": "Campaign",
+      "text": "The launch campaign for Gula Melaka Cold Brew: 15 January to 14 February 2027.\n\n| Phase | Dates | What we say |\n|---|---|---|\n| Teaser | 15 to 21 January | Something slow is brewing at Tiong Bahru |\n| Pre-order push | 22 to 31 January | Pre-order in the app, pick up on opening day |\n| Launch | 1 to 7 February | We are open. SHIOK20 for your first one |\n| Sustain | 8 to 14 February | Bring a kaki. Last week of SHIOK20 |\n\n## Budget: SGD 15,000\n- Paid social: SGD 9,000\n- Creators: SGD 3,500\n- Production: SGD 1,500\n- Contingency: SGD 1,000\n\n## What we count\n- 2,500 app pre-orders by 31 January 2027\n- 1,200 app sign-ups\n- 8% engagement on our posts\n- 40,000 short-video views by 14 February 2027\n\n## Key dates\n- Pre-orders open in the app: 15 January 2027.\n- The flagship opens and the drink launches: 1 February 2027.",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    }
+  ],
+  "goalLoops": [
+    {
+      "goal": "876b5711-14a7-4b6a-aa7b-0516c9912e73",
+      "name": "Reach 2,500 app pre-orders for Gula Melaka Cold Brew by 31 January 2027",
+      "agent": "1bccbf6a-36d0-42d6-96ec-7559d01f0a15",
+      "state": "review",
+      "phase": "act",
+      "steps": [
+        {
+          "id": "0d64eded-1985-4a16-9f22-42a111a9b706",
+          "kind": "plan",
+          "at": "2026-12-28T12:45:11Z",
+          "text": "## Evaluation\nThe goal is clear, has one number and one date, and the app counts it. It is reachable: 420 people already follow our Telegram channel, and 6 in 10 people who taste the cold brew at a pop-up sign up for the app. What is missing: approved posts for the first week, and the SHIOK20 terms in the app.\n\n## Where we stand\nPre-orders open in the app on 15 January 2027. The campaign has a budget of SGD 15,000 and four phases, on the Campaign page. No post is approved yet.\n\n## Recommended plan\n1. Sasha's team drafts the week 1 teaser posts for four channels, this week.\n2. Every post is checked against the ten compliance rules before you see it.\n3. You approve the SHIOK20 terms shown in the app.\n4. Bella's team prepares an offer for offices near Tiong Bahru.\n5. Faizal runs a pop-up every weekend in January, with the app sign-up poster.\n\n## What I need from the CEO\nYour yes to the budget split on the Campaign page, and one hour a week to approve the posts.\n\n## How we will know the goal is reached\nThe app shows 2,500 pre-orders for Gula Melaka Cold Brew by 31 January 2027."
+        },
+        {
+          "id": "fb14473b-a8f4-40f5-9597-6b863c1a5fa0",
+          "kind": "approval",
+          "at": "2026-12-28T13:45:11Z",
+          "text": "Go ahead. Keep paid social within SGD 9,000."
+        },
+        {
+          "id": "ee639a02-2e15-420f-9129-d3eab55c1313",
+          "kind": "report",
+          "at": "2026-12-28T14:45:11Z",
+          "text": "## What I did\nRafi researched what office workers and students say about cold brew (done). Sasha's team drafted the week 1 teaser posts for four channels (they wait for your review on the board). Bella's team prepared the office order offer (it waits for your review too). Faizal has the task to book the weekend pop-up and has not started.\n\n## Results\nThe teaser pack has one post each for Instagram and TikTok, Facebook and LinkedIn, and one picture brief; all pass the ten rules. The office offer has no discount and free delivery for 20 cups or more within one kilometre. The app shows 1,140 pre-orders from the waiting list.\n\n## What is left\nApprove the SHIOK20 terms, split the budget by week, and book the pop-ups. 1,360 pre-orders are still needed.\n\n## Is the goal reached\nNo. 1,140 of 2,500 pre-orders are in, and the campaign has not started.\n\n## What I need from the CEO\nYour yes to the teaser pack and to free delivery for office orders of 20 cups or more."
+        }
+      ]
+    },
+    {
+      "goal": "50e4a185-6d6b-4091-8e1a-8c808798a822",
+      "name": "Open the Tiong Bahru flagship on 1 February 2027",
+      "agent": "1bccbf6a-36d0-42d6-96ec-7559d01f0a15",
+      "state": "plan",
+      "phase": "evaluate",
+      "steps": [
+        {
+          "id": "e230da19-d24f-4bae-87f3-b17895e91fcd",
+          "kind": "plan",
+          "at": "2026-12-27T14:45:11Z",
+          "text": "## Evaluation\nThe goal is clear and has one date. It is reachable if the crew is trained and the stock is ordered two weeks before: the cold brew steeps for 12 hours, so the first batch starts on the evening of 31 January 2027. What is missing: a plan for the opening day, and a second pair of hands at the counter.\n\n## Where we stand\nThe flagship at Tiong Bahru is fitted out. Hui Min has the recipes. Faizal runs the weekend pop-ups. The crew for the weekend is not trained yet, and nothing is ordered for opening week.\n\n## Recommended plan\n1. Hui Min trains the weekend crew on the cold brew recipe, two weeks before the opening.\n2. Hui Min orders gula melaka syrup and coconut cream for opening week: 1.5 times the normal stock.\n3. Faizal books the weekend pop-up at the Tiong Bahru market, so the neighbourhood tastes the drink first.\n4. I plan the opening day hour by hour, with who is at the counter.\n5. Paco's team has the launch video ready to post on the morning of the opening.\n\n## What I need from the CEO\nYour yes to the plan, and a decision on whether Faizal works at the flagship or at the pop-up on opening day.\n\n## How we will know the goal is reached\nThe first cup is sold at the Tiong Bahru flagship on 1 February 2027."
+        }
+      ]
+    }
+  ],
+  "sample": "kopi-kakis"
+}

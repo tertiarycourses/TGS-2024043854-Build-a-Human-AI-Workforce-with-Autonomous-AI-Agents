@@ -167,7 +167,7 @@ def sim_team_details(D, C):
 
 
 def live_poll(D, C):
-    s = D.new(dark=True); header(D, s, "Topic 3 · Live poll · 5 min", "Will Humans and AI Agents Work as One Team in Your Workplace by 2027?",
+    s = D.new(dark=True); header(D, s, "Topic 3 · Live poll · 5 min", "Will Humans and AI Agents Work as One Team in Your Workplace by the End of 2027?",
                                  "You have just watched three AI teams work. Vote on your phone; the results build live on the screen.")
     opts = ["Very likely", "Likely", "Not sure", "Unlikely", "Very unlikely"]
     for i, o in enumerate(opts):

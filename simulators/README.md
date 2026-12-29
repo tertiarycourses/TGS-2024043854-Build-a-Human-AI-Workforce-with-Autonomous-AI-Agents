@@ -1,6 +1,6 @@
 # Multi-Agent Simulators: human–AI collaboration you can watch
 
-Three browser simulators for *Build a Human–AI Workforce with Autonomous AI Agents* (Topic 1 Scenario 3 and the Topic 3 group activity). Each one puts a **permanent team of named AI agents** on screen as robots. You send a request in a chat, the **coordinator agent** plans the work and briefs the team, every robot shows what it is doing right now, and **nothing goes out until you approve it**.
+Three browser simulators for *Build a Human–AI Workforce with Autonomous AI Agents* (Topic 3 demo and group activity). Each one puts a **permanent team of named AI agents** on screen as robots. You send a request in a chat, the **coordinator agent** plans the work and briefs the team, every robot shows what it is doing right now, and **nothing goes out until you approve it**.
 
 Open `index.html` (the hub) or go straight to a simulator.
 

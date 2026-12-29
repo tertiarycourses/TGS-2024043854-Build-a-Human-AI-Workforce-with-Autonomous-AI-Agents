@@ -188,7 +188,7 @@ def voice(D):
         picture(s, shot(n), x, 2.4, maxw=3.9, maxh=2.75)
         text(s, x, 5.35, 3.9, .4, t, 16, WHITE, bold=True, font=SERIF, minpt=11)
         text(s, x, 5.78, 3.9, .6, d, 12, SOFT, minpt=9)
-    tip(D, s, 'The same free Edge voice narrates your launch video in Activity 5. Wispr Flow from Activity 1C also works in Hermes.', y=6.5)
+    tip(D, s, 'The same free Edge voice narrates your launch video in Activity 5. Wispr Flow from Activity 1B also works in Hermes.', y=6.5)
     tag(D, 'SETUP', 'Trainer screenshots, Hermes Desktop v0.22.5 Settings → Voice')
 
 def tools(D):

@@ -1,19 +1,23 @@
-SCENARIO 4 ACTIVITY — Install LahLah OPC and Staff It with People and AI Agents
+SCENARIO 4 ACTIVITY — Grow Kopi Kaki: Four People and 16 AI Agents Share the Work
 Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
 ========================================================================
 
-[1] PROMPT — Hub & Spoke: brief the chief of staff (5 min)  (paste into: LahLah OPC → Work → Hub & Spoke)
+[1] PROMPT — L · Team → Hub & Spoke: Sasha's social media team (5 min)  (paste into: LahLah OPC → Tasks → Live team → Hub & Spoke)
 ------------------------------------------------------------------------
-Plan our Saturday pop-up at Tiong Bahru on 30 January 2027. Ask Nova which customers to expect, Forge what we should bring, and Mei for one Instagram caption. Give me one plan and the decision you need from me.
+Prepare one post for our pre-order push, 22 to 31 January 2027. Ask Rafi for one customer fact with its source, Ivy for one Instagram caption, and Pixel for the picture brief. Give me one pack, and end with the one decision you need from me.
 
-[2] PROMPT — Kanban: give Mei a card (2 min)  (paste into: LahLah OPC → Work → Kanban · Assign to: Mei)
+[2] PROMPT — M · Team → Kanban: approve one card, leave one alone (4 min)  (paste into: LahLah OPC → Tasks → Board → Kanban)
 ------------------------------------------------------------------------
-Write a welcome message for customers who pre-order in the app
+Write three opening lines for the launch video, under eight words each. No price and no health claim.
 
-[3] PROMPT — Kanban: give Wei Ling a card (1 min)  (paste into: LahLah OPC → Work → Kanban · Assign to: Wei Ling)
+[3] PROMPT — N · Project → Task: open the 30 January pop-up (3 min)  (paste into: LahLah OPC → Projects → New task)
 ------------------------------------------------------------------------
-Taste the oat-milk version and check it holds over ice for 20 minutes
+Write the packing list for our pop-up on Saturday 30 January 2027: cold brew kegs, cups, ice, power and the app sign-up poster. Give each item one owner.
 
-[4] PROMPT — A2A: let two agents talk, then save the team (4 min)  (paste into: LahLah OPC → Work → A2A · Goes to: Mei)
+[4] PROMPT — O · Scheduled job → Agentic workflow: a daily countdown (4 min)  (paste into: LahLah OPC → Scheduled jobs → New scheduled job → What the agent should do)
 ------------------------------------------------------------------------
-Write one Facebook post for the 1 February 2027 opening. Before you answer, message Echo and ask which customer question the post should answer.
+Prepare the pop-up countdown for the CEO.
+
+1. Read the planner: list every open task for the pop-up on 30 January 2027.
+2. Read the board: name each card that is blocked or waiting for a person.
+3. Write three lines: what is ready, what is late, and the one decision the CEO must make today.

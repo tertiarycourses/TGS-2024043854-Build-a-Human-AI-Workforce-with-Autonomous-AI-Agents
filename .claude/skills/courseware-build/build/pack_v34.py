@@ -135,7 +135,7 @@ def assets(L, ddir):
         p = root / rel; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(text, encoding="utf-8"); files.append(rel)
     if code == "01":
         files += pack_2026.assets(dict(L, num=1), ddir)
-    if code == "SC4":
+    if code in ("SC2", "SC4"):
         import opc_team
         put("kopi-kaki-workforce.json", opc_team.TEAM_JSON)
     if code == "S2":

@@ -111,7 +111,7 @@ Use this if the QR code does not work, or to see what it does for you. Step 1 �
 ✓ **Expected:** Telegram shows Connected with only you approved; your bot replies to 'hi'.
 
 ### 8. Talk to Mia with your voice (5 min)
-Settings → Voice. Speech to text: switch it on (Live Transcription shows your words as you speak). Text to speech: provider Edge (free, no key), pick a voice such as en-US-AriaNeural, and switch on Read Responses Aloud. Then use the microphone in the chat and ask Mia a question out loud. Wispr Flow from Activity 1C works here too.
+Settings → Voice. Speech to text: switch it on (Live Transcription shows your words as you speak). Text to speech: provider Edge (free, no key), pick a voice such as en-US-AriaNeural, and switch on Read Responses Aloud. Then use the microphone in the chat and ask Mia a question out loud. Wispr Flow from Activity 1B works here too.
 
 ✓ **Expected:** Mia hears your question and reads her answer aloud.
 

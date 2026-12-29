@@ -11,9 +11,11 @@ import html, os, re, shutil, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from urllib.parse import quote
 import course_data as C
+MIN = lambda L: L.get('mins_label', f"{L['minutes']} min")
 import mock_data as M
 from data_labs import LABS, SOULS, TASKS, DESIGN_MD
-import pack_2026, pack_v34
+import pack_2026, pack_v34, opc_team
+from labs_v313 import SHEET, OPC_CODES
 
 def _find_repo(start):
     env = os.environ.get("COURSE_REPO")
@@ -88,7 +90,7 @@ def write(path, content):
 
 def data_pack(L, ddir, assets_src):
     files = []
-    if L["code"].startswith("SC") and L["code"] != "SC4": return files      # the scenario activities use live apps, no data pack
+    if L["code"] in ("SC1", "SC3", "SC5"): return files      # these use live apps, no data pack
     for key in L["data"]:
         rel, fn = M.FILES[key]; write(os.path.join(ddir, rel), fn()); files.append(rel)
     if L["code"] == "05":
@@ -100,6 +102,7 @@ def data_pack(L, ddir, assets_src):
     return files
 
 DESCR = {
+    "assistant-check-template.txt": "A blank form for your evidence: what the assistant returned and what you corrected",
  "AGENTS.md": "Company rulebook: attach this folder with + → Folder… and tell Mia to follow it", "brand-guide.md": "Brand voice, colours, platform formats",
  "campaign-brief.md": "Gula Melaka Cold Brew campaign brief (offer, KPIs, timeline)", "compliance-rules.md": "C1–C10 brand-safety and escalation rules",
  "product-catalogue.csv": "12 products and prices", "competitors.csv": "6 fictional competitors", "customer-reviews.csv": "60 synthetic customer reviews",
@@ -107,7 +110,7 @@ DESCR = {
  "sales-by-outlet.csv": "Weekly sales for 12 outlets", "video-qa-checklist.md": "V1–V9 video QA checks", "DESIGN.md": "Visual identity for HyperFrames",
  "paperclip-company-setup.md": "Values for the Paperclip company set-up", "paperclip-org-plan.md": "Reference hiring plan",
  "paperclip-backlog.csv": "7 launch issues with dependencies", "paperclip-routine-weekly-kopi-short.md": "Routine spec", "agent-scorecard.csv": "Month-1 agent scorecard (mock)",
- "kopi-kaki-workforce.json": "The Kopi Kaki team for LahLah OPC: 3 people, 5 AI agents and 2 cards. No key inside",
+ "kopi-kaki-workforce.json": "Backup of the Kopi Kaki company for LahLah OPC: 3 people, 16 AI agents, 8 cards. No key inside",
  "simulators.md": "The three simulator teams, links and the four failure points", "micro-drama-prompts.md": "Demo storyboard and the storyboard, character set and episode prompts", "website-brief.md": "One-page website brief",
  "approved-test-send.md": "Procedure for the one approved test email", "make_post_image.py": "Offline on-brand image tool (Pillow)",
 }
@@ -119,12 +122,13 @@ def describe(rel):
     if rel.startswith("tools/"): return DESCR.get(b, "Small local tool")
     if rel.startswith("templates/"): return "Template"
     if rel.startswith("assets/"): return "Brand image asset"
-    return DESCR.get(b, "")
+    if b not in DESCR: raise SystemExit(f"build_labs: no description for data/{rel}; add it to DESCR (it would print an empty table cell)")
+    return DESCR[b]
 
 # ------------------------------------------------------------------ README.md
 def readme(L, files):
     o = [f"# {L['label']} — {L['title']}", "",
-         f"**Day {L['day']} · {TOPIC(L)} · {L['minutes']} min · {L['paradigm']} · {L['lo']}**", "",
+         f"**Day {L['day']} · {TOPIC(L)} · {MIN(L)} · {L['paradigm']} · {L['lo']}**", "",
          f"> {L['hook']}", "", "## Goal", L["objective"], "", "## The business scenario", L["scenario"], "",
          "## You will deliver"] + [f"- {d}" for d in L["deliverables"]] + ["",
          "## Who does what", f"- **Agents:** {L['agents']}", f"- **You (the human):** {L['human']}", "",
@@ -175,7 +179,7 @@ table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}th{backgro
 a{color:var(--accd);overflow-wrap:anywhere}figure{margin:10px 0 18px}figure img{max-width:100%;max-height:520px;border:1px solid var(--rule);border-radius:10px;display:block}figcaption{color:var(--muted);font-size:13px;margin-top:5px}
 """
 PRINT_CSS = """@page{size:A4;margin:16mm 15mm 18mm}body{background:#fff;font-size:12.5px}.wrap{max-width:none}pre{font-size:11px;break-inside:avoid}
-h2{break-after:avoid}.step{break-inside:avoid}figure img{max-height:66mm;max-width:100%}figure img[src*='muse-invite']{max-height:42mm}tr,.keep{break-inside:avoid}figcaption{font-size:11px}.cover{background:#21201C;color:#fff;padding:22px 26px;border-radius:14px;margin-bottom:14px}
+h2{break-after:avoid}.step{break-inside:avoid}.exp{break-inside:avoid}p.k{break-after:avoid}.flow .step{break-inside:auto}.flow .step h3,.flow .step .k{break-after:avoid}.flow .exp{break-before:avoid}.flow figure{break-inside:avoid;break-before:avoid}figure img{max-height:66mm;max-width:100%}figure img[src*='muse-invite']{max-height:42mm}tr,.keep{break-inside:avoid}figcaption{font-size:11px}.cover{background:#21201C;color:#fff;padding:22px 26px;border-radius:14px;margin-bottom:14px}
 .cover h1{color:#fff}.cover .meta{color:#C9C4B9}"""
 
 def e(t): return html.escape(str(t))
@@ -187,8 +191,8 @@ def fig(st, src):
 
 def lab_html(L, files):
     p = [f"<!doctype html><html lang='en'><head><meta charset='utf-8'><title>{L['label']} — {e(L['title'])}</title>",
-         f"<style>{CSS}{PRINT_CSS}</style></head><body><div class='wrap'>",
-         f"<div class='cover'><p class='k'>{C.COURSE_CODE} · Day {L['day']} · {L['label']} · {L['minutes']} min</p>",
+         f"<style>{CSS}{PRINT_CSS}</style></head><body{' class=flow' if L['code'] in OPC_CODES else ''}><div class='wrap'>",   # long picture steps may cross a page
+         f"<div class='cover'><p class='k'>{C.COURSE_CODE} · Day {L['day']} · {L['label']} · {MIN(L)}</p>",
          f"<h1>{e(L['title'])}</h1><p class='meta'>{e(C.TITLE)} · {e(L['paradigm'])} · {L['lo']}</p></div>",
          f"<p class='hook'>{e(L['hook'])}</p>",
          f"<h2>The business scenario</h2><p>{e(L['scenario'])}</p>",
@@ -247,8 +251,8 @@ def section_html(L, heading=True):
         if st.get("expect") and not (st.get("cmd") or st.get("prompt")): blocks.append(f"<p class='exp'>✓ {e(st['expect'])}</p>")
         if st.get("img"): blocks.append(fig(st, f"{rel}/images/{os.path.basename(st['img'][0])}"))
     data = f" · <a href='{rel}/data/'>Data folder</a>" if os.path.isdir(os.path.join(LABS_DIR, L["slug"], "data")) else ""
-    own = " · <a href='lahlah-opc.html'>This activity on its own page</a>" if L["code"] == "SC4" and heading else ""
-    head = (f"<p class='k'>{e(L['label'])} · Day {L['day']} · {TOPIC(L)} · {L['minutes']} min · {e(L['paradigm'])}</p>"
+    own = (f" · <a href='{rel}/{SHEET}'>Settings sheet (PDF)</a>" if L["code"] in ("SC2", "SC4") else "") + (ONE_PAGE if heading and L["code"] in OPC_CODES else "")
+    head = (f"<p class='k'>{e(L['label'])} · Day {L['day']} · {TOPIC(L)} · {MIN(L)} · {e(L['paradigm'])}</p>"
             f"<h2>{e(L['title'])}</h2><p class='hook'>{e(L['hook'])}</p>") if heading else ""
     trouble = ("<details><summary>If something goes wrong</summary><table><tr><th>Symptom</th><th>Fix</th></tr>" +
                "".join(f"<tr><td>{e(a)}</td><td>{ln(b)}</td></tr>" for a, b in L["trouble"]) + "</table></details>") if L["code"].startswith("SC") else ""
@@ -261,20 +265,60 @@ def section_html(L, heading=True):
             "".join(blocks) + trouble + f"<p class='check'><b>Checkpoint:</b> {e(L['check'])}</p>" +
             ("<p><a href='#top'>↑ Back to labs</a></p>" if heading else "") + "</section>")
 
+ONE_PAGE = " · <a href='lahlah-opc.html'>All four LahLah OPC activities on one page</a>"
+
+def settings_html():
+    """The Kopi Kaki settings sheet (v3.16): every value of the sample company, from the same file as the backup team, for both LahLah OPC lab folders."""
+    O = opc_team
+    def table(head, rows): return "<table><tr>" + "".join(f"<th>{e(h)}</th>" for h in head) + "</tr>" + "".join("<tr>" + "".join(f"<td>{e(c)}</td>" for c in r) + "</tr>" for r in rows) + "</table>"
+    def pagetext(t):
+        """The page as the app shows it: its Markdown headings, bullets, numbered steps and tables, not the raw marks."""
+        out, kind, buf = [], None, []
+        def flush():
+            nonlocal buf, kind
+            if kind == "t": out.append(table([c.strip() for c in buf[0].strip("| ").split("|")], [[c.strip() for c in r.strip("| ").split("|")] for r in buf[1:] if not re.fullmatch(r"[|\s:-]+", r)]))
+            elif kind in ("ul", "ol"): out.append(f"<{kind}>" + "".join(f"<li>{e(x)}</li>" for x in buf) + f"</{kind}>")
+            buf, kind = [], None
+        for x in (y.strip() for y in O.page(t).split("\n")):
+            k = "t" if x.startswith("|") else "ul" if x.startswith("- ") else "ol" if re.match(r"\d+\. ", x) else None
+            if k != kind: flush()
+            kind = k
+            if k: buf.append(x if k == "t" else x[2:] if k == "ul" else re.sub(r"^\d+\. ", "", x))
+            elif x.startswith("#"): out.append(f"<p class='k' style='margin-top:10px'>{e(x.lstrip('# '))}</p>")
+            elif x: out.append(f"<p>{e(x)}</p>")
+        flush(); return "".join(out)
+    pages = "".join(f"<div class='step'><h3>{t}</h3>{pagetext(t)}</div>" for t in ("Products", "Campaign", "Policies", "Processes", "Customers", "Suppliers")).replace("class='step'", "")
+    return (f"<!doctype html><html lang='en'><head><meta charset='utf-8'><title>LahLah OPC settings for Kopi Kaki Co.</title><style>{CSS}{PRINT_CSS}table{{font-size:11.5px}}</style></head><body><div class='wrap'>"
+            f"<div class='cover'><p class='k'>{C.COURSE_CODE} · Day 1 · for the LahLah OPC activities (Scenarios 2, 4 and 5)</p><h1>Kopi Kaki Co. in LahLah OPC: every setting on paper</h1>"
+            f"<p class='meta'>Read from LahLah OPC 4.14.0 on 29 December 2026. The sample company fills all of this in for you, except the key.</p></div>"
+            "<p class='hook'>Something changed by accident? Find the row, open the page named above it and type the value back in.</p>"
+            f"<div class='keep'><h2>Company → Settings</h2>{table(('Where', 'Set it to', 'Good to know'), O.SETTINGS)}</div>"
+            f"<div class='keep'><h2>Company → Company Profile</h2>{table(('Field', 'Value'), O.COMPANY)}</div>"
+            f"<div class='keep'><h2>CEO → CEO Goal</h2><ul>{''.join(f'<li>{e(g)}</li>' for g in O.GOALS)}</ul></div>"
+            f"<h2>Workforce → Org Chart, Human and Agent</h2>{table(('Name', 'Kind', 'Role', 'Reports to', 'Team', 'Responsibilities'), O.MEMBERS)}"
+            f"<div class='keep'><h2>Workforce → Teams</h2>{table(('Team', 'Structure', 'Lead', 'Members'), O.TEAMS)}</div>"
+            f"<div class='keep'><h2>Work → Projects</h2>{table(('Project', 'Goal', 'About'), O.PROJECTS)}</div>"
+            f"<div class='keep'><h2>Work → Tasks → Kanban board</h2>{table(('Card', 'Column', 'Assigned to'), O.CARDS)}</div>"
+            f"<div class='keep'><h2>Schedules → Scheduled jobs</h2>{table(('Job', 'Agent', 'Runs at', 'Status'), [(j, a_, O._JOB_AT[j], st) for j, a_, st in O.JOBS])}"
+            "<p>All three stay off in class. A job that is on spends free requests whenever LahLah OPC is open or running in the background.</p></div>"
+            f"<h2>Company → Company Ontology</h2><p>Six pages that every agent reads. These lines are what you check an answer against.</p>{pages}"
+            f"<p class='foot'>{e(SYNTH)}<br>{FOOT}</p></div></body></html>")
+
 def opc_page(course_page):
-    """prompts/lahlah-opc.html: only the LahLah OPC set-up, for learners who open one link. Styles and script come from the course page."""
+    """prompts/lahlah-opc.html: the four LahLah OPC activities (A to S) on one page, for learners who open one link. Styles and script come from the course page."""
     from labs_v313 import OPC_WIN, OPC_MAC, OR_KEYS
-    L = next(x for x in LABS if x["code"] == "SC4"); rel = f"../labs/{L['slug']}"
+    two = [next(x for x in LABS if x["code"] == c) for c in OPC_CODES]; rel = f"../labs/{two[0]['slug']}"
     style = course_page[course_page.index("<style>"):course_page.index("</style>") + 8]
     script = course_page[course_page.index("<script>"):course_page.index("</script>") + 9]
+    pdfs = " ".join(f"<a class='btn' href='../labs/{L['slug']}/LAB-{L['code']}-Instructions.pdf'>{e(L['label'])} (PDF)</a>" for L in two)
     return (f"<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'>"
-            f"<title>Set up your LahLah OPC workforce | {e(C.SHORT_TITLE)}</title>{style}</head><body><main class='wrap' id='top'>"
-            f"<p class='k'>{C.COURSE_CODE} · {e(L['label'])} · {L['minutes']} min · {C.VERSION}</p><h1>Three people, five AI agents, one office: set up LahLah OPC</h1>"
-            f"<p class='hook'>{e(L['hook'])}</p>"
-            f"<div class='pick'><b>Get these first</b><p><a class='btn' href='{OPC_WIN}'>Windows installer</a> <a class='btn' href='{OPC_MAC}'>Mac app</a> "
-            f"<a class='btn' href='{rel}/data/kopi-kaki-workforce.json' download>Kopi Kaki team file</a> <a class='btn' href='{OR_KEYS}'>Free OpenRouter key</a> "
-            f"<a class='btn' href='{rel}/LAB-SC4-Instructions.pdf'>Printable PDF</a></p></div>"
-            f"{section_html(L, heading=False)}<p><a href='index.html#lab-SC4'>All course labs and prompts</a></p>"
+            f"<title>Kopi Kaki Co. in LahLah OPC | {e(C.SHORT_TITLE)}</title>{style}</head><body><main class='wrap' id='top'>"
+            f"<p class='k'>{C.COURSE_CODE} · Day 1 · Scenarios 2 to 5 · {sum(L['minutes'] for L in two)} min · {C.VERSION}</p><h1>Run Kopi Kaki Co., open your own company, then make a deal</h1>"
+            f"<p class='hook'>Nineteen short steps, A to S. A to E: one agent serves three people. F to J: your own one-person company (PP Task 1). K to O: Kopi Kaki grows and its teams go to work. P to S: two companies, two agents, one deal.</p>"
+            f"<div class='pick'><b>Get these first</b><p><a class='btn' href='{OPC_WIN}'>Windows installer</a> <a class='btn' href='{OPC_MAC}'>Mac app</a> <a class='btn' href='{OR_KEYS}'>Free OpenRouter key</a></p>"
+            f"<p><b>Print or keep:</b> <a class='btn' href='{rel}/{SHEET}'>Kopi Kaki settings sheet (PDF)</a> {pdfs} <a class='btn' href='{rel}/data/kopi-kaki-workforce.json' download>Backup team file</a></p>"
+            f"<p>Jump to <a href='#lab-SC2'>A to E</a> · <a href='#lab-SC3'>F to J</a> · <a href='#lab-SC4'>K to O</a> · <a href='#lab-SC5'>P to S</a></p></div>"
+            f"{''.join(section_html(L) for L in two).replace(ONE_PAGE, '')}<p><a href='index.html#lab-SC2'>All course labs and prompts</a></p>"
             f"<p class='foot'>{FOOT}<br>{e(SYNTH)}</p></main><div id='status' role='status' aria-live='polite'></div>{script}</body></html>")
 
 def prompts_page():
@@ -282,7 +326,7 @@ def prompts_page():
     picks = ""
     for tp, name in SECTIONS:
         picks += f"<h3>{e(name)}</h3><ul>" + "".join(
-            f"<li><a href='#lab-{L['code']}'>{e(L['label'])} · {e(L['title'])}</a> <span class='meta'>· Day {L['day']} · {L['minutes']} min</span></li>"
+            f"<li><a href='#lab-{L['code']}'>{e(L['label'])} · {e(L['title'])}</a> <span class='meta'>· Day {L['day']} · {MIN(L)}</span></li>"
             for L in LABS if L["topic"] == tp) + "</ul>"
     secs = [section_html(L) for L in LABS]
     page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -301,11 +345,11 @@ details{{background:var(--panel);border:1px solid var(--rule);border-radius:10px
 @media(max-width:600px){{nav{{flex-wrap:nowrap;overflow:auto}}nav a{{flex:none}}h1{{font-size:26px}}pre{{font-size:12.5px}}}}
 </style></head><body><main class="wrap" id="top">
 <p class="k">{C.COURSE_CODE} · {e(C.SHORT_TITLE)} · {C.VERSION}</p><h1>Lab Steps & Copyable Prompts</h1>
-<p class="meta">{e(C.TITLE)} — you are the founder of Kopi Kaki Co., a Singapore kopi startup, and AI agents help you start it. First you try four ways people and agents team up; then you hire a CEO assistant, your first AI employee, a team of bots, a Kanban video team, content crons and, as a bonus, a micro-drama made with Meta Muse. Every step below has its instructions and a <b>Copy</b> button: copy, paste into the named place, and verify every result.
+<p class="meta">{e(C.TITLE)} — you are the founder of Kopi Kaki Co., a Singapore kopi startup, and AI agents help you start it. First you try five ways people and agents team up; then you hire a CEO assistant, your first AI employee, a team of bots, a Kanban video team, content crons and, as a bonus, a micro-drama made with Meta Muse. Every step below has its instructions and a <b>Copy</b> button: copy, paste into the named place, and verify every result.
 This page works offline: open <code>prompts/index.html</code> from the downloaded course folder.</p>
-<div class="pick"><b>One connected story: start Kopi Kaki Co.</b><p>Day 1: four collaboration scenarios (a New Year video with Meta Muse, one WhatsApp account for the whole room, the agent simulators, and a mixed team of people and agents in <a href="lahlah-opc.html">LahLah OPC</a>) → always-on CEO assistant (Muse or Dots) → Hermes Desktop setup (model, Telegram, voice, tools, skills, Firecrawl, Gmail, scheduled jobs) → one agent builds the website → one agent builds the pitch deck.<br>Day 2: multi-agent failure modes → group activity on three agent-team simulators (<a href="https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/">open them</a>) → five bots in a group chat write the posts → one prompt builds a Kanban video team → crons make next week's content → AI security → bonus: a micro-drama with Meta Muse. No terminal needed: every step is a click or a prompt.</p><p><a href="https://www.myskillsfuture.gov.sg/content/portal/en/career-resources/career-resources/education-career-personal-development/redeem-ai-subscription.html">Official SWDA free AI subscription steps</a> · <a href="resources.html">Sources and further reading</a> · <a href="{C.REPO_URL}/archive/refs/heads/main.zip">Download course ZIP</a></p></div>
+<div class="pick"><b>One connected story: start Kopi Kaki Co.</b><p>Day 1: five collaboration scenarios (Meta Muse films the shop's New Year 2027 short and emails it; then <a href="lahlah-opc.html">LahLah OPC</a>: three people share one agent, you open and present a company of your own, Kopi Kaki's teams go to work, and two companies' agents make a deal) → always-on CEO assistant (Meta Muse) → Hermes Desktop setup (model, Telegram, voice, tools, skills, Firecrawl, Gmail, scheduled jobs) → one agent builds the website → one agent builds the pitch deck.<br>Day 2: multi-agent failure modes → group activity on three agent-team simulators (<a href="https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/">open them</a>) → five bots in a group chat write the posts → one prompt builds a Kanban video team → crons make next week's content → AI security → bonus: a micro-drama with Meta Muse. No terminal needed: every step is a click or a prompt.</p><p><a href="https://www.myskillsfuture.gov.sg/content/portal/en/career-resources/career-resources/education-career-personal-development/redeem-ai-subscription.html">Official SWDA free AI subscription steps</a> · <a href="resources.html">Sources and further reading</a> · <a href="{C.REPO_URL}/archive/refs/heads/main.zip">Download course ZIP</a></p></div>
 <nav aria-label="Labs">{nav}</nav>
-<div class="pick"><b>How it fits together:</b> the four scenario activities each stand alone. Lab 1 uses the trainer-assigned Google account. From the Topic 2 setup on, everything happens in one company folder, <code>kopi-kaki</code> on your Desktop: drag each lab's <code>data/</code> folder into it as you go (Finder or File Explorer), and each lab saves to <code>kopi-kaki/outputs/</code> (website, deck, social, video).{picks}</div>
+<div class="pick"><b>How it fits together:</b> Scenarios 2 to 5 are one story in LahLah OPC, steps A to S, so do them in order; Scenario 1 stands alone. Lab 1 uses the trainer-assigned Google account. From the Topic 2 setup on, everything happens in one company folder, <code>kopi-kaki</code> on your Desktop: drag each lab's <code>data/</code> folder into it as you go (Finder or File Explorer), and each lab saves to <code>kopi-kaki/outputs/</code> (website, deck, social, video).{picks}</div>
 {''.join(secs)}
 <p class="foot">{FOOT}<br>{e(SYNTH)}<br>Powered by <a href="https://www.tertiaryinfotech.com/">Tertiary Infotech Academy Pte Ltd</a></p></main><div id="status" role="status" aria-live="polite"></div>
 <script>
@@ -322,24 +366,24 @@ document.querySelectorAll('.copy').forEach(function(b){{b.addEventListener('clic
 def labs_index():
     o = [f"# Labs — {C.TITLE}", "",
          "**The story:** you are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup opening its Tiong Bahru flagship on 1 Feb 2027. "
-         "AI agents help you start it — three mandatory topics, four short scenario activities, a group activity on three multi-agent simulators and one bonus topic (a micro-drama with Meta Muse), one workspace (a `kopi-kaki` folder on your Desktop).", "",
-         "**Copy-ready prompts:** open the [Lab Prompts page](../prompts/index.html) (also online on the course GitHub Page) — pick a lab, click **Copy**. The LahLah OPC set-up also has [a page of its own](../prompts/lahlah-opc.html).", "",
+         "AI agents help you start it — three mandatory topics, five short scenario activities, a group activity on three multi-agent simulators and one bonus topic (a micro-drama with Meta Muse), one workspace (a `kopi-kaki` folder on your Desktop).", "",
+         "**Copy-ready prompts:** open the [Lab Prompts page](../prompts/index.html) (also online on the course GitHub Page) — pick a lab, click **Copy**. The four LahLah OPC activities also share [one page](../prompts/lahlah-opc.html), with a printable settings sheet.", "",
          "Each folder contains `README.md`, `LAB-<code>-Instructions.pdf` (printable, every step and prompt), `COPY-PROMPTS.txt` and, where the lab needs files, `data/` (mock company files, skills, role files and tools).", ""]
     for tp, name in SECTIONS:
         o += [f"## {name}", "", "| Lab | Title | How agents work | Time | Instructions |", "|---|---|---|---|---|"]
         for L in LABS:
             if L["topic"] == tp:
-                o.append(f"| {L['label']} | [{L['title']}]({L['slug']}/README.md) | {L['paradigm']} | {L['minutes']} min | [PDF]({L['slug']}/LAB-{L['code']}-Instructions.pdf) |")
+                o.append(f"| {L['label']} | [{L['title']}]({L['slug']}/README.md) | {L['paradigm']} | {MIN(L)} | [PDF]({L['slug']}/LAB-{L['code']}-Instructions.pdf) |")
         o.append("")
-    o += ["## Assessment evidence (Practical Performance)", "- Task 1: ONE screenshot of your own org chart in LahLah OPC, and what your OPC does (Scenario 4 Activity).",
+    o += ["## Assessment evidence (Practical Performance)", "- Task 1: ONE screenshot of your own org chart in LahLah OPC, and what your OPC does (Scenario 3 Activity).",
           "- Task 2: ONE Hermes Desktop/dashboard screenshot of your professional PPT (Lab 3).",
           "- Task 3: TWO screenshots — your Hermes Kanban board and the video it produced (Lab 5).", "",
           "## Conventions", "- Prompts are plain English: paste them into Hermes Desktop or the agent's chat, never a terminal.",
           "- Hermes: in the chat box click + → Folder… and choose your kopi-kaki folder, then ask Mia to read and follow `AGENTS.md`.",
-          "- LahLah OPC: use the fictional Kopi Kaki team only, and never put a key in a prompt or a screenshot.",
+          "- LahLah OPC: use fictional companies only (Kopi Kaki, Harbour Desk and the one you invent), and never put a key in a prompt or a screenshot.",
           "- Nothing public is ever posted or sent without your explicit APPROVE.",
           "- Platforms move fast — if a screen looks different on your version, check the official docs "
-          "([Hermes](https://hermes-agent.nousresearch.com/docs/) · [Simulators](https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/) · [Meta AI](https://www.meta.ai/) · [OpenAI Dots](https://learn.chatgpt.com/docs/dots/getting-started)).", "",
+          "([Hermes](https://hermes-agent.nousresearch.com/docs/) · [Simulators](https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/) · [Meta AI](https://www.meta.ai/)).", "",
           f"<sub>{FOOT.replace('<b>', '**').replace('</b>', '**')}</sub>", ""]
     return "\n".join(o)
 
@@ -355,6 +399,7 @@ def main():
             for sh in shots: shutil.copy(os.path.join(SHOTS, sh), os.path.join(ld, "images", os.path.basename(sh)))
         data_links = "".join(f"<li><a href=\"{e(f)}\">{e(f)}</a> — {e(describe(f))}</li>" for f in files)
         if files: write(os.path.join(ld,"data","index.html"),f"<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>{L['label']} data files</title><body style=\"font:18px system-ui;max-width:900px;margin:40px auto;padding:20px\"><h1>{L['label']}: Data and tools</h1><p>Download the course ZIP for the full folder structure. These files contain synthetic training data only.</p><ul>{data_links}</ul><a href=\"../../../prompts/index.html#lab-{L['code']}\">Back to lab steps</a></body></html>")
+        if L["code"] in ("SC2", "SC4"): to_pdf(settings_html(), os.path.join(ld, SHEET))
         write(os.path.join(ld, "README.md"), readme(L, files))
         write(os.path.join(ld, "COPY-PROMPTS.txt"), copy_prompts(L))
         to_pdf(lab_html(L, files), os.path.join(ld, f"LAB-{L['code']}-Instructions.pdf"))

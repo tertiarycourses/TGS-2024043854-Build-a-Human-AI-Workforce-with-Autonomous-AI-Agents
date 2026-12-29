@@ -1,8 +1,8 @@
 # Bonus Lab — Micro-Drama: a 4 to 7 Episode Series with Meta Muse
 
-**Day 2 · Bonus topic · 60 min · One storyboard, one character set, one prompt per episode · LO1**
+**Day 2 · Bonus topic · 20 min in class, 60 min self-paced · One storyboard, one character set, one prompt per episode · LO1**
 
-> An old man flies into Singapore to find the biggest dream of his life. A million dollars? No. A mansion? No. A sports car? No. Five episodes later you find out.
+> An old man flies into Singapore to find the biggest dream of his life. A million dollars? No. A mansion? No. A sports car? No. Five episodes later you find out. In class (20 min): the trainer’s demo and the premiere vote. Your own series: about 60 minutes, self-paced after class.
 
 ## Goal
 Use an AI assistant (Meta Muse) to plan and produce a consistent multi-episode video story, and judge where the AI output still needs a human edit (LO1).

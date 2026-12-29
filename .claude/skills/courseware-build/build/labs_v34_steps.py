@@ -258,7 +258,7 @@ def group_sims(L):
      S("Report back (3 min, one per group)",
        "One speaker per group: what the team did, the riskiest hand-off you saw, and the guard you would add."),
      S("Vote in the live poll (5 min)",
-       "Scan the QR code on the poll slide with your phone: will humans and AI agents work as one team in your workplace by 2027? Vote, then tell the person beside you why."),
+       "Scan the QR code on the poll slide with your phone: will humans and AI agents work as one team in your workplace by the end of 2027? Vote, then tell the person beside you why."),
     ]
     L["verify"] = ["Your group's simulator ran to the approval step", "You captured the team mid-run with two or more robots working",
                    "notes.md names the coordinator, the parallel agents, the human decision, one failure point and its guard"]

@@ -61,6 +61,10 @@ ICONS = {
 def icon_png(name, hexc=WHITE):
     os.makedirs(ICON_DIR, exist_ok=True)
     path = os.path.join(ICON_DIR, f"{name}-{hexc}.png")
+    white = os.path.join(ICON_DIR, f"{name}-FFFFFF.png")
+    if not os.path.exists(path) and os.path.exists(white):   # recolour the white glyph: no Node or react-icons needed (v3.16)
+        from PIL import Image
+        im = Image.open(white).convert("RGBA"); flat = Image.new("RGBA", im.size, "#" + str(hexc)); flat.putalpha(im.getchannel("A")); flat.save(path)
     if not os.path.exists(path):
         env = dict(os.environ)
         root = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
@@ -477,7 +481,7 @@ def lab_intro(D, lab, kicker):
     rich(s, 7.35, top + 2.93, 5.15, 1.32, [
         [("Agents  ", dict(color=ACC, bold=True, size=11.5)), (lab["agents"], dict(color=MUTED, size=11.5))],
         [("Human role  ", dict(color=ACC, bold=True, size=11.5)), (lab["human"], dict(color=MUTED, size=11.5))],
-        [("Time  ", dict(color=ACC, bold=True, size=11.5)), (f"{lab['minutes']} min  ·  {lab['paradigm']}", dict(color=MUTED, size=11.5))],
+        [("Time  ", dict(color=ACC, bold=True, size=11.5)), (f"{lab.get('mins_deck') or lab.get('mins_label') or str(lab['minutes']) + ' min'}  ·  {lab.get('paradigm_deck') or lab['paradigm']}", dict(color=MUTED, size=11.5))],
     ], size=11.5, space=2)
     return s
 

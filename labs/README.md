@@ -1,8 +1,8 @@
 # Labs — Build a Human-AI Workforce with Autonomous AI Agents
 
-**The story:** you are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup opening its Tiong Bahru flagship on 1 Feb 2027. AI agents help you start it — three mandatory topics, four short scenario activities, a group activity on three multi-agent simulators and one bonus topic (a micro-drama with Meta Muse), one workspace (a `kopi-kaki` folder on your Desktop).
+**The story:** you are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup opening its Tiong Bahru flagship on 1 Feb 2027. AI agents help you start it — three mandatory topics, five short scenario activities, a group activity on three multi-agent simulators and one bonus topic (a micro-drama with Meta Muse), one workspace (a `kopi-kaki` folder on your Desktop).
 
-**Copy-ready prompts:** open the [Lab Prompts page](../prompts/index.html) (also online on the course GitHub Page) — pick a lab, click **Copy**. The LahLah OPC set-up also has [a page of its own](../prompts/lahlah-opc.html).
+**Copy-ready prompts:** open the [Lab Prompts page](../prompts/index.html) (also online on the course GitHub Page) — pick a lab, click **Copy**. The four LahLah OPC activities also share [one page](../prompts/lahlah-opc.html), with a printable settings sheet.
 
 Each folder contains `README.md`, `LAB-<code>-Instructions.pdf` (printable, every step and prompt), `COPY-PROMPTS.txt` and, where the lab needs files, `data/` (mock company files, skills, role files and tools).
 
@@ -10,11 +10,12 @@ Each folder contains `README.md`, `LAB-<code>-Instructions.pdf` (printable, ever
 
 | Lab | Title | How agents work | Time | Instructions |
 |---|---|---|---|---|
-| Scenario 1 Activity | [Meta Muse Makes a New Year 2027 Video and Emails It to a Friend](scenario1-muse-new-year-video/README.md) | One human, one AI agent | 20 min | [PDF](scenario1-muse-new-year-video/LAB-SC1-Instructions.pdf) |
-| Scenario 2 Activity | [Scan the QR Code: The Whole Room Messages One WhatsApp Account](scenario2-whatsapp-one-agent-many-people/README.md) | Multiple humans, one AI agent | 5 min | [PDF](scenario2-whatsapp-one-agent-many-people/LAB-SC2-Instructions.pdf) |
-| Scenario 3 Activity | [Run Your First AI Team in the Multi-Agent Simulator](scenario3-multi-agent-simulator/README.md) | One human, multiple AI agents | 10 min | [PDF](scenario3-multi-agent-simulator/LAB-SC3-Instructions.pdf) |
-| Scenario 4 Activity | [Install LahLah OPC and Staff It with People and AI Agents](scenario4-lahlah-opc-workforce/README.md) | Multiple humans, multiple AI agents | 30 min | [PDF](scenario4-lahlah-opc-workforce/LAB-SC4-Instructions.pdf) |
-| Lab 1 | [Activity 1 — Your Always-On CEO Assistant: Meta Muse or OpenAI Dots](lab01-always-on-personal-assistants/README.md) | Personal assistant + human decisions | 50 min | [PDF](lab01-always-on-personal-assistants/LAB-01-Instructions.pdf) |
+| Scenario 1 Activity | [Meta Muse Films Kopi Kaki's New Year 2027 Short and Emails It](scenario1-muse-new-year-video/README.md) | One human, one AI agent | 20 min | [PDF](scenario1-muse-new-year-video/LAB-SC1-Instructions.pdf) |
+| Scenario 2 Activity | [Install LahLah OPC and Let Three People Share One Chief of Staff](scenario2-lahlah-opc-one-agent-many-people/README.md) | Multiple humans, one AI agent | 20 min | [PDF](scenario2-lahlah-opc-one-agent-many-people/LAB-SC2-Instructions.pdf) |
+| Scenario 3 Activity | [Set Up Your Own One-Person Company in LahLah OPC and Present It](scenario3-lahlah-opc-own-company/README.md) | One human, multiple AI agents | 25 min | [PDF](scenario3-lahlah-opc-own-company/LAB-SC3-Instructions.pdf) |
+| Scenario 4 Activity | [Grow Kopi Kaki: Four People and 16 AI Agents Share the Work](scenario4-lahlah-opc-workforce/README.md) | Multiple humans, multiple AI agents | 20 min | [PDF](scenario4-lahlah-opc-workforce/LAB-SC4-Instructions.pdf) |
+| Scenario 5 Activity | [Two Companies, Two Agents, One Deal: Try A2A in LahLah OPC](scenario5-lahlah-opc-a2a-deal/README.md) | Inter-company, agent to agent | 10 min | [PDF](scenario5-lahlah-opc-a2a-deal/LAB-SC5-Instructions.pdf) |
+| Lab 1 | [Activity 1 — Your Always-On CEO Assistant: Meta Muse](lab01-always-on-personal-assistants/README.md) | Personal assistant + human decisions | 30 min | [PDF](lab01-always-on-personal-assistants/LAB-01-Instructions.pdf) |
 
 ## Topic 2 · Your first AI employee: one Hermes agent
 
@@ -37,18 +38,18 @@ Each folder contains `README.md`, `LAB-<code>-Instructions.pdf` (printable, ever
 
 | Lab | Title | How agents work | Time | Instructions |
 |---|---|---|---|---|
-| Bonus Lab | [Micro-Drama: a 4 to 7 Episode Series with Meta Muse](bonus-micro-drama-meta-muse/README.md) | One storyboard, one character set, one prompt per episode | 60 min | [PDF](bonus-micro-drama-meta-muse/LAB-B-Instructions.pdf) |
+| Bonus Lab | [Micro-Drama: a 4 to 7 Episode Series with Meta Muse](bonus-micro-drama-meta-muse/README.md) | One storyboard, one character set, one prompt per episode | 20 min in class, 60 min self-paced | [PDF](bonus-micro-drama-meta-muse/LAB-B-Instructions.pdf) |
 
 ## Assessment evidence (Practical Performance)
-- Task 1: ONE screenshot of your own org chart in LahLah OPC, and what your OPC does (Scenario 4 Activity).
+- Task 1: ONE screenshot of your own org chart in LahLah OPC, and what your OPC does (Scenario 3 Activity).
 - Task 2: ONE Hermes Desktop/dashboard screenshot of your professional PPT (Lab 3).
 - Task 3: TWO screenshots — your Hermes Kanban board and the video it produced (Lab 5).
 
 ## Conventions
 - Prompts are plain English: paste them into Hermes Desktop or the agent's chat, never a terminal.
 - Hermes: in the chat box click + → Folder… and choose your kopi-kaki folder, then ask Mia to read and follow `AGENTS.md`.
-- LahLah OPC: use the fictional Kopi Kaki team only, and never put a key in a prompt or a screenshot.
+- LahLah OPC: use fictional companies only (Kopi Kaki, Harbour Desk and the one you invent), and never put a key in a prompt or a screenshot.
 - Nothing public is ever posted or sent without your explicit APPROVE.
-- Platforms move fast — if a screen looks different on your version, check the official docs ([Hermes](https://hermes-agent.nousresearch.com/docs/) · [Simulators](https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/) · [Meta AI](https://www.meta.ai/) · [OpenAI Dots](https://learn.chatgpt.com/docs/dots/getting-started)).
+- Platforms move fast — if a screen looks different on your version, check the official docs ([Hermes](https://hermes-agent.nousresearch.com/docs/) · [Simulators](https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/) · [Meta AI](https://www.meta.ai/)).
 
 <sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2026 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>

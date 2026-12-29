@@ -229,8 +229,8 @@ def bonus():
     return lab(
  num=7, code="B", label="Bonus Lab", day=2, topic=4, slug="bonus-micro-drama-meta-muse", icon="film",
  title="Micro-Drama: a 4 to 7 Episode Series with Meta Muse",
- short="Bonus · Micro-drama", minutes=60, paradigm="One storyboard, one character set, one prompt per episode",
- hook="An old man flies into Singapore to find the biggest dream of his life. A million dollars? No. A mansion? No. A sports car? No. Five episodes later you find out.",
+ short="Bonus · Micro-drama", minutes=60, mins_label="20 min in class, 60 min self-paced", mins_deck="60 min, self-paced", paradigm_deck="one prompt per episode", paradigm="One storyboard, one character set, one prompt per episode",
+ hook="An old man flies into Singapore to find the biggest dream of his life. A million dollars? No. A mansion? No. A sports car? No. Five episodes later you find out. In class (20 min): the trainer’s demo and the premiere vote. Your own series: about 60 minutes, self-paced after class.",
  scenario=STORY + " Your launch needs a story people binge, not another ad. You write a micro-drama: 4 to 7 vertical episodes of about "
           "10 seconds, each with a hook, a build-up and a twist. Meta Muse writes the storyboard, draws a character set so the hero looks "
           "the same in every clip, and films one episode per prompt. The demo: an old man's biggest dream turns out to be a Gula Melaka Cold Brew.",

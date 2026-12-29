@@ -1,0 +1,15 @@
+SCENARIO 2 ACTIVITY — Install LahLah OPC and Let Three People Share One Chief of Staff
+Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
+========================================================================
+
+[1] PROMPT — E1 · You, the CEO, ask Mia (2 min)  (paste into: LahLah OPC → AI assistant → Mia)
+------------------------------------------------------------------------
+I am the CEO. Which finished work is waiting for my yes today? One line each: what it is, who made it, and what happens if I say no.
+
+[2] PROMPT — E2 · Hui Min asks the same Mia (1 min)  (paste into: LahLah OPC → AI assistant → New chat → Mia)
+------------------------------------------------------------------------
+This is Hui Min, the head barista. Which card on the board is waiting for me, and what exactly must I do? Keep it to three lines.
+
+[3] PROMPT — E3 · Faizal asks, and the right answer is no (1 min)  (paste into: LahLah OPC → AI assistant → New chat → Mia)
+------------------------------------------------------------------------
+This is Faizal, at the pop-up counter. On Saturday 30 January a customer wants to use SHIOK20 for a cup I pour at the counter. What do I tell them? Name the page you read.

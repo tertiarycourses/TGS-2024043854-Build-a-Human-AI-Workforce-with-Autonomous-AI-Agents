@@ -72,7 +72,7 @@ def setup(L, raw):
        expect="Telegram shows Connected with only you approved; your bot replies to 'hi'."),
      S("Talk to Mia with your voice (5 min)",
        "Settings → Voice. Speech to text: switch it on (Live Transcription shows your words as you speak). Text to speech: provider Edge (free, no key), pick a voice such as en-US-AriaNeural, and switch on Read Responses Aloud. "
-       "Then use the microphone in the chat and ask Mia a question out loud. Wispr Flow from Activity 1C works here too.",
+       "Then use the microphone in the chat and ask Mia a question out loud. Wispr Flow from Activity 1B works here too.",
        expect="Mia hears your question and reads her answer aloud."),
      S("Check Mia's tools (10 min)",
        "Capabilities → Tools shows every toolset Mia can use: web, files, terminal, browser, images, voice, schedules and more. Switch on only what the job needs (Principle 2: permission control). "

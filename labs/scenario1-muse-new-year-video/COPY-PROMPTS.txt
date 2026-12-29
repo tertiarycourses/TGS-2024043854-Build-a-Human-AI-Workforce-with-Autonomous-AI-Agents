@@ -1,20 +1,25 @@
-SCENARIO 1 ACTIVITY — Meta Muse Makes a New Year 2027 Video and Emails It to a Friend
+SCENARIO 1 ACTIVITY — Meta Muse Films Kopi Kaki's New Year 2027 Short and Emails It
 Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
 ========================================================================
 
-[1] PROMPT — Ask Muse to film the greeting (6 min)  (paste into: Muse chat)
+[1] PROMPT — Ask Muse to film the Kopi Kaki short (6 min)  (paste into: Muse chat)
 ------------------------------------------------------------------------
-Make a 10-second vertical video (9:16) that wishes my friend a happy new year 2027.
-Scene 1 (0-4 s): a kopitiam table by the window at night, two glasses of iced kopi, the Singapore skyline behind.
-Scene 2 (4-8 s): the glasses clink and fireworks open over Marina Bay.
-Scene 3 (8-10 s): the words "Happy New Year 2027" fill the sky and stay readable.
-Sound: bright, warm music and one friendly voice saying "Happy New Year 2027! More kopi, more good days."
-No real people, no celebrities, no brand logos. Show me the video first; do not post or send it anywhere.
+Make a 15-second vertical video (9:16) for Kopi Kaki Co., a small Singapore kopi shop: our Happy New Year 2027 short.
+Scene 1 (0-4 s): close-up of dark Nanyang coffee dripping over ice in a tall glass, early morning light in a Tiong Bahru shophouse.
+Scene 2 (4-8 s): gula melaka syrup and coconut cream swirl through the coffee. The swirl turns into golden fireworks.
+Scene 3 (8-12 s): two glasses clink over a marble kopitiam table. Show hands only, no faces.
+Scene 4 (12-15 s): end card, large plain letters: "Happy New Year 2027", then "Kopi Kaki Co. · Tiong Bahru · Opens 1 February 2027". Small text at the bottom: "Made with AI".
+Sound: ice, a soft pour, warm upbeat music, one friendly voice: "New year, new kopi, same kaki. Happy New Year 2027!"
+No real people, no other brands, no price, no discount and no health claim. Show it to me first. Do not post or send it.
 
-[2] PROMPT — Send it to your friend (4 min)  (paste into: Muse chat)
+[2] PROMPT — Connect Gmail (3 min)  (paste into: Muse chat)
 ------------------------------------------------------------------------
-Use my connected Gmail to write to my friend [name] at [email address].
-Subject: Happy New Year 2027!
-Message: two warm sentences in my voice, and say the video was made with AI.
+Connect my Gmail so you can send one email for me later. Show me which Google account you will use and which permissions you are asking for. When it is connected, tell me and stop. Do not read, draft or send anything yet.
+
+[3] PROMPT — Send the short (4 min)  (paste into: Muse chat)
+------------------------------------------------------------------------
+Use my connected Gmail to send our New Year short to [name] at [email address].
+Subject: Happy New Year 2027 from Kopi Kaki
+Message, under 80 words, warm and in my voice: wish them a happy new year; say our kopi shop at Tiong Bahru opens on 1 February 2027 and app pre-orders start on 15 January; say the video was made with AI; say Kopi Kaki is a made-up company for my course.
 Attach the New Year video you just made. If you cannot attach it, put a link to it in the message and tell me you did that.
 Show me the exact To, Subject, message and attachment or link. Do not send until I reply SEND.

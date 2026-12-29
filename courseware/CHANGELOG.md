@@ -1,5 +1,21 @@
 # Courseware change history
 
+## v3.16 — 30 December 2026
+
+- **Scenario 1: a Kopi Kaki New Year 2027 short.** Meta Muse films 15 seconds in four scenes with a Kopi Kaki end card. New prompts connect Gmail and send the film; nothing goes out before the learner types SEND (20 min).
+- **Scenario 2: LahLah OPC replaces the WhatsApp QR activity** (steps A to E, 20 min, was 5). Download for Windows or Mac, open the built-in company Kopi Kaki Co. (3 people, 16 AI agents), walk Company → CEO → Org Chart → Human and Agent, move every agent to one free model, then let the CEO, the head barista and the pop-up barista ask one agent, Mia.
+- **Scenario 3: trainer demo, then the learner's own company** (steps F to J, 25 min; owner request). The trainer pitches Kopi Kaki Co. from LahLah OPC. Learners clear the sample, hire and rename their own agents, capture the org chart, describe the business and present it in a minute. This is the PP Task 1 evidence (it was in Scenario 4). The simulator run is gone from Topic 1; the three simulators stay in the Topic 3 demo and group activity.
+- **Scenario 4: Kopi Kaki grows** (steps K to O, 20 min, was 30). A neighbour joins as the fourth person; then Hub & Spoke, Kanban, Project → Task and Scheduled job → Agentic workflow.
+- **Scenario 5: new A2A activity** (steps P to S, 10 min). Nora, buyer at the made-up Harbour Desk Pte Ltd, and Cory at Kopi Kaki message each other directly; the CEO and the office manager decide. The slides and lab say plainly that this is a rehearsal inside one app.
+- **Activity 1 without OpenAI Dots** (owner request): Meta Muse and Wispr Flow, 30 min (was 50). Dots stays as a briefing slide in the Big Six.
+- **Every Kopi Kaki setting on paper:** `LAHLAH-OPC-Kopi-Kaki-Settings.pdf` in the Scenario 2 and 4 lab folders, and the same tables in Learner Guide 1.6. All LahLah OPC screenshots were taken again on version 4.14.0.
+- **PP paper v10 and key v11:** Task 1 now points to the Scenario 3 Activity; every question, answer and mark is word for word as before. **WA key v9:** only slide and Learner Guide references corrected.
+- **The Big Six:** Claude Duet moves to third place with a new video (a Short by an independent creator). Its model line now reads "You choose it": since 21 December 2026 users on more plans pick the model in Settings. The other five were read again on the makers' pages and stand.
+- Lab folders: `scenario2-whatsapp-one-agent-many-people` is now `scenario2-lahlah-opc-one-agent-many-people`; `scenario3-multi-agent-simulator` is replaced by `scenario3-lahlah-opc-own-company`; `scenario5-lahlah-opc-a2a-deal` is new. The prompts page keeps its `#lab-SC2` to `#lab-SC4` addresses and adds `#lab-SC5`.
+- Day 1 morning re-timed inside LU1; LU hours are unchanged.
+- **Live poll and LMS quizzes:** the Topic 3 poll (room 190243) asks about the end of 2027, not "by 2027"; the three topic quizzes on the LMS have new questions on the current activities.
+- 202 slides.
+
 ## v3.15 — 29 December 2026
 
 - **The Kopi Kaki launch moves from 1 March 2027 to 1 February 2027** (owner request) in every slide, lab sheet, lab data file (AGENTS.md, campaign-brief.md, product-catalogue.csv, compliance-rules, SOUL files, tasks, website brief), prompt, the prompts pages, the LahLah OPC team file (`kopi-kaki-workforce.json`), the Learner Guide (DOCX, PDF and Markdown mirror), the Lesson Plan and the README.

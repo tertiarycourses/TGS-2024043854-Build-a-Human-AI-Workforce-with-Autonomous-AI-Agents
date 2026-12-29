@@ -39,7 +39,7 @@ DOTS_VIDEO='https://www.youtube.com/shorts/gdHwOn2kvT8'
 MUSE_VIDEO='https://www.youtube.com/shorts/zuAAjV5dNMA'
 GROK_VIDEO='https://www.youtube.com/shorts/Gm_dlNAVOGI'
 CUE_VIDEO='https://www.youtube.com/shorts/ZW7gCKTLtpo'
-DUET_VIDEO='https://www.youtube.com/shorts/7G5hOD6oF4M'
+DUET_VIDEO='https://www.youtube.com/shorts/huWq6Kc0xIk'
 SPARK_VIDEO='https://www.youtube.com/shorts/CSuKCvzs40U'
 
 def _narrow_header(s,w=10.55):
@@ -117,25 +117,6 @@ def cta(D,label,url,y=6.08,icon_name='download'):
  t=text(s,1.4,y+.08,11.1,.5,label,16,WHITE,bold=True,font=SERIF,anchor='m',autofit=False);t.click_action.hyperlink.address=url
  return b
 
-WHATSAPP='https://wa.me/message/YMQB2CFYVGL3I1'
-def whatsapp_try(D,kick='Topic 1 · Scenario 2 activity · 5 min'):
- """Scenario 2, live: every learner messages the same Tertiary Infotech Academy WhatsApp Business account."""
- s=D.new();header(D,s,kick,'Scan It: One WhatsApp Account, the Whole Room Chatting',
-  'Everyone here messages the same Tertiary Infotech Academy account at once. That is Scenario 2 in your pocket.')
- x,y,w,h=picture(s,t1a('whatsapp-qr.png'),.6,2.25,maxw=3.9,maxh=3.7)
- t=text(s,.6,y+h+.12,3.9,.26,'No camera? Click: wa.me/message/YMQB2CFYVGL3I1',10,TEAL,align='c',autofit=False);t.text_frame.paragraphs[0].runs[0].hyperlink.address=WHATSAPP
- rx,rw=4.95,7.75
- for i,(ic,ti,de) in enumerate([('camera','Scan the code','Point your phone camera at it. WhatsApp opens a chat with Tertiary Infotech Academy.'),
-   ('chat','Ask it something real','“Which AI agent courses run next month?”   “Send me this course’s brochure.”   “How do I check my SkillsFuture credit?”'),
-   ('users','Compare with your neighbour','Same question, same answer? Which replies came back instantly, and which waited for a person?')]):
-  yy=2.25+i*1.27;card(s,rx,yy,rw,1.12)
-  circle(s,rx+.22,yy+.3,.52,ACC);text(s,rx+.22,yy+.3,.52,.52,str(i+1),16,WHITE,bold=True,font=SERIF,align='c',anchor='m',autofit=False)
-  icon(s,ic,rx+.9,yy+.33,.46,fill=TEAL)
-  text(s,rx+1.55,yy+.12,rw-1.75,.36,ti,15,INK,bold=True,font=SERIF,autofit=False)
-  text(s,rx+1.55,yy+.48,rw-1.75,.6,de,12 if i!=1 else 11.5,MUTED,minpt=9.5,italic=(i==1))
- tip(D,s,'One account, twenty conversations at once: notice how each chat stays separate, and when a human steps in.',y=6.3)
- tag(D,'CASE',WHATSAPP);return s
-
 MUSE_WEB='https://muse.ai/';MUSE_CODE='H1KWDZ'
 def muse_invite(D,kick):
  """Scenario 1 activity (was Activity 1A until v3.12): everyone joins Muse on the web and redeems the trainer's invite code."""
@@ -158,39 +139,11 @@ def muse_invite(D,kick):
  tip(D,s,'Joined already? Help the person next to you. The next slide has the video prompt, and Muse works on it while you wait.',y=6.35)
  tag(D,'CASE',MUSE_WEB+' ; Muse in-app Invite friends card, 30 Oct 2026');return s
 
-def dots_setup(D,kick):
- """Activity 1B: learners whose ChatGPT plan includes dots set one up; everyone else watches the demo."""
- s=D.new();header(D,s,kick,'Activity 1B · Give Your Own OpenAI Dot Its First Job',
-  'On ChatGPT Plus, Pro or Business? Set up a dot that keeps working after you close the chat.')
- top,bot=2.2,6.2
- card(s,.6,top,3.7,bot-top,fill=CHAR);text(s,.85,top+.14,3.2,.32,'DO YOU HAVE DOTS?',12,ACC,bold=True,autofit=False)
- for i,(ic,ti,de) in enumerate([('check','Plus · Pro · Business','Yes, in Singapore too, since December 2026.'),
-   ('building','Enterprise','On by default; your workspace admin can switch it off.'),
-   ('clock','Free · Go','Not yet. Watch the demo; your Muse does the lab.')]):
-  yy=top+.6+i*1.1;icon(s,ic,.85,yy+.02,.42,fill=ACC if i==0 else PANEL)
-  text(s,1.4,yy-.04,2.8,.32,ti,13,WHITE,bold=True,font=SERIF,minpt=10.5,autofit=False)
-  text(s,1.4,yy+.28,2.8,.75,de,11,SOFT,minpt=9)
- mx,mw=4.5,5.75
- for i,(ti,de) in enumerate([('Open chatgpt.com/dots','ChatGPT mobile or desktop app, or a desktop browser (not mobile web).'),
-   ('Create and name your dot','Follow the intro; pick its look. You can change both later.'),
-   ('Connect Gmail and Calendar','Add each plugin and authorise it separately in the browser.'),
-   ('Give it a standing job','“Every weekday at 8 am, check my calendar for Kopi Kaki meetings and flag any clash.”')]):
-  yy=top+i*1.0;circle(s,mx,yy+.04,.46,ACC)
-  text(s,mx,yy+.04,.46,.46,str(i+1),15,WHITE,bold=True,font=SERIF,align='c',anchor='m',autofit=False)
-  text(s,mx+.62,yy-.02,mw-.62,.34,ti,14.5,INK,bold=True,font=SERIF,autofit=False)
-  text(s,mx+.62,yy+.32,mw-.62,.6,de,11.5,MUTED,minpt=9.5,italic=(i==3))
- vh=bot-top-.36;vw=vh*9/16;vx=12.7-.1-vw
- card(s,vx-.06,top-.06,vw+.12,vh+.12,fill=INK);online_video(s,DOTS_VIDEO,t1a('video-dots.jpg'),vx,top,vw,vh,name='OpenAI Dots setup video')
- tip(D,s,'Closing the chat does not stop a dot. Open Activity to see what it is doing, and pause it when class ends.',y=6.35)
- tag(D,'CASE',DOTS_MORE+' ; '+DOTS)
- links(D,[('OpenAI: Dots for more people (plans) · click',DOTS_MORE),('ChatGPT Learn: Get started with your dot · click',DOTS)],y=6.8,step=4.2)
- return s
-
 WISPR='https://wisprflow.ai/'
 def wispr(D,kick):
- """Activity 1C: speak to agents with Wispr Flow instead of typing (facts from wisprflow.ai, 30 Oct 2026)."""
- s=D.new();header(D,s,kick,'Activity 1C · Talk to Your Agents. Stop Typing to Them.',
-  'Wispr Flow turns your voice into clean text in any app, so every prompt to Muse, Dots or Hermes can be spoken.')
+ """Activity 1B: speak to agents with Wispr Flow instead of typing (facts from wisprflow.ai, 30 Oct 2026)."""
+ s=D.new();header(D,s,kick,'Activity 1B · Talk to Your Agents. Stop Typing to Them.',
+  'Wispr Flow turns your voice into clean text in any app, so every prompt to Muse, Mia or Hermes can be spoken.')
  top,bot=2.2,5.9
  card(s,.6,top,3.35,bot-top,fill=CHAR)
  text(s,.85,top+.1,2.9,1.2,'4×',72,ACC,bold=True,font=SERIF,autofit=False)
@@ -303,7 +256,7 @@ def topic1(D,C,mark,acts=None):
  """Topic 1 narration: what agents are -> how they work -> where people decide -> five collaboration scenarios, each of the first four
  followed by its activity (v3.13, slides_v313.acts); Scenario 1 also carries the Big Six always-on agents (v3.14) -> use cases -> Lab 1."""
  mark('t1a')
- section(D,'Topic 1',C.TOPICS[0]['title'],['Brief history and what an agent is','Under the hood: how agents work','AI does the work; humans decide','Scenario 1 and the Big Six always-on agents','Scenarios 2 to 5, use cases and what comes next','Activity 1 · Your CEO assistant: Muse or a dot'])
+ section(D,'Topic 1',C.TOPICS[0]['title'],['Brief history and what an agent is','Under the hood: how agents work','AI does the work; humans decide','Scenario 1 and the Big Six always-on agents','Scenarios 2 to 5 in LahLah OPC, then use cases','Activity 1 · Your CEO assistant, Meta Muse'])
  timeline(D,'Topic 1 · Brief history','From Rules to Learning to Action',[
  ('Rule-Based AI','1950s–80s','People write every if-then rule by hand. MYCIN suggested antibiotics this way in the 1970s.'),
  ('Machine Learning','1990s–2000s','The computer finds the pattern in examples: spam filters, credit scoring.'),
@@ -312,7 +265,7 @@ def topic1(D,C,mark,acts=None):
  timeline(D,'Topic 1 · Brief history','2023 → 2026: Four Engineering Lenses',[
  ('Prompt Engineering','2023','Specify goal, audience and output.'),('Context Engineering','2024','Provide relevant facts and instructions.'),('Harness Engineering','2025','Connect tools, state and checks.'),('AI Agents','2026','Delegate outcomes and inspect results.')],foot='Course framing: overlapping priorities, not invention dates or exclusive eras.');tag(D,'MODEL','Trainer-requested teaching sequence; agent and context engineering literature')
  timeline(D,'Topic 1 · Deployment evolution','OpenClaw → Hermes → Hosted Personal Agents',[
- ('OpenClaw','Configurable harness','Local/server tools and channels.'),('Hermes Agent','Desktop + skills','Local workflow, memory and reusable procedures.'),('Hosted agents','Managed cloud','Muse, Dots, Gemini Spark, Grok Bot, Duet and Cue.'),('Your choice','Work + control','Access, oversight, cost and data boundaries.')],foot='A teaching progression in deployment choices, not corporate lineage or a claim one product replaced another.');tag(D,'ARCH','Official OpenClaw, Hermes, Meta, Google, Anthropic, SpaceXSI and OpenAI docs')
+ ('OpenClaw','Configurable harness','Local/server tools and channels.'),('Hermes Agent','Desktop + skills','Local workflow, memory and reusable procedures.'),('Hosted agents','Managed cloud','Muse, Dots, Duet, Gemini Spark, Grok Bot and Cue.'),('Your choice','Work + control','Access, oversight, cost and data boundaries.')],foot='A teaching progression in deployment choices, not corporate lineage or a claim one product replaced another.');tag(D,'ARCH','Official OpenClaw, Hermes, Meta, Google, Anthropic, SpaceXSI and OpenAI docs')
  agentsea(D)
  compare(D,'Topic 1 · Agents and agentic AI','Agentic AI Is the System. An Agent Does the Work.',
  ('Agentic AI','network',['Goal-directed planning, action and feedback.','May contain one agent or a coordinated team.','The harness controls access, state and execution.']),
@@ -328,11 +281,11 @@ def topic1(D,C,mark,acts=None):
  compare(D,'Topic 1 · Two collaboration modes','Personal Assistant or Digital Worker?',
  ('Personal assistant','calendar',['Organises YOUR day: email, schedule, travel.','Success: a source-checked brief and useful draft.','You decide priorities and approve commitments.']),
  ('Digital worker','briefcase',['Performs a BUSINESS role: analyst, coder, bookkeeper.','Success: verified work products and a review trail.','A named owner accepts the result and exceptions.']),tipt='These are work roles, not two different kinds of language model.');tag(D,'MODEL','IBM; BULDRR job-fit framing; course design')
- # Five collaboration scenarios (Scenario 2 is followed by a live WhatsApp try-it): from one person and one agent to agents working across companies.
+ # Five collaboration scenarios (each is followed by its activity): from one person and one agent to agents working across companies.
  mark('sc1')
  scenario(D,1,'One Human, One AI Agent','Your own chief of staff that never clocks off',
   'One person, one always-on agent. It works through your inbox and calendar overnight and has a brief, a clash and a draft waiting before you wake up.',
-  [('sparkles','Always-on personal assistants','Meta Muse, OpenAI Dots, Gemini Spark, Grok Bot, Claude Duet and Manus Cue: meet all six on the next slides.'),
+  [('sparkles','Always-on personal assistants','Meta Muse, OpenAI Dots, Claude Duet, Gemini Spark, Grok Bot and Manus Cue: meet all six on the next slides.'),
    ('phone','A morning brief on your phone','Your Hermes agent reads Gmail and sends an 8:00 inbox summary to Telegram before you open your laptop (Topic 2 setup lab).'),
    ('calendar','A guard on your calendar','It spots the double-booking before you say yes, like the weekend clash in the real chat on the right.')],
   'pattern1.jpg','p1-assistant-chat.png','Real example · names blurred',use='Personal assistant',
@@ -340,17 +293,17 @@ def topic1(D,C,mark,acts=None):
  big_six(D,mark)   # v3.14: the managed agents sit inside Scenario 1, before its activity
  acts['SC1']();mark('sc2')
  scenario(D,2,'Multiple Humans, One AI Agent','One chatbot answers every customer at once',
-  'Put one agent on the front line and every customer gets an answer, even at 2 am. It clears the routine questions and hands the tricky ones to a person.',
-  [('chat','A WhatsApp Business chatbot','Tertiary Infotech Academy answers course questions on one WhatsApp account. You try it on the next slide.'),
+  'Put one agent on the front line and everyone gets an answer, even at 2 am. Next, you play three Kopi Kaki people who all rely on Mia.',
+  [('chat','A WhatsApp Business chatbot','Tertiary Infotech Academy answers course questions from many learners on one WhatsApp account.'),
    ('users','Klarna’s AI assistant','2.3 million chats in its first month: two-thirds of Klarna’s customer service chats (Klarna, Feb 2024).'),
    ('inbox','A helpdesk bot in the team chat','Staff ask it too: an OpenClaw agent in the trainers’ group chat reassigns a course run and reports a blocker (right).')],
-  'pattern2.jpg','p2-group-chat.png','Real example · names blurred',use='Chatbot & customer service',
+  'pattern2.jpg','p2-group-chat.png','Real example · names and codes blurred',use='Chatbot & customer service',
   tipt='Give every chatbot an exit: when it cannot answer, it says so and passes the chat to a person.')
  tag(D,'CASE','https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/')
  acts['SC2']()
  mark('sc3')
  scenario(D,3,'One Human, Multiple AI Agents','One founder, a whole AI staff',
-  'You are the only human on the payroll. Specialist agents do the jobs a startup would hire for, in parallel, while you approve the hand-offs.',
+  'You are the only human on the payroll. Specialist agents do the jobs a startup would hire for, in parallel, while you approve the hand-offs. In a moment you open a company like this yourself.',
   [('users','A launch team in one group chat','Five named Hermes bots research and write the LinkedIn, Facebook and Instagram posts: Kopi Kaki in Activity 4.'),
    ('kanban','A video studio on a Kanban board','Five Hermes agents take your Day 2 video from research to script, voice-over, render and review.'),
    ('film','A YouTube channel with no staff','Six Hermes profiles run a channel from research to upload, shown on the right.')],
@@ -361,7 +314,7 @@ def topic1(D,C,mark,acts=None):
   'Many people, each building and running their own agents, all pointed at shared goals. This is where agents stop being a gadget and become part of the workforce.',
   [('hospital','Singapore public healthcare','80,000+ staff have built 12,000+ AgentSea agents and shared 300+ for colleagues to reuse.'),
    ('flask','Stanford’s virtual biotech','A research team directs 37,000 AI scientist agents across drug-discovery divisions.'),
-   ('org','Kopi Kaki in LahLah OPC','Four people and six AI agents on one org chart and one board. You staff it in the next 30 minutes.')],
+   ('org','Kopi Kaki in LahLah OPC','Three people, 16 AI agents, three teams. You hire the fourth person and put the teams to work next.')],
   'pattern4.jpg',tipt='Scale needs governance: named owners, permissions for each role and an audit trail.')
  acts['SC4']();mark('sc5')
  scenario(D,5,'Inter-Company Collaboration','Your agent negotiates with their agent',
@@ -370,6 +323,7 @@ def topic1(D,C,mark,acts=None):
    ('cart','Personal agents meeting business services','Meta Muse working with Singapore partners such as Grab and Singapore Airlines as they roll out.'),
    ('phone','Agents with their own identity','Manus Cue agents with their own email, phone and wallet, calling and paying outside businesses.')],
   'pattern5.jpg',tipt='Treat anything from another company’s agent as untrusted until a person verifies it.')
+ acts['SC5']()
  # Five business use cases (Genic Solutions, 30 Sep 2026); AI for Science and the humanoid task follow.
  mark('t1b')
  cases=[
@@ -395,18 +349,19 @@ MUSE_WONDER='https://about.fb.com/news/2026/10/introducing-muse-wonder-models/'
 DOTS_NEWS='https://openai.com/index/introducing-dots/'
 GROK47='https://spacexsi.com/news/grok-4-7'
 CLAUDE56='https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6'
+DUET_MODEL='https://claude.com/changelog/choose-claude-duet-model-on-more-plans'
 BIG6='Topic 1 · Scenario 1 · The Big Six'
 def big_six(D,mark):
- """Scenario 1's always-on agents, before its activity: comparison, guard-rails, one briefing slide each (facts read on the makers' pages, 27 Dec 2026)."""
+ """Scenario 1's always-on agents, before its activity: comparison, guard-rails, one briefing slide each (facts read on the makers' pages, 29 Dec 2026)."""
  mark('big6')
  big_six_compare(D)
  table(D,BIG6,'Before You Connect Anything: Who Asks First, Who Can Get In',
  ['Agent','What it checks with you','Who can use it today'],[
  ('Meta Muse','Asks before an email or a purchase; connectors can be read-only','Singapore since 27 Oct; free up to a usage limit'),
  ('OpenAI Dots','Permissions for each connection, your own rules, an Activity view','ChatGPT Plus, Pro and Business; on by default in Enterprise'),
+ ('Claude Duet','Asks before it buys or emails; some actions stay off-limits','Pro, Max, Ultra or Team; no waitlist since 10 Dec'),
  ('Gemini Spark','Asks you to confirm; you can take over its browser','Free in Singapore; 18+, personal Google Account'),
  ('Grok Bot','Auto Review and Ask first rules; your bots share one set of logins','Grok Premium, Super or Ultra; not Free or Plus'),
- ('Claude Duet','Asks before it buys or emails; some actions stay off-limits','Pro, Max, Ultra or Team; no waitlist since 10 Dec'),
  ('Manus Cue','Permissions for each agent, a wallet budget, review points','Early access; free with an invite code')],colw=[1.7,5.7,4.7],size=13,sub='Same always-on idea, different guard-rails. One briefing slide per agent follows, with its official source.',tipt='No universal winner. Check your own account, country and approval settings before you hand over an inbox.');tag(D,'MODEL',' ; '.join([MUSE_PLANS,DOTS_MORE,SPARK,GROK_FAQ,DUET_OPEN,CUE]))
  brief(D,'Meta Muse','Meta · free in Singapore up to a usage limit · you join it in the activity after these briefings',[
   ('check','Does the work','Manages email, coordinates schedules and turns long-term goals into action plans.'),
@@ -420,7 +375,7 @@ def big_six(D,mark):
    ('Approvals','Keep read-only where offered; approve every send or invite.')],
   'Shortcut: ask “Connect my Gmail”. Paid plans (US$20 and US$100 a month) only raise the limits, and are still a limited test.',
   [('Meta Newsroom: Muse in SG · click',NEWS),('Meta Help: Connectors · click',METAHELP),('Meta Help: plans · click',MUSE_PLANS),('Muse Network · click',MUSE_NET),('YouTube: 10 ways to use Muse',MUSE_VIDEO)],logo='logo-muse.png',video=(MUSE_VIDEO,'video-muse.jpg'),step=2.44)
- brief(D,'OpenAI Dots','OpenAI · on ChatGPT Plus, Pro and Business since December 2026 · you set one up in Activity 1B',[
+ brief(D,'OpenAI Dots','OpenAI · on ChatGPT Plus, Pro and Business since December 2026',[
   ('target','Ongoing responsibilities','Give one dot several long-running jobs instead of one-off chats.'),
   ('server','Its own cloud computer','Works in its own browser; optionally on your computer while the ChatGPT app is open.'),
   ('puzzle','4,000+ apps through plugins','Email, calendar and files; talk to it in ChatGPT, Slack, Teams or by voice.'),
@@ -432,6 +387,18 @@ def big_six(D,mark):
    ('Assign work','Describe an ongoing responsibility, its sources and your decisions.')],
   'A messaging channel does not grant inbox access. Ending a chat does not stop assigned work: check Activity.',
   [('OpenAI: Dots for more people · click',DOTS_MORE),('ChatGPT Learn: Get started with your dot · click',DOTS),('YouTube: Set up your first dot (Short) · click',DOTS_VIDEO)],logo='logo-dots.png',video=(DOTS_VIDEO,'video-dots.jpg'),step=4.0)
+ brief(D,'Claude Duet','Anthropic · open to Pro, Max, Ultra and Team since 10 Dec 2026, no waitlist · reference route',[
+  ('calendar','Morning brief, then watching','A daily brief, then checks every few hours; messages you only when something needs you.'),
+  ('server','Works while you are away','Its own cloud browser, which you can take over; finished work waits in the Make tab.'),
+  ('puzzle','15,000+ connectors and plugins','Gmail, Slack, QuickBooks, Stripe, HubSpot, Docusign, Canva, Shopify and more.'),
+  ('shield','You approve actions','Asks before it buys or emails; some actions stay off-limits even with your approval.')],
+  [('Check your plan','Pro, Max, Ultra or Team; not in the UK, Switzerland or EEA.'),
+   ('Open it','claude.ai/duet, or the iPhone, Android or Mac app.'),
+   ('Carry context','Memory, skills and apps carry over from your Claude account.'),
+   ('Connect apps','Add Gmail, Calendar, Slack or others.'),
+   ('Set the brief','What to watch and how often. Pick its model in Settings.')],
+  'Reference route, not assessed. Its background checks count towards your plan limits.',
+  [('Claude Help: Get started with Duet · click',DUET_HELP),('Anthropic: The waitlist is lifted · click',DUET_OPEN),('YouTube: a creator’s Short on Duet · click',DUET_VIDEO)],logo='logo-duet.png',video=(DUET_VIDEO,'video-duet.jpg'),step=4.0)
  brief(D,'Gemini Spark','Google · the button now says Task, because Google renamed Spark “Tasks in Gemini” · free in Singapore',[
   ('clock','Runs on your timetable','Do it once, repeat it on a schedule, or start when an email arrives; up to 15 tasks at once.'),
   ('mail','At home in Google apps','Gmail, Calendar, Drive, Docs and Keep, plus skills for jobs you repeat.'),
@@ -456,18 +423,6 @@ def big_six(D,mark):
    ('Verify','Both show under Installed; “Added” is not signed in, so fix “Needs auth”.')],
   'You never choose its model: Grok Bot picks one for each task. Its @mail.grokbot.com inbox is not your Gmail.',
   [('Grok docs: computer and apps · click',GROK),('Grok docs: how Grok Bot works · click',GROK_HOW),('YouTube: 3 steps to set up Grok Bot (Short) · click',GROK_VIDEO)],logo='logo-grok.png',video=(GROK_VIDEO,'video-grok.jpg'),step=4.0)
- brief(D,'Claude Duet','Anthropic · open to Pro, Max, Ultra and Team since 10 Dec 2026, no waitlist · reference route',[
-  ('calendar','Morning brief, then watching','A daily brief, then checks every few hours; messages you only when something needs you.'),
-  ('server','Works while you are away','Its own cloud browser, which you can take over; finished work waits in the Make tab.'),
-  ('puzzle','15,000+ connectors and plugins','Gmail, Slack, QuickBooks, Stripe, HubSpot, Docusign, Canva, Shopify and more.'),
-  ('shield','You approve actions','Asks before it buys or emails; some actions stay off-limits even with your approval.')],
-  [('Check your plan','Pro, Max, Ultra or Team; not in the UK, Switzerland or EEA.'),
-   ('Open it','claude.ai/duet, or the iPhone, Android or Mac app.'),
-   ('Carry context','Memory, skills and apps carry over from your Claude account.'),
-   ('Connect apps','Add Gmail, Calendar, Slack or others.'),
-   ('Set the brief','Tell it what to watch and how often; follow the work in the Tasks tab.')],
-  'Reference route, not assessed. Its background checks count towards your plan limits.',
-  [('Claude Help: Get started with Duet · click',DUET_HELP),('Anthropic: The waitlist is lifted · click',DUET_OPEN),('YouTube: Claude Duet is here (Short) · click',DUET_VIDEO)],logo='logo-duet.png',video=(DUET_VIDEO,'video-duet.jpg'),step=4.0)
  brief(D,'Manus Cue','Manus · early access since 28 Sep 2026 · free with an invite code · reference route',[
   ('user','Agent identity','Each agent has its own email address, phone number, wallet and computer.'),
   ('phone','Calls, messages, payments','Takes forwarded calls, emails from its own address and pays within the budget you set.'),
@@ -482,19 +437,19 @@ def big_six(D,mark):
   [('Cue by Manus: cue.im · click',CUE),('YouTube: Meet Manus Cue (Short) · click',CUE_VIDEO)],logo='logo-cue.png',video=(CUE_VIDEO,'video-cue.jpg'),step=4.2)
 
 def big_six_compare(D):
- """The Big Six side by side: maker, the model inside, what to hand it, single or multi-agent and pricing (v3.14, read on the makers' pages 27 Dec 2026)."""
+ """The Big Six side by side: maker, the model inside, what to hand it, single or multi-agent and pricing (v3.14; order and Duet's model updated v3.16, read on the makers' pages 29 Dec 2026)."""
  s=D.new(dark=True);header(D,s,BIG6,'Same Always-On Idea, Six Different Brains',
   'The model decides how it thinks; the use case decides whether it fits your job. Pick by the job, then check who can get it.')
  six=[('logo-muse.png','Meta Muse','Meta','Muse Spark','plus helpers trained with Muse Wonder',
         'Personal email, schedules and goals; errands with Grab, Shopee and SIA as partners roll out',('Single agent','can talk to a friend’s Muse'),('Free','up to a usage limit')),
        ('logo-dots.png','OpenAI Dots','OpenAI','GPT-6 Astra','plus GPT-6.1 Terra since 3 Nov',
         'Ongoing goals inside ChatGPT, Slack and Teams; hands code to Codex',('Single agent','teams of dots planned'),('Paid','ChatGPT Plus, Pro, Business')),
+       ('logo-duet.png','Claude Duet','Anthropic','You choose it','in Settings, e.g. Opus 5.6',
+        'A morning brief, business inbox, invoices and follow-ups; asks before it buys or emails',('Not stated','by Anthropic'),('Paid','Pro, Max, Ultra, Team')),
        ('logo-spark.png','Gemini Spark','Google','Gemini Helium','Neon on Pro, Carbon on Ultra',
         'Gmail, Calendar and Docs jobs on a schedule, or when an email arrives',('Single agent','up to 15 tasks at once'),('Free','in Singapore, age 18+')),
        ('logo-grok.png','Grok Bot','SpaceXSI (was xAI)','No fixed model','it picks one for each task',
         'A team of named bots (Research, Sales, Ops) on one shared cloud computer',('Multi-agent','a lead bot runs the others'),('Paid','US$30, 100 or 200 a month')),
-       ('logo-duet.png','Claude Duet','Anthropic','Claude Opus 5.5','Opus 5.6, Sonnet 5.6 rolling out',
-        'A morning brief, business inbox, invoices and follow-ups; asks before it buys or emails',('Not stated','by Anthropic'),('Paid','Pro, Max, Ultra, Team')),
        ('logo-cue.png','Manus Cue','Manus','Not published','runs on the Manus 2.0 harness',
         'Agents with their own email, phone and wallet: calls, bookings, capped payments',('Multi-agent','one group chat, one goal'),('Free for now','with an invite code'))]
  w=1.96;gap=.068
@@ -515,8 +470,8 @@ def big_six_compare(D):
   text(s,x+.12,5.92,w-.2,.22,'PRICING',9,ACC,bold=True,autofit=False)
   text(s,x+.12,6.11,w-.2,.3,acc[0],13,TEAL if acc[0].startswith('Free') else WHITE,bold=True,font=SERIF,minpt=10)
   text(s,x+.12,6.38,w-.2,.24,acc[1],9.5,SOFT,minpt=9)
- text(s,.6,6.72,12.1,.24,'Models and prices read on the makers’ own pages, 27 Dec 2026; they change without notice. Gemini Spark is now called Tasks in Gemini.',9.5,SOFT,autofit=False)
- tag(D,'EVIDENCE',' ; '.join([MUSE_SPARK,MUSE_WONDER,MUSE_PLANS,DOTS_NEWS,DOTS_MORE,SPARK_MODELS,SPARK_FREE,GROK_FAQ,GROK_PRICE,GROK47,DUET_OPEN,CLAUDE56,MANUS]))
+ text(s,.6,6.72,12.1,.24,'Read on the makers’ own pages, 29 Dec 2026; they change without notice. Duet’s model choice opened to more plans on 21 Dec. Gemini Spark is now called Tasks in Gemini.',9.5,SOFT,autofit=False)
+ tag(D,'EVIDENCE',' ; '.join([MUSE_SPARK,MUSE_WONDER,MUSE_PLANS,DOTS_NEWS,DOTS_MORE,SPARK_MODELS,SPARK_FREE,GROK_FAQ,GROK_PRICE,GROK47,DUET_OPEN,DUET_MODEL,CLAUDE56,MANUS]))
 
 def agent_components(D,kick):
  """What makes an AI agent (moved from Topic 1 to open Topic 2 in v3.6, trainer order)."""

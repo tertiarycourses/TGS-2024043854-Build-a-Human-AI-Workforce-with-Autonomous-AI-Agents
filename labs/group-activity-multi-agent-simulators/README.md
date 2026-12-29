@@ -102,7 +102,7 @@ As a group, write notes.md: the coordinator, the specialists, who worked in para
 One speaker per group: what the team did, the riskiest hand-off you saw, and the guard you would add.
 
 ### 8. Vote in the live poll (5 min)
-Scan the QR code on the poll slide with your phone: will humans and AI agents work as one team in your workplace by 2027? Vote, then tell the person beside you why.
+Scan the QR code on the poll slide with your phone: will humans and AI agents work as one team in your workplace by the end of 2027? Vote, then tell the person beside you why.
 
 ## Verification / checkpoint
 - [ ] Your group's simulator ran to the approval step

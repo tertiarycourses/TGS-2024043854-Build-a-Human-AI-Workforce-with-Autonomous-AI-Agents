@@ -1,0 +1,14 @@
+SCENARIO 3 ACTIVITY — Set Up Your Own One-Person Company in LahLah OPC and Present It
+Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
+========================================================================
+
+[1] PROMPT — G · Open your own company (4 min)  (paste into: LahLah OPC → Company Profile → About the business)
+------------------------------------------------------------------------
+We help [who] in [where] with [what]. Our first product is [product] at SGD [price]. All details are made up for this course.
+
+[2] PROMPT — I · PP Task 1 evidence: one screenshot, one description (4 min)  (paste into: your own notes (fill in the brackets yourself))
+------------------------------------------------------------------------
+My company is [name]. We help [who] with [what], and customers pay [how much, for what].
+I am the only human. I decide [your two or three decisions].
+[Agent name], my chief of staff, [job]. [Agent name] [job]. [Agent name] [job]. (One line for every box on your chart.)
+The one job I will never hand to an agent is [job], because [reason].
