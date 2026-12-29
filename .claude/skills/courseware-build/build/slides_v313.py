@@ -185,13 +185,14 @@ def sc4(D, L, pb, link, mark):
     t = text(s, 8.05, 2.5, 4.5, 0.28, "PROMPT  ·  click to copy", 10, "7FB8B6", bold=True, autofit=False); t.click_action.hyperlink.address = link(L)
     text(s, 8.05, 2.82, 4.45, 2.05, st["prompt"], 12.5, "F1EDE4", font=MONO, minpt=9, cw=0.62, lh=1.12)
     text(s, 7.85, 5.1, 4.85, 0.34, "Now catch the mistake", 16, ACC_D, bold=True, font=SERIF, autofit=False)
-    text(s, 7.85, 5.46, 4.85, 1.05, "In our run Mei offered SHIOK20 at the 27 February pop-up. The code works only in the app, from 1 to 14 March. Fluent, cheerful and wrong. What does yours say?", 12.5, MUTED, minpt=10)
+    text(s, 7.85, 5.46, 4.85, 1.05, "In our run Mei offered SHIOK20 at the Saturday pop-up. The code works only in the app, from 1 to 14 February. Fluent, cheerful and wrong. What does yours say?", 12.5, MUTED, minpt=10)
     tip(D, s, "Click Agree when the app says agents send your task to a model provider. Answer cut off at the right? Maximise the window or scroll sideways.", y=6.6)
     pb(s, L)
     s.notes_slide.notes_text_frame.text = (
         "Screenshot: LahLah OPC 4.1.0 for Windows, 26 Dec 2026, running the course team file with a local open model in place of openrouter/free, so wording and speed will differ in class. "
         "Atlas made hand-offs to Nova, Forge and Mei and answered once; six model calls. Version 4.2.0 does not wrap long answers inside the window. "
-        "Teaching point: the promo error is real output. A person who knows the offer catches it in five seconds.")
+        "Teaching point: the promo error is real output. A person who knows the offer catches it in five seconds. "
+        "The screenshot was taken before the Kopi Kaki launch moved to 1 Feb 2027, so it shows the pop-up on 27 February 2027; the prompt on this slide says 30 January 2027, and your run will use the dates in the team file.")
     # 5 · one board, two kinds of worker
     s = D.new(); header(D, s, kick, "One Board, Two Kinds of Worker",
                         "Give Mei the writing and Wei Ling the tasting. The agent starts at once; the person’s card waits for a person.")
@@ -206,7 +207,8 @@ def sc4(D, L, pb, link, mark):
     pb(s, L)
     s.notes_slide.notes_text_frame.text = (
         "Work → Kanban. Paste a card, choose Assign to, click Add card. Always assign a name: on 26 Dec 2026, version 4.1.0 marked unassigned cards Blocked after triage in both of our tries. "
-        "The two starting cards, for Wei Ling and Arif, come with the team file.")
+        "The two starting cards, for Wei Ling and Arif, come with the team file. "
+        "The Review card screenshot was taken before the launch moved to 1 Feb 2027, so its welcome message says 1 March 2027; yours will say 1 February 2027.")
     # 6 · agent to agent + take it home
     s = D.new(); header(D, s, kick, "Mei Asks Echo Before She Writes a Word",
                         "Work → A2A → Goes to: Mei. No coordinator this time: one agent messages another, reads the reply, then does the job.")
@@ -220,6 +222,8 @@ def sc4(D, L, pb, link, mark):
     text(s, 8.0, 5.5, 4.7, 0.34, "Which way would your team work?", 16, INK, bold=True, font=SERIF, autofit=False)
     text(s, 8.0, 5.86, 4.7, 0.65, "Through a boss, on a board, or straight to each other. Pick one for a job you did last week.", 12.5, MUTED, minpt=10)
     pb(s, L)
+    s.notes_slide.notes_text_frame.text = (
+        "The screenshot was taken before the Kopi Kaki launch moved to 1 Feb 2027, so it says 1 March 2027 and 1 to 14 March; the prompt on this slide says 1 February 2027, and your run will use the dates in the team file.")
 
 
 # ====================================================================== Where this is heading · four animated visuals (owner, 27 Dec 2026)

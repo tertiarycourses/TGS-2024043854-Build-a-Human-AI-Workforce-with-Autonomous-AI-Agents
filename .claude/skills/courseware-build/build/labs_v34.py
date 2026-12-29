@@ -26,7 +26,7 @@ F = dict(
 SOURCES = []   # (title, url) — filled with the verified official sources
 
 STORY = ("You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on "
-         "1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take "
+         "1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take "
          "app pre-orders. Your team is two baristas — and the AI agents you set up in this course.")
 
 def lab(**k):
@@ -68,7 +68,7 @@ def act2():
  short="Website · single agent", minutes=45, paradigm="Single agent + installed UX skills",
  hook="A startup without a website does not exist. Ask Mia to install two UX skills from skills.sh, then let her design, build and test your one-page site in 45 minutes.",
  scenario=STORY + " Customers who taste the cold brew at a pop-up search for you that evening — and find nothing. You need a one-page site "
-          "before the flagship opens: hero, menu, the 1 Mar launch, pop-up locations and an app pre-order button. You have no designer, so you "
+          "before the flagship opens: hero, menu, the 1 Feb launch, pop-up locations and an app pre-order button. You have no designer, so you "
           "install design skills and brief Mia like an agency.",
  objective="Install third-party UX skills after reviewing their source, use them to brief a single agent, and judge the result against the brand guide (LO2).",
  deliverables=["outputs/website/index.html — responsive one-page Kopi Kaki site (hero, menu, launch, pop-ups, pre-order CTA)",

@@ -8,7 +8,7 @@
 Design a multi-agent team of named bots with clear roles, coordinate them in a group chat with a human approval step, and compare its output and effort with a single agent (LO2).
 
 ## The business scenario
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Two weeks to launch. LinkedIn needs a founder story for investors and corporate catering buyers, Facebook needs the neighbourhood and the pop-up dates, Instagram needs a scroll-stopping image. One agent writing all three sounds the same everywhere, so you ask Mia to hire a team of bots for you, the same way she hires the video team in Activity 5: each specialist owns one platform, they talk in one group chat, and you approve every post before anything goes public.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Two weeks to launch. LinkedIn needs a founder story for investors and corporate catering buyers, Facebook needs the neighbourhood and the pop-up dates, Instagram needs a scroll-stopping image. One agent writing all three sounds the same everywhere, so you ask Mia to hire a team of bots for you, the same way she hires the video team in Activity 5: each specialist owns one platform, they talk in one group chat, and you approve every post before anything goes public.
 
 ## You will deliver
 - Five bots hired by Mia from one prompt, each with its role file as SOUL.md: Rafi (researcher), Lin (LinkedIn), Farah (Facebook), Ivy (Instagram), Pixel (images)
@@ -76,7 +76,7 @@ Hire my social media team as five bots and put them in one group chat. Workspace
 1. Create these five bots (Hermes profiles) by cloning your settings. Give each the name, title and description shown, and use its role file as its SOUL.md:
 - Rafi · Market Researcher · Finds launch angles, audience insights and facts for Kopi Kaki posts; cites the source file for every fact. (role file souls/rafi.SOUL.md)
 - Lin · LinkedIn Writer · Writes the founder's LinkedIn post: story, one proof point, call to action; professional Singapore English. (role file souls/lin.SOUL.md)
-- Farah · Facebook Writer · Writes the neighbourhood Facebook post: pop-up dates, the 1 Mar opening, friendly kopitiam voice. (role file souls/farah.SOUL.md)
+- Farah · Facebook Writer · Writes the neighbourhood Facebook post: pop-up dates, the 1 Feb opening, friendly kopitiam voice. (role file souls/farah.SOUL.md)
 - Ivy · Instagram Writer · Writes the Instagram hook, caption and hashtags, plus a one-line image brief. (role file souls/ivy.SOUL.md)
 - Pixel · Image Creator · Makes one on-brand 1080x1350 image per post and the review gallery that shows every post as it will look. (role file souls/pixel.SOUL.md)
 2. Create a group chat called 'Kopi Social Team' with all five bots.
@@ -103,7 +103,7 @@ One message briefs the whole team. Rafi researches first; the three writers star
 **Prompt** — paste into *Hermes Desktop → Kopi Social Team (group chat)*:
 
 ```text
-Team, we launch the Gula Melaka Cold Brew on 1 Mar 2027. Work in Desktop/kopi-kaki and follow AGENTS.md, brand-guide.md and compliance-rules.md.
+Team, we launch the Gula Melaka Cold Brew on 1 Feb 2027. Work in Desktop/kopi-kaki and follow AGENTS.md, brand-guide.md and compliance-rules.md.
 @rafi research first: write outputs/social/research.md with 3 launch angles, the top 3 things tasters loved (with review IDs) and 5 approved facts with their source file. Then hand off to @lin @farah @ivy.
 @lin write outputs/social/linkedin.md, @farah write outputs/social/facebook.md, @ivy write outputs/social/instagram.md — each from research.md and your own role file.
 Never post anything. If you are unsure about a fact, ask me with @user.
@@ -123,7 +123,7 @@ Pixel makes one image per post with the small image tool in your folder and buil
 ✓ **Expected:** gallery.html opens: three platform cards, each with its image, copy and hashtags.
 
 ### 6. Review like the founder: APPROVE, EDIT or REJECT (8 min)
-Check every post against brand-guide.md and compliance-rules.md: price SGD 6.80, launch 1 Mar 2027, SHIOK20 terms if the code appears, no health or halal claims, no competitor bashing. Send one post back with a concrete edit.
+Check every post against brand-guide.md and compliance-rules.md: price SGD 6.80, launch 1 Feb 2027, SHIOK20 terms if the code appears, no health or halal claims, no competitor bashing. Send one post back with a concrete edit.
 
 **Prompt** — paste into *Hermes Desktop → Kopi Social Team*:
 

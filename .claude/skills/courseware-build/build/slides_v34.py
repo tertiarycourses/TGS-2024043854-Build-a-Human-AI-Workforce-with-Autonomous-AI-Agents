@@ -106,7 +106,7 @@ def social_team(D):
                         'Give each bot a name you will remember and a role it cannot misread. They share one group chat; you have the final word.')
     team = [('search', 'Rafi', 'Market Researcher', 'Angles and facts, each with its source file. Goes first.'),
             ('linkedin', 'Lin', 'LinkedIn Writer', 'The founder story for investors and catering buyers.'),
-            ('users', 'Farah', 'Facebook Writer', 'Neighbours, pop-up dates and the 1 Mar opening.'),
+            ('users', 'Farah', 'Facebook Writer', 'Neighbours, pop-up dates and the 1 Feb opening.'),
             ('image', 'Ivy', 'Instagram Writer', 'The scroll-stopping hook, caption and hashtags.'),
             ('sparkles', 'Pixel', 'Image Creator', 'One on-brand image per post and the review gallery.'),
             ('user', 'You', 'Founder · @user', 'APPROVE, EDIT or REJECT every post. Nothing goes out without you.')]
@@ -202,7 +202,7 @@ def video_result(D):
     s.notes_slide.notes_text_frame.text = (
         'Both clips are embedded MP4s: in Slide Show, click a clip to play it and click again to pause; no internet needed. A PDF shows only the poster. '
         'Clip 1 (10 s) is the product hero shot; clip 2 (20 s) is the step-by-step explainer with an AI voice-over. Both were rendered before the launch '
-        'moved, so they still say "from 1 Dec 2026": the launch is now 1 March 2027. Point this out: it is exactly the kind of fact the reviewer must catch before approving.')
+        'moved, so they still say "from 1 Dec 2026": the launch is now 1 February 2027. Point this out: it is exactly the kind of fact the reviewer must catch before approving.')
     tag(D, 'VIDEO', 'Trainer run of Activity 5: Kopi Kaki clips supplied 10 Dec 2026 ; ' + HF)
 
 def activity4_team(D):
@@ -211,12 +211,12 @@ def activity4_team(D):
                                  'The trainer’s run: the same launch facts, a different voice for each audience, and every post approved before anything goes out.')
     picture(s, desk('social-posts-approved'), .6, 2.3, maxw=4.4, maxh=4.05)
     _numbered(s, 5.4, 2.35, 7.3, [
-        ('in', 'LinkedIn · Lin, the founder story', 'Why you started, what seven tasters asked for, the 1 Mar flagship. 145 words against a 150 limit, three hashtags, no promo code.'),
+        ('in', 'LinkedIn · Lin, the founder story', 'Why you started, what seven tasters asked for, the 1 Feb flagship. 145 words against a 150 limit, three hashtags, no promo code.'),
         ('f', 'Facebook · Farah, edited then re-approved', 'Your EDIT put the Raffles Place pop-up dates in the first line and cut 95 words to 76. The gallery keeps v1 so you can compare.'),
         ('ig', 'Instagram · Ivy, the scroll-stopper', '“12 hours in the making. Gone in a few sips.” SHIOK20 with its terms, five hashtags, and an image brief handed to Pixel.')],
         step=1.32, dark=True, size=12.5)
     tip(D, s, 'The green chips are the rules in compliance-rules.md (C1 no health claims, C4 no halal claim …). A tick means the post passed that check.', y=6.45, label='CHECKS')
-    tag(D, 'SCREENSHOT', 'Trainer run of Activity 4: outputs/social/gallery.html, Nov 2026')
+    tag(D, 'SCREENSHOT', 'Trainer run of Activity 4: outputs/social/gallery.html, Nov 2026. The screenshot was taken before the Kopi Kaki launch moved to 1 Feb 2027, so the image still shows the earlier dates (opening 1 Dec 2026, November pop-ups); the text on the slide and in the labs uses the current dates.')
 
 def video_team(D):
     s = D.new(); header(D, s, 'Topic 3 · Activity 5', 'Your Production Line: Five Agents, Two Human Gates',
@@ -332,7 +332,7 @@ def bonus(D, C, mark):
                         'Agents → Ava → Instructions → AGENTS.md. These instructions steer every decision she makes.')
     card(s, .6, 2.35, 7.7, 4.4, fill=K.CODEBG)
     text(s, .85, 2.5, 7.3, 4.15, 'You are Ava, CEO of Kopi Kaki Co., a Singapore kopi startup run as a one-person company:\nthe founder is the Board and the only human.\n\n'
-         'Mission: launch the Gula Melaka Cold Brew on 1 Mar 2027.\n\n- You do not do the marketing work. You hire and manage.\n- First hire: a Chief of Staff who runs the marketing team.\n'
+         'Mission: launch the Gula Melaka Cold Brew on 1 Feb 2027.\n\n- You do not do the marketing work. You hire and manage.\n- First hire: a Chief of Staff who runs the marketing team.\n'
          '- Every hire: mandate, reporting line, budget, Board approval.\n- Every public item: independent reviewer, then the Board.\n- Report weekly: progress, spend, risks, decisions.',
          12.5, 'F1EDE4', font=K.MONO, minpt=9, cw=.62, lh=1.12)
     for i, (ic, t, d) in enumerate([('briefcase', 'Role: CEO', 'Paperclip has no Role field: ask Mia to set it'), ('file', 'Source files', 'Upload brand guide, brief, compliance rules'),
@@ -505,7 +505,7 @@ def framework(D):
     s = D.new(dark=True); header(D, s, 'Topic 3 · Task decomposition', 'Five Questions Before Any Agent Starts Work',
                                  'The 5-step decomposition framework. Ask the questions in order: your answers become the prompt that builds the team.')
     from pptx.enum.shapes import MSO_SHAPE as _S
-    steps = [(ACC, 'user', 'Understand the primary objective', 'What is the user actually asking for?', 'A 20-second cold brew launch video you can post on 1 Mar.'),
+    steps = [(ACC, 'user', 'Understand the primary objective', 'What is the user actually asking for?', 'A 20-second cold brew launch video you can post on 1 Feb.'),
              (TEAL, 'search', 'Identify independent subtasks', 'Which parts can be separated cleanly?', 'Research, script, voice-over, render and review.'),
              (PLUM, 'users', 'Assign specialisation', 'Which subagent suits each task best?', 'Researcher, scriptwriter, voice-over, producer, reviewer.'),
              (OLIVE, 'file', 'Define expected outputs', 'What should each subagent return?', 'research.md · script.md · narration · MP4 · review notes.'),

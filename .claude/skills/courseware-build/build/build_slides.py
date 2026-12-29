@@ -161,7 +161,7 @@ cards(D, "Assessment", "Briefing for Assessment", [
 
 cards(D, "Assessment", "Assessment & Funding", [   # v3.11: tiles, not a bullet wall (QA)
     ("Written Assessment", "Short-answer questions (SAQ): 1 hour, open book.", "clipboard"),
-    ("Practical Performance", "Three tasks plus written analysis: 1 hour, open book. Evidence: screenshots from Activities 1, 3 and 5.", "pen"),
+    ("Practical Performance", "Three tasks plus written analysis: 1 hour, open book. Evidence: screenshots from Scenario 4, Activity 3 and Activity 5.", "pen"),
     ("Day 2 · from 4:30 PM", "Open book: slides, Learner Guide and approved materials. An appeal process is available.", "clock"),
     ("75% attendance", "Counted from the SSG digital attendance records.", "phone"),
     ("Assessed Competent", "Pass both components: the WA and the PP.", "check"),
@@ -183,9 +183,9 @@ def meet_kopi(kick):
     """The course company, introduced at the start of Activity 1 (its meetings drive the Lab 1 schedule check)."""
     s = D.new(dark=True); header(D, s, kick + " · Your company", "Meet Kopi Kaki Co.",
                                  "You are the founder-CEO of this fictional Singapore kopi startup. Agents help you start it, from this activity to Day 2. All data is synthetic.")
-    facts = [("store", "A startup, founded by you", "Heritage kopi, modern craft. Flagship in Tiong Bahru opens 1 Mar 2027; pop-ups and app pre-orders until then."),
-             ("coffee", "Launch: Gula Melaka Cold Brew", "SGD 6.80 · 1 Mar 2027 · code SHIOK20 (20% off first app order, 1–14 Mar)."),
-             ("target", "Campaign #ShiokColdBrew", "15 Feb – 14 Mar · SGD 15,000 · 2,500 pre-orders · 8% engagement · 40k views."),
+    facts = [("store", "A startup, founded by you", "Heritage kopi, modern craft. Flagship in Tiong Bahru opens 1 Feb 2027; pop-ups and app pre-orders until then."),
+             ("coffee", "Launch: Gula Melaka Cold Brew", "SGD 6.80 · 1 Feb 2027 · code SHIOK20 (20% off first app order, 1–14 Feb)."),
+             ("target", "Campaign #ShiokColdBrew", "15 Jan – 14 Feb · SGD 15,000 · 2,500 pre-orders · 8% engagement · 40k views."),
              ("shield", "Rules that matter", "No health or halal claims · no competitor bashing · human APPROVE before anything is public.")]
     for i, (ic, t, d) in enumerate(facts):
         r, c = divmod(i, 2); x = 0.6 + c * 6.15; y = 2.55 + r * 2.05

@@ -11,8 +11,8 @@ Plan, Learner Guide, labs/ folder, lab PDFs and the Lab Prompts page.
 TITLE        = "Build a Human-AI Workforce with Autonomous AI Agents"
 SHORT_TITLE  = "Human-AI Workforce with Autonomous AI Agents"   # used in output filenames
 COURSE_CODE  = "TGS-2024043854"
-VERSION      = "v3.14"
-VERSION_DATE = "27 December 2026"
+VERSION      = "v3.15"
+VERSION_DATE = "29 December 2026"
 ORG          = "Tertiary Infotech Academy Pte Ltd"
 UEN          = "UEN: 201200696W"
 TRAINER      = "Dr. Alfred Ang"
@@ -28,7 +28,7 @@ VOTE_RESULTS = "https://alfredang.github.io/livepoll/?results=" + VOTE_CODE
 VOTE_Q1      = "Which micro-drama has the better story, in terms of hooks, escalation and twists?"
 VOTE_Q2      = "Which micro-drama has the better video quality, with consistent characters and voice-over?"
 COURSE_URL   = "https://www.tertiarycourses.com.sg/wsq-build-a-human-ai-workforce-with-autonomous-ai-agents.html"
-SCENARIO     = "Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Mar 2027 (#ShiokColdBrew)"
+SCENARIO     = "Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Feb 2027 (#ShiokColdBrew)"
 
 # ------------------------------------------------------------------ outcomes (from the Course Proposal / TSC ICT-TEM-4034-1.1)
 LEARNING_OUTCOMES = [

@@ -1,6 +1,6 @@
 # Labs — Build a Human-AI Workforce with Autonomous AI Agents
 
-**The story:** you are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup opening its Tiong Bahru flagship on 1 Mar 2027. AI agents help you start it — three mandatory topics, four short scenario activities, a group activity on three multi-agent simulators and one bonus topic (a micro-drama with Meta Muse), one workspace (a `kopi-kaki` folder on your Desktop).
+**The story:** you are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup opening its Tiong Bahru flagship on 1 Feb 2027. AI agents help you start it — three mandatory topics, four short scenario activities, a group activity on three multi-agent simulators and one bonus topic (a micro-drama with Meta Muse), one workspace (a `kopi-kaki` folder on your Desktop).
 
 **Copy-ready prompts:** open the [Lab Prompts page](../prompts/index.html) (also online on the course GitHub Page) — pick a lab, click **Copy**. The LahLah OPC set-up also has [a page of its own](../prompts/lahlah-opc.html).
 

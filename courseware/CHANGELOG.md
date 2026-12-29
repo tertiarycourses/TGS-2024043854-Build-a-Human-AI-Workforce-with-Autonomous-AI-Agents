@@ -1,5 +1,15 @@
 # Courseware change history
 
+## v3.15 — 29 December 2026
+
+- **The Kopi Kaki launch moves from 1 March 2027 to 1 February 2027** (owner request) in every slide, lab sheet, lab data file (AGENTS.md, campaign-brief.md, product-catalogue.csv, compliance-rules, SOUL files, tasks, website brief), prompt, the prompts pages, the LahLah OPC team file (`kopi-kaki-workforce.json`), the Learner Guide (DOCX, PDF and Markdown mirror), the Lesson Plan and the README.
+- **The dates that hang on it move one month earlier:** campaign window 15 Jan to 14 Feb 2027 (was 15 Feb to 14 Mar); app pre-orders from 15 Jan, with the pre-order target window 15 to 31 Jan (was 15 to 28 Feb); SHIOK20 valid 1 to 14 Feb 2027 (was 1 to 14 Mar); timeline teaser 15 to 21 Jan, pre-order push 22 to 31 Jan, launch 1 to 7 Feb, sustain 8 to 14 Feb; campaign brief "Prepared" 1 Jan 2027 (was 1 Feb); the 2,500 pre-orders goal is due by 31 Jan 2027; sample sales and content-calendar weeks start 15 and 22 Jan.
+- **The Saturday pop-up in the LahLah OPC hub-and-spoke activity is now 30 January 2027** (was 27 February, a Saturday before the launch). It is still before the launch and before SHIOK20 starts, so the "catch the wrong offer" teaching moment is unchanged.
+- **Left as they were:** the trainer's two Kopi Kaki clips ("from 1 Dec 2026", the speaker notes say so), the LahLah OPC screenshots of the hub-and-spoke run, the Review card and the agent-to-agent run (taken with the old dates; the speaker notes, the lab sheet captions and the Learner Guide captions say so), the "Pass ends 31 Mar 2027" Agent ID card (not tied to the campaign), the New Year 2027 video, class and version dates.
+- Assessment papers, answer keys, FG v20 and AP v20 are untouched (the PP v9 key, its copy in the AP appendix, and the FG and AP revision notes still say 1 March 2027; owner decision).
+- **Assessment slide (slide 17) fixed:** the Practical Performance evidence reads Scenario 4, Activity 3 and Activity 5 (it still said Activities 1, 3 and 5 after PP v9). Speaker notes on the trainer's Activity 2 website and Activity 4 gallery screenshots say they show the earlier dates.
+- 193 slides, LU hours unchanged.
+
 ## v3.14 — 27 December 2026
 
 - **About the Trainer** shows all four Claude certifications (CCAR-P, CCAR-F, CCDV-F, CCAO-F), drawn from the shared trainer profile.

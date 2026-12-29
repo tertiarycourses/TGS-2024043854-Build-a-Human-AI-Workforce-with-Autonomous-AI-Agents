@@ -1,6 +1,6 @@
 # Learner Guide — Build a Human-AI Workforce with Autonomous AI Agents
 
-**TGS-2024043854 · Version 3.14 · 27 December 2026 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
+**TGS-2024043854 · Version 3.15 · 29 December 2026 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
 
 > Markdown mirror of `courseware/LG-Human-AI Workforce with Autonomous AI Agents.docx` — generated from the same source.
 
@@ -25,9 +25,9 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 | Course code | TGS-2024043854 |
 | Duration | 2 days; 16 scheduled hours incl. 1 hour tea and 2 hours assessment |
 | Provider | Tertiary Infotech Academy Pte Ltd (UEN: 201200696W) |
-| Course scenario | Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Mar 2027 (#ShiokColdBrew) — all company data is fictional |
+| Course scenario | Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Feb 2027 (#ShiokColdBrew) — all company data is fictional |
 | Course repository | https://github.com/tertiarycourses/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents |
-| Trainer deck | Human-AI Workforce with Autonomous AI Agents-v3.14.pptx (193 slides). Slide numbers refer to this deck. |
+| Trainer deck | Human-AI Workforce with Autonomous AI Agents-v3.15.pptx (193 slides). Slide numbers refer to this deck. |
 
 ### Learning Outcomes
 
@@ -517,7 +517,7 @@ Tertiary Infotech Academy uses Scenario 2 behind the counter too. The agent you 
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. You cannot hire a marketing department yet, so you rehearse with one: three simulated agent teams, each with a coordinator, waiting for a brief from you.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. You cannot hire a marketing department yet, so you rehearse with one: three simulated agent teams, each with a coordinator, waiting for a brief from you.
 
 #### Goal
 
@@ -629,7 +629,7 @@ Which one human job in your week could be split between a coordinator and three 
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Now you give everyone a desk in the same app. LahLah OPC puts people and AI agents on one org chart and one Kanban board: Wei Ling and Arif keep the work that needs hands, Atlas and four specialists do the writing and planning, and you approve.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Now you give everyone a desk in the same app. LahLah OPC puts people and AI agents on one org chart and one Kanban board: Wei Ling and Arif keep the work that needs hands, Atlas and four specialists do the writing and planning, and you approve.
 
 #### Goal
 
@@ -708,13 +708,13 @@ Open Work and keep Hub & Spoke selected. Paste the task and click Send. The firs
 Prompt — paste into *LahLah OPC → Work → Hub & Spoke*:
 
 ```text
-Plan our Saturday pop-up at Tiong Bahru on 27 February 2027. Ask Nova which customers to expect, Forge what we should bring, and Mei for one Instagram caption. Give me one plan and the decision you need from me.
+Plan our Saturday pop-up at Tiong Bahru on 30 January 2027. Ask Nova which customers to expect, Forge what we should bring, and Mei for one Instagram caption. Give me one plan and the decision you need from me.
 ```
 
 ✓ Expected: One plan from Atlas, with the hand-offs to Nova, Forge and Mei listed above it.
 
-![Atlas delegates to Nova, Forge and Mei, then answers once. The words will differ in your run](courseware/assets/lahlah-opc/hub.jpg)
-*Atlas delegates to Nova, Forge and Mei, then answers once. The words will differ in your run*
+![Atlas delegates to Nova, Forge and Mei, then answers once. The words and dates will differ in your run (this screenshot was taken before the launch moved to 1 Feb 2027)](courseware/assets/lahlah-opc/hub.jpg)
+*Atlas delegates to Nova, Forge and Mei, then answers once. The words and dates will differ in your run (this screenshot was taken before the launch moved to 1 Feb 2027)*
 
 **Step 6 — Kanban: give Mei a card (2 min)**
 
@@ -749,8 +749,8 @@ Open Mei's card and read the result. Let your neighbour check it: price, dates, 
 
 ✓ Expected: Mei's card sits in Done with your comment.
 
-![The result waits in Review until a person changes the status](courseware/assets/lahlah-opc/review-card.jpg)
-*The result waits in Review until a person changes the status*
+![The result waits in Review until a person changes the status (this screenshot still shows the old launch date; yours says 1 February 2027)](courseware/assets/lahlah-opc/review-card.jpg)
+*The result waits in Review until a person changes the status (this screenshot still shows the old launch date; yours says 1 February 2027)*
 
 **Step 9 — A2A: let two agents talk, then save the team (4 min)**
 
@@ -759,13 +759,13 @@ Switch to A2A, choose Mei under Goes to, paste the task and click Send. Mei mess
 Prompt — paste into *LahLah OPC → Work → A2A · Goes to: Mei*:
 
 ```text
-Write one Facebook post for the 1 March 2027 opening. Before you answer, message Echo and ask which customer question the post should answer.
+Write one Facebook post for the 1 February 2027 opening. Before you answer, message Echo and ask which customer question the post should answer.
 ```
 
 ✓ Expected: A message to Echo, Echo's reply, then Mei's post. One exported team file.
 
-![Mei messages Echo, reads the reply, then writes the post](courseware/assets/lahlah-opc/a2a.jpg)
-*Mei messages Echo, reads the reply, then writes the post*
+![Mei messages Echo, reads the reply, then writes the post (this screenshot still shows the old launch date; yours says 1 February 2027)](courseware/assets/lahlah-opc/a2a.jpg)
+*Mei messages Echo, reads the reply, then writes the post (this screenshot still shows the old launch date; yours says 1 February 2027)*
 
 #### Test it
 
@@ -776,7 +776,7 @@ Write one Facebook post for the 1 March 2027 opening. Before you answer, message
 > - [ ] The Hub & Spoke run lists hand-offs to Nova, Forge and Mei
 > - [ ] A person moved Mei's card from Review to Done
 > - [ ] Wei Ling's card is still in To do
-> - [ ] You checked the caption for the SHIOK20 offer: the code works in the app from 1 to 14 March 2027, so it must not promise a discount at a 27 February pop-up
+> - [ ] You checked the caption for the SHIOK20 offer: the code works in the app from 1 to 14 February 2027, so it must not promise a discount at a 30 January pop-up
 
 #### Troubleshooting
 
@@ -889,7 +889,7 @@ Check the schedule in Asia/Singapore against actual source events, draft a reply
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Your week is packed: a launch review with your two baristas, a supplier tasting for the gula melaka, a pop-up site visit. Your always-on CEO assistant checks the calendar and drafts the replies. Use only the trainer-assigned Google account with synthetic Kopi Kaki mail and events.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Your week is packed: a launch review with your two baristas, a supplier tasting for the gula melaka, a pop-up site visit. Your always-on CEO assistant checks the calendar and drafts the replies. Use only the trainer-assigned Google account with synthetic Kopi Kaki mail and events.
 
 #### Goal
 
@@ -1048,7 +1048,7 @@ Run the same schedule check in Muse and in your dot: compare source accuracy, ap
 
 ## Topic 2 — Hermes Agent — Your First AI Employee: Setup, Tools, Skills & Schedules
 
-Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Mar 2027 (#ShiokColdBrew). You are the founder-CEO; all company data is fictional. In Topic 1 an always-on assistant handled your schedule. In Topic 2 you hire your first AI employee — a Hermes agent called Mia — and give her, step by step, everything an employee needs.
+Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Feb 2027 (#ShiokColdBrew). You are the founder-CEO; all company data is fictional. In Topic 1 an always-on assistant handled your schedule. In Topic 2 you hire your first AI employee — a Hermes agent called Mia — and give her, step by step, everything an employee needs.
 
 ### 2.1 What an AI agent is
 
@@ -1201,7 +1201,7 @@ Ask for a deck with the tool alone and every run is a fresh guess about order, c
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Today your first hire is Mia, a Hermes agent that works from your laptop: she reads your Kopi Kaki inbox, searches the web for cold-brew trends, and messages you a summary on Telegram every morning before you open the pop-up.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Today your first hire is Mia, a Hermes agent that works from your laptop: she reads your Kopi Kaki inbox, searches the web for cold-brew trends, and messages you a summary on Telegram every morning before you open the pop-up.
 
 #### Goal
 
@@ -1278,7 +1278,7 @@ Prompt — paste into *Hermes Desktop — New session*:
 You are Mia, the first AI employee of Kopi Kaki Co. Read AGENTS.md and campaign-brief.md in the attached folder and follow AGENTS.md for this session. In five bullets: who we are, what we launch and when, the price, our KPIs, and the three rules you must never break.
 ```
 
-✓ Expected: Five correct bullets: startup, Gula Melaka Cold Brew on 1 Mar 2027, SGD 6.80, the KPIs and the rules.
+✓ Expected: Five correct bullets: startup, Gula Melaka Cold Brew on 1 Feb 2027, SGD 6.80, the KPIs and the rules.
 
 **Step 5 — Let Mia set up her own toolbox (5 min)**
 
@@ -1418,7 +1418,7 @@ Mia — a single agent — installs two design skills from skills.sh and builds 
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Customers who taste the cold brew at a pop-up search for you that evening — and find nothing. You need a one-page site before the flagship opens: hero, menu, the 1 Mar launch, pop-up locations and an app pre-order button. You have no designer, so you install design skills and brief Mia like an agency.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Customers who taste the cold brew at a pop-up search for you that evening — and find nothing. You need a one-page site before the flagship opens: hero, menu, the 1 Feb launch, pop-up locations and an app pre-order button. You have no designer, so you install design skills and brief Mia like an agency.
 
 #### Goal
 
@@ -1493,7 +1493,7 @@ Prompt — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
 
 ```text
 Use the frontend-design and web-design-guidelines skills. Build the Kopi Kaki Co. one-page website from website-brief.md.
-- Sections: hero (Gula Melaka Cold Brew, SGD 6.80, from 1 Mar 2027), our story (a startup founded in 2026), menu from product-catalogue.csv, pop-ups and the Tiong Bahru flagship, three short taster quotes from customer-reviews.csv (no names), app pre-order button, footer.
+- Sections: hero (Gula Melaka Cold Brew, SGD 6.80, from 1 Feb 2027), our story (a startup founded in 2026), menu from product-catalogue.csv, pop-ups and the Tiong Bahru flagship, three short taster quotes from customer-reviews.csv (no names), app pre-order button, footer.
 - Brand: colours and voice from brand-guide.md; use assets/kopi-kaki-logo.png and assets/cold-brew-product-card.png.
 - One self-contained outputs/website/index.html: inline CSS, no external libraries or fonts, responsive down to 375 px, accessible contrast.
 - No health or halal claims. Every price and date must match the source files.
@@ -1506,7 +1506,7 @@ When done, open the page in my browser, then list which skill rules you applied 
 
 Look at the page Mia opened (or double-click outputs/website/index.html in your kopi-kaki folder). Narrow the browser window to phone width. Check the price, the date, the pop-up information and the button.
 
-✓ Expected: The hero shows Gula Melaka Cold Brew, SGD 6.80 and 'Pouring from 1 Mar 2027'; the page still works at phone width.
+✓ Expected: The hero shows Gula Melaka Cold Brew, SGD 6.80 and 'Pouring from 1 Feb 2027'; the page still works at phone width.
 
 **Step 6 — Ask for one concrete revision (8 min)**
 
@@ -1569,7 +1569,7 @@ Problem → product → proof → plan → ask. The kopi-pitch-deck skill gives 
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. To open the flagship you need working capital, so you are pitching a bank relationship manager on Friday. You give Mia the campaign brief, the 60 tasting reviews from the pop-ups and the competitor list, plus a PPT tool and a presentation skill. She builds the deck; you check every number and approve it.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. To open the flagship you need working capital, so you are pitching a bank relationship manager on Friday. You give Mia the campaign brief, the 60 tasting reviews from the pop-ups and the competitor list, plus a PPT tool and a presentation skill. She builds the deck; you check every number and approve it.
 
 #### Goal
 
@@ -1632,7 +1632,7 @@ Prompt — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
 
 ```text
 Use the kopi-pitch-deck skill and python-pptx (from .office-venv in this folder). Build the Kopi Kaki Co. pitch deck for Friday's meeting with a bank relationship manager.
-- 8-10 slides: title · the problem · Gula Melaka Cold Brew (SGD 6.80, from 1 Mar 2027) · proof from the 60 pop-up tasting reviews (average rating and top themes with review IDs) · market and the 6 competitors · launch plan 15 Feb-14 Mar #ShiokColdBrew · KPIs (2,500 pre-orders, 8% engagement, 40,000 views) · budget SGD 15,000 · the ask (I will fill in the amount).
+- 8-10 slides: title · the problem · Gula Melaka Cold Brew (SGD 6.80, from 1 Feb 2027) · proof from the 60 pop-up tasting reviews (average rating and top themes with review IDs) · market and the 6 competitors · launch plan 15 Jan-14 Feb #ShiokColdBrew · KPIs (2,500 pre-orders, 8% engagement, 40,000 views) · budget SGD 15,000 · the ask (I will fill in the amount).
 - One NATIVE editable chart (ratings distribution or KPI targets), brand colours from brand-guide.md, the logo on the title slide.
 - Speaker notes: the source file for every number.
 Save outputs/deck/kopi-kaki-pitch.pptx. If LibreOffice is installed, also save outputs/deck/kopi-kaki-pitch.pdf and check every page for clipping or overlap. Write outputs/deck/qa-report.md, then open the deck for me.
@@ -1711,7 +1711,7 @@ A multi-agent system splits one big goal into specialist jobs that hand work to 
 
 | Step | Question | Answered for Kopi Kaki (Activity 5) |
 |---|---|---|
-| 1 · Understand the primary objective | What is the user actually asking for? | A 20-second cold brew launch video you can post on 1 Mar |
+| 1 · Understand the primary objective | What is the user actually asking for? | A 20-second cold brew launch video you can post on 1 Feb |
 | 2 · Identify independent subtasks | Which parts can be separated cleanly? | Research, script, voice-over, render and review |
 | 3 · Assign specialisation | Which subagent is best suited for each task? | video-researcher, scriptwriter, voice-over, video-producer, video-reviewer |
 | 4 · Define expected outputs | What should each subagent return? | research.md, script.md, the narration, the MP4, review notes |
@@ -1730,7 +1730,7 @@ A team of agents is not automatically better than one. UC Berkeley researchers t
 | 1 · Wrong task decomposition — the coordinator splits the job wrong | Mia cuts the launch video into research, script and render and drops the reviewer card; the MP4 reaches you with a health claim in scene 3. | Read the board before anyone starts: one card per subtask, a reviewer and your HUMAN card. |
 | 2 · Misunderstood human intent — the coordinator misreads what you meant | You ask for a teaser for office workers; Mia hears 'launch ad' and the team pushes SHIOK20 two weeks before the opening. | Make the coordinator restate the goal and the 'done when' before it splits the work. |
 | 3 · Wrong task assignment — the right task lands on the wrong agent | The Instagram brief goes to Lin, the LinkedIn writer: 150 formal words and three hashtags under a photo. | One role file per bot and a named owner on every task. |
-| 4 · Isolated agents, wrong context — specialists work blind | A subagent starts with a blank memory; Mia forwards last month's brief and the script says 'from 1 Dec'. The launch is 1 Mar 2027. | Hand over the source files, not a summary; the reviewer checks against the same files. |
+| 4 · Isolated agents, wrong context — specialists work blind | A subagent starts with a blank memory; Mia forwards last month's brief and the script says 'from 1 Dec'. The launch is 1 Feb 2027. | Hand over the source files, not a summary; the reviewer checks against the same files. |
 
 <sub>Cemri et al., 'Why Do Multi-Agent LLM Systems Fail?', UC Berkeley, arXiv 2503.13657 (2025; NeurIPS 2025): https://arxiv.org/abs/2503.13657</sub>
 
@@ -1752,7 +1752,7 @@ The trainer first runs the social media simulator: one request goes to Mia (coor
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Before you hire five bots for real in Activity 4, you watch three permanent agent teams work in a browser simulator: a social media marketing team, a customer support desk and an animation studio. The trainer runs the social media team first; then the class splits into three groups, one team each, and every group reports where its coordinator could fail.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Before you hire five bots for real in Activity 4, you watch three permanent agent teams work in a browser simulator: a social media marketing team, a customer support desk and an animation studio. The trainer runs the social media team first; then the class splits into three groups, one team each, and every group reports where its coordinator could fail.
 
 #### Goal
 
@@ -1827,7 +1827,7 @@ Tara the triage coordinator routes the ticket; Kai, the knowledge-base agent, fi
 Prompt — paste into *Customer Support Team simulator · chat box*:
 
 ```text
-Hi, I pre-ordered 3 Gula Melaka Cold Brews on the app for pick-up at Tiong Bahru on 1 Mar but I was charged twice. Can I get a refund for the extra charge?
+Hi, I pre-ordered 3 Gula Melaka Cold Brews on the app for pick-up at Tiong Bahru on 1 Feb but I was charged twice. Can I get a refund for the extra charge?
 ```
 
 ✓ Expected: A drafted reply, the routing decision, the policy it cites and the priority; you Approve, Edit or Escalate.
@@ -1902,7 +1902,7 @@ Design a fourth permanent team for your own department: name the coordinator and
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Two weeks to launch. LinkedIn needs a founder story for investors and corporate catering buyers, Facebook needs the neighbourhood and the pop-up dates, Instagram needs a scroll-stopping image. One agent writing all three sounds the same everywhere, so you ask Mia to hire a team of bots for you, the same way she hires the video team in Activity 5: each specialist owns one platform, they talk in one group chat, and you approve every post before anything goes public.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Two weeks to launch. LinkedIn needs a founder story for investors and corporate catering buyers, Facebook needs the neighbourhood and the pop-up dates, Instagram needs a scroll-stopping image. One agent writing all three sounds the same everywhere, so you ask Mia to hire a team of bots for you, the same way she hires the video team in Activity 5: each specialist owns one platform, they talk in one group chat, and you approve every post before anything goes public.
 
 #### Goal
 
@@ -1960,7 +1960,7 @@ Hire my social media team as five bots and put them in one group chat. Workspace
 1. Create these five bots (Hermes profiles) by cloning your settings. Give each the name, title and description shown, and use its role file as its SOUL.md:
 - Rafi · Market Researcher · Finds launch angles, audience insights and facts for Kopi Kaki posts; cites the source file for every fact. (role file souls/rafi.SOUL.md)
 - Lin · LinkedIn Writer · Writes the founder's LinkedIn post: story, one proof point, call to action; professional Singapore English. (role file souls/lin.SOUL.md)
-- Farah · Facebook Writer · Writes the neighbourhood Facebook post: pop-up dates, the 1 Mar opening, friendly kopitiam voice. (role file souls/farah.SOUL.md)
+- Farah · Facebook Writer · Writes the neighbourhood Facebook post: pop-up dates, the 1 Feb opening, friendly kopitiam voice. (role file souls/farah.SOUL.md)
 - Ivy · Instagram Writer · Writes the Instagram hook, caption and hashtags, plus a one-line image brief. (role file souls/ivy.SOUL.md)
 - Pixel · Image Creator · Makes one on-brand 1080x1350 image per post and the review gallery that shows every post as it will look. (role file souls/pixel.SOUL.md)
 2. Create a group chat called 'Kopi Social Team' with all five bots.
@@ -1989,7 +1989,7 @@ One message briefs the whole team. Rafi researches first; the three writers star
 Prompt — paste into *Hermes Desktop → Kopi Social Team (group chat)*:
 
 ```text
-Team, we launch the Gula Melaka Cold Brew on 1 Mar 2027. Work in Desktop/kopi-kaki and follow AGENTS.md, brand-guide.md and compliance-rules.md.
+Team, we launch the Gula Melaka Cold Brew on 1 Feb 2027. Work in Desktop/kopi-kaki and follow AGENTS.md, brand-guide.md and compliance-rules.md.
 @rafi research first: write outputs/social/research.md with 3 launch angles, the top 3 things tasters loved (with review IDs) and 5 approved facts with their source file. Then hand off to @lin @farah @ivy.
 @lin write outputs/social/linkedin.md, @farah write outputs/social/facebook.md, @ivy write outputs/social/instagram.md — each from research.md and your own role file.
 Never post anything. If you are unsure about a fact, ask me with @user.
@@ -2011,7 +2011,7 @@ Prompt — paste into *Hermes Desktop → Kopi Social Team*:
 
 **Step 6 — Review like the founder: APPROVE, EDIT or REJECT (8 min)**
 
-Check every post against brand-guide.md and compliance-rules.md: price SGD 6.80, launch 1 Mar 2027, SHIOK20 terms if the code appears, no health or halal claims, no competitor bashing. Send one post back with a concrete edit.
+Check every post against brand-guide.md and compliance-rules.md: price SGD 6.80, launch 1 Feb 2027, SHIOK20 terms if the code appears, no health or halal claims, no competitor bashing. Send one post back with a concrete edit.
 
 Prompt — paste into *Hermes Desktop → Kopi Social Team*:
 
@@ -2108,7 +2108,7 @@ Maintenance is part of feasibility: when a source changes, refresh the index, re
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The launch video is your biggest bet: 40,000 views is the campaign target. Agencies quoted SGD 3,000 and two weeks. You build a production line instead: a researcher grounds every claim in your source files, a scriptwriter writes the scenes, a producer renders with HyperFrames, a voice-over artist narrates, and a reviewer checks the cut and sends you a link to watch.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The launch video is your biggest bet: 40,000 views is the campaign target. Agencies quoted SGD 3,000 and two weeks. You build a production line instead: a researcher grounds every claim in your source files, a scriptwriter writes the scenes, a producer renders with HyperFrames, a voice-over artist narrates, and a reviewer checks the cut and sends you a link to watch.
 
 #### Goal
 
@@ -2215,7 +2215,7 @@ Open outputs/video/research.md for me and pick two claims. For each, show me the
 
 **Step 6 — Approve the script — your first gate (5 min)**
 
-Read script.md: four scenes, 20 seconds, on-screen text of seven words or fewer per scene, price SGD 6.80, launch 1 Mar 2027, no health or halal claims. Approve it, or ask for one change first.
+Read script.md: four scenes, 20 seconds, on-screen text of seven words or fewer per scene, price SGD 6.80, launch 1 Feb 2027, no health or halal claims. Approve it, or ask for one change first.
 
 Prompt — paste into *Hermes Desktop — Mia*:
 
@@ -2309,7 +2309,7 @@ A cron (scheduled job) starts the team's work without you: every Monday at 9:00 
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The launch campaign runs for four weeks. You do not want to brief the team from scratch every Monday, so you schedule the work: every Monday the social bots draft the week's three posts, and every Friday the video team starts a new 15-second clip. The schedule starts the work; you still approve everything before it is used.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The launch campaign runs for four weeks. You do not want to brief the team from scratch every Monday, so you schedule the work: every Monday the social bots draft the week's three posts, and every Friday the video team starts a new 15-second clip. The schedule starts the work; you still approve everything before it is used.
 
 #### Goal
 
@@ -2469,7 +2469,7 @@ An old man (Uncle Tan, a fictional 78-year-old from Melaka) flies into Singapore
 | 2 | A Million Dollars? | At Marina Bay a man in a suit waves a giant cheque at him. | Cameras flash; a crowd cheers his name. | He shakes his head: “NO.” |
 | 3 | A Big House? | An agent unlocks a Sentosa Cove bungalow for him. | Infinity pool, gold taps, a view of the sea. | He leaves the key on the table: “NO.” |
 | 4 | A Luxury Car? | On Orchard Road a red sports car purrs beside him. | The salesman holds out the key and revs the engine. | “NO.” He turns and follows the smell of kopi. |
-| 5 | The Biggest Dream | He stops outside Kopi Kaki, Tiong Bahru, opening day 1 Mar 2027. | Gula melaka syrup and coconut cream swirl into cold brew; first sip. | “YES. This is my biggest dream.” |
+| 5 | The Biggest Dream | He stops outside Kopi Kaki, Tiong Bahru, opening day 1 Feb 2027. | Gula melaka syrup and coconut cream swirl into cold brew; first sip. | “YES. This is my biggest dream.” |
 
 ### B.3 The three prompts
 
@@ -2488,7 +2488,7 @@ Your team can film a workplace story instead of the launch. Pick a job you know 
 - Use the two **Story B** prompts in the lab below or on the Lab Prompts page.
 - Before the premiere, ask a teammate which task the agent took and which decision your character kept. If they cannot say, film episode 3 again.
 
-> **Note:** Fictional people only: never upload a real colleague's or customer's face. Check every on-screen fact (SGD 6.80, 1 Mar 2027, Tiong Bahru) and that nothing makes a health or halal claim before you share.
+> **Note:** Fictional people only: never upload a real colleague's or customer's face. Check every on-screen fact (SGD 6.80, 1 Feb 2027, Tiong Bahru) and that nothing makes a health or halal claim before you share.
 
 ### Bonus Lab — Micro-Drama: a 4 to 7 Episode Series with Meta Muse
 
@@ -2496,7 +2496,7 @@ Your team can film a workplace story instead of the launch. Pick a job you know 
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Your launch needs a story people binge, not another ad. You write a micro-drama: 4 to 7 vertical episodes of about 10 seconds, each with a hook, a build-up and a twist. Meta Muse writes the storyboard, draws a character set so the hero looks the same in every clip, and films one episode per prompt. The demo: an old man's biggest dream turns out to be a Gula Melaka Cold Brew.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Your launch needs a story people binge, not another ad. You write a micro-drama: 4 to 7 vertical episodes of about 10 seconds, each with a hook, a build-up and a twist. Meta Muse writes the storyboard, draws a character set so the hero looks the same in every clip, and films one episode per prompt. The demo: an old man's biggest dream turns out to be a Gula Melaka Cold Brew.
 
 #### Goal
 
@@ -2552,7 +2552,7 @@ Premise: [an old man flies into Singapore to find the biggest dream of his life;
 Every episode has three beats: HOOK (the first 2 seconds: a line or image that stops the scroll), BUILD-UP (raise the stakes), TWIST (an ending that makes people watch the next episode).
 Across the series: episode 1 is the hook, the middle episodes build up, the last episode is the big twist.
 For each episode give: title, setting, characters, the three beats as shots, one line of dialogue, and on-screen text of 6 words or fewer.
-Facts (use only these): [Gula Melaka Cold Brew, SGD 6.80, Kopi Kaki Tiong Bahru flagship, opens 1 Mar 2027, #ShiokColdBrew].
+Facts (use only these): [Gula Melaka Cold Brew, SGD 6.80, Kopi Kaki Tiong Bahru flagship, opens 1 Feb 2027, #ShiokColdBrew].
 Rules: fictional people only; no health or halal claims; no other brands. Return a table, one row per episode.
 ```
 
@@ -2584,12 +2584,12 @@ Prompt — paste into *Meta Muse chat, character set attached*:
 ```text
 Create episode [5] of [5] of the micro-drama '[Uncle Tan's Biggest Dream]': vertical 9:16, about 10 seconds.
 Use the attached character set for [Uncle Tan]: keep the same face, hair, clothes and suitcase.
-Setting: [Kopi Kaki's Tiong Bahru flagship on opening morning, 1 Mar 2027].
+Setting: [Kopi Kaki's Tiong Bahru flagship on opening morning, 1 Feb 2027].
 HOOK (0-3 s): [he stops outside the cafe and sniffs the air].
 BUILD-UP (3-7 s): [a barista pours gula melaka syrup and coconut cream over cold brew; he takes the first sip].
 TWIST (7-10 s): [he smiles, eyes wet, and says the line].
 Dialogue: '[YES. This is my biggest dream.]'
-On-screen text: '[Gula Melaka Cold Brew · from 1 Mar]'
+On-screen text: '[Gula Melaka Cold Brew · from 1 Feb]'
 Style: cinematic, warm Singapore daylight, natural colour. No other brands, no health claims.
 ```
 
@@ -2634,7 +2634,7 @@ Open with a hook in the first 2 seconds and end on a twist. Fictional people onl
 
 **Step 7 — Review and share (5 min)**
 
-Play the episodes in order. Check the price (SGD 6.80), the date (1 Mar 2027) and the place (Tiong Bahru) against campaign-brief.md, and that nothing claims health benefits. Story B: check that no real person, company or logo appears. Share as YouTube Unlisted or a shared folder with your team. If the video tool runs out of time, share the storyboard and the character set instead.
+Play the episodes in order. Check the price (SGD 6.80), the date (1 Feb 2027) and the place (Tiong Bahru) against campaign-brief.md, and that nothing claims health benefits. Story B: check that no real person, company or logo appears. Share as YouTube Unlisted or a shared folder with your team. If the video tool runs out of time, share the storyboard and the character set instead.
 
 **Step 8 — Premiere and vote (5 min)**
 

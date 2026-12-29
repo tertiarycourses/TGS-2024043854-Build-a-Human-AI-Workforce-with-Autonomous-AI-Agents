@@ -19,7 +19,7 @@ import workflow_visuals
 workflow_visuals.build()
 import prodoc
 import labs_v34_steps as _ST
-from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314
+from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315
 
 def _find_repo(start):
     env = os.environ.get("COURSE_REPO")
@@ -404,7 +404,7 @@ p("**Hand-offs in practice.** “My order arrived damaged. I need a replacement.
   "a customer agent confirms the fix. Each hands a structured message to the next. At Kopi Kaki the same four hand-offs handle “My cold brew pre-order arrived spilled”, with refunds above SGD 20 waiting for you.")
 p("**Task decomposition** turns one large objective into smaller, specialised tasks that subagents can do on their own: understand the request, identify logical subtasks, assign responsibilities, and make sure the outputs can be combined later. Ask five questions in order:")
 table(["Step", "Question", "Answered for Kopi Kaki (Activity 5)"], [
-    ("1 · Understand the primary objective", "What is the user actually asking for?", "A 20-second cold brew launch video you can post on 1 Mar"),
+    ("1 · Understand the primary objective", "What is the user actually asking for?", "A 20-second cold brew launch video you can post on 1 Feb"),
     ("2 · Identify independent subtasks", "Which parts can be separated cleanly?", "Research, script, voice-over, render and review"),
     ("3 · Assign specialisation", "Which subagent is best suited for each task?", "video-researcher, scriptwriter, voice-over, video-producer, video-reviewer"),
     ("4 · Define expected outputs", "What should each subagent return?", "research.md, script.md, the narration, the MP4, review notes"),
@@ -417,7 +417,7 @@ table(["Failure", "At Kopi Kaki", "Your guard"], [
     ("1 · Wrong task decomposition — the coordinator splits the job wrong", "Mia cuts the launch video into research, script and render and drops the reviewer card; the MP4 reaches you with a health claim in scene 3.", "Read the board before anyone starts: one card per subtask, a reviewer and your HUMAN card."),
     ("2 · Misunderstood human intent — the coordinator misreads what you meant", "You ask for a teaser for office workers; Mia hears 'launch ad' and the team pushes SHIOK20 two weeks before the opening.", "Make the coordinator restate the goal and the 'done when' before it splits the work."),
     ("3 · Wrong task assignment — the right task lands on the wrong agent", "The Instagram brief goes to Lin, the LinkedIn writer: 150 formal words and three hashtags under a photo.", "One role file per bot and a named owner on every task."),
-    ("4 · Isolated agents, wrong context — specialists work blind", "A subagent starts with a blank memory; Mia forwards last month's brief and the script says 'from 1 Dec'. The launch is 1 Mar 2027.", "Hand over the source files, not a summary; the reviewer checks against the same files.")])
+    ("4 · Isolated agents, wrong context — specialists work blind", "A subagent starts with a blank memory; Mia forwards last month's brief and the script says 'from 1 Dec'. The launch is 1 Feb 2027.", "Hand over the source files, not a summary; the reviewer checks against the same files.")])
 src("Cemri et al., 'Why Do Multi-Agent LLM Systems Fail?', UC Berkeley, arXiv 2503.13657 (2025; NeurIPS 2025): https://arxiv.org/abs/2503.13657")
 h2("3.4 Group activity: three multi-agent simulators, then a live poll")
 p(f"The trainer first runs the social media simulator: one request goes to Mia (coordinator), Rafi researches, Lin, Farah and Ivy write in parallel, Pixel draws, and the posts wait for your decision. Then the class splits into three groups, one simulator each, and every group names one of the four failure points in its team and the guard that would catch it. Simulators: {C.SIM_URL} (demo mode needs no key).")
@@ -502,7 +502,7 @@ p("Your team can film a workplace story instead of the launch. Pick a job you kn
 bullets(["Make **two character sets**, one for the person and one for their manager, and attach both to every episode.",
          "Use the two **Story B** prompts in the lab below or on the Lab Prompts page.",
          "Before the premiere, ask a teammate which task the agent took and which decision your character kept. If they cannot say, film episode 3 again."])
-note("Fictional people only: never upload a real colleague's or customer's face. Check every on-screen fact (SGD 6.80, 1 Mar 2027, Tiong Bahru) and that nothing makes a health or halal claim before you share.")
+note("Fictional people only: never upload a real colleague's or customer's face. Check every on-screen fact (SGD 6.80, 1 Feb 2027, Tiong Bahru) and that nothing makes a health or halal claim before you share.")
 lab_section(LAB["B"])
 
 # ====================================================================== close
@@ -565,7 +565,7 @@ normal = doc.styles["Normal"]; normal.font.name = "Arial"; normal.font.size = Pt
 prodoc.style_headings(doc)
 prodoc.add_cover_page(doc, "Learner Guide", C.TITLE, C.VERSION.lstrip("v"),
                       org_logo=os.path.join(ASSETS, "tertiary-infotech-logo.png"), course_logo=None, course_code=C.COURSE_CODE)
-prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314])
+prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315])
 prodoc.add_toc(doc)
 
 def add_md_runs(par, text, size=None, color=None):

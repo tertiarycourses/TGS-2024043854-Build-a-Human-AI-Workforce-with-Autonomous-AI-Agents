@@ -53,7 +53,7 @@ def setup(L, raw):
        "Then send this prompt. Do the same in every new session: + → Folder… → kopi-kaki, then 'Read AGENTS.md in the attached folder and follow it for this session.' Tip: type @ to point at one file, e.g. @AGENTS.md.",
        where=f"Hermes Desktop — New session",
        prompt="You are Mia, the first AI employee of Kopi Kaki Co. Read AGENTS.md and campaign-brief.md in the attached folder and follow AGENTS.md for this session. In five bullets: who we are, what we launch and when, the price, our KPIs, and the three rules you must never break.",
-       expect="Five correct bullets: startup, Gula Melaka Cold Brew on 1 Mar 2027, SGD 6.80, the KPIs and the rules."),
+       expect="Five correct bullets: startup, Gula Melaka Cold Brew on 1 Feb 2027, SGD 6.80, the KPIs and the rules."),
      S("Let Mia set up her own toolbox (5 min)",
        "Later labs need a few Python libraries (for slides, spreadsheets and images). You do not type any commands: Mia installs them for you and reports back.",
        where=f"Hermes Desktop — Mia, folder {WSF}",
@@ -143,7 +143,7 @@ def act2(L):
        "Start a New session in your kopi-kaki folder so the new skills load.",
        where=f"Hermes Desktop — Mia, folder {WSF}",
        prompt="Use the frontend-design and web-design-guidelines skills. Build the Kopi Kaki Co. one-page website from website-brief.md.\n"
-              "- Sections: hero (Gula Melaka Cold Brew, SGD 6.80, from 1 Mar 2027), our story (a startup founded in 2026), menu from product-catalogue.csv, pop-ups and the Tiong Bahru flagship, three short taster quotes from customer-reviews.csv (no names), app pre-order button, footer.\n"
+              "- Sections: hero (Gula Melaka Cold Brew, SGD 6.80, from 1 Feb 2027), our story (a startup founded in 2026), menu from product-catalogue.csv, pop-ups and the Tiong Bahru flagship, three short taster quotes from customer-reviews.csv (no names), app pre-order button, footer.\n"
               "- Brand: colours and voice from brand-guide.md; use assets/kopi-kaki-logo.png and assets/cold-brew-product-card.png.\n"
               "- One self-contained outputs/website/index.html: inline CSS, no external libraries or fonts, responsive down to 375 px, accessible contrast.\n"
               "- No health or halal claims. Every price and date must match the source files.\n"
@@ -151,7 +151,7 @@ def act2(L):
        expect="outputs/website/index.html opens in your browser, plus a list of applied rules and sourced facts."),
      S("Check it like a customer (5 min)",
        "Look at the page Mia opened (or double-click outputs/website/index.html in your kopi-kaki folder). Narrow the browser window to phone width. Check the price, the date, the pop-up information and the button.",
-       expect="The hero shows Gula Melaka Cold Brew, SGD 6.80 and 'Pouring from 1 Mar 2027'; the page still works at phone width."),
+       expect="The hero shows Gula Melaka Cold Brew, SGD 6.80 and 'Pouring from 1 Feb 2027'; the page still works at phone width."),
      S("Ask for one concrete revision (8 min)", "Give feedback an agent can test, not 'make it nicer'.",
        where="Hermes Desktop — Mia",
        prompt="Revise outputs/website/index.html: (1) move the pre-order button into the hero, visible without scrolling on a 375 px phone; (2) make the menu a two-column grid on desktop and one column on phone; (3) add the pop-up dates as a simple list. Then write outputs/website/review.md: what the skills changed, my requested fixes, and the checks you ran.",
@@ -178,7 +178,7 @@ def act3(L):
      S("Brief the deck (18 min)", "Start a New session in your kopi-kaki folder. This is the run you will screenshot for PP Task 2.",
        where=f"Hermes Desktop — Mia, folder {WSF}",
        prompt="Use the kopi-pitch-deck skill and python-pptx (from .office-venv in this folder). Build the Kopi Kaki Co. pitch deck for Friday's meeting with a bank relationship manager.\n"
-              "- 8-10 slides: title · the problem · Gula Melaka Cold Brew (SGD 6.80, from 1 Mar 2027) · proof from the 60 pop-up tasting reviews (average rating and top themes with review IDs) · market and the 6 competitors · launch plan 15 Feb-14 Mar #ShiokColdBrew · KPIs (2,500 pre-orders, 8% engagement, 40,000 views) · budget SGD 15,000 · the ask (I will fill in the amount).\n"
+              "- 8-10 slides: title · the problem · Gula Melaka Cold Brew (SGD 6.80, from 1 Feb 2027) · proof from the 60 pop-up tasting reviews (average rating and top themes with review IDs) · market and the 6 competitors · launch plan 15 Jan-14 Feb #ShiokColdBrew · KPIs (2,500 pre-orders, 8% engagement, 40,000 views) · budget SGD 15,000 · the ask (I will fill in the amount).\n"
               "- One NATIVE editable chart (ratings distribution or KPI targets), brand colours from brand-guide.md, the logo on the title slide.\n"
               "- Speaker notes: the source file for every number.\n"
               "Save outputs/deck/kopi-kaki-pitch.pptx. If LibreOffice is installed, also save outputs/deck/kopi-kaki-pitch.pdf and check every page for clipping or overlap. Write outputs/deck/qa-report.md, then open the deck for me.",

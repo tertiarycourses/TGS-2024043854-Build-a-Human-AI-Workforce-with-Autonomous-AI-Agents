@@ -70,13 +70,20 @@ def brand_images(dst):
     d.polygon([(405, 330), (675, 330), (670, 400), (410, 400)], fill=(236, 222, 200))
     for y in (450, 520, 590): d.line((440, y, 640, y + 30), fill=AMBER, width=10)
     d.text((80, 840), "Gula Melaka Cold Brew", font=font(60), fill=BROWN)
-    d.text((80, 920), "SGD 6.80 · from 1 Mar 2027 · #ShiokColdBrew", font=font(36, False), fill=BROWN)
+    d.text((80, 920), "SGD 6.80 · from 1 Feb 2027 · #ShiokColdBrew", font=font(36, False), fill=BROWN)
     im.save(os.path.join(dst, "cold-brew-product-card.png"))
 
 # ------------------------------------------------------------------ data packs
 def write(path, content):
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    if os.path.basename(path) == "AGENTS.md" and os.path.exists(path): return
+    if os.path.basename(path) == "AGENTS.md" and os.path.exists(path):
+        # AGENTS.md is write-once (a trainer may have edited it). A change to the shared facts (a launch date, a name)
+        # therefore never reaches it by itself: say so loudly, and refresh with REFRESH_AGENTS=1 (v3.15, 29 Dec 2026).
+        if open(path, encoding="utf-8").read() != content:
+            if os.environ.get("REFRESH_AGENTS") == "1": print("refreshed", path)
+            else:
+                print("STALE AGENTS.md kept (differs from the source; rerun with REFRESH_AGENTS=1 if the difference is a source change):", path); return
+        else: return
     with open(path, "w", encoding="utf-8") as f: f.write(content)
 
 def data_pack(L, ddir, assets_src):
@@ -314,7 +321,7 @@ document.querySelectorAll('.copy').forEach(function(b){{b.addEventListener('clic
 
 def labs_index():
     o = [f"# Labs — {C.TITLE}", "",
-         "**The story:** you are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup opening its Tiong Bahru flagship on 1 Mar 2027. "
+         "**The story:** you are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup opening its Tiong Bahru flagship on 1 Feb 2027. "
          "AI agents help you start it — three mandatory topics, four short scenario activities, a group activity on three multi-agent simulators and one bonus topic (a micro-drama with Meta Muse), one workspace (a `kopi-kaki` folder on your Desktop).", "",
          "**Copy-ready prompts:** open the [Lab Prompts page](../prompts/index.html) (also online on the course GitHub Page) — pick a lab, click **Copy**. The LahLah OPC set-up also has [a page of its own](../prompts/lahlah-opc.html).", "",
          "Each folder contains `README.md`, `LAB-<code>-Instructions.pdf` (printable, every step and prompt), `COPY-PROMPTS.txt` and, where the lab needs files, `data/` (mock company files, skills, role files and tools).", ""]

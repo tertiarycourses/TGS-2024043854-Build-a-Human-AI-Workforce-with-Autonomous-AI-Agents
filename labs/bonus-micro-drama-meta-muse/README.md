@@ -8,7 +8,7 @@
 Use an AI assistant (Meta Muse) to plan and produce a consistent multi-episode video story, and judge where the AI output still needs a human edit (LO1).
 
 ## The business scenario
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Your launch needs a story people binge, not another ad. You write a micro-drama: 4 to 7 vertical episodes of about 10 seconds, each with a hook, a build-up and a twist. Meta Muse writes the storyboard, draws a character set so the hero looks the same in every clip, and films one episode per prompt. The demo: an old man's biggest dream turns out to be a Gula Melaka Cold Brew.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Your launch needs a story people binge, not another ad. You write a micro-drama: 4 to 7 vertical episodes of about 10 seconds, each with a hook, a build-up and a twist. Meta Muse writes the storyboard, draws a character set so the hero looks the same in every clip, and films one episode per prompt. The demo: an old man's biggest dream turns out to be a Gula Melaka Cold Brew.
 
 ## You will deliver
 - storyboard.md: 4 to 7 episodes, each with a hook, a build-up and a twist
@@ -63,7 +63,7 @@ Premise: [an old man flies into Singapore to find the biggest dream of his life;
 Every episode has three beats: HOOK (the first 2 seconds: a line or image that stops the scroll), BUILD-UP (raise the stakes), TWIST (an ending that makes people watch the next episode).
 Across the series: episode 1 is the hook, the middle episodes build up, the last episode is the big twist.
 For each episode give: title, setting, characters, the three beats as shots, one line of dialogue, and on-screen text of 6 words or fewer.
-Facts (use only these): [Gula Melaka Cold Brew, SGD 6.80, Kopi Kaki Tiong Bahru flagship, opens 1 Mar 2027, #ShiokColdBrew].
+Facts (use only these): [Gula Melaka Cold Brew, SGD 6.80, Kopi Kaki Tiong Bahru flagship, opens 1 Feb 2027, #ShiokColdBrew].
 Rules: fictional people only; no health or halal claims; no other brands. Return a table, one row per episode.
 ```
 
@@ -93,12 +93,12 @@ Attach the character set, paste the prompt, fill every [ ] from your storyboard 
 ```text
 Create episode [5] of [5] of the micro-drama '[Uncle Tan's Biggest Dream]': vertical 9:16, about 10 seconds.
 Use the attached character set for [Uncle Tan]: keep the same face, hair, clothes and suitcase.
-Setting: [Kopi Kaki's Tiong Bahru flagship on opening morning, 1 Mar 2027].
+Setting: [Kopi Kaki's Tiong Bahru flagship on opening morning, 1 Feb 2027].
 HOOK (0-3 s): [he stops outside the cafe and sniffs the air].
 BUILD-UP (3-7 s): [a barista pours gula melaka syrup and coconut cream over cold brew; he takes the first sip].
 TWIST (7-10 s): [he smiles, eyes wet, and says the line].
 Dialogue: '[YES. This is my biggest dream.]'
-On-screen text: '[Gula Melaka Cold Brew · from 1 Mar]'
+On-screen text: '[Gula Melaka Cold Brew · from 1 Feb]'
 Style: cinematic, warm Singapore daylight, natural colour. No other brands, no health claims.
 ```
 
@@ -140,7 +140,7 @@ Open with a hook in the first 2 seconds and end on a twist. Fictional people onl
 ✓ **Expected:** Five clips that take one person from doing the routine to owning the result.
 
 ### 7. Review and share (5 min)
-Play the episodes in order. Check the price (SGD 6.80), the date (1 Mar 2027) and the place (Tiong Bahru) against campaign-brief.md, and that nothing claims health benefits. Story B: check that no real person, company or logo appears. Share as YouTube Unlisted or a shared folder with your team. If the video tool runs out of time, share the storyboard and the character set instead.
+Play the episodes in order. Check the price (SGD 6.80), the date (1 Feb 2027) and the place (Tiong Bahru) against campaign-brief.md, and that nothing claims health benefits. Story B: check that no real person, company or logo appears. Share as YouTube Unlisted or a shared folder with your team. If the video tool runs out of time, share the storyboard and the character set instead.
 
 ### 8. Premiere and vote (5 min)
 Each team plays its episodes in order on the big screen (about 1 minute per team). Then everyone votes twice: scan the QR on the slide or open https://alfredang.github.io/livepoll/?join=217813 (room 217813). Q1: which micro-drama has the better story, in terms of hooks, escalation and twists? Q2: which micro-drama has the better video quality, with consistent characters and voice-over? Your phone moves to Q2 when the trainer does. More than two teams? The trainer adds Team C and more to both questions; your phone shows the new team at once.

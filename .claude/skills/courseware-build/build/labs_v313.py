@@ -35,11 +35,11 @@ FRIEND_PROMPT = ("Use my connected Gmail to write to my friend [name] at [email 
                  "Attach the New Year video you just made. If you cannot attach it, put a link to it in the message and tell me you did that.\n"
                  "Show me the exact To, Subject, message and attachment or link. Do not send until I reply SEND.")
 WA_PROMPT = "Hi! Which AI agent courses are running next month, and which one suits a complete beginner?"
-HUB_PROMPT = ("Plan our Saturday pop-up at Tiong Bahru on 27 February 2027. Ask Nova which customers to expect, Forge what we should bring, "
+HUB_PROMPT = ("Plan our Saturday pop-up at Tiong Bahru on 30 January 2027. Ask Nova which customers to expect, Forge what we should bring, "
               "and Mei for one Instagram caption. Give me one plan and the decision you need from me.")
 CARD_AGENT = "Write a welcome message for customers who pre-order in the app"
 CARD_HUMAN = "Taste the oat-milk version and check it holds over ice for 20 minutes"
-A2A_PROMPT = "Write one Facebook post for the 1 March 2027 opening. Before you answer, message Echo and ask which customer question the post should answer."
+A2A_PROMPT = "Write one Facebook post for the 1 February 2027 opening. Before you answer, message Echo and ask which customer question the post should answer."
 SC_SUPPORT = "My order KK-1057 arrived with 3 cans leaking. This is unacceptable!!"   # a built-in sample ticket, answered correctly in Demo mode
 IMG = "lahlah-opc/"
 
@@ -228,7 +228,7 @@ def sc4():
     "Open Work and keep Hub & Spoke selected. Paste the task and click Send. The first time, read the notice about sending data to a model provider and click Agree. "
     "Atlas hands parts to Nova, Forge and Mei, then writes one plan. It usually takes a minute or two. If the answer runs off the right edge, maximise the window or scroll sideways.",
     where="LahLah OPC → Work → Hub & Spoke", prompt=HUB_PROMPT, expect="One plan from Atlas, with the hand-offs to Nova, Forge and Mei listed above it.",
-    decide="Check Mei's caption against the company facts: is every offer valid on 27 February?") | {"img": (IMG + "hub.jpg", "Atlas delegates to Nova, Forge and Mei, then answers once. The words will differ in your run")},
+    decide="Check Mei's caption against the company facts: is every offer valid on 30 January?") | {"img": (IMG + "hub.jpg", "Atlas delegates to Nova, Forge and Mei, then answers once. The words and dates will differ in your run (this screenshot was taken before the launch moved to 1 Feb 2027)")},
   S("Kanban: give Mei a card (2 min)",
     "Switch to Kanban. Paste the task, set Assign to: Mei, and click Add card. Always choose a name: a card left in Triage can come back Blocked.",
     where="LahLah OPC → Work → Kanban · Assign to: Mei", prompt=CARD_AGENT, expect="The card goes to Running, then stops in Review.",
@@ -238,14 +238,14 @@ def sc4():
     where="LahLah OPC → Work → Kanban · Assign to: Wei Ling", prompt=CARD_HUMAN, expect="The card stays in To do: no agent touches a person's work."),
   S("Be the boss: Review to Done (2 min)",
     "Open Mei's card and read the result. Let your neighbour check it: price, dates, no health claims. Add a comment that names who approved it, change Status to Done and Save.",
-    expect="Mei's card sits in Done with your comment.") | {"img": (IMG + "review-card.jpg", "The result waits in Review until a person changes the status")},
+    expect="Mei's card sits in Done with your comment.") | {"img": (IMG + "review-card.jpg", "The result waits in Review until a person changes the status (this screenshot still shows the old launch date; yours says 1 February 2027)")},
   S("A2A: let two agents talk, then save the team (4 min)",
     "Switch to A2A, choose Mei under Goes to, paste the task and click Send. Mei messages Echo before she writes. Then go to Settings → Team file → Export team file… (Mac: Export team file) and save your company. The file holds the team and the cards, never your key.",
     where="LahLah OPC → Work → A2A · Goes to: Mei", prompt=A2A_PROMPT, expect="A message to Echo, Echo's reply, then Mei's post. One exported team file.",
-    decide="Did Echo's answer change what Mei wrote?") | {"img": (IMG + "a2a.jpg", "Mei messages Echo, reads the reply, then writes the post")},
+    decide="Did Echo's answer change what Mei wrote?") | {"img": (IMG + "a2a.jpg", "Mei messages Echo, reads the reply, then writes the post (this screenshot still shows the old launch date; yours says 1 February 2027)")},
  ],
  verify=["The org chart shows four people and six agents", "Your PP Task 1 screenshot shows your own org chart, with no key on screen", "The Hub & Spoke run lists hand-offs to Nova, Forge and Mei", "A person moved Mei's card from Review to Done",
-         "Wei Ling's card is still in To do", "You checked the caption for the SHIOK20 offer: the code works in the app from 1 to 14 March 2027, so it must not promise a discount at a 27 February pop-up"],
+         "Wei Ling's card is still in To do", "You checked the caption for the SHIOK20 offer: the code works in the app from 1 to 14 February 2027, so it must not promise a discount at a 30 January pop-up"],
  trouble=[("Windows protected your PC", "The installer is not signed yet. If it came from the link above, choose More info → Run anyway. If your company blocks it, pair up."),
           ("A run fails with 401", "The key is wrong or incomplete. Create a new one at " + OR_KEYS + " and save it again in Settings → AI models → More providers → OpenRouter."),
           ("A run fails with 429, or the free limit is reached", "Free models allow 20 requests a minute and 50 a day per account. Wait a minute, or use your neighbour's laptop."),

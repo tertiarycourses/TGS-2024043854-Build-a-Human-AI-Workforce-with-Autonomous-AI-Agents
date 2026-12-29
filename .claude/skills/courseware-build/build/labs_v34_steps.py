@@ -22,7 +22,7 @@ COPY = ("In Finder (Mac) or File Explorer (Windows), open this lab's data folder
 SOCIAL_TEAM = [
  ("Rafi", "Market Researcher", "Finds launch angles, audience insights and facts for Kopi Kaki posts; cites the source file for every fact.", "rafi"),
  ("Lin", "LinkedIn Writer", "Writes the founder's LinkedIn post: story, one proof point, call to action; professional Singapore English.", "lin"),
- ("Farah", "Facebook Writer", "Writes the neighbourhood Facebook post: pop-up dates, the 1 Mar opening, friendly kopitiam voice.", "farah"),
+ ("Farah", "Facebook Writer", "Writes the neighbourhood Facebook post: pop-up dates, the 1 Feb opening, friendly kopitiam voice.", "farah"),
  ("Ivy", "Instagram Writer", "Writes the Instagram hook, caption and hashtags, plus a one-line image brief.", "ivy"),
  ("Pixel", "Image Creator", "Makes one on-brand 1080x1350 image per post and the review gallery that shows every post as it will look.", "pixel"),
 ]
@@ -63,7 +63,7 @@ def act4(L):
      S("Post the brief and watch them hand off (13 min)",
        "One message briefs the whole team. Rafi researches first; the three writers start when Rafi hands off. Watch the room: who speaks, who passes, who asks you.",
        where="Hermes Desktop → Kopi Social Team (group chat)",
-       prompt="Team, we launch the Gula Melaka Cold Brew on 1 Mar 2027. Work in Desktop/kopi-kaki and follow AGENTS.md, brand-guide.md and compliance-rules.md.\n"
+       prompt="Team, we launch the Gula Melaka Cold Brew on 1 Feb 2027. Work in Desktop/kopi-kaki and follow AGENTS.md, brand-guide.md and compliance-rules.md.\n"
               "@rafi research first: write outputs/social/research.md with 3 launch angles, the top 3 things tasters loved (with review IDs) and 5 approved facts with their source file. Then hand off to @lin @farah @ivy.\n"
               "@lin write outputs/social/linkedin.md, @farah write outputs/social/facebook.md, @ivy write outputs/social/instagram.md — each from research.md and your own role file.\n"
               "Never post anything. If you are unsure about a fact, ask me with @user.",
@@ -74,7 +74,7 @@ def act4(L):
        prompt="@pixel make one 1080x1350 image for each of linkedin.md, facebook.md and instagram.md with tools/make_post_image.py (Python from .office-venv), save them in outputs/social/images/, then build outputs/social/gallery.html with one card per platform and open it for me.",
        expect="gallery.html opens: three platform cards, each with its image, copy and hashtags."),
      S("Review like the founder: APPROVE, EDIT or REJECT (8 min)",
-       "Check every post against brand-guide.md and compliance-rules.md: price SGD 6.80, launch 1 Mar 2027, SHIOK20 terms if the code appears, no health or halal claims, no competitor bashing. Send one post back with a concrete edit.",
+       "Check every post against brand-guide.md and compliance-rules.md: price SGD 6.80, launch 1 Feb 2027, SHIOK20 terms if the code appears, no health or halal claims, no competitor bashing. Send one post back with a concrete edit.",
        where="Hermes Desktop → Kopi Social Team",
        prompt="My decisions:\n- LinkedIn: APPROVE\n- Facebook: EDIT — @farah put the first pop-up date in the first line and cut the post to 80 words\n- Instagram: APPROVE\n"
               "@pixel when Farah is done, refresh the gallery and record every decision with today's date and my reason in outputs/social/approval-log.md.",
@@ -135,7 +135,7 @@ def act5(L):
        prompt="Open outputs/video/research.md for me and pick two claims. For each, show me the exact line in the source file that supports it.",
        expect="Every claim names its source file and quote; unsupported ideas are marked UNVERIFIED."),
      S("Approve the script — your first gate (5 min)",
-       "Read script.md: four scenes, 20 seconds, on-screen text of seven words or fewer per scene, price SGD 6.80, launch 1 Mar 2027, no health or halal claims. Approve it, or ask for one change first.",
+       "Read script.md: four scenes, 20 seconds, on-screen text of seven words or fewer per scene, price SGD 6.80, launch 1 Feb 2027, no health or halal claims. Approve it, or ask for one change first.",
        where="Hermes Desktop — Mia",
        prompt="I have read outputs/video/script.md and APPROVE it as written. Record my approval with today's date in outputs/video/approvals.md, then complete the 'HUMAN: approve the script' card on the kopi-video board for me.",
        expect="The voice-over and render cards start.", decide="Is every word on screen true, on-brand and allowed?"),
@@ -217,7 +217,7 @@ def act6(L):
 SIM = "https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/"
 # Demo mode builds its posts from a short topic: a long brief with dates and prices comes back garbled (run on the live page, 26 Dec 2026).
 SIM_SOCIAL = "Launch of Kopi Kaki's Gula Melaka Cold Brew"
-SIM_SUPPORT = ("Hi, I pre-ordered 3 Gula Melaka Cold Brews on the app for pick-up at Tiong Bahru on 1 Mar but I was charged twice. "
+SIM_SUPPORT = ("Hi, I pre-ordered 3 Gula Melaka Cold Brews on the app for pick-up at Tiong Bahru on 1 Feb but I was charged twice. "
                "Can I get a refund for the extra charge?")
 SIM_ANIM = "A robot barista learns to make the perfect Gula Melaka Cold Brew"
 
@@ -277,7 +277,7 @@ STORYBOARD_PROMPT = (
     "TWIST (an ending that makes people watch the next episode).\n"
     "Across the series: episode 1 is the hook, the middle episodes build up, the last episode is the big twist.\n"
     "For each episode give: title, setting, characters, the three beats as shots, one line of dialogue, and on-screen text of 6 words or fewer.\n"
-    "Facts (use only these): [Gula Melaka Cold Brew, SGD 6.80, Kopi Kaki Tiong Bahru flagship, opens 1 Mar 2027, #ShiokColdBrew].\n"
+    "Facts (use only these): [Gula Melaka Cold Brew, SGD 6.80, Kopi Kaki Tiong Bahru flagship, opens 1 Feb 2027, #ShiokColdBrew].\n"
     "Rules: fictional people only; no health or halal claims; no other brands. Return a table, one row per episode.")
 CHARSET_PROMPT = (
     "Create a character set for [Uncle Tan]: [a 78-year-old man from Melaka, thin and slightly stooped, short white hair, kind wrinkled smile, "
@@ -290,12 +290,12 @@ CHARSET_PROMPT = (
 EPISODE_PROMPT = (
     "Create episode [5] of [5] of the micro-drama '[Uncle Tan's Biggest Dream]': vertical 9:16, about 10 seconds.\n"
     "Use the attached character set for [Uncle Tan]: keep the same face, hair, clothes and suitcase.\n"
-    "Setting: [Kopi Kaki's Tiong Bahru flagship on opening morning, 1 Mar 2027].\n"
+    "Setting: [Kopi Kaki's Tiong Bahru flagship on opening morning, 1 Feb 2027].\n"
     "HOOK (0-3 s): [he stops outside the cafe and sniffs the air].\n"
     "BUILD-UP (3-7 s): [a barista pours gula melaka syrup and coconut cream over cold brew; he takes the first sip].\n"
     "TWIST (7-10 s): [he smiles, eyes wet, and says the line].\n"
     "Dialogue: '[YES. This is my biggest dream.]'\n"
-    "On-screen text: '[Gula Melaka Cold Brew · from 1 Mar]'\n"
+    "On-screen text: '[Gula Melaka Cold Brew · from 1 Feb]'\n"
     "Style: cinematic, warm Singapore daylight, natural colour. No other brands, no health claims.")
 # Story B (v3.13, from the ITE edition): a job redesign instead of the product launch
 JOB_SET_PROMPT = (
@@ -324,7 +324,7 @@ DEMO_EPISODES = [   # (title, hook, build-up, twist) — the trainer's demo stor
      "He leaves the key on the table: “NO.”"),
     ("A Luxury Car?", "On Orchard Road a red sports car purrs beside him.", "The salesman holds out the key and revs the engine.",
      "“NO.” He turns and follows the smell of kopi."),
-    ("The Biggest Dream", "He stops outside Kopi Kaki, Tiong Bahru, opening day 1 Mar 2027.",
+    ("The Biggest Dream", "He stops outside Kopi Kaki, Tiong Bahru, opening day 1 Feb 2027.",
      "Gula melaka syrup and coconut cream swirl into cold brew; first sip.", "“YES. This is my biggest dream.”"),
 ]
 
@@ -363,7 +363,7 @@ def bonus(L, raw):
        expect="Five clips that take one person from doing the routine to owning the result.",
        decide="Which task did the agent take, and which decision did your character keep? If a viewer cannot tell, film episode 3 again."),
      S("Review and share (5 min)",
-       "Play the episodes in order. Check the price (SGD 6.80), the date (1 Mar 2027) and the place (Tiong Bahru) against campaign-brief.md, and that nothing claims health benefits. Story B: check that no real person, company or logo appears. "
+       "Play the episodes in order. Check the price (SGD 6.80), the date (1 Feb 2027) and the place (Tiong Bahru) against campaign-brief.md, and that nothing claims health benefits. Story B: check that no real person, company or logo appears. "
        "Share as YouTube Unlisted or a shared folder with your team. If the video tool runs out of time, share the storyboard and the character set instead."),
      S("Premiere and vote (5 min)",
        "Each team plays its episodes in order on the big screen (about 1 minute per team). Then everyone votes twice: "

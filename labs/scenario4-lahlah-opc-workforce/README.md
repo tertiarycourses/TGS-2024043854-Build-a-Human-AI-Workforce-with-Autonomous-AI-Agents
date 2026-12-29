@@ -8,7 +8,7 @@
 Set up a mixed team of people and AI agents, run it three ways (hub and spoke, Kanban, agent to agent) and keep a person in charge of what is finished (LO1).
 
 ## The business scenario
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Now you give everyone a desk in the same app. LahLah OPC puts people and AI agents on one org chart and one Kanban board: Wei Ling and Arif keep the work that needs hands, Atlas and four specialists do the writing and planning, and you approve.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Now you give everyone a desk in the same app. LahLah OPC puts people and AI agents on one org chart and one Kanban board: Wei Ling and Arif keep the work that needs hands, Atlas and four specialists do the writing and planning, and you approve.
 
 ## You will deliver
 - LahLah OPC running with the Kopi Kaki team: your neighbour and a finance agent added
@@ -80,13 +80,13 @@ Open Work and keep Hub & Spoke selected. Paste the task and click Send. The firs
 **Prompt** — paste into *LahLah OPC → Work → Hub & Spoke*:
 
 ```text
-Plan our Saturday pop-up at Tiong Bahru on 27 February 2027. Ask Nova which customers to expect, Forge what we should bring, and Mei for one Instagram caption. Give me one plan and the decision you need from me.
+Plan our Saturday pop-up at Tiong Bahru on 30 January 2027. Ask Nova which customers to expect, Forge what we should bring, and Mei for one Instagram caption. Give me one plan and the decision you need from me.
 ```
 
 ✓ **Expected:** One plan from Atlas, with the hand-offs to Nova, Forge and Mei listed above it.
 
-![Atlas delegates to Nova, Forge and Mei, then answers once. The words will differ in your run](images/hub.jpg)
-*Atlas delegates to Nova, Forge and Mei, then answers once. The words will differ in your run*
+![Atlas delegates to Nova, Forge and Mei, then answers once. The words and dates will differ in your run (this screenshot was taken before the launch moved to 1 Feb 2027)](images/hub.jpg)
+*Atlas delegates to Nova, Forge and Mei, then answers once. The words and dates will differ in your run (this screenshot was taken before the launch moved to 1 Feb 2027)*
 
 ### 6. Kanban: give Mei a card (2 min)
 Switch to Kanban. Paste the task, set Assign to: Mei, and click Add card. Always choose a name: a card left in Triage can come back Blocked.
@@ -118,8 +118,8 @@ Open Mei's card and read the result. Let your neighbour check it: price, dates, 
 
 ✓ **Expected:** Mei's card sits in Done with your comment.
 
-![The result waits in Review until a person changes the status](images/review-card.jpg)
-*The result waits in Review until a person changes the status*
+![The result waits in Review until a person changes the status (this screenshot still shows the old launch date; yours says 1 February 2027)](images/review-card.jpg)
+*The result waits in Review until a person changes the status (this screenshot still shows the old launch date; yours says 1 February 2027)*
 
 ### 9. A2A: let two agents talk, then save the team (4 min)
 Switch to A2A, choose Mei under Goes to, paste the task and click Send. Mei messages Echo before she writes. Then go to Settings → Team file → Export team file… (Mac: Export team file) and save your company. The file holds the team and the cards, never your key.
@@ -127,13 +127,13 @@ Switch to A2A, choose Mei under Goes to, paste the task and click Send. Mei mess
 **Prompt** — paste into *LahLah OPC → Work → A2A · Goes to: Mei*:
 
 ```text
-Write one Facebook post for the 1 March 2027 opening. Before you answer, message Echo and ask which customer question the post should answer.
+Write one Facebook post for the 1 February 2027 opening. Before you answer, message Echo and ask which customer question the post should answer.
 ```
 
 ✓ **Expected:** A message to Echo, Echo's reply, then Mei's post. One exported team file.
 
-![Mei messages Echo, reads the reply, then writes the post](images/a2a.jpg)
-*Mei messages Echo, reads the reply, then writes the post*
+![Mei messages Echo, reads the reply, then writes the post (this screenshot still shows the old launch date; yours says 1 February 2027)](images/a2a.jpg)
+*Mei messages Echo, reads the reply, then writes the post (this screenshot still shows the old launch date; yours says 1 February 2027)*
 
 ## Verification / checkpoint
 - [ ] The org chart shows four people and six agents
@@ -141,7 +141,7 @@ Write one Facebook post for the 1 March 2027 opening. Before you answer, message
 - [ ] The Hub & Spoke run lists hand-offs to Nova, Forge and Mei
 - [ ] A person moved Mei's card from Review to Done
 - [ ] Wei Ling's card is still in To do
-- [ ] You checked the caption for the SHIOK20 offer: the code works in the app from 1 to 14 March 2027, so it must not promise a discount at a 27 February pop-up
+- [ ] You checked the caption for the SHIOK20 offer: the code works in the app from 1 to 14 February 2027, so it must not promise a discount at a 30 January pop-up
 
 **Checkpoint:** Your org chart shows people and agents together, at least one agent card moved from Review to Done by a person, and you checked the caption against the SHIOK20 dates.
 

@@ -271,13 +271,13 @@ def web_skills(D):
 
 def website(D):
     image(D, 'Topic 2 · Activity 2 · Single agent', 'What One Agent Built: The Kopi Kaki Website', shot('kopi-website'),
-          caption='One agent, two UX skills, one brief: hero, price, launch date and a pre-order button, in Kopi Kaki’s colours. Your version will differ; check every fact.')
-    tag(D, 'EVIDENCE', 'Trainer’s Activity 2 run (Hermes Desktop, 31 Oct 2026)')
+          caption='One agent, two UX skills, one brief: hero, price, launch date and a pre-order button, in Kopi Kaki’s colours. Your version will differ; check every fact (the trainer’s run shows the earlier launch date).')
+    tag(D, 'EVIDENCE', 'Trainer’s Activity 2 run (Hermes Desktop, 31 Oct 2026). The screenshot was taken before the Kopi Kaki launch moved to 1 Feb 2027, so the hero still says Pouring from 1 Dec 2026; the lab sheet and its Expected line say 1 Feb 2027.')
 
 def deck(D, T2S):
     flow(D, 'Topic 2 · Activity 3 · Single agent', 'A Pitch Deck Is a Decision Story', [
-        ('alert', 'Problem', 'Singapore office workers want kopi that tastes like home, cold.'), ('coffee', 'Product', 'Gula Melaka Cold Brew · SGD 6.80 · from 1 Mar.'),
-        ('star', 'Proof', '60 pop-up tasting reviews: average rating, top themes.'), ('map', 'Plan', '#ShiokColdBrew · 15 Feb–14 Mar · KPIs and budget.'),
+        ('alert', 'Problem', 'Singapore office workers want kopi that tastes like home, cold.'), ('coffee', 'Product', 'Gula Melaka Cold Brew · SGD 6.80 · from 1 Feb.'),
+        ('star', 'Proof', '60 pop-up tasting reviews: average rating, top themes.'), ('map', 'Plan', '#ShiokColdBrew · 15 Jan–14 Feb · KPIs and budget.'),
         ('target', 'Ask', 'What you need from the bank, and what it buys.')],
         sub='The kopi-pitch-deck skill gives Mia this order; python-pptx gives her editable slides and a native chart.',
         tipt='PP Task 2: ONE screenshot of Hermes Desktop showing your request and the finished deck.')

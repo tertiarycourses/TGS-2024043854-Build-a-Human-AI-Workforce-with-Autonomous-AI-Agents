@@ -4,7 +4,7 @@ Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
 
 [1] PROMPT — Hub & Spoke: brief the chief of staff (5 min)  (paste into: LahLah OPC → Work → Hub & Spoke)
 ------------------------------------------------------------------------
-Plan our Saturday pop-up at Tiong Bahru on 27 February 2027. Ask Nova which customers to expect, Forge what we should bring, and Mei for one Instagram caption. Give me one plan and the decision you need from me.
+Plan our Saturday pop-up at Tiong Bahru on 30 January 2027. Ask Nova which customers to expect, Forge what we should bring, and Mei for one Instagram caption. Give me one plan and the decision you need from me.
 
 [2] PROMPT — Kanban: give Mei a card (2 min)  (paste into: LahLah OPC → Work → Kanban · Assign to: Mei)
 ------------------------------------------------------------------------
@@ -16,4 +16,4 @@ Taste the oat-milk version and check it holds over ice for 20 minutes
 
 [4] PROMPT — A2A: let two agents talk, then save the team (4 min)  (paste into: LahLah OPC → Work → A2A · Goes to: Mei)
 ------------------------------------------------------------------------
-Write one Facebook post for the 1 March 2027 opening. Before you answer, message Echo and ask which customer question the post should answer.
+Write one Facebook post for the 1 February 2027 opening. Before you answer, message Echo and ask which customer question the post should answer.

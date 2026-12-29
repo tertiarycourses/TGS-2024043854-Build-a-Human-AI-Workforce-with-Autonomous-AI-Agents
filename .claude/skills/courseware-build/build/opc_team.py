@@ -2,10 +2,10 @@
 import json, uuid
 T="2026-12-26T00:00:00Z"
 def uid(n): return str(uuid.uuid5(uuid.NAMESPACE_URL,"https://www.tertiarycourses.com.sg/kopi-kaki-opc/"+n))
-ABOUT=("Kopi Kaki Co. is a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 March 2027 with the Gula Melaka Cold Brew: "
+ABOUT=("Kopi Kaki Co. is a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 February 2027 with the Gula Melaka Cold Brew: "
 "Nanyang-roast coffee steeped 12 hours, finished with gula melaka syrup and coconut cream, with an oat-milk option. Regular SGD 6.80, large SGD 7.80. "
-"Until then we sell at weekend pop-ups and take app pre-orders from 15 February 2027. Promo code SHIOK20 gives 20% off the first Gula Melaka Cold Brew ordered in the app, "
-"1 to 14 March 2027, one per customer. Customers: office workers aged 25 to 40 near our CBD pop-ups, and students aged 18 to 24. Hashtag #ShiokColdBrew. "
+"Until then we sell at weekend pop-ups and take app pre-orders from 15 January 2027. Promo code SHIOK20 gives 20% off the first Gula Melaka Cold Brew ordered in the app, "
+"1 to 14 February 2027, one per customer. Customers: office workers aged 25 to 40 near our CBD pop-ups, and students aged 18 to 24. Hashtag #ShiokColdBrew. "
 "Launch targets: 2,500 pre-orders and 40,000 short-video views. Never make health claims, and never change a price or the offer.")
 FREE={"provider":"openrouter","model":"openrouter/free","effort":""}
 def m(name,kind,role,boss,soul="",prompt="",tools=(),skills=()):

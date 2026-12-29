@@ -9,7 +9,7 @@ Premise: [an old man flies into Singapore to find the biggest dream of his life;
 Every episode has three beats: HOOK (the first 2 seconds: a line or image that stops the scroll), BUILD-UP (raise the stakes), TWIST (an ending that makes people watch the next episode).
 Across the series: episode 1 is the hook, the middle episodes build up, the last episode is the big twist.
 For each episode give: title, setting, characters, the three beats as shots, one line of dialogue, and on-screen text of 6 words or fewer.
-Facts (use only these): [Gula Melaka Cold Brew, SGD 6.80, Kopi Kaki Tiong Bahru flagship, opens 1 Mar 2027, #ShiokColdBrew].
+Facts (use only these): [Gula Melaka Cold Brew, SGD 6.80, Kopi Kaki Tiong Bahru flagship, opens 1 Feb 2027, #ShiokColdBrew].
 Rules: fictional people only; no health or halal claims; no other brands. Return a table, one row per episode.
 
 [2] PROMPT — Make the character set (10 min)  (paste into: Meta Muse chat)
@@ -25,12 +25,12 @@ Same clothes, colours and proportions in all three panels. Photorealistic, soft 
 ------------------------------------------------------------------------
 Create episode [5] of [5] of the micro-drama '[Uncle Tan's Biggest Dream]': vertical 9:16, about 10 seconds.
 Use the attached character set for [Uncle Tan]: keep the same face, hair, clothes and suitcase.
-Setting: [Kopi Kaki's Tiong Bahru flagship on opening morning, 1 Mar 2027].
+Setting: [Kopi Kaki's Tiong Bahru flagship on opening morning, 1 Feb 2027].
 HOOK (0-3 s): [he stops outside the cafe and sniffs the air].
 BUILD-UP (3-7 s): [a barista pours gula melaka syrup and coconut cream over cold brew; he takes the first sip].
 TWIST (7-10 s): [he smiles, eyes wet, and says the line].
 Dialogue: '[YES. This is my biggest dream.]'
-On-screen text: '[Gula Melaka Cold Brew · from 1 Mar]'
+On-screen text: '[Gula Melaka Cold Brew · from 1 Feb]'
 Style: cinematic, warm Singapore daylight, natural colour. No other brands, no health claims.
 
 [4] PROMPT — Story B, instead of step 3: two character sets for a job redesign  (paste into: Meta Muse chat)

@@ -81,13 +81,13 @@ def failure_modes(D):
          "Mia cuts the launch video into research, script and render, and drops the reviewer card. The MP4 reaches you with a health claim in scene 3.",
          "Read the board before anyone starts: one card per subtask, a reviewer, your HUMAN card."),
         ("2", "The coordinator misreads what you meant", "Misunderstood human intent",
-         "You ask for a teaser for office workers. Mia hears “launch ad”, and the team pushes SHIOK20 two weeks before the 1 Mar opening.",
+         "You ask for a teaser for office workers. Mia hears “launch ad”, and the team pushes SHIOK20 two weeks before the 1 Feb opening.",
          "Make the hub restate the goal and the “done when” before it splits the work."),
         ("3", "The right task lands on the wrong agent", "Wrong task assignment",
          "The Instagram brief goes to Lin, the LinkedIn writer: 150 formal words and three hashtags under a photo.",
          "One role file per bot, and a named owner on every task."),
         ("4", "Specialists work blind on the wrong context", "Isolated agents, wrong information",
-         "A subagent starts with a blank memory. Mia forwards last month's brief, so the script says “from 1 Dec”. The launch is 1 Mar 2027.",
+         "A subagent starts with a blank memory. Mia forwards last month's brief, so the script says “from 1 Dec”. The launch is 1 Feb 2027.",
          "Hand over the source files, not a summary; the reviewer checks against the same files."),
     ]
     for i, (n, claim, label, ex, guard) in enumerate(modes):
@@ -302,7 +302,7 @@ def demo_storyboard(D):
             text(s, x + 0.18, y, w - 0.3, 0.24, lab, 9.5, col if not (last and col == PLUM) else PEACH, bold=True, autofit=False)
             text(s, x + 0.18, y + 0.23, w - 0.3, 0.75, body, 10.5 if j < 2 else 11.5, (SOFT if j < 2 else WHITE) if last else (MUTED if j < 2 else INK),
                  bold=j == 2, minpt=8.5, lh=1.05)
-    tip(D, s, "Facts on screen come only from campaign-brief.md: Gula Melaka Cold Brew, SGD 6.80, Tiong Bahru, from 1 Mar 2027. Uncle Tan is fictional.", y=6.55, label="CHECK")
+    tip(D, s, "Facts on screen come only from campaign-brief.md: Gula Melaka Cold Brew, SGD 6.80, Tiong Bahru, from 1 Feb 2027. Uncle Tan is fictional.", y=6.55, label="CHECK")
     s.notes_slide.notes_text_frame.text = (
         "Trainer demo (owner's story, v3.11): run the storyboard prompt live in Meta Muse with this premise, then compare its table with this slide. "
         "Episode list: " + " | ".join(f"Ep {i + 1} {t}: {h} / {b} / {w}" for i, (t, h, b, w) in enumerate(ST.DEMO_EPISODES)))

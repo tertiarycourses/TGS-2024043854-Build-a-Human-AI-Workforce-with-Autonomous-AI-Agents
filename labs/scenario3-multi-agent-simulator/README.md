@@ -8,7 +8,7 @@
 See how one person directs several specialist agents through a coordinator (LO1).
 
 ## The business scenario
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Mar 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. You cannot hire a marketing department yet, so you rehearse with one: three simulated agent teams, each with a coordinator, waiting for a brief from you.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. You cannot hire a marketing department yet, so you rehearse with one: three simulated agent teams, each with a coordinator, waiting for a brief from you.
 
 ## You will deliver
 - One simulator run to the approval step
