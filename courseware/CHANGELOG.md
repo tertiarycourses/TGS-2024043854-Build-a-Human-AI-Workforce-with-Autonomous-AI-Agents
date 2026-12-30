@@ -10,6 +10,7 @@
 - **Activity 1 without OpenAI Dots** (owner request): Meta Muse and Wispr Flow, 30 min (was 50). Dots stays as a briefing slide in the Big Six.
 - **Every Kopi Kaki setting on paper:** `LAHLAH-OPC-Kopi-Kaki-Settings.pdf` in the Scenario 2 and 4 lab folders, and the same tables in Learner Guide 1.6. All LahLah OPC screenshots were taken again on version 4.14.0.
 - **PP paper v10 and key v11:** Task 1 now points to the Scenario 3 Activity; every question, answer and mark is word for word as before. **WA key v9:** only slide and Learner Guide references corrected.
+- **WA key v10, FG v23 and AP v23** (30 December 2026, owner request): one course example that named the retired Paperclip activity now names LahLah OPC. Questions, papers, slides, guides and labs are unchanged.
 - **The Big Six:** Claude Duet moves to third place with a new video (a Short by an independent creator). Its model line now reads "You choose it": since 21 December 2026 users on more plans pick the model in Settings. The other five were read again on the makers' pages and stand.
 - Lab folders: `scenario2-whatsapp-one-agent-many-people` is now `scenario2-lahlah-opc-one-agent-many-people`; `scenario3-multi-agent-simulator` is replaced by `scenario3-lahlah-opc-own-company`; `scenario5-lahlah-opc-a2a-deal` is new. The prompts page keeps its `#lab-SC2` to `#lab-SC4` addresses and adds `#lab-SC5`.
 - Day 1 morning re-timed inside LU1; LU hours are unchanged.
