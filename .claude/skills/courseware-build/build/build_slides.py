@@ -57,7 +57,7 @@ trainer(D, "Introduction", "[ Trainer Name ]", "[ Title / Role ]",
         [("grad", "Qualifications", ""), ("star", "Expertise", ""), ("briefcase", "Experience", ""), ("mail", "Contact / Profile", "")], template=True)
 trainer(D, "Introduction", "Dr. Alfred Ang", "AI Trainer & Engineer\nTertiary Infotech Academy",
         [("grad", "Qualifications", "PhD-qualified trainer specialising in AI, automation and software engineering."),
-         ("robot", "Expertise", "Builds autonomous AI agents and multi-agent workflows with Hermes Agent and OpenAI Dots."),
+         ("robot", "Expertise", "Builds autonomous AI agents and multi-agent workflows with LahLah OPC and OpenAI Dots."),
          ("users", "Experience", "Trains professionals across Singapore on practical, project-based AI skills."),
          ("medal", "Certifications", TB.CERT_LINE),
          ("linkedin", "Profile", "linkedin.com/in/angchewhoe   ·   github.com/alfredang")],
@@ -79,8 +79,8 @@ cards(D, "Housekeeping", "Ground Rules", [
 
 s = D.new(); header(D, s, "Roadmap", "Course Outline", "You are the founder of Kopi Kaki Co. Three topics of agents help you start it; a bonus topic tells the launch as a micro-drama.")
 OUTLINE = [["How an agent works: model, harness, tools, loop", "Five team-ups tried on the spot: Muse, then LahLah OPC", "Your own one-person company (PP Task 1)", "The Big Six always-on agents", "Activity 1 · Your CEO assistant"],
-           ["Hermes Desktop, a model and a Telegram bot", "Tools, skills, Gmail and scheduled jobs", "Activity 2 · Kopi Kaki website", "Activity 3 · Pitch deck (PP Task 2)"],
-           ["Hub-and-spoke teams and four ways they fail", "Group activity · Simulators", "Activity 4 · Five social bots", "Activity 5 · Kanban video team (PP Task 3)", "Activity 6 · Content crons", "AI security, RAG, evaluation"],
+           ["LahLah OPC: model, soul, system prompt", "Tools, skills from skills.sh, memory, Telegram", "Activity 2 · Kopi Kaki website (PP Task 2)", "Activity 3 · Pitch deck (PP Task 2)"],
+           ["Hub-and-spoke teams and four ways they fail", "Group activity · Simulators", "Activity 4 · Social team group chat (PP Task 3)", "Activity 5 · Video team (PP Task 3)", "Activity 6 · Scheduled content jobs", "AI security, RAG, evaluation"],
            ["Hook, build-up, twist in every episode", "One storyboard, one character set", "Demo: Uncle Tan's Biggest Dream", "The class votes on story and video"]]   # short on purpose: the full items sit on the section slides
 for i, tp in enumerate(C.TOPICS + [C.BONUS]):
     x = 0.6 + i * 3.08; bonus = tp is C.BONUS
@@ -98,7 +98,7 @@ cards(D, "What you'll achieve", "Learning Outcomes", [
 
 # Slide only: the full LU1 wording (LP, FG) runs the table into the footer.
 LU1_SHORT = ("Topic 1: AI history, harness, the Big Six, five collaboration scenarios with an activity each, Activity 1 always-on assistant. "
-             "Topic 2 Part A: what an AI agent is, Hermes Desktop, provider and model, Telegram bot")
+             "Topic 2 Part A: what an AI agent is, LahLah OPC, provider and model, Telegram channel")
 table(D, "What you'll achieve", "Learning Units, Topics and Labs", ["LU", "Learning unit", "Delivered through", "K & A", "Hours"],
       [(u["lu"], u["title"], LU1_SHORT if u["lu"] == "LU1" else u["covers"], ", ".join(u["codes"]), f"{u['hours']} h") for u in C.LUS] +
       [("Assess", "WA-SAQ (1 h) + Practical Performance (1 h)", "Day 2, 4:30–6:30 PM", "K1–K6 · A1–A6", "2 h")],
@@ -129,7 +129,7 @@ for i, L in enumerate([L for L in LABS if not L["code"].startswith("SC")]):   # 
     icon(s, L["icon"], x + 0.15, y + 0.4, 0.42, fill=ACC if dark else TEAL)
     text(s, x + 0.68, y + 0.37, 1.55, 0.5, L["short"], 12.5, WHITE if dark else INK, bold=True, font=SERIF, minpt=9.5, lh=1.0)
     text(s, x + 0.15, y + 0.92, 2.02, 0.56, L["paradigm"], 9.5, SOFT if dark else MUTED, minpt=8, lh=1.05)
-tip(D, s, "PP evidence: Task 1 = Scenario 3, your own LahLah OPC org chart · Task 2 = Lab 3 Hermes PPT · Task 3 = Lab 5 Kanban + video. The bonus is optional.", y=6.6)
+tip(D, s, "PP evidence: Task 1 = Scenario 3, your own LahLah OPC org chart · Task 2 = Activities 2 and 3, website + PPT · Task 3 = Activities 4 and 5, social post + video. All made with LahLah OPC. The bonus is optional.", y=6.6)
 
 s = D.new(); header(D, s, "Roadmap · Hands-on", "Lab Materials & the Lab Prompts Page",
                     "Everything you need is in the course repo: instructions PDF, mock data, skills and copy-ready prompts for every lab.")
@@ -138,7 +138,7 @@ if os.path.exists(shot):
     picture(s, shot, 0.7, 2.5, maxw=6.6, maxh=4.25)
 for i, (ic, t, d) in enumerate([
         ("download", "Get the labs", "github.com/tertiarycourses/TGS-2024043854-… → Code → Download ZIP. Unzip anywhere."),
-        ("file", "Open the prompts page", "Double-click prompts/index.html — pick your lab, click Copy, paste into Hermes Desktop. No terminal needed."),
+        ("file", "Open the prompts page", "Double-click prompts/index.html — pick your lab, click Copy, paste into the LahLah OPC chat. No terminal needed."),
         ("folder", "Use the lab folder", "labs/labNN-…/ holds README, LAB-NN-Instructions.pdf, COPY-PROMPTS.txt and data/."),
         ("check", "Verify every result", "Each lab sheet ends with its checks — evidence, not vibes.")]):
     y = 2.5 + i * 1.08; icon(s, ic, 7.7, y, 0.52)
@@ -166,7 +166,7 @@ cards(D, "Assessment", "Briefing for Assessment", [
 
 cards(D, "Assessment", "Assessment & Funding", [   # v3.11: tiles, not a bullet wall (QA)
     ("Written Assessment", "Short-answer questions (SAQ): 1 hour, open book.", "clipboard"),
-    ("Practical Performance", "Three tasks plus written analysis: 1 hour, open book. Evidence: screenshots from Scenario 3, Activity 3 and Activity 5.", "pen"),
+    ("Practical Performance", "Three tasks plus written analysis: 1 hour, open book. Evidence: the Scenario 3 org chart, the Activity 2 website and Activity 3 deck, the Activity 4 post and Activity 5 video.", "pen"),
     ("Day 2 · from 4:30 PM", "Open book: slides, Learner Guide and approved materials. An appeal process is available.", "clock"),
     ("75% attendance", "Counted from the SSG digital attendance records.", "phone"),
     ("Assessed Competent", "Pass both components: the WA and the PP.", "check"),
@@ -224,7 +224,7 @@ def lab_block(L, n_prompts=2):
     pr = [st for st in L["steps"] if st.get("prompt")][:n_prompts]
     for st in pr:
         prompt(D, kick, st["title"], st["prompt"],
-               side=[("chat", "Paste into", _nb(st.get("where", "Hermes chat"))),
+               side=[("chat", "Paste into", _nb(st.get("where", "the LahLah OPC chat"))),
                      ("check", "Expect", _nb(st.get("expect", "A saved output in your workspace."))),
                      ("hand", "You decide", _nb(st.get("decide") or L["human"]))],
                label=f"PROMPT  ·  click to copy it from the Lab Prompts page  ·  prompts/#lab-{L['code']}", url=prompts_link(L))
@@ -248,25 +248,19 @@ mark("lab1end")
 for k in ("activity", "demo", "consolidation"): mark(k)   # legacy FG keys; v2.6 maps no slides to them
 
 # ====================================================================== TOPIC 2 · YOUR FIRST AI EMPLOYEE
-import slides_v34 as V34, slides_v34_t2 as T2
+import slides_v34 as V34, slides_v40 as T2   # v4.0: Topics 2 and 3 on LahLah OPC
 T2S = {**U.office(D), **V23.office_extra(D)}   # reuse two reviewed concept slides (skill correction; content vs layout errors)
 mark("t2")
 T2.open_(D, C)
-table(D, "The course scenario", "The Kopi Kaki Company Pack (data/ in every lab)", ["File", "What it is", "Used in"],
-      [("AGENTS.md", "Who Kopi Kaki is and the rules; Hermes loads it from the folder", "Every Hermes lab"),
-       ("brand-guide.md · campaign-brief.md", "Voice, colours, formats · product, offer, KPIs, timeline", "Every Hermes lab"),
-       ("compliance-rules.md · video-qa-checklist.md", "C1–C10 brand-safety rules · V1–V9 video checks", "Labs 2–5; bonus (rules)"),
-       ("customer-reviews.csv · competitors.csv", "60 pop-up tasting reviews · 6 fictional competitors", "Setup, Labs 2–4"),
-       ("product-catalogue.csv", "Menu and prices", "Labs 2–5"),
-       ("skills/ · souls/ · tasks/ · tools/", "Reviewed skills, bot role files, Kanban task briefs, small tools", "Setup, Labs 3–6")],
-      colw=[4.0, 5.6, 2.5], size=11.5)
-# Topic 2 order (trainer, v3.6): what an agent is -> what Hermes is -> install -> provider and model -> Telegram
-#   -> tools and skills (the difference; Gmail, web design, PPTX; Firecrawl kept for Topic 3) -> activities (website, PPT)
+T2.pack(D)
+# Topic 2 order (v4.0): what an agent is -> eleven settings -> model -> soul and system prompt
+#   -> tools and skills -> knowledge, memory, Company Memory, learning -> channel -> chat -> activities (website, PPT)
 V23.agent_components(D, "Topic 2 · What is an AI agent?")   # moved from Topic 1
-T2.what_is_hermes(D); T2.download_page(D); T2.desktop(D); T2.folder(D); T2.model(D); T2.providers(D); T2.telegram(D)   # v3.10: trainer screenshots (download page, Providers → Accounts)
-mark("t2b"); T2.voice(D); V23.tools_vs_skills(D, "Topic 2 · Tools and skills")   # moved from Topic 1
-T2.tools(D); T2.skills(D, T2S); T2.firecrawl(D)
-mark("t2c"); T2.gmail(D); T2.cron(D); T2.web_skills(D); T2.pptx_skill(D)
+T2.eleven(D); T2.model(D); T2.soul(D)
+mark("t2b"); V23.tools_vs_skills(D, "Topic 2 · Tools and skills")   # moved from Topic 1
+T2.tools(D); T2.skills(D)
+T2S['Create a Reusable Skill from a Real Correction']('Topic 2 · Your first AI employee · Skills')   # cited by the WA answer key
+mark("t2c"); T2.memory(D); T2.channel(D); T2.chat(D)
 lab_block(LAB["S2"], 2)
 mark("lab02"); T2.website(D); lab_block(LAB["02"], 3)
 mark("lab03"); T2.deck(D, T2S); lab_block(LAB["03"])
@@ -282,10 +276,10 @@ import slides_v311 as N   # v3.11 (owner, 10 Dec 2026): failure modes -> simulat
 mark("t3fail"); N.failure_modes(D)
 mark("labGA"); N.sim_demo(D, C); lab_block(LAB["GA"], 0); N.sim_groups(D, C); N.sim_team_details(D, C)
 mark("poll"); N.live_poll(D, C)
-mark("botsgrp"); V34.bots_and_groups(D)   # Part A: bots and group chats by hand (concept); Lab 4 hires them by prompt
-mark("lab04"); V34.social_team(D); V34.social_hired(D); V34.activity4_team(D); lab_block(LAB["04"], 5)   # v3.10 (5 prompt slides incl. the review gate): team hired by one prompt; real posts
-mark("lab05"); V34.video_tools(D); V34.team_sidebar(D); V34.kanban_board(D); V34.board_blocked(D); V34.video_team(D); V34.video_result(D); lab_block(LAB["05"], 3)   # v3.9: trainer Activity 5 screenshots
-mark("lab06"); V34.crons_week(D); V34.cron_job(D); lab_block(LAB["06"], 2)
+mark("botsgrp"); T2.group_chats(D)
+mark("lab04"); T2.social_team(D); T2.social_result(D); lab_block(LAB["04"], 4)
+mark("lab05"); T2.video_tool(D); T2.video_team(D); T2.video_result(D); lab_block(LAB["05"], 3)
+mark("lab06"); T2.jobs(D); lab_block(LAB["06"], 1)
 mark("t3b"); V34.security(D); V34.grounding(D); V34.evaluation(D)   # Part B: security, RAG, metrics (LP row)
 mark("t3sum"); N.topic3_summary(D)   # v3.12 QA: Topic 3 ends on its summary slide
 # ====================================================================== BONUS · MICRO-DRAMA WITH META MUSE (optional; v3.11 replaces Paperclip)
@@ -298,14 +292,14 @@ mark("bonusend")
 mark("wrap")
 section(D, "Wrap-up", "Course Summary & Next Steps", ["What you can now do", "Assessment", "Digital attendance"])
 cards(D, "Wrap-up", "Summary & Q&A", [
-    ("Topic 1", "You tried four ways people and agents team up: a Muse short, one agent for three people, a simulated team and three LahLah OPC teams. Then an always-on assistant checked your schedule.", "brain"),
-    ("Topic 2", "One Hermes agent — Mia — got a model, Telegram, voice, tools, skills, web search, Gmail and a schedule, all from one app, then built the website and the pitch deck.", "robot"),
-    ("Topic 3", "Five bots, hired by one prompt, wrote the posts in a group chat, a Kanban team made the video, and crons now start both every week; you approved everything. A group ran three simulated AI teams and named where each could fail. Bonus: the launch became a micro-drama.", "building"),
+    ("Topic 1", "You tried five ways people and agents team up: a Muse short, one agent for three people, your own company, a 16-agent workforce and an agent-to-agent deal. Then an always-on assistant checked your schedule.", "brain"),
+    ("Topic 2", "You set every part of one LahLah OPC agent, Mia: model, soul, system prompt, tools, skills, knowledge, memory and a Telegram channel. Then she built the website and the pitch deck.", "robot"),
+    ("Topic 3", "Six agents wrote the posts and drew the picture in one group chat, the video team made the launch video, and a scheduled job now drafts the posts every Monday; you approved everything. A group ran three simulated AI teams and named where each could fail. Bonus: the launch became a micro-drama.", "building"),
     ("Your workforce", "Decide per task: agent, agent team or human — and where the human approves.", "handshake")],
     cols=4)
 rows(D, "Wrap-up", "Continue Building Your Human–AI Workforce", [
-    ("server", "Run 24/7", "Paid Nous Portal plans include one cloud-hosted agent, so scheduled jobs and Telegram keep running when your laptop sleeps."),
-    ("puzzle", "Codify your SOPs", "Turn your team's checklists into SKILL.md skills and agent instructions."),
+    ("server", "Keep it running", "Scheduled jobs and Telegram answer only while LahLah OPC is open. Leave it running on one computer that stays awake."),
+    ("puzzle", "Write down your SOPs", "Turn your team's checklists into skills, system prompts and lines in the Company Memory."),
     ("shield", "Govern from day one", "Budgets, approval gates, audit trail — follow IMDA's agentic AI framework."),
     ("chart", "Measure", "Track cycle time, revisions, cost per deliverable and quality before you scale.")], dark=True)
 # Practice Exam slide removed at the trainer’s request (v3.6, 1 Nov 2026).
@@ -313,7 +307,7 @@ mark("assess")
 s = D.new(); header(D, s, "Assessment", "Final Assessment")
 for i, (ic, t, d, dark) in enumerate([
         ("pen", "Written Assessment (WA)", "Short-Answer Questions — 1 hour, open book. Six questions on the knowledge from Topics 1–3.", False),
-        ("tool", "Practical Performance (PP)", "Three tasks — Task 1: ONE screenshot of your LahLah OPC org chart, and what your OPC does (Scenario 3). Task 2: ONE Hermes PPT screenshot (Activity 3). Task 3: TWO screenshots, the Kanban board and the video (Activity 5). Written analysis; 1 hour, open book.", True)]):
+        ("tool", "Practical Performance (PP)", "Three tasks — Task 1: ONE screenshot of your LahLah OPC org chart, and what your OPC does (Scenario 3). Task 2: TWO screenshots, the website and the PPT one LahLah OPC agent made (Activities 2 and 3). Task 3: TWO screenshots, the social media post and the video your LahLah OPC teams made (Activities 4 and 5). Written analysis; 1 hour, open book.", True)]):
     x = 0.6 + i * 6.15; card(s, x, 1.95, 5.95, 3.4, fill=CHAR if dark else WHITE)
     icon(s, ic, x + 0.3, 2.25, 0.6)
     text(s, x + 1.05, 2.3, 4.7, 0.5, t, 19, WHITE if dark else INK, bold=True, font=SERIF)

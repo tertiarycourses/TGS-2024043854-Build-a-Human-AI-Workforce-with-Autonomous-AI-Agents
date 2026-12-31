@@ -1,13 +1,13 @@
 ---
 name: kopi-pitch-deck
-description: Build a professional, editable investor/launch pitch deck for Kopi Kaki Co. from the source files with python-pptx.
+description: Build a clear, editable pitch deck for Kopi Kaki Co. from the source files with the slides tool.
 ---
 # kopi-pitch-deck
 
-1. Read AGENTS.md, campaign-brief.md, brand-guide.md, product-catalogue.csv, competitors.csv and customer-reviews.csv.
-2. Story (8-10 slides): title · the problem · the product (Gula Melaka Cold Brew, SGD 6.80) · proof from 60 tasting reviews (average rating, top themes with review IDs) · market and 6 competitors · launch plan (15 Jan-14 Feb, #ShiokColdBrew) · KPIs (2,500 pre-orders, 8% engagement, 40,000 views) · budget SGD 15,000 · the ask.
-3. Design: 16:9, brand colours Kopi Brown #5B3A29, Pandan Green #4E8A3E, Cream #F6EBD9, Amber #C7782A; one idea per slide; headline that states the point; at most 5 short bullets; readable 18 pt+ body text.
-4. Use a NATIVE editable chart (python-pptx chart, not an image) for the review ratings or KPI targets. Put the source file in the speaker notes of every slide with a number.
-5. Never invent figures, awards, partners or a loan amount the founder did not give. Mark assumptions.
-6. Save outputs/deck/kopi-kaki-pitch.pptx. If LibreOffice is installed, also save outputs/deck/kopi-kaki-pitch.pdf; check every slide and fix clipping or overlap.
-7. Write outputs/deck/qa-report.md: each number → source file, each fix you made. Do not send or publish.
+1. Read campaign-brief.md, brand-guide.md, product-catalogue.csv, competitors.csv and customer-reviews.csv before you write a slide.
+2. Story, 8 to 10 slides: the problem · the product (Gula Melaka Cold Brew, SGD 6.80) · proof from the 60 tasting reviews (average rating, top themes with review IDs) · the market and six competitors · the launch plan (15 January to 14 February 2027, #ShiokColdBrew) · targets (2,500 app pre-orders, 8% engagement, 40,000 video views) · the SGD 15,000 budget · the ask.
+3. One idea per slide. The headline states the point as a sentence. At most five short bullets. Use `text` for one sentence and `bullets` for a list, never both long.
+4. Every slide that shows a number names its source file in the speaker notes.
+5. Never invent a figure, an award, a partner or a loan amount. If the founder has not given the ask, the last slide says: The ask (to be confirmed by the founder).
+6. Save with slides_write as outputs/deck/kopi-kaki-pitch.pptx, theme ember unless the founder asks for another. Then list every number with its source.
+7. Do not send or publish the deck.

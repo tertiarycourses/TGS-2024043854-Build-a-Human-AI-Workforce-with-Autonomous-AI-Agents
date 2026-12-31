@@ -203,7 +203,7 @@ def group_sims():
  title="Multi-Agent Simulators: Three Teams, Three Groups",
  short="Group · Simulators", minutes=30, paradigm="A coordinator and named specialists; you approve",
  hook="Watch a coordinator split one request, hand it to named specialists and bring it back for your approval. Then catch the moment it could go wrong.",
- scenario=STORY + " Before you hire five bots for real in Activity 4, you watch three permanent agent teams work in a browser simulator: "
+ scenario=STORY + " Before your six-agent social team goes to work in Activity 4, you watch three permanent agent teams work in a browser simulator: "
           "a social media marketing team, a customer support desk and an animation studio. The trainer runs the social media team first; "
           "then the class splits into three groups, one team each, and every group reports where its coordinator could fail.",
  objective="Observe how a coordinator agent decomposes a request, routes work to specialist agents and returns it for human approval, and spot the "

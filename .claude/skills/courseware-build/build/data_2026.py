@@ -3,9 +3,9 @@ All CASE_GROUPS are proposed classroom designs, not claims of deployments.
 """
 CHECKED = '29 October 2026'
 SOURCES = [
- ('Hermes installation', 'https://hermes-agent.nousresearch.com/docs/'),
- ('Hermes Telegram gateway', 'https://hermes-agent.nousresearch.com/docs/user-guide/messaging'),
- ('Hermes skills', 'https://hermes-agent.nousresearch.com/docs/user-guide/features/skills'),
+ ('LahLah OPC download (Windows and Mac)', 'https://github.com/alfredang/lahlahopc/releases/latest'),
+ ('skills.sh, the open directory of agent skills', 'https://skills.sh/'),
+ ('anthropics/skills (frontend-design)', 'https://github.com/anthropics/skills'),
  ('OpenAI Dots: product demo reference', 'https://openai.com/index/introducing-dots/'),
  ('Google AI co-scientist: research case', 'https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/'),
  ('AlphaEvolve: evaluators and algorithm search', 'https://arxiv.org/abs/2506.13131'),
@@ -13,7 +13,6 @@ SOURCES = [
  ('Context engineering', 'https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents'),
  ('PptxGenJS: editable PowerPoint output', 'https://gitbrent.github.io/PptxGenJS/'),
  ('FFmpeg: local video rendering', 'https://ffmpeg.org/ffmpeg.html'),
- ('HyperFrames: optional AI video workflow', 'https://github.com/heygen-com/hyperframes'),
 ]
 VIDEOS = ['OeAaTbzeNs4','-I23qhC0gSw','fZV5NlRpbC0','2TdhDKIH_FU','SJywU4UQryQ','jQxFsWxn5rQ']
 # Case tuple: title, input, agent work, human decision, inspectable output, acceptance metric, pattern.

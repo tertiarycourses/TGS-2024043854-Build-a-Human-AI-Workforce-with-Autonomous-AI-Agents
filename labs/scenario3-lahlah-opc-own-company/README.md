@@ -41,7 +41,7 @@ Hands off the keyboard. Your trainer walks through Kopi Kaki Co., the sample com
 *The demo company, Kopi Kaki Co. Yours will be smaller: one person and about six agents*
 
 ### 2. G · Open your own company (4 min)
-Settings → Team file → Clear sample data: click it once on the page and once more in the box. Your key and model stay, and Kopi Kaki comes back with one click in Scenario 4. On the same page click Start with people and AI agents. Then open Company → Company Profile, type your company's name and complete this sentence under About the business. The page saves as you type.
+Settings → Data → Team file → Clear sample data: click it once on the page and once more in the box. Your key and model stay, and Kopi Kaki comes back with one click in Scenario 4. On the same page click Start with people and AI agents. Then open Company → Company Profile, type your company's name and complete this sentence under About the business. Click outside the box and the page says Saved.
 
 **Prompt** — paste into *LahLah OPC → Company Profile → About the business*:
 
@@ -55,7 +55,7 @@ We help [who] in [where] with [what]. Our first product is [product] at SGD [pri
 *Our example, Teh Time Pte Ltd, is made up. Yours must be your own*
 
 ### 3. H · Hire, rename and let go (5 min)
-Open Workforce → Agent. You start with Atlas (chief of staff), Oracle (strategy), Nova (market research), Forge (product) and Echo (customer service). Use Add from a template… to hire one more: Finance (Ledger), Marketing (Muse) or Sales (Mercury). Then open Org Chart and click a box to change it: give the agent a role your business needs, write its job under Responsibilities, one line each, and Save. Remove an agent you cannot find a job for: on the Agent page, click Terminate and confirm.
+Open Workforce → Agent. You start with Atlas (chief of staff), Oracle (strategy), Nova (market research), Forge (product) and Echo (customer service). Use Add from a template… to hire one more: Finance, Marketing or Sales (the new agent is named Ledger, Muse or Mercury). Then open Org Chart and click a box to change it: give the agent a role your business needs, write its job under Responsibilities, one line each, and Save. Remove an agent you cannot find a job for: on the Agent page, click Terminate and confirm.
 
 ✓ **Expected:** Five to seven AI agents, each with a role that fits your business, all under one human: you.
 
@@ -63,7 +63,7 @@ Open Workforce → Agent. You start with Atlas (chief of staff), Oracle (strateg
 *Click a box in the Org Chart to change the role, the responsibilities and who it reports to*
 
 ### 4. I · PP Task 1 evidence: one screenshot, one description (4 min)
-Open Org Chart and maximise the window so that every box is visible. Take ONE screenshot and save it: this is the picture PP Task 1 asks for. Then complete the lines below in your own notes and keep them; the assessment also asks what your OPC does and what each person and agent on the chart is for. Last, Settings → Team file → Export team file…, so that you can open this company again.
+Open Org Chart and maximise the window so that every box is visible. Take ONE screenshot and save it: this is the picture PP Task 1 asks for. Then complete the lines below in your own notes and keep them; the assessment also asks what your OPC does and what each person and agent on the chart is for. Last, Settings → Data → Team file → Export team file…, so that you can open this company again.
 
 **Prompt** — paste into *your own notes (fill in the brackets yourself)*:
 
@@ -97,10 +97,10 @@ In threes, one minute each: show the chart, then say what the company sells, wha
 
 | Symptom | Fix |
 |---|---|
-| Start with people and AI agents is missing on Tasks | After you clear a sample, the button is in Settings → Team file. |
-| You typed over Kopi Kaki by mistake | Nothing is lost: Settings → Team file → Load a sample company… brings the original back. |
+| Start with people and AI agents is missing on Tasks | After you clear a sample, the button is in Settings → Data → Team file. |
+| You typed over Kopi Kaki by mistake | Nothing is lost: Settings → Data → Team file → Load a sample company… brings the original back. |
 | The org chart does not fit the screen | Maximise the window, or remove an agent you do not need. Seven boxes fit on a laptop screen. |
-| The new agent shows another model | Settings → Default model for new agents → Use this model for all AI agents. It does not matter for the screenshot. |
+| The new agent shows another model | Settings → AI models → Use for all AI agents…. It does not matter for the screenshot. |
 | You share a laptop | Take turns: export your company, clear it, and let your neighbour build theirs. Each of you needs your own chart. |
 
 ## Stretch challenge

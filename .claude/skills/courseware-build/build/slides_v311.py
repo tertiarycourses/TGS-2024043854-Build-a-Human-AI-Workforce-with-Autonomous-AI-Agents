@@ -79,13 +79,13 @@ def failure_modes(D):
     modes = [
         ("1", "The coordinator splits the job wrong", "Wrong task decomposition",
          "Mia cuts the launch video into research, script and render, and drops the reviewer card. The MP4 reaches you with a health claim in scene 3.",
-         "Read the board before anyone starts: one card per subtask, a reviewer, your HUMAN card."),
+         "Read the plan before anyone starts: one card for each subtask, a reviewer, a step that is yours."),
         ("2", "The coordinator misreads what you meant", "Misunderstood human intent",
          "You ask for a teaser for office workers. Mia hears “launch ad”, and the team pushes SHIOK20 two weeks before the 1 Feb opening.",
          "Make the hub restate the goal and the “done when” before it splits the work."),
         ("3", "The right task lands on the wrong agent", "Wrong task assignment",
          "The Instagram brief goes to Lin, the LinkedIn writer: 150 formal words and three hashtags under a photo.",
-         "One role file per bot, and a named owner on every task."),
+         "One soul and system prompt for each agent, and a named owner on every task."),
         ("4", "Specialists work blind on the wrong context", "Isolated agents, wrong information",
          "A subagent starts with a blank memory. Mia forwards last month's brief, so the script says “from 1 Dec”. The launch is 1 Feb 2027.",
          "Hand over the source files, not a summary; the reviewer checks against the same files."),
@@ -440,8 +440,8 @@ def topic3_summary(D):
     K.cards(D, "Topic 3 · Summary", "Your AI Department Now Runs on a Clock, Under Your Approval", [
         ("Split the work", "Mia is the hub: she breaks one goal into jobs and hands each to the agent with the right tools, model and context.", "users"),
         ("Name the failure", "Wrong split, misread intent, wrong assignment, wrong context: your group traced each one in a simulated team.", "alert"),
-        ("Hire by prompt", "One prompt to Mia hired five social bots and their group chat; another ran the Kanban video team.", "robot"),
-        ("Put it on a clock", "Crons start the posts and the video every week. Nothing goes out until you approve it.", "clock"),
+        ("Brief a lead", "Sasha ran six agents in one group chat; Paco ran the video team from research to render.", "robot"),
+        ("Put it on a clock", "A scheduled job drafts the posts every Monday. Nothing goes out until you approve it.", "clock"),
         ("Guard and ground", "Five security controls limit what agents see and do; RAG answers from Kopi Kaki's own files.", "shield"),
         ("Measure, then change", "Cycle time, first-pass acceptance, cost per accepted item and defect rate, before and after every change.", "check")],
         sub="Topic 3 in six moves: what you built, where it breaks, and the numbers that tell you it got better.", cols=3, desc_pt=13)

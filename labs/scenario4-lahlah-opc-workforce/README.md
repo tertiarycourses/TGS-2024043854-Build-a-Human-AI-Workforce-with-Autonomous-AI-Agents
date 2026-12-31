@@ -42,12 +42,12 @@ Copy-ready prompts: [`COPY-PROMPTS.txt`](COPY-PROMPTS.txt) or the course [Lab Pr
 ## Steps
 
 ### 1. K · Bring Kopi Kaki back and add your neighbour (4 min)
-Your own company is safe in the file you exported. Open Settings → Team file → Load a sample company… → Kopi Kaki Co. → Replace team. Then Workforce → Human → Add human: your neighbour's first name, Role: Pop-up Manager, Reports to: You, Founder & CEO. Save, and find the new box in Org Chart.
+Your own company is safe in the file you exported. Open Settings → Data → Team file → Load a sample company… → Kopi Kaki Co. → Replace team. Then Workforce → Human → Add human: your neighbour's first name, Role: Pop-up Manager, Reports to: You, Founder & CEO. Save, and find the new box in Org Chart.
 
 ✓ **Expected:** Four people and 16 AI agents: Kopi Kaki has grown by one.
 
-![Settings → Team file → Load a sample company… Your API key stays on this computer](images/load-sample.jpg)
-*Settings → Team file → Load a sample company… Your API key stays on this computer*
+![Settings → Data → Team file → Load a sample company… Your API key stays on this computer](images/load-sample.jpg)
+*Settings → Data → Team file → Load a sample company… Your API key stays on this computer*
 
 ### 2. L · Team → Hub & Spoke: Sasha's social media team (5 min)
 Open Workforce → Teams first: each team shows its structure and its lead. Then go to Work → Tasks → Live team, choose Hub & Spoke, set Assign to: Social media marketing, paste the job and click Send. Watch the robots: Sasha hands out the parts, waits, then answers once. Scroll down for the message chart and the answer.
@@ -92,7 +92,7 @@ Write the packing list for our pop-up on Saturday 30 January 2027: cold brew keg
 *The new task already belongs to the 30 January pop-up project*
 
 ### 5. O · Scheduled job → Agentic workflow: a daily countdown (4 min)
-Open Schedules → Scheduled jobs → New scheduled job. Agent: Mia. Name: Pop-up countdown. Paste the instructions, choose Daily at 08:30 and Save. Now open Workflows → Agentic workflows → Pop-up countdown. LahLah OPC has turned your three numbered lines into a trigger, three steps and a report. Click Run now, read the result under CEO → CEO Update, then click Pause so that it does not spend tomorrow's free requests.
+Open Schedules → Scheduled jobs → New scheduled job. Agent: Mia. Name: Pop-up countdown. Paste the instructions, choose Daily at 08:30 and Save. Now open Workflows → Agentic workflows → Pop-up countdown. LahLah OPC has turned your three numbered lines into a flowchart: a Schedule trigger, your three steps, three decision diamonds and Report to the CEO. Click Run now, open the Execution tab to see the run, read what Mia reported under CEO → CEO Update, then click Pause so that it does not spend tomorrow's free requests.
 
 **Prompt** — paste into *LahLah OPC → Scheduled jobs → New scheduled job → What the agent should do*:
 
@@ -104,7 +104,7 @@ Prepare the pop-up countdown for the CEO.
 3. Write three lines: what is ready, what is late, and the one decision the CEO must make today.
 ```
 
-✓ **Expected:** A workflow with a Schedule trigger, three steps and Report to the CEO. After the run, one new line in CEO Update.
+✓ **Expected:** A flowchart with a Schedule trigger, three steps and Report to the CEO. After the run, the Execution tab lists it, and CEO Update shows a row for each opportunity, risk or schedule Mia reports (none when there is nothing to act on).
 
 ![Numbered lines in a scheduled job become the steps of an agentic workflow](images/workflow.jpg)
 *Numbered lines in a scheduled job become the steps of an agentic workflow*
@@ -121,11 +121,11 @@ Prepare the pop-up countdown for the CEO.
 
 | Symptom | Fix |
 |---|---|
-| A run fails with 401 | The key is wrong or incomplete. Create a new one at https://openrouter.ai/settings/keys and save it again in Settings → AI models → More providers → OpenRouter. |
+| A run fails with 401 | The key is wrong or incomplete. Create a new one at https://openrouter.ai/settings/keys and connect it again in Settings → AI models → OpenRouter API key. |
 | A run fails with 429, or the free limit is reached | Free models allow 20 requests a minute and 50 a day per account. Wait a minute, or use a neighbour's laptop. Steps K and M need no model. |
 | Your card is Blocked | It was left for the lead to assign. Open it, choose a name under Assigned to, set Status to To do and Save. |
 | The workflow shows one step, not three | The steps come from the numbered lines. Edit the job and keep 1., 2. and 3. at the start of each line. |
-| You want your own company back | Settings → Team file → Import team file… → choose the .json you exported → Replace team. Export Kopi Kaki first if you want to keep your changes. |
+| You want your own company back | Settings → Data → Team file → Import team file… → choose the .json you exported → Replace team. Export Kopi Kaki first if you want to keep your changes. |
 | The answers look different from the slides | They should. openrouter/free picks a different free model each time, and some follow instructions less well than others. Send it again. |
 
 ## Stretch challenge

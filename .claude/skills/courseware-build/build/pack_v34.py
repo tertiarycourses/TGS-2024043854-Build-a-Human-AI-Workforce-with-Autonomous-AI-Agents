@@ -138,28 +138,8 @@ def assets(L, ddir):
     if code in ("SC2", "SC4"):
         import opc_team
         put("kopi-kaki-workforce.json", opc_team.TEAM_JSON)
-    if code == "S2":
-        name, desc, steps = EMAIL_SKILL
-        put(f"skills/{name}/SKILL.md", f"---\nname: {name}\ndescription: {desc}\n---\n# {name}\n\n{steps}\n")
-        put("approved-test-send.md", "# One approved training email\n\nUsed once in the Topic 2 setup. Read and send are different permissions.\n\n"
-            "1. Mia drafts the reply and shows you the exact To, Subject and Body.\n"
-            "2. You check it. Only the trainer-approved test address may receive it; never a customer or personal address.\n"
-            "3. You type SEND. Mia sends it once through the Gmail connector and confirms it is in Sent.\n"
-            "4. Nothing else is sent. If anything changes, Mia shows the new version and waits for a new SEND.\n")
-    if code == "02":
-        put("website-brief.md", WEBSITE_BRIEF)
-    if code == "03":
-        name, desc, steps = PPT_SKILL
-        put(f"skills/{name}/SKILL.md", f"---\nname: {name}\ndescription: {desc}\n---\n# {name}\n\n{steps}\n")
-    if code == "04":
-        for k in ("rafi", "lin", "farah", "ivy", "pixel"):
-            put(f"souls/{k}.SOUL.md", f"# {k.title()} — SOUL.md (Mia uses this as the bot's SOUL.md when she hires it in Lab 4)\n\n{SOULS[k]}\n")
-        put("tools/make_post_image.py", MAKE_IMAGE)
-    if code == "05":
-        for k in ("video-researcher", "scriptwriter", "voice-over", "video-producer", "video-reviewer"):
-            put(f"souls/{k}.SOUL.md", f"# {k} — SOUL.md\n\n{SOULS[k]}\n")
-        for k in ("v1-research.md", "v2-script.md", "v3-voice.md", "v4-produce.md", "v5-review.md"):
-            put(f"tasks/{k}", TASKS[k] + "\n")
+    import pack_v40   # v4.0: Topics 2 and 3 run on LahLah OPC
+    pack_v40.assets(L, put)
     if code == "GA":
         import labs_v34_steps as _st
         put("simulators.md", "# Group activity · Three multi-agent simulators\n\nOpen " + _st.SIM + "\n\n"

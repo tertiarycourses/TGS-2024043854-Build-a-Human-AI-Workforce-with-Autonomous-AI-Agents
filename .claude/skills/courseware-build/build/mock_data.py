@@ -26,7 +26,7 @@ def _csv(rows, header):
 def agents_md():
     return f"""# AGENTS.md — Kopi Kaki Co. workspace context
 
-> Hermes Agent loads this file automatically when you start it inside this folder.
+> Attach this folder to a chat in LahLah OPC (+ → Folder…) and ask the agent to read this file first.
 > It tells every agent who the company is, what the current campaign is and the rules.
 > All company data in this workspace is fictional training data.
 

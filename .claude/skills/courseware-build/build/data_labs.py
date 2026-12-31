@@ -760,3 +760,6 @@ labs_v34.apply(LABS, RAW_LABS)
 
 import labs_v313   # v3.13: an activity straight after collaboration scenarios 1-5 (Muse video, then LahLah OPC in Scenarios 2 to 5)
 labs_v313.apply(LABS)
+
+import labs_v40   # v4.0: Topics 2 and 3 (setup, Activities 2 to 6) run on LahLah OPC
+labs_v40.apply(LABS)

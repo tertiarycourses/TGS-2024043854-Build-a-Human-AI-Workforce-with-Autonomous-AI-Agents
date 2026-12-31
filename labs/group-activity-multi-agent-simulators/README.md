@@ -8,7 +8,7 @@
 Observe how a coordinator agent decomposes a request, routes work to specialist agents and returns it for human approval, and spot the four multi-agent failure points in a running team (LO2).
 
 ## The business scenario
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Before you hire five bots for real in Activity 4, you watch three permanent agent teams work in a browser simulator: a social media marketing team, a customer support desk and an animation studio. The trainer runs the social media team first; then the class splits into three groups, one team each, and every group reports where its coordinator could fail.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Before your six-agent social team goes to work in Activity 4, you watch three permanent agent teams work in a browser simulator: a social media marketing team, a customer support desk and an animation studio. The trainer runs the social media team first; then the class splits into three groups, one team each, and every group reports where its coordinator could fail.
 
 ## You will deliver
 - One run of your group's simulator to the approval step (demo mode is enough)

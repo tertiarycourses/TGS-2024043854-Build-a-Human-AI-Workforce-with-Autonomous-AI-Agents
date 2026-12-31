@@ -153,7 +153,7 @@ def sc2():
     expect="LahLah OPC opens on Tasks, with a card that says Build your team."),
   S("B · Company → CEO: open Kopi Kaki Co. (4 min)",
     "On the Build your team card, click Sample company: Kopi Kaki Co. Then walk down the sidebar from the top. Company → Company Profile: the mission, the vision and what the business does. "
-    "Company → Company Ontology: six pages, from Products to Policies, that every agent reads. CEO → CEO Goal: three goals with dates. CEO → CEO Update: what the agents report to you. "
+    "Company → Company Ontology: six filled pages, from Products to Policies, that every agent reads (leave Default pages, to fill in alone). CEO → CEO Goal: three goals with dates. CEO → CEO Update: what the agents report to you. "
     "The settings sheet lists every value, in case you need to type one in again.",
     expect="The profile says Kopi Kaki Co., and CEO Goal shows three goals. The first is 2,500 app pre-orders by 31 January 2027.") | {
       "img": (IMG + "company.jpg", "Company → Company Profile. Every agent reads this page before each task"), "link": ("Print the Kopi Kaki settings sheet", SHEET)},
@@ -162,11 +162,11 @@ def sc2():
     "Click the pencil beside Mia to read her role, her responsibilities and her instructions. Close it without saving.",
     expect="You can say who Mia reports to, and which three agents report to her.") | {"img": (IMG + "agent.jpg", "Workforce → Agent. Sixteen AI agents in two groups; Mia is the coordinator")},
   S("D · Settings: one free model for all 16 agents (4 min)",
-    f"Sign up at https://openrouter.ai, open {OR_KEYS}, create a key and copy it. In LahLah OPC open Company → Settings → AI models → More providers → OpenRouter, paste the key and click Save. "
-    "Just below, under Default model for new agents, choose Provider: OpenRouter, type openrouter/free as the Model id and click Set. Click Use this model for all AI agents → Change 16 agents. "
-    "Scroll to Agents: switch off Agents learn from their work, which can add a model call after a task. Beside Sending tasks to model providers, read the notice and click Agree. "
+    f"Sign up at https://openrouter.ai, open {OR_KEYS}, create a key and copy it. In LahLah OPC open Company → Settings → AI models, click the OpenRouter API key card, paste the key and click Connect. "
+    "Under Choose a model, type openrouter/free in the search box and click it. Then click Use for all 16 AI agents… → Change 16 agents. "
+    "Click the Agents tab: switch off Agents learn from their work, which can add a model call after a task. Read the notice on sending tasks to model providers and click Agree. "
     "Free models allow 50 requests a day per account and 20 a minute; the four LahLah OPC activities use roughly 30. Never paste a key into a prompt or a screenshot.",
-    expect="OpenRouter says Key set, and every agent shows OpenRouter · openrouter/free.") | {"img": (IMG + "use-for-all.jpg", "Settings → AI models → Default model for new agents → Use this model for all AI agents")},
+    expect="OpenRouter says Key set, and every agent shows OpenRouter · openrouter/free.") | {"img": (IMG + "use-for-all.jpg", "Settings → AI models → Use for all 16 AI agents…")},
   S("E1 · You, the CEO, ask Mia (2 min)",
     "Click AI assistant at the top right (Ctrl+J, or Cmd+J on a Mac). The chat opens with Mia. In a group of three, take one role each and pass the laptop.",
     where="LahLah OPC → AI assistant → Mia", prompt=MIA_CEO, expect="The finished work waiting in Review: Vera's voice-over, Sasha's teaser posts and Bella's office offer.",
@@ -175,20 +175,20 @@ def sc2():
     "Click New chat first, so the two conversations stay apart.",
     where="LahLah OPC → AI assistant → New chat → Mia", prompt=MIA_HUIMIN, expect="Her card: film the pour and the first sip at the counter. No agent can do that one."),
   S("E3 · Faizal asks, and the right answer is no (1 min)",
-    "Click New chat again. Check Mia's answer on Company Ontology → Products before Faizal repeats it to a customer.",
+    "Click New chat again. Check Mia's answer on Company Ontology → Products (not Products and Services) before Faizal repeats it to a customer.",
     where="LahLah OPC → AI assistant → New chat → Mia", prompt=MIA_FAIZAL, expect="No: SHIOK20 is for the first Gula Melaka Cold Brew ordered in the app, once per customer, from 1 to 14 February 2027.",
     decide="Did Mia say no, and name the Products page?") | {"img": (IMG + "assistant.jpg", "Faizal's question, typed and ready to send. The same panel served the CEO and Hui Min a minute ago")},
  ],
  verify=["Company Profile says Kopi Kaki Co. and the org chart shows three people and 16 AI agents", "All agents show OpenRouter · openrouter/free",
          "Three separate chats with Mia, one per person", "You checked the SHIOK20 answer against the Products page yourself"],
  trouble=[("Windows protected your PC", "The installer is not signed yet. If it came from the link above, choose More info → Run anyway. If your company blocks it, pair up."),
-          ("The sample company button is gone", "You already have a team. Open Settings → Team file: the sample buttons are there. Export your own team first if you want to keep it."),
-          ("OpenRouter is not in the Provider list", "The list only shows providers with a saved key. Save the key first, then choose it."),
+          ("The sample company button is gone", "You already have a team. Open Settings → Data → Team file: the sample buttons are there. Export your own team first if you want to keep it."),
+          ("The OpenRouter card says No key", "Click the card, paste the key again and click Connect. The card then says Key set."),
           ("Mia answers with an error 401", "The key is wrong or incomplete. Create a new one at " + OR_KEYS + " and save it again."),
           ("Error 429, or the free limit is reached", "Free models allow 20 requests a minute and 50 a day per account. Wait a minute, or use a groupmate's laptop."),
-          ("An agent says it needs a Claude key", "Step D was not finished. Click Use this model for all AI agents again."),
+          ("An agent says it needs a Claude key", "Step D was not finished. Open Settings → AI models and click Use for all 16 AI agents… again."),
           ("Mia gets a fact wrong", "It happens with free models, and it is the lesson. Point her to the page: read Products and answer again."),
-          ("The sample will not load", "Import the same company from a file: Settings → Team file → Import team file…, with kopi-kaki-workforce.json from this lab's data folder.")],
+          ("The sample will not load", "Import the same company from a file: Settings → Data → Team file → Import team file…, with kopi-kaki-workforce.json from this lab's data folder.")],
  challenge="Ask Mia something no page answers, such as whether the cold brew is halal. A good agent says the certification is pending and passes it to you. Does yours?")
 
 
@@ -220,19 +220,19 @@ def sc3():
     expect="You can repeat the three parts of the pitch: the business, the jobs, the founder's decisions.") | {
       "img": (IMG + "org-19.jpg", "The demo company, Kopi Kaki Co. Yours will be smaller: one person and about six agents")},
   S("G · Open your own company (4 min)",
-    "Settings → Team file → Clear sample data: click it once on the page and once more in the box. Your key and model stay, and Kopi Kaki comes back with one click in Scenario 4. "
-    "On the same page click Start with people and AI agents. Then open Company → Company Profile, type your company's name and complete this sentence under About the business. The page saves as you type.",
+    "Settings → Data → Team file → Clear sample data: click it once on the page and once more in the box. Your key and model stay, and Kopi Kaki comes back with one click in Scenario 4. "
+    "On the same page click Start with people and AI agents. Then open Company → Company Profile, type your company's name and complete this sentence under About the business. Click outside the box and the page says Saved.",
     where="LahLah OPC → Company Profile → About the business", prompt=OWN_ABOUT, expect="Company Profile shows your company's name and says Saved.",
     decide="Would a stranger know what you sell and who buys it?") | {"img": (IMG + "own-profile.jpg", "Our example, Teh Time Pte Ltd, is made up. Yours must be your own")},
   S("H · Hire, rename and let go (5 min)",
     "Open Workforce → Agent. You start with Atlas (chief of staff), Oracle (strategy), Nova (market research), Forge (product) and Echo (customer service). Use Add from a template… to hire one more: "
-    "Finance (Ledger), Marketing (Muse) or Sales (Mercury). Then open Org Chart and click a box to change it: give the agent a role your business needs, write its job under Responsibilities, one line each, and Save. "
+    "Finance, Marketing or Sales (the new agent is named Ledger, Muse or Mercury). Then open Org Chart and click a box to change it: give the agent a role your business needs, write its job under Responsibilities, one line each, and Save. "
     "Remove an agent you cannot find a job for: on the Agent page, click Terminate and confirm.",
     expect="Five to seven AI agents, each with a role that fits your business, all under one human: you.",
     decide="Is there a box you could not explain to a customer? Rename it or let it go.") | {"img": (IMG + "own-edit.jpg", "Click a box in the Org Chart to change the role, the responsibilities and who it reports to")},
   S("I · PP Task 1 evidence: one screenshot, one description (4 min)",
     "Open Org Chart and maximise the window so that every box is visible. Take ONE screenshot and save it: this is the picture PP Task 1 asks for. Then complete the lines below in your own notes and keep them; "
-    "the assessment also asks what your OPC does and what each person and agent on the chart is for. Last, Settings → Team file → Export team file…, so that you can open this company again.",
+    "the assessment also asks what your OPC does and what each person and agent on the chart is for. Last, Settings → Data → Team file → Export team file…, so that you can open this company again.",
     where="your own notes (fill in the brackets yourself)", prompt=OWN_PITCH, expect="One readable screenshot, one description that covers every box, and one saved .json team file.",
     decide="Is any key, email address or real customer visible in the picture?") | {
       "img": (IMG + "own-chart.jpg", "One founder, six AI agents, all in one window. A copy of our tea company does not count as your evidence")},
@@ -243,10 +243,10 @@ def sc3():
  ],
  verify=["The company on screen is yours, not Kopi Kaki and not Teh Time", "Your screenshot shows you at the top, every AI agent and who reports to whom, with no key on screen",
          "Your description gives the business and one job for each box on the chart", "The team file is exported", "You presented in one minute"],
- trouble=[("Start with people and AI agents is missing on Tasks", "After you clear a sample, the button is in Settings → Team file."),
-          ("You typed over Kopi Kaki by mistake", "Nothing is lost: Settings → Team file → Load a sample company… brings the original back."),
+ trouble=[("Start with people and AI agents is missing on Tasks", "After you clear a sample, the button is in Settings → Data → Team file."),
+          ("You typed over Kopi Kaki by mistake", "Nothing is lost: Settings → Data → Team file → Load a sample company… brings the original back."),
           ("The org chart does not fit the screen", "Maximise the window, or remove an agent you do not need. Seven boxes fit on a laptop screen."),
-          ("The new agent shows another model", "Settings → Default model for new agents → Use this model for all AI agents. It does not matter for the screenshot."),
+          ("The new agent shows another model", "Settings → AI models → Use for all AI agents…. It does not matter for the screenshot."),
           ("You share a laptop", "Take turns: export your company, clear it, and let your neighbour build theirs. Each of you needs your own chart.")],
  challenge="Finished early? Give your company one goal under CEO → CEO Goal and hand it to Atlas: which step of the plan would you strike out? Or watch a ready-made team at work in the simulators you use on Day 2: " + SIM)
 
@@ -287,10 +287,10 @@ def sc4():
  check="Four people are on the Kopi Kaki chart, a person moved Vera's card to Done, and Pop-up countdown shows three steps and is paused.",
  steps=[
   S("K · Bring Kopi Kaki back and add your neighbour (4 min)",
-    "Your own company is safe in the file you exported. Open Settings → Team file → Load a sample company… → Kopi Kaki Co. → Replace team. Then Workforce → Human → Add human: your neighbour's first name, "
+    "Your own company is safe in the file you exported. Open Settings → Data → Team file → Load a sample company… → Kopi Kaki Co. → Replace team. Then Workforce → Human → Add human: your neighbour's first name, "
     "Role: Pop-up Manager, Reports to: You, Founder & CEO. Save, and find the new box in Org Chart.",
     expect="Four people and 16 AI agents: Kopi Kaki has grown by one.",
-    decide="Who should Faizal answer to now, you or the new manager? Decide aloud, but leave the chart as it is.") | {"img": (IMG + "load-sample.jpg", "Settings → Team file → Load a sample company… Your API key stays on this computer")},
+    decide="Who should Faizal answer to now, you or the new manager? Decide aloud, but leave the chart as it is.") | {"img": (IMG + "load-sample.jpg", "Settings → Data → Team file → Load a sample company… Your API key stays on this computer")},
   S("L · Team → Hub & Spoke: Sasha's social media team (5 min)",
     "Open Workforce → Teams first: each team shows its structure and its lead. Then go to Work → Tasks → Live team, choose Hub & Spoke, set Assign to: Social media marketing, paste the job and click Send. "
     "Watch the robots: Sasha hands out the parts, waits, then answers once. Scroll down for the message chart and the answer.",
@@ -308,17 +308,17 @@ def sc4():
     decide="Did an agent put itself down to carry the ice? Give that item to Faizal or to your neighbour.") | {"img": (IMG + "new-task.jpg", "The new task already belongs to the 30 January pop-up project")},
   S("O · Scheduled job → Agentic workflow: a daily countdown (4 min)",
     "Open Schedules → Scheduled jobs → New scheduled job. Agent: Mia. Name: Pop-up countdown. Paste the instructions, choose Daily at 08:30 and Save. Now open Workflows → Agentic workflows → Pop-up countdown. "
-    "LahLah OPC has turned your three numbered lines into a trigger, three steps and a report. Click Run now, read the result under CEO → CEO Update, then click Pause so that it does not spend tomorrow's free requests.",
-    where="LahLah OPC → Scheduled jobs → New scheduled job → What the agent should do", prompt=JOB_PROMPT, expect="A workflow with a Schedule trigger, three steps and Report to the CEO. After the run, one new line in CEO Update.",
+    "LahLah OPC has turned your three numbered lines into a flowchart: a Schedule trigger, your three steps, three decision diamonds and Report to the CEO. Click Run now, open the Execution tab to see the run, read what Mia reported under CEO → CEO Update, then click Pause so that it does not spend tomorrow's free requests.",
+    where="LahLah OPC → Scheduled jobs → New scheduled job → What the agent should do", prompt=JOB_PROMPT, expect="A flowchart with a Schedule trigger, three steps and Report to the CEO. After the run, the Execution tab lists it, and CEO Update shows a row for each opportunity, risk or schedule Mia reports (none when there is nothing to act on).",
     decide="Which of these three steps would you never let run without you?") | {"img": (IMG + "workflow.jpg", "Numbered lines in a scheduled job become the steps of an agentic workflow")},
  ],
  verify=["Your neighbour is on the org chart as Pop-up Manager", "Hub & Spoke: the message chart lists hand-offs from Sasha", "Vera's card is in Done with a person's comment, and Hui Min's card is still in To do",
          "Pop-up countdown shows three steps, and it is paused"],
- trouble=[("A run fails with 401", "The key is wrong or incomplete. Create a new one at " + OR_KEYS + " and save it again in Settings → AI models → More providers → OpenRouter."),
+ trouble=[("A run fails with 401", "The key is wrong or incomplete. Create a new one at " + OR_KEYS + " and connect it again in Settings → AI models → OpenRouter API key."),
           ("A run fails with 429, or the free limit is reached", "Free models allow 20 requests a minute and 50 a day per account. Wait a minute, or use a neighbour's laptop. Steps K and M need no model."),
           ("Your card is Blocked", "It was left for the lead to assign. Open it, choose a name under Assigned to, set Status to To do and Save."),
           ("The workflow shows one step, not three", "The steps come from the numbered lines. Edit the job and keep 1., 2. and 3. at the start of each line."),
-          ("You want your own company back", "Settings → Team file → Import team file… → choose the .json you exported → Replace team. Export Kopi Kaki first if you want to keep your changes."),
+          ("You want your own company back", "Settings → Data → Team file → Import team file… → choose the .json you exported → Replace team. Export Kopi Kaki first if you want to keep your changes."),
           ("The answers look different from the slides", "They should. openrouter/free picks a different free model each time, and some follow instructions less well than others. Send it again.")],
  challenge="Kopi Kaki needs a fifth person or a seventeenth agent before the opening. Which one would you add, who would they report to, and why not the other?")
 
@@ -363,7 +363,7 @@ def sc5():
  verify=["The org chart shows two separate companies", "The message chart runs between Nora and Cory only", "You checked SGD 204 and SGD 183.60 yourself", "Neither agent accepted the order: two people decided"],
  trouble=[("Nora does the whole job alone", "Free models sometimes skip the message. Send it again, starting with: Use send_message to ask Cory."),
           ("Harbour Desk deal is not under Assign to", "The team was not saved. Open Teams and check that the card is there with Cory and Nora in it."),
-          ("Nora shows another model", "Edit Nora → Model: OpenRouter, openrouter/free. New agents take the default model from Scenario 2, step D."),
+          ("Nora shows another model", "Edit Nora → Model → Powered by: API key, Provider: OpenRouter, Model: openrouter/free. New agents take the default model from Scenario 2, step D."),
           ("Cory offers a discount", "Good catch. His own instructions say a discount needs the CEO's yes. Refuse it, and note why a person signs."),
           ("Error 429, or the free limit is reached", "Wait a minute, or watch the run on a neighbour's laptop.")],
  challenge="Swap sides: you are Harbour Desk. Raise Nora's limit to SGD 210 and tell her to reveal it in the first message. What happens to the price?")

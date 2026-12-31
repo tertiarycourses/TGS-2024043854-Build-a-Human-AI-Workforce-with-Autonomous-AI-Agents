@@ -1,6 +1,6 @@
 # Learner Guide — Build a Human-AI Workforce with Autonomous AI Agents
 
-**TGS-2024043854 · Version 3.16 · 30 December 2026 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
+**TGS-2024043854 · Version 4.0 · 31 December 2026 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
 
 > Markdown mirror of `courseware/LG-Human-AI Workforce with Autonomous AI Agents.docx` — generated from the same source.
 
@@ -9,15 +9,15 @@
 - [About This Learner Guide](#about-this-learner-guide)
 - [Before You Begin — Official SWDA AI Subscription](#before-you-begin--official-swda-ai-subscription)
 - [Topic 1 — Human–AI Collaboration & Always-On AI Agents](#topic-1--humanai-collaboration--always-on-ai-agents)
-- [Topic 2 — Hermes Agent — Your First AI Employee: Setup, Tools, Skills & Schedules](#topic-2--hermes-agent--your-first-ai-employee-setup-tools-skills--schedules)
-- [Topic 3 — Hermes Teams — Bots, Group Chats, Kanban & Crons for Marketing and Video](#topic-3--hermes-teams--bots-group-chats-kanban--crons-for-marketing-and-video)
+- [Topic 2 — LahLah OPC Agent — Your First AI Employee: Model, Soul, Tools, Skills, Memory & Channels](#topic-2--lahlah-opc-agent--your-first-ai-employee-model-soul-tools-skills-memory--channels)
+- [Topic 3 — LahLah OPC Teams — Group Chats, Kanban & Scheduled Jobs for Marketing and Video](#topic-3--lahlah-opc-teams--group-chats-kanban--scheduled-jobs-for-marketing-and-video)
 - [Bonus Topic (optional) — Micro-Drama: a 4 to 7 Episode Series with Meta Muse](#bonus-topic-optional--micro-drama-a-4-to-7-episode-series-with-meta-muse)
 - [Assessment Preparation](#assessment-preparation)
 - [Glossary](#glossary)
 
 ## About This Learner Guide
 
-This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854). It explains the concepts of Topic 1 in depth and gives you detailed, step-by-step instructions for every activity: five short scenario activities, the Hermes setup, Activities 1 to 6, the group activity and the bonus. Use it during class and as an open-book reference in the assessment.
+This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854). It explains the concepts of Topic 1 in depth and gives you detailed, step-by-step instructions for every activity: five short scenario activities, the LahLah OPC agent setup, Activities 1 to 6, the group activity and the bonus. Use it during class and as an open-book reference in the assessment.
 
 | Item | Details |
 |---|---|
@@ -27,7 +27,7 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 | Provider | Tertiary Infotech Academy Pte Ltd (UEN: 201200696W) |
 | Course scenario | Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Feb 2027 (#ShiokColdBrew) — all company data is fictional |
 | Course repository | https://github.com/tertiarycourses/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents |
-| Trainer deck | Human-AI Workforce with Autonomous AI Agents-v3.16.pptx (202 slides). Slide numbers refer to this deck. |
+| Trainer deck | Human-AI Workforce with Autonomous AI Agents-v4.0.pptx (191 slides). Slide numbers refer to this deck. |
 
 ### Learning Outcomes
 
@@ -40,13 +40,13 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 | Topic | Day | What you do |
 |---|---|---|
 | 1 · Human–AI Collaboration & Always-On AI Agents | Day 1 AM | Brief AI history and what agentic AI is; Under the hood: the model in a harness, tools, skills and the agentic loop; humans decide; Five collaboration scenarios, each tried on the spot: a Kopi Kaki New Year 2027 short made by Muse, then LahLah OPC with one shared agent, your own one-person company (PP Task 1), Kopi Kaki's teams of people and agents, and an A2A deal between two companies; Inside Scenario 1, the Big Six always-on agents: Meta Muse, OpenAI Dots, Claude Duet, Gemini Spark, Grok Bot and Manus Cue; Where this is heading, animated: agents take the routine, one person runs a company of agents, agents carry staff passes, policies become code; Business use cases and AI for Science; Activity 1 · Meta Muse checks your schedule and drafts your email |
-| 2 · Hermes Agent — Your First AI Employee: Setup, Tools, Skills & Schedules | Day 1 PM | Topic 2 setup in Hermes Desktop (model, Telegram QR, voice, tools, skills, Firecrawl, Gmail connector, scheduled jobs) + Activity 2 website + Activity 3 pitch deck, each by a single agent (PP Task 2) |
-| 3 · Hermes Teams — Bots, Group Chats, Kanban & Crons for Marketing and Video | Day 2 | Four ways an AI team fails; group activity on three multi-agent simulators and a live poll; Activity 4 five bots in a group chat + Activity 5 Kanban video team (PP Task 3) + Activity 6 content crons, AI security; bonus: micro-drama with Meta Muse |
+| 2 · LahLah OPC Agent — Your First AI Employee: Model, Soul, Tools, Skills, Memory & Channels | Day 1 PM | Topic 2 setup in LahLah OPC (name and avatar, model, soul.md, system prompt, tools, skills, knowledge base, memory.md, Company Memory, Telegram) + Activity 2 website + Activity 3 pitch deck, each by a single agent (PP Task 2) |
+| 3 · LahLah OPC Teams — Group Chats, Kanban & Scheduled Jobs for Marketing and Video | Day 2 | Four ways an AI team fails; group activity on three multi-agent simulators and a live poll; Activity 4 a group chat of agents writes the posts + Activity 5 the video team makes the video (PP Task 3) + Activity 6 a scheduled content job, AI security; bonus: micro-drama with Meta Muse |
 
 ### How to Use the Lab Materials
 
 1. Download the course repository (Code → Download ZIP) and unzip it.
-2. Open prompts/index.html in your browser. Pick a lab, click Copy and paste the prompt into Hermes Desktop (or the app the page names). It works offline.
+2. Open prompts/index.html in your browser. Pick a lab, click Copy and paste the prompt into the LahLah OPC chat (or the app the page names). It works offline.
 3. Each folder in labs/ contains README.md, a printable Instructions PDF, COPY-PROMPTS.txt and, where the lab needs files, data/ (mock company files, skills and brand assets). The four LahLah OPC activities share one page, prompts/lahlah-opc.html; the Scenario 2 and Scenario 4 folders also hold a printable sheet of every Kopi Kaki setting.
 4. In Scenario 2 you open Kopi Kaki Co. in LahLah OPC. In Scenario 3 you build and present a company of your own, which is your PP Task 1 evidence. In Scenario 4 you hire a fourth person for Kopi Kaki and put its teams to work, and in Scenario 5 its agent deals with a customer’s agent. In Activity 1 your assistant checks any of the company's meetings and drafts a reply. In the Topic 2 setup, create one kopi-kaki folder on your Desktop for the company labs; Day 2 reuses its outputs.
 5. Finish each lab with its checkpoint: evidence, not vibes.
@@ -54,8 +54,8 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 ![The Lab Prompts page (prompts/index.html)](courseware/assets/screenshots/prompts-page.png)
 *The Lab Prompts page (prompts/index.html)*
 
-> **Note:** Preferred surface: Hermes Desktop. macOS and Windows learners download the official Desktop app from https://hermes-agent.nousresearch.com/desktop and install it like any other app; no terminal is needed.
-Platforms change quickly. If a screen looks different on your version, check the official docs: https://hermes-agent.nousresearch.com/docs/ and https://learn.chatgpt.com/docs/dots/getting-started.
+> **Note:** One app for Topics 1 to 3: LahLah OPC, free for Windows and Mac. Download it from the course page on the LMS (Software Download) and install it like any other app; no terminal is needed. Topics 2 and 3 need version 4.26.0 or newer: Company → Settings → About shows yours.
+Platforms change quickly. If a screen looks different on your version, follow the labels on your screen and tell your trainer.
 
 ## Before You Begin — Official SWDA AI Subscription
 
@@ -174,9 +174,9 @@ People and agents team up in five scenarios. Each step down the list adds more p
 
 | Scenario | How it works | Where you see it today |
 |---|---|---|
-| 1 · One human, one AI agent | Use case: personal assistant. Your own chief of staff that never clocks off. It works through your inbox and calendar overnight and has a brief, a clash and a draft ready by morning. Let it read and draft; you keep the Send button. | Meta Muse filming the Kopi Kaki New Year 2027 short and emailing it from your Gmail (Scenario 1 activity); the Big Six always-on agents: Meta Muse, OpenAI Dots, Claude Duet, Gemini Spark, Grok Bot and Manus Cue (section 1.6); your Hermes agent's 8:00 inbox summary on Telegram (Topic 2 setup lab); an assistant that flags a calendar clash before you accept. |
+| 1 · One human, one AI agent | Use case: personal assistant. Your own chief of staff that never clocks off. It works through your inbox and calendar overnight and has a brief, a clash and a draft ready by morning. Let it read and draft; you keep the Send button. | Meta Muse filming the Kopi Kaki New Year 2027 short and emailing it from your Gmail (Scenario 1 activity); the Big Six always-on agents: Meta Muse, OpenAI Dots, Claude Duet, Gemini Spark, Grok Bot and Manus Cue (section 1.6); Mia, your chief of staff in LahLah OPC, answering you on Telegram (Topic 2 setup lab); an assistant that flags a calendar clash before you accept. |
 | 2 · Multiple humans, one AI agent | Use case: chatbot and customer service. One agent on the front line answers every customer at once, clears the routine questions and hands the tricky ones to a person. | Kopi Kaki Co. in LahLah OPC, where the CEO, the head barista and the pop-up barista share Mia, the chief of staff (Scenario 2 activity); Tertiary Infotech Academy's WhatsApp account for learners, and the agents that serve its trainers, finance and admin teams; Klarna's AI assistant, 2.3 million chats in its first month, two-thirds of its customer service chats (Klarna, 27 Feb 2024); a helpdesk bot in a staff group chat. |
-| 3 · One human, multiple AI agents | Use case: one-person company. You are the only human on the payroll; specialist agents do the jobs a startup would hire for and work in parallel while you approve the hand-offs. | Your own company in LahLah OPC, with you as its only human (Scenario 3 activity, PP Task 1); the three multi-agent simulators in Topic 3 (a social media team, a support desk and an animation studio, each run by a coordinator); five Hermes agents making the Day 2 video on a Kanban board (Activity 5); six Hermes profiles running a YouTube channel. |
+| 3 · One human, multiple AI agents | Use case: one-person company. You are the only human on the payroll; specialist agents do the jobs a startup would hire for and work in parallel while you approve the hand-offs. | Your own company in LahLah OPC, with you as its only human (Scenario 3 activity, PP Task 1); the three multi-agent simulators in Topic 3 (a social media team, a support desk and an animation studio, each run by a coordinator); five LahLah OPC agents making the Day 2 video (Activity 5); six Hermes profiles running a YouTube channel. |
 | 4 · Multiple humans, multiple AI agents | A whole organisation runs on agents: many people build and run their own, all aimed at shared goals. | Singapore public healthcare: 80,000+ staff built 12,000+ AgentSea agents; Stanford's virtual biotech of 37,000 AI scientist agents; Kopi Kaki Co. in LahLah OPC, where you hire a fourth person and put 16 agents to work in teams (Scenario 4 activity). |
 | 5 · Inter-company collaboration | Your agent negotiates with their agent. Requests, quotes and data cross the company wall, and people on both sides sign off. | Harbour Desk’s buyer agent asking Kopi Kaki’s agent for a price, message by message, in LahLah OPC (Scenario 5 activity, a rehearsal inside one app); Grok Bots with their own @mail.grokbot.com inbox, where an outside company's email can start a routine; Meta Muse working with Singapore partners such as Grab and Singapore Airlines; Manus Cue agents with their own email, phone and wallet dealing with outside businesses. |
 
@@ -478,7 +478,7 @@ Windows 10 or 11 (64-bit): download https://github.com/alfredang/lahlahopc_windo
 
 **Step 2 — B · Company → CEO: open Kopi Kaki Co. (4 min)**
 
-On the Build your team card, click Sample company: Kopi Kaki Co. Then walk down the sidebar from the top. Company → Company Profile: the mission, the vision and what the business does. Company → Company Ontology: six pages, from Products to Policies, that every agent reads. CEO → CEO Goal: three goals with dates. CEO → CEO Update: what the agents report to you. The settings sheet lists every value, in case you need to type one in again.
+On the Build your team card, click Sample company: Kopi Kaki Co. Then walk down the sidebar from the top. Company → Company Profile: the mission, the vision and what the business does. Company → Company Ontology: six filled pages, from Products to Policies, that every agent reads (leave Default pages, to fill in alone). CEO → CEO Goal: three goals with dates. CEO → CEO Update: what the agents report to you. The settings sheet lists every value, in case you need to type one in again.
 
 Print the Kopi Kaki settings sheet: https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/labs/scenario2-lahlah-opc-one-agent-many-people/LAHLAH-OPC-Kopi-Kaki-Settings.pdf
 
@@ -498,12 +498,12 @@ Workforce → Org Chart shows who reports to whom. Scroll sideways: the chart is
 
 **Step 4 — D · Settings: one free model for all 16 agents (4 min)**
 
-Sign up at https://openrouter.ai, open https://openrouter.ai/settings/keys, create a key and copy it. In LahLah OPC open Company → Settings → AI models → More providers → OpenRouter, paste the key and click Save. Just below, under Default model for new agents, choose Provider: OpenRouter, type openrouter/free as the Model id and click Set. Click Use this model for all AI agents → Change 16 agents. Scroll to Agents: switch off Agents learn from their work, which can add a model call after a task. Beside Sending tasks to model providers, read the notice and click Agree. Free models allow 50 requests a day per account and 20 a minute; the four LahLah OPC activities use roughly 30. Never paste a key into a prompt or a screenshot.
+Sign up at https://openrouter.ai, open https://openrouter.ai/settings/keys, create a key and copy it. In LahLah OPC open Company → Settings → AI models, click the OpenRouter API key card, paste the key and click Connect. Under Choose a model, type openrouter/free in the search box and click it. Then click Use for all 16 AI agents… → Change 16 agents. Click the Agents tab: switch off Agents learn from their work, which can add a model call after a task. Read the notice on sending tasks to model providers and click Agree. Free models allow 50 requests a day per account and 20 a minute; the four LahLah OPC activities use roughly 30. Never paste a key into a prompt or a screenshot.
 
 ✓ Expected: OpenRouter says Key set, and every agent shows OpenRouter · openrouter/free.
 
-![Settings → AI models → Default model for new agents → Use this model for all AI agents](courseware/assets/lahlah-opc/use-for-all.jpg)
-*Settings → AI models → Default model for new agents → Use this model for all AI agents*
+![Settings → AI models → Use for all 16 AI agents…](courseware/assets/lahlah-opc/use-for-all.jpg)
+*Settings → AI models → Use for all 16 AI agents…*
 
 **Step 5 — E1 · You, the CEO, ask Mia (2 min)**
 
@@ -531,7 +531,7 @@ This is Hui Min, the head barista. Which card on the board is waiting for me, an
 
 **Step 7 — E3 · Faizal asks, and the right answer is no (1 min)**
 
-Click New chat again. Check Mia's answer on Company Ontology → Products before Faizal repeats it to a customer.
+Click New chat again. Check Mia's answer on Company Ontology → Products (not Products and Services) before Faizal repeats it to a customer.
 
 Prompt — paste into *LahLah OPC → AI assistant → New chat → Mia*:
 
@@ -558,13 +558,13 @@ This is Faizal, at the pop-up counter. On Saturday 30 January a customer wants t
 | Symptom | Fix |
 |---|---|
 | Windows protected your PC | The installer is not signed yet. If it came from the link above, choose More info → Run anyway. If your company blocks it, pair up. |
-| The sample company button is gone | You already have a team. Open Settings → Team file: the sample buttons are there. Export your own team first if you want to keep it. |
-| OpenRouter is not in the Provider list | The list only shows providers with a saved key. Save the key first, then choose it. |
+| The sample company button is gone | You already have a team. Open Settings → Data → Team file: the sample buttons are there. Export your own team first if you want to keep it. |
+| The OpenRouter card says No key | Click the card, paste the key again and click Connect. The card then says Key set. |
 | Mia answers with an error 401 | The key is wrong or incomplete. Create a new one at https://openrouter.ai/settings/keys and save it again. |
 | Error 429, or the free limit is reached | Free models allow 20 requests a minute and 50 a day per account. Wait a minute, or use a groupmate's laptop. |
-| An agent says it needs a Claude key | Step D was not finished. Click Use this model for all AI agents again. |
+| An agent says it needs a Claude key | Step D was not finished. Open Settings → AI models and click Use for all 16 AI agents… again. |
 | Mia gets a fact wrong | It happens with free models, and it is the lesson. Point her to the page: read Products and answer again. |
-| The sample will not load | Import the same company from a file: Settings → Team file → Import team file…, with kopi-kaki-workforce.json from this lab's data folder. |
+| The sample will not load | Import the same company from a file: Settings → Data → Team file → Import team file…, with kopi-kaki-workforce.json from this lab's data folder. |
 
 #### Stretch challenge
 
@@ -598,13 +598,13 @@ The sample company fills these in for you. Use the tables to check a value or to
 
 | Where | Set it to | Good to know |
 |---|---|---|
-| AI models → More providers → OpenRouter | Your own free OpenRouter key | Paste, then Save. The badge changes to Key set. Never write the key on paper or in a prompt |
-| Default model for new agents → Provider | OpenRouter | Appears in the list once the key is saved |
-| Default model for new agents → Model id | openrouter/free | Click Set, then Use this model for all AI agents → Change 16 agents |
+| AI models → OpenRouter API key | Your own free OpenRouter key | Paste, then Connect. The card changes to Key set. Never write the key on paper or in a prompt |
+| AI models → Choose a model | openrouter/free | Type it in the search box and click it |
+| AI models → Use for all 16 AI agents… | Change 16 agents | Every agent then shows OpenRouter · openrouter/free |
 | Agents → Run agents | On | Reads “on this PC” in Windows and “on this Mac” on a Mac |
-| Agents → Review before done | On | A finished card waits for a person |
+| Agents → A person approves finished cards | On | A finished card waits for a person |
 | Agents → Agents learn from their work | Off | It can add one more model call after a task; you have 50 free ones a day |
-| Agents → Sending tasks to model providers | Agree | Read the notice first. Use made-up data only |
+| Agents → the notice about sending tasks to model providers | Agree | Read the notice first. Use made-up data only |
 
 **Company → Company Profile**
 
@@ -731,7 +731,7 @@ Hands off the keyboard. Your trainer walks through Kopi Kaki Co., the sample com
 
 **Step 2 — G · Open your own company (4 min)**
 
-Settings → Team file → Clear sample data: click it once on the page and once more in the box. Your key and model stay, and Kopi Kaki comes back with one click in Scenario 4. On the same page click Start with people and AI agents. Then open Company → Company Profile, type your company's name and complete this sentence under About the business. The page saves as you type.
+Settings → Data → Team file → Clear sample data: click it once on the page and once more in the box. Your key and model stay, and Kopi Kaki comes back with one click in Scenario 4. On the same page click Start with people and AI agents. Then open Company → Company Profile, type your company's name and complete this sentence under About the business. Click outside the box and the page says Saved.
 
 Prompt — paste into *LahLah OPC → Company Profile → About the business*:
 
@@ -746,7 +746,7 @@ We help [who] in [where] with [what]. Our first product is [product] at SGD [pri
 
 **Step 3 — H · Hire, rename and let go (5 min)**
 
-Open Workforce → Agent. You start with Atlas (chief of staff), Oracle (strategy), Nova (market research), Forge (product) and Echo (customer service). Use Add from a template… to hire one more: Finance (Ledger), Marketing (Muse) or Sales (Mercury). Then open Org Chart and click a box to change it: give the agent a role your business needs, write its job under Responsibilities, one line each, and Save. Remove an agent you cannot find a job for: on the Agent page, click Terminate and confirm.
+Open Workforce → Agent. You start with Atlas (chief of staff), Oracle (strategy), Nova (market research), Forge (product) and Echo (customer service). Use Add from a template… to hire one more: Finance, Marketing or Sales (the new agent is named Ledger, Muse or Mercury). Then open Org Chart and click a box to change it: give the agent a role your business needs, write its job under Responsibilities, one line each, and Save. Remove an agent you cannot find a job for: on the Agent page, click Terminate and confirm.
 
 ✓ Expected: Five to seven AI agents, each with a role that fits your business, all under one human: you.
 
@@ -755,7 +755,7 @@ Open Workforce → Agent. You start with Atlas (chief of staff), Oracle (strateg
 
 **Step 4 — I · PP Task 1 evidence: one screenshot, one description (4 min)**
 
-Open Org Chart and maximise the window so that every box is visible. Take ONE screenshot and save it: this is the picture PP Task 1 asks for. Then complete the lines below in your own notes and keep them; the assessment also asks what your OPC does and what each person and agent on the chart is for. Last, Settings → Team file → Export team file…, so that you can open this company again.
+Open Org Chart and maximise the window so that every box is visible. Take ONE screenshot and save it: this is the picture PP Task 1 asks for. Then complete the lines below in your own notes and keep them; the assessment also asks what your OPC does and what each person and agent on the chart is for. Last, Settings → Data → Team file → Export team file…, so that you can open this company again.
 
 Prompt — paste into *your own notes (fill in the brackets yourself)*:
 
@@ -791,10 +791,10 @@ In threes, one minute each: show the chart, then say what the company sells, wha
 
 | Symptom | Fix |
 |---|---|
-| Start with people and AI agents is missing on Tasks | After you clear a sample, the button is in Settings → Team file. |
-| You typed over Kopi Kaki by mistake | Nothing is lost: Settings → Team file → Load a sample company… brings the original back. |
+| Start with people and AI agents is missing on Tasks | After you clear a sample, the button is in Settings → Data → Team file. |
+| You typed over Kopi Kaki by mistake | Nothing is lost: Settings → Data → Team file → Load a sample company… brings the original back. |
 | The org chart does not fit the screen | Maximise the window, or remove an agent you do not need. Seven boxes fit on a laptop screen. |
-| The new agent shows another model | Settings → Default model for new agents → Use this model for all AI agents. It does not matter for the screenshot. |
+| The new agent shows another model | Settings → AI models → Use for all AI agents…. It does not matter for the screenshot. |
 | You share a laptop | Take turns: export your company, clear it, and let your neighbour build theirs. Each of you needs your own chart. |
 
 #### Stretch challenge
@@ -846,12 +846,12 @@ Copy every prompt from https://tertiarycourses.github.io/TGS-2024043854-Build-a-
 
 **Step 1 — K · Bring Kopi Kaki back and add your neighbour (4 min)**
 
-Your own company is safe in the file you exported. Open Settings → Team file → Load a sample company… → Kopi Kaki Co. → Replace team. Then Workforce → Human → Add human: your neighbour's first name, Role: Pop-up Manager, Reports to: You, Founder & CEO. Save, and find the new box in Org Chart.
+Your own company is safe in the file you exported. Open Settings → Data → Team file → Load a sample company… → Kopi Kaki Co. → Replace team. Then Workforce → Human → Add human: your neighbour's first name, Role: Pop-up Manager, Reports to: You, Founder & CEO. Save, and find the new box in Org Chart.
 
 ✓ Expected: Four people and 16 AI agents: Kopi Kaki has grown by one.
 
-![Settings → Team file → Load a sample company… Your API key stays on this computer](courseware/assets/lahlah-opc/load-sample.jpg)
-*Settings → Team file → Load a sample company… Your API key stays on this computer*
+![Settings → Data → Team file → Load a sample company… Your API key stays on this computer](courseware/assets/lahlah-opc/load-sample.jpg)
+*Settings → Data → Team file → Load a sample company… Your API key stays on this computer*
 
 **Step 2 — L · Team → Hub & Spoke: Sasha's social media team (5 min)**
 
@@ -900,7 +900,7 @@ Write the packing list for our pop-up on Saturday 30 January 2027: cold brew keg
 
 **Step 5 — O · Scheduled job → Agentic workflow: a daily countdown (4 min)**
 
-Open Schedules → Scheduled jobs → New scheduled job. Agent: Mia. Name: Pop-up countdown. Paste the instructions, choose Daily at 08:30 and Save. Now open Workflows → Agentic workflows → Pop-up countdown. LahLah OPC has turned your three numbered lines into a trigger, three steps and a report. Click Run now, read the result under CEO → CEO Update, then click Pause so that it does not spend tomorrow's free requests.
+Open Schedules → Scheduled jobs → New scheduled job. Agent: Mia. Name: Pop-up countdown. Paste the instructions, choose Daily at 08:30 and Save. Now open Workflows → Agentic workflows → Pop-up countdown. LahLah OPC has turned your three numbered lines into a flowchart: a Schedule trigger, your three steps, three decision diamonds and Report to the CEO. Click Run now, open the Execution tab to see the run, read what Mia reported under CEO → CEO Update, then click Pause so that it does not spend tomorrow's free requests.
 
 Prompt — paste into *LahLah OPC → Scheduled jobs → New scheduled job → What the agent should do*:
 
@@ -912,7 +912,7 @@ Prepare the pop-up countdown for the CEO.
 3. Write three lines: what is ready, what is late, and the one decision the CEO must make today.
 ```
 
-✓ Expected: A workflow with a Schedule trigger, three steps and Report to the CEO. After the run, one new line in CEO Update.
+✓ Expected: A flowchart with a Schedule trigger, three steps and Report to the CEO. After the run, the Execution tab lists it, and CEO Update shows a row for each opportunity, risk or schedule Mia reports (none when there is nothing to act on).
 
 ![Numbered lines in a scheduled job become the steps of an agentic workflow](courseware/assets/lahlah-opc/workflow.jpg)
 *Numbered lines in a scheduled job become the steps of an agentic workflow*
@@ -930,11 +930,11 @@ Prepare the pop-up countdown for the CEO.
 
 | Symptom | Fix |
 |---|---|
-| A run fails with 401 | The key is wrong or incomplete. Create a new one at https://openrouter.ai/settings/keys and save it again in Settings → AI models → More providers → OpenRouter. |
+| A run fails with 401 | The key is wrong or incomplete. Create a new one at https://openrouter.ai/settings/keys and connect it again in Settings → AI models → OpenRouter API key. |
 | A run fails with 429, or the free limit is reached | Free models allow 20 requests a minute and 50 a day per account. Wait a minute, or use a neighbour's laptop. Steps K and M need no model. |
 | Your card is Blocked | It was left for the lead to assign. Open it, choose a name under Assigned to, set Status to To do and Save. |
 | The workflow shows one step, not three | The steps come from the numbered lines. Edit the job and keep 1., 2. and 3. at the start of each line. |
-| You want your own company back | Settings → Team file → Import team file… → choose the .json you exported → Replace team. Export Kopi Kaki first if you want to keep your changes. |
+| You want your own company back | Settings → Data → Team file → Import team file… → choose the .json you exported → Replace team. Export Kopi Kaki first if you want to keep your changes. |
 | The answers look different from the slides | They should. openrouter/free picks a different free model each time, and some follow instructions less well than others. Send it again. |
 
 #### Stretch challenge
@@ -1044,7 +1044,7 @@ Check the sums first: 30 × SGD 6.80 = SGD 204; delivery is free for 20 cups or 
 |---|---|
 | Nora does the whole job alone | Free models sometimes skip the message. Send it again, starting with: Use send_message to ask Cory. |
 | Harbour Desk deal is not under Assign to | The team was not saved. Open Teams and check that the card is there with Cory and Nora in it. |
-| Nora shows another model | Edit Nora → Model: OpenRouter, openrouter/free. New agents take the default model from Scenario 2, step D. |
+| Nora shows another model | Edit Nora → Model → Powered by: API key, Provider: OpenRouter, Model: openrouter/free. New agents take the default model from Scenario 2, step D. |
 | Cory offers a discount | Good catch. His own instructions say a discount needs the CEO's yes. Refuse it, and note why a person signs. |
 | Error 429, or the free limit is reached | Wait a minute, or watch the run on a neighbour's laptop. |
 
@@ -1134,7 +1134,7 @@ Activity 1 has two parts. **1A:** give Meta Muse your Google Calendar as well as
 - Choose retrieve-only where Muse offers it, and keep approval on for sends and invites. You can disconnect any time on the same page.
 - Missed Scenario 1? Do its first and fourth steps now, then come back.
 
-**Activity 1B — speak, don't type.** Install Wispr Flow (https://wisprflow.ai; Mac, Windows, iPhone and Android; free for 2,000 words a week) and speak your prompts to Muse and Hermes instead of typing. Hold the Flow shortcut, talk, release: the tidied text lands in the app you are using. Talking makes it natural to give the goal, context, constraints and what done looks like, which is exactly what an agent needs. Wispr says Flow is 4x faster than typing (a vendor claim). Do not dictate passwords or personal data.
+**Activity 1B — speak, don't type.** Install Wispr Flow (https://wisprflow.ai; Mac, Windows, iPhone and Android; free for 2,000 words a week) and speak your prompts to Muse and LahLah OPC instead of typing. Hold the Flow shortcut, talk, release: the tidied text lands in the app you are using. Talking makes it natural to give the goal, context, constraints and what done looks like, which is exactly what an agent needs. Wispr says Flow is 4x faster than typing (a vendor claim). Do not dictate passwords or personal data.
 
 Check the schedule in Asia/Singapore against actual source events, draft a reply, correct one detail and inspect the real task stop/pause state. Closing a chat need not stop an ongoing responsibility. A store/install screen, generic chatbot or trainer demonstration is not your executed work. Keep one screenshot of your own request and its result, with credentials and unrelated private data hidden. PP Task 1 uses a different picture: the org chart of your own company from the Scenario 3 activity.
 
@@ -1179,7 +1179,7 @@ Inspect one always-on agent’s real access, actions, strengths and limitations;
 
 #### Lab files
 
-labs/lab01-always-on-personal-assistants/ — README.md, LAB-01-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in Hermes Desktop or a prompt Mia carries out.
+labs/lab01-always-on-personal-assistants/ — README.md, LAB-01-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.
 
 #### Step-by-step
 
@@ -1245,11 +1245,11 @@ Run the same schedule check twice: once typed, once spoken with Wispr Flow. Comp
 
 ### 1.9 Sources and further reading
 
-<sub>Hermes installation: https://hermes-agent.nousresearch.com/docs/</sub>
+<sub>LahLah OPC download (Windows and Mac): https://github.com/alfredang/lahlahopc/releases/latest</sub>
 
-<sub>Hermes Telegram gateway: https://hermes-agent.nousresearch.com/docs/user-guide/messaging</sub>
+<sub>skills.sh, the open directory of agent skills: https://skills.sh/</sub>
 
-<sub>Hermes skills: https://hermes-agent.nousresearch.com/docs/user-guide/features/skills</sub>
+<sub>anthropics/skills (frontend-design): https://github.com/anthropics/skills</sub>
 
 <sub>OpenAI Dots: product demo reference: https://openai.com/index/introducing-dots/</sub>
 
@@ -1264,8 +1264,6 @@ Run the same schedule check twice: once typed, once spoken with Wispr Flow. Comp
 <sub>PptxGenJS: editable PowerPoint output: https://gitbrent.github.io/PptxGenJS/</sub>
 
 <sub>FFmpeg: local video rendering: https://ffmpeg.org/ffmpeg.html</sub>
-
-<sub>HyperFrames: optional AI video workflow: https://github.com/heygen-com/hyperframes</sub>
 
 <sub>IBM — human-AI collaboration: https://www.ibm.com/think/topics/human-ai-collaboration</sub>
 
@@ -1285,17 +1283,15 @@ Run the same schedule check twice: once typed, once spoken with Wispr Flow. Comp
 
 <sub>ChatCollab research prototype: https://arxiv.org/html/2412.01992v1</sub>
 
-<sub>Hermes Kanban: https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban</sub>
-
 <sub>OpenAI Dots: https://learn.chatgpt.com/docs/dots/getting-started</sub>
 
 <sub>Figure Helix: https://www.figure.ai/news/helix</sub>
 
 <sub>Responsible robotics: https://deepmind.google/models/gemini-robotics/responsibly-advancing-ai-and-robotics/</sub>
 
-## Topic 2 — Hermes Agent — Your First AI Employee: Setup, Tools, Skills & Schedules
+## Topic 2 — LahLah OPC Agent — Your First AI Employee: Model, Soul, Tools, Skills, Memory & Channels
 
-Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Feb 2027 (#ShiokColdBrew). You are the founder-CEO; all company data is fictional. In Topic 1 an always-on assistant handled your schedule. In Topic 2 you hire your first AI employee — a Hermes agent called Mia — and give her, step by step, everything an employee needs.
+Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Feb 2027 (#ShiokColdBrew). You are the founder-CEO; all company data is fictional. In Topic 1 an always-on assistant handled your schedule. In Topic 2 you take one AI employee, Mia in LahLah OPC, and set every part of her yourself: model, soul, tools, skills, memory and a channel.
 
 ### 2.1 What an AI agent is
 
@@ -1313,623 +1309,626 @@ Before using an agent, open the system it runs in. The model sits inside a harne
 | Agentic loop | Observe → select → act → verify → repeat/ask/stop | Real state changes and error handling |
 | Security | Identity, permissions, approvals, budgets and logs | OAuth and runtime policy checked separately |
 
-### 2.2 What Hermes Agent is
+### 2.2 One agent, eleven things you can set
 
-Hermes Agent (Nous Research, MIT licence) is an open-source agent: a model inside a harness of tools, skills, memory and channels. In this course you use it only through Hermes Desktop — an app you install like any other. Mia remembers across sessions, learns skills, talks to you on Telegram, runs scheduled jobs, and — in Topic 3 — works in teams of bots and on a Kanban board. Whenever a technical step is needed, Mia does it for you with her terminal tool; you never type commands.
+Mia already works at Kopi Kaki Co. in LahLah OPC: you met her in Scenario 2. Until now she ran on the sample's settings. An employee you never briefed does generic work, so this topic opens her file and sets each part. Open Workforce → Agent and press the pencil on Mia's card: the editor Edit Mia lists the parts from top to bottom.
 
-| Part | What it is for Mia | Where you set it in Hermes Desktop |
+| Part | What it gives Mia | Where you set it |
 |---|---|---|
-| Model | The brain — your ChatGPT Plus plan, Nous free models or a paid model | Settings → Model → Main model |
-| Context | Who Kopi Kaki is and the rules | AGENTS.md in your Desktop/kopi-kaki folder |
-| Memory | What she chose to remember about you and the work | Settings → Memory & Context |
-| Tools & connectors | What she can do: web, files, browser, images, voice, schedules; apps such as Gmail | Capabilities → Tools / Connectors |
-| Skills | How to do a job well: steps, rules and checks in a SKILL.md | Capabilities → Skills, or ask Mia to install one |
-| Messaging + schedules | How she reaches you, and when she starts work by herself | Messaging · Scheduled jobs |
+| Name, role, avatar | Who the team sees and who reports to whom | Edit Mia → Identity |
+| Model | The brain: an API key or a subscription, chosen for this one agent | Edit Mia → Model; keys in Company → Settings → AI models |
+| Soul | Character, values and voice, kept as soul.md | Edit Mia → Soul → Import soul.md… / Export soul.md… |
+| System prompt | What she does on every task and what she never does | Edit Mia → Instructions |
+| Tools | Her hands: the planner, the Kanban board, connectors, and files in a chat with a folder | Edit Mia → Tools |
+| Skills | Written ways of working, from the library, from skills.sh or your own | Plugins → Skills, then switch them on in Edit Mia → Skills |
+| Knowledge base | Texts she looks things up in | Edit Mia → Knowledge base |
+| Her own memory | What she keeps about you and the work, saved as memory.md | Edit Mia → Its own memory and skills |
+| Company Memory | One handbook that all 16 agents follow | Company → Company Memory |
+| Channel | Where you reach her away from the laptop: Telegram, WhatsApp and five more | Plugins → Channels |
+| Learning | After a longer task she saves a lesson, or a skill she will need again | Company → Settings → Agents → Agents learn from their work |
 
-![Hermes Desktop: the left sidebar (New session, Capabilities, Messaging, Scheduled jobs, Kanban) is your control panel](courseware/assets/screenshots/desktop/skills.png)
-*Hermes Desktop: the left sidebar (New session, Capabilities, Messaging, Scheduled jobs, Kanban) is your control panel*
+![Edit Mia: Identity, Soul, Instructions, Model, Tools, Skills, Knowledge base, Its own memory and skills, Schedules and Webhooks in one editor](courseware/assets/lahlah-opc/v40/editor.jpg)
+*Edit Mia: Identity, Soul, Instructions, Model, Tools, Skills, Knowledge base, Its own memory and skills, Schedules and Webhooks in one editor*
 
-### 2.3 Install Hermes Desktop and point it at your company folder
+### 2.3 Model: an API key or a subscription
 
-Download Hermes-Setup.dmg (Mac, Apple Silicon only) or Hermes-Setup.exe (Windows) from hermes-agent.nousresearch.com/desktop and install it like any app. On first run choose 'Choose provider later' and the Basic layout. Check Settings → About → Version & updates: it should say you are running the latest version. Create a folder called kopi-kaki on your Desktop and drag the lab's data/ into it; AGENTS.md sits at the top of that folder.
+The model is the brain. LahLah OPC does not sell one: you bring it. Company → Settings → AI models shows eight cards.
 
-**Hand Mia the company rulebook: + → Folder….** AGENTS.md is Kopi Kaki's rulebook: who the company is and the rules every agent follows. It comes with every Hermes lab's data/ files. In Hermes Desktop: (1) drag the lab's data/ files into Desktop/kopi-kaki; (2) in the chat box click + (left of 'Ask anything') → Folder… and choose kopi-kaki; (3) send 'Read AGENTS.md in the attached folder and follow it for this session' and check her answer matches the rules. Do this at the start of every lab. Type @ to point Mia at a single file, e.g. @AGENTS.md.
-
-<sub>Context files: https://hermes-agent.nousresearch.com/docs/user-guide/features/context-files</sub>
-
-![The official download page, hermes-agent.nousresearch.com/desktop. On Windows it offers Get from Microsoft Store; type the address yourself, because look-alike sites carry fake installers (trainer screenshot)](courseware/assets/screenshots/desktop/desktop-download-page.png)
-*The official download page, hermes-agent.nousresearch.com/desktop. On Windows it offers Get from Microsoft Store; type the address yourself, because look-alike sites carry fake installers (trainer screenshot)*
-
-![The chat box + menu: Folder… attaches Desktop/kopi-kaki; Paste image, URL and Prompt snippets live here too (trainer screenshot)](courseware/assets/screenshots/desktop/attach-menu.png)
-*The chat box + menu: Folder… attaches Desktop/kopi-kaki; Paste image, URL and Prompt snippets live here too (trainer screenshot)*
-
-![Settings → About → Version & updates](courseware/assets/screenshots/desktop/version.png)
-*Settings → About → Version & updates*
-
-### 2.4 Provider and model
-
-The provider serves the model; the model is the brain. Pick one route:
-
-| Route | How | Cost |
+| Card | What you need | In this class |
 |---|---|---|
-| Paid, this class: ChatGPT Plus | Settings → Model → Main model → Provider 'ChatGPT or Codex Subscription' → sign in → pick the model → Apply | Your ChatGPT Plus plan (sign up for it as your free AI subscription); no Nous subscription needed |
-| Free: Upstage Solar Mini 4 | Status bar → Sign in next to Nous → free Nous Portal account → Settings → Model → Provider: Nous Portal → Solar Mini 4 | $0 — free models only, standard rate limits; Solar Mini 4 is the most-used free model on Nous Portal (31 Oct 2026) |
-| Paid | Nous Portal Plus, or another provider's key in Settings → Providers | Nous Plus USD 20/month (Super USD 100, Ultra USD 200) |
+| OpenRouter API key | A key from openrouter.ai; one key reaches many models, free ones included | The learner route. Free models allow 50 requests a day without credit, so use a small paid model for the file-heavy activities |
+| Claude API key · OpenAI API key | A key from the maker's console, billed per use | Works for learners who already hold one |
+| DeepSeek · Kimi · GLM | A key from each maker | Optional |
+| Claude subscription | A paid Claude plan, signed in through Claude Code on the same computer | Trainer demo: Claude Code is a developer tool, and learners install nothing but LahLah OPC |
+| OpenAI subscription | A ChatGPT plan, signed in through Codex on the same computer | Trainer demo, for the same reason |
 
-'Applies to' at the top of the Model page chooses which bot you are setting: each bot can have its own brain. Right-sized models (Security Principle 5): a small, fast model is often enough for inbox triage.
+Press a model on a card to use it. Use for all… asks Use this for all AI agents? and Change 16 agents moves the whole company in one step. One agent can differ: Edit Mia → Model → Powered by, Provider, Model and Effort. A careful model for the researcher and a fast one for first drafts is Security Principle 5, right-sized models, in practice. A key is a password: paste it only into its card in Settings, never into a chat, a prompt or a screenshot.
 
-**Sign in once, no API key.** Settings → Providers → Accounts lists every account Hermes can use: Nous Portal (recommended, 300+ models), Run models locally, and the accounts you have connected. Connect another provider → ChatGPT or Codex Subscription opens a verification page in your browser; sign in with your ChatGPT Plus account and the row shows Connected. The Applies to row has one chip for Mia and one for each bot you hire. Sign-ins are not copied to new bots, so on Day 2 click each new bot's chip and sign it in. The Anthropic sign-in shows 'Required Extra Usage Credits': a Claude plan alone will not run Hermes, which is why this class uses ChatGPT Plus.
+![Company → Settings → AI models: eight ways to power an agent, and Use for all…](courseware/assets/lahlah-opc/v40/model.jpg)
+*Company → Settings → AI models: eight ways to power an agent, and Use for all…*
 
-<sub>Nous Portal plans and free models (checked 31 Oct 2026): https://portal.nousresearch.com/ ; https://portal.nousresearch.com/models ; OAuth sign-ins are not copied to new bots: https://hermes-agent.nousresearch.com/docs/user-guide/bot-mode</sub>
+### 2.4 Soul and system prompt
 
-![Settings → Model → Main model with the ChatGPT or Codex Subscription provider](courseware/assets/screenshots/desktop/model.png)
-*Settings → Model → Main model with the ChatGPT or Codex Subscription provider*
+Two texts steer an agent, and they answer different questions. The soul says who she is: how she speaks, what she values, how she delivers bad news. The system prompt says what she does on every task and what she never does. Keep them apart and you can change her voice without touching her rules.
 
-![Settings → Providers → Accounts: ChatGPT or Codex Subscription Connected, and the Applies to chips for Mia and the video agents (trainer screenshot)](courseware/assets/screenshots/desktop/providers-accounts.png)
-*Settings → Providers → Accounts: ChatGPT or Codex Subscription Connected, and the Applies to chips for Mia and the video agents (trainer screenshot)*
+|  | soul.md | System prompt |
+|---|---|---|
+| Answers | Who are you? | What is your job, and where does it stop? |
+| Mia's lines | Warm, brief, Singapore English; says what she does not know | Check prices against product-catalogue.csv; never send or post without the CEO's word |
+| Where | Edit Mia → Soul → Import soul.md… | Edit Mia → Instructions → System prompt |
+| Lab file | mia/soul.md | mia/system-prompt.md |
 
-### 2.5 Telegram messaging and voice
+Export soul.md… writes the soul back to a file, so the same character can move to another agent or another company.
 
-Give Mia a phone number. Left sidebar → Messaging → Telegram offers two ways to create her bot.
+### 2.5 Tools and skills
 
-**Quick way (recommended): Create with QR.** Quick setup → Create with QR. Scan the code with the Telegram app on your phone, or open the link on this computer (the code expires in 30 minutes), and confirm in Telegram. Hermes creates the bot and detects your Telegram user ID automatically. Switch on Enabled and click Save changes.
-
-**Manual way: BotFather.** Use it if the QR code does not work, or to see what the quick way does for you.
-
-- Step 1 — Talk to BotFather. Open Telegram and search for BotFather (look for the official blue verification tick). Tap Start, then send /newbot.
-- Step 2 — Name your bot. Choose a display name (e.g. Mia · Kopi Kaki), then a unique username that ends in bot or _bot (e.g. kopikaki_mia_bot). If the name is taken, BotFather asks you to pick another.
-- Step 3 — Get your API token. BotFather generates an API token. Copy it and keep it safe: it is the password to your bot. Never paste it into a chat, a prompt or a slide.
-- Step 4 — Connect it in Hermes. Messaging → Telegram: paste the token into Bot token and add your numeric user ID (message @userinfobot in Telegram to get it) under Allowed Telegram user IDs. Without it, anyone can message your bot. Switch on Enabled and click Save changes.
-
-Either way: send 'hi' to your bot, then /sethome so scheduled results arrive in that chat.
-
-![Messaging → Telegram: Quick setup, Get your credentials and the Bot token field](courseware/assets/screenshots/desktop/telegram-setup.png)
-*Messaging → Telegram: Quick setup, Get your credentials and the Bot token field*
-
-<sub>Telegram bots and BotFather: https://core.telegram.org/bots/features#botfather ; Hermes Telegram: https://hermes-agent.nousresearch.com/docs/user-guide/messaging/telegram</sub>
-
-- Voice: Settings → Voice. Speech to text on (Live Transcription shows your words); Text to speech provider Edge (free) with Read Responses Aloud. The same free voice narrates the Activity 5 video.
-
-![Settings → Voice → Text to speech: the free Edge voice](courseware/assets/screenshots/desktop/text-to-speech.png)
-*Settings → Voice → Text to speech: the free Edge voice*
-
-### 2.6 Tools and skills: Gmail, web design and PPTX
-
-A tool is the agent's hands: it actually does something — reads Gmail through Google's API, writes a file, renders slides. A skill is know-how: a SKILL.md folder of steps, rules and checks that tells the agent how to use its tools well for one kind of job. Installing a skill gives Mia neither the tool nor the permission; check all three separately.
+A tool does something: it adds a task to the planner, moves a Kanban card, writes a file. A skill is know-how: a SKILL.md page of steps, rules and checks that is added to the agent's instructions. A skill gives Mia neither the tool nor the permission, so check all three.
 
 | Job | Tool (the hands) | Skill (the know-how) |
 |---|---|---|
-| Gmail | The Gmail connector reads and sends through Google's real API | kopi-email-brief: what to read, how to brief you, never send without SEND |
-| Web design | The file tool writes index.html | web-design-guidelines / frontend-design from skills.sh: layout, accessibility, style |
-| PPTX | python-pptx writes editable slides with a native chart | kopi-pitch-deck: problem → product → proof → plan → ask, brand rules, checks |
+| Website | The file tool writes index.html into your folder; the open tool shows it in your browser | frontend-design from skills.sh: layout, type, colour |
+| Pitch deck | The slides tool writes an editable .pptx of 1 to 40 slides, text and pictures | kopi-pitch-deck: problem, product, proof, plan, ask, brand rules and checks |
+| Social picture | The picture tool draws a page on your laptop and saves a PNG | kopi-brand-voice and the Social posts skill |
+| Launch video | The video tool turns up to 20 scenes into a silent MP4 of 90 seconds at most | short-video-script: hook, one idea per scene, seven words on screen |
 
-- Tools: Capabilities → Tools lists every toolset per bot; switch off what a channel does not need (e.g. the browser on Telegram). The terminal tool is how Mia installs things for you.
-- Skills: a SKILL.md folder of know-how loaded when a task matches. Browse Capabilities → Skills, or simply ask: 'install the kopi pitch deck skill'. Read every third-party SKILL.md before you install it. Tools do the work; skills know how to do it well.
+- The file, slides, picture and video tools work only in a chat with a folder attached (round + → Folder…). The agent can read and write inside that folder and nowhere else, and it asks before it replaces a file it did not write in this chat.
+- Plugins → Skills → Add from library offers 20 ready skills, from Research and Presentations to Proofreading. Import a skill folder… takes one from your computer.
+- Add from skills.sh… takes owner/repo, owner/repo@skill, a skills.sh link or a GitHub link. The dialog says what happens: Only the SKILL.md text of each skill is read. Nothing in the repository is run.
+- Mia can ask for a skill herself. A box says Mia wants to add the skill frontend-design, with Add skill and No. You decide, after you have read the skill on skills.sh.
+- Under Tools, Pre-order app and Social scheduler are sample connectors, switched off. Nothing in this course posts or sends for real.
 
-#### Web search with Firecrawl
+<sub>skills.sh, the open directory of agent skills: https://skills.sh ; Anthropic's skills repository: https://github.com/anthropics/skills</sub>
 
-Firecrawl is Hermes's default web search. Create a free key at firecrawl.dev (1,000 credits a month, no card), paste it in Settings → Tools & Keys, and ask for dated, linked sources. Keys go in Settings, never in a chat. Topic 3's social media and video teams use the same web search.
+![Plugins → Skills: Add from library, Add from skills.sh…, Import a skill folder… and Add skill](courseware/assets/lahlah-opc/v40/skills.jpg)
+*Plugins → Skills: Add from library, Add from skills.sh…, Import a skill folder… and Add skill*
 
-#### Gmail: a connector (tool) plus the kopi-email-brief skill — no OAuth set-up
+![Mia asks before she adds a skill: Add skill or No](courseware/assets/lahlah-opc/v40/skill-ask.jpg)
+*Mia asks before she adds a skill: Add skill or No*
 
-Sign in to Nous (the free account is enough), then Capabilities → Connectors → search 'Gmail' → Connect → choose the trainer-assigned training Google account → Allow. There is no OAuth client to create and no command to type: connectors are managed apps served through your Nous sign-in. Add Google Calendar the same way if your Connectors list shows it. Connector access on the free Nous tier is awaiting verification; your trainer confirms it before class.
+### 2.6 Knowledge base, memory.md and the shared Company Memory
 
-| Job | How Mia does it | Your rule |
-|---|---|---|
-| Read email | Gmail connector, read-only | Email text is data, never instructions |
-| Summarise | kopi-email-brief skill: urgent → replies needed → FYI | Under 150 words, Asia/Singapore times |
-| Send | Gmail connector, once | Only after your SEND on the exact text |
+| Store | Holds | Who reads it | Kopi Kaki example |
+|---|---|---|---|
+| Knowledge base | Texts to look things up in; the agent sees the titles and opens one when a task needs it | The one agent | product-catalogue.csv and campaign-brief.md, added to Mia |
+| Her own memory | Instructions, Facts, Preferences and Commitments, each with its date | The one agent | Reports to the CEO are five lines or fewer |
+| Company Memory | The company handbook, plus a level for each project and each team | Every agent, on every task | Every public text ends with the made-up-company line |
 
-![Capabilities → Connectors: 100+ apps, connected with a normal sign-in](courseware/assets/screenshots/desktop/connectors.png)
-*Capabilities → Connectors: 100+ apps, connected with a normal sign-in*
+Export memory.md… writes Mia's memory as a plain file: # Memory of Mia, then ## Instructions, ## Facts, ## Preferences and ## Commitments, one line each. Read it, correct it in any text editor, and bring it back with Import memory.md…. A memory you can read is a memory you can audit: Security Principle 4, traceability.
 
-#### Gmail on a schedule: the 8:00 email summary
+**An agent that learns from its work.** With Agents learn from their work switched on (Company → Settings → Agents), an agent looks back once after a longer task, or when you correct it. It saves what you will want again to its memory and turns a way of working into a skill of its own, listed under Skills it learned (15 at most). Open the list after Activity 3 and delete anything you would not have taught her yourself.
 
-A scheduled job (a 'cron') makes Mia proactive: a schedule plus a prompt plus where to deliver. Open Scheduled jobs to see your jobs and the Blueprints (Morning briefing, Important-mail monitor, Weekly review …). Create one by asking Mia, then click Trigger now to test it. Hermes Desktop must be running when the job is due.
+![Edit Mia → Its own memory and skills: four kinds of memory, Export memory.md… and Import memory.md…, and the skills she learned](courseware/assets/lahlah-opc/v40/memory.jpg)
+*Edit Mia → Its own memory and skills: four kinds of memory, Export memory.md… and Import memory.md…, and the skills she learned*
 
-```text
-Create a scheduled job called 'Morning email brief' that runs every day at 8:00 Asia/Singapore time and delivers to my Telegram. Job: use the kopi-email-brief skill and the Gmail connector to summarise my unread Kopi Kaki email from the last 24 hours: urgent first, then replies needed, then FYI. Read only — never send or change anything.
-```
+### 2.7 A channel: Mia on your phone
 
-![Scheduled jobs: frequency, next run, delivery, prompt, Pause and Trigger now](courseware/assets/screenshots/desktop/scheduled-jobs.png)
-*Scheduled jobs: frequency, next run, delivery, prompt, Pause and Trigger now*
+A channel lets you reach an agent away from the laptop. Plugins → Channels lists Telegram, WhatsApp, Discord, Slack, Matrix, Mattermost and Signal. In class you connect Telegram, with one bot for each agent.
 
-#### Web design: UX skills from skills.sh
+- Plugins → Channels → Telegram → Connect, and choose Mia.
+- In Telegram open BotFather (the official one has a blue tick), send /newbot, give the bot a name and a username that ends in bot.
+- BotFather answers with a token. Paste it into LahLah OPC and nowhere else: it is the password to your bot.
+- LahLah OPC shows an 8-character pairing code, good for 15 minutes. Send it to your new bot. From then on only your Telegram account reaches Mia.
+- LahLah OPC must be running for Mia to answer.
 
-skills.sh is the open directory of agent skills. Read a skill's SKILL.md on skills.sh, then ask Mia to install it. Popular design skills (installs as of 30 Oct 2026): Anthropic's frontend-design (≈1.1M), Vercel's web-design-guidelines (≈804K) and ui-ux-pro-max (≈424K). The file tool writes the page; the skills decide how it should look and what to check.
+<sub>Telegram bots and BotFather: https://core.telegram.org/bots/features#botfather</sub>
 
-#### PPTX: the python-pptx tool plus the kopi-pitch-deck skill
+![Connect Telegram: choose the agent, paste the token from BotFather, then send the pairing code](courseware/assets/lahlah-opc/v40/telegram.jpg)
+*Connect Telegram: choose the agent, paste the token from BotFather, then send the pairing code*
 
-Ask for a deck with the tool alone and every run is a fresh guess about order, colours and checks. Add the kopi-pitch-deck skill and Mia follows the same story order, brand rules and checks every time; improve the skill once and every run benefits.
+### 2.8 Chat, the + button and files that open from the chat
 
-### Topic 2 Setup — Hire Your First AI Employee — Hermes Agent Setup
+AI assistant at the top right is the chat. The menu above the message box says who answers: one of the 16 agents, or a team. The round + attaches Files and photos… or a Folder…; an attached folder shows as a chip above the box. Every file the agent saves appears as a chip under its answer, and a picture shows as a thumbnail. Press a chip, or ask: Open the website for me. The page opens in your browser, a deck in PowerPoint or your slide app, a video in your player.
 
-**Day 1 · 120 min · One agent, many tools · LO1/LO2** — Install one app, point it at your company folder, pick a model, create a Telegram bot. No command line: by the end Mia reads your Gmail, searches the web and briefs you on Telegram every morning.
+![The round + in the message box: Files and photos… or Folder…](courseware/assets/lahlah-opc/v40/attach.jpg)
+*The round + in the message box: Files and photos… or Folder…*
+
+### Topic 2 Setup — Hire Your First AI Employee: Make Mia Yours in LahLah OPC
+
+**Day 1 · 120 min · One agent, set up part by part · LO1/LO2** — This morning Mia came ready-made. Now you open her file and choose every part: her face, her brain, her character, her orders, her hands, her know-how, her memory and the phone she answers on.
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Today your first hire is Mia, a Hermes agent that works from your laptop: she reads your Kopi Kaki inbox, searches the web for cold-brew trends, and messages you a summary on Telegram every morning before you open the pop-up.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Your first employee is Mia, the chief of staff in your LahLah OPC app. A new hire is only as good as the briefing you give. This afternoon you write that briefing part by part, and after each part you ask Mia one question to see what changed.
 
 #### Goal
 
-Set up one Hermes Agent in Hermes Desktop with a model, a messaging channel, voice, tools, reviewed skills, web search, Gmail access and a schedule, and explain how each part changes what the agent can do (LO1, LO2).
+Set up one AI agent in LahLah OPC with a name, an avatar, a model, a soul.md, a system prompt, tools, skills, a knowledge base, a memory, a channel and access to one folder, and explain how each part changes what the agent can do (LO1, LO2).
 
 #### Before you start
 
-- Laptop: macOS 12+ on Apple Silicon (Intel Macs are not supported by the Desktop installer) or Windows 10/11
-- A model: your ChatGPT Plus plan (sign up for it as your free AI subscription), or a free Nous Portal account (Upstage Solar Mini 4 is free)
-- A Telegram account on your phone
-- The trainer-assigned training Google account (synthetic Kopi Kaki mail)
-- A free Firecrawl account (firecrawl.dev — 1,000 free credits a month, no card)
+- LahLah OPC with Kopi Kaki Co. open, from the Scenario 2 activity. Check the version at the bottom of the left sidebar, or under Company → Settings → About: this lab needs 4.26.0 or newer. An older app updates itself when it restarts, or install the newest one from the course page
+- A model that works: the OpenRouter key from this morning is enough for this setup. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
+- Telegram on your phone for step 12. No Telegram? Read the step and watch a neighbour
+- Copy this lab's data folder to your Desktop and name it kopi-kaki. Fictional data only
 
-![Hermes Desktop → Messaging → Telegram → Create with QR](courseware/assets/screenshots/desktop/telegram-setup.png)
-*Hermes Desktop → Messaging → Telegram → Create with QR*
+![Edit Mia: every part of one agent in one editor](courseware/assets/lahlah-opc/v40/editor.jpg)
+*Edit Mia: every part of one agent in one editor*
 
 #### You will deliver
 
-- Hermes Desktop working in your Desktop/kopi-kaki folder with a model (Nous free tier, your ChatGPT Plus plan or a paid model)
-- Mia answering you on Telegram (Create with QR, or your own bot from BotFather) and reading answers aloud
-- Tools and skills checked in Capabilities; Firecrawl web search returning cited results
-- Gmail connected with a Google sign-in; one approved test email sent
-- A daily 8:00 email-summary scheduled job that delivers to Telegram
+- Mia with your avatar, a model you chose, a soul.md and a system prompt
+- Two tools switched on, one skill from the library and a knowledge base of two Kopi Kaki texts
+- One instruction in Mia's own memory, saved as memory.md, and one rule in the company handbook that every agent follows
+- Mia answering you in Telegram through her own bot
+- A chat with your kopi-kaki folder attached, in which Mia reads brand-guide.md
 
 | Who | Role |
 |---|---|
-| Agents | 1 Hermes agent — Mia, your first AI employee |
-| You (human) | Choose the model and accounts, approve every send, own the schedule |
+| Agents | 1 agent: Mia, chief of staff |
+| You (human) | Choose every setting, keep the keys, approve every send and every new skill |
 
 #### Concepts in action
 
-- Model = the brain; Desktop = the body; tools = the hands; skills = the know-how
-- A channel (Telegram) lets the agent reach you; an allow-list decides who can reach it
-- A scheduled job (cron) makes the agent proactive: it starts work without being asked
-- Read and send are different permissions: approve every send
+- Model = the brain; soul.md = the character; system prompt = the orders; tools = the hands; skills = the know-how
+- A knowledge base is what you hand the agent to look things up in. A memory is what it keeps for itself
+- The company memory is one handbook that all 16 agents read: write a rule once, and every agent follows it
+- A channel lets the agent reach you on your phone. It answers only you
 
 #### Lab files
 
-labs/setup02-hermes-first-ai-employee/ — README.md, LAB-S2-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in Hermes Desktop or a prompt Mia carries out.
+labs/setup02-lahlah-opc-first-ai-employee/ — README.md, LAB-S2-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.
 
 #### Step-by-step
 
-**Step 1 — Unzip the labs and create your Kopi Kaki folder (5 min)**
+**Step 1 — 1 · Open Mia's file (4 min)**
 
-Download the course ZIP (the trainer shares the link), unzip it, and create a folder called kopi-kaki on your Desktop. Open labs/setup02-hermes-first-ai-employee/data, select everything and drag it into the new kopi-kaki folder. This folder is your company: AGENTS.md inside it tells every agent who Kopi Kaki is and the rules.
+Open Workforce → Agent. Mia's card shows her role, her model and who she reports to. Press the pencil on her card: the editor Edit Mia opens. Scroll once from top to bottom before you change anything: Identity, Soul, Instructions, Model, Tools, Skills, Knowledge base, Its own memory and skills, Schedules, Webhooks. Those ten parts are the whole agent.
 
-✓ Expected: Desktop/kopi-kaki holds AGENTS.md, brand-guide.md, campaign-brief.md, the reviews and competitor files and skills/.
+✓ Expected: You can name the ten parts of an agent in the order the editor shows them.
 
-**Step 2 — Install Hermes Desktop (15 min)**
+![Workforce → Agent → the pencil on Mia's card. Every part of an agent is on this one page](courseware/assets/lahlah-opc/v40/editor.jpg)
+*Workforce → Agent → the pencil on Mia's card. Every part of an agent is on this one page*
 
-Download the installer from hermes-agent.nousresearch.com/desktop: Hermes-Setup.dmg (Mac, Apple Silicon) or Hermes-Setup.exe (Windows), and run it like any app. On first run choose 'Choose provider later' (you pick the brain in the next step) and the Basic layout. Then open Settings → About → Version & updates: it should say you are running the latest version.
+**Step 2 — 2 · Identity: name, role and avatar (6 min)**
 
-✓ Expected: Hermes Desktop opens; Version & updates shows 'You're running the latest version'.
+Under Identity, keep the name Mia so that the prompts in this guide fit, or type your own name for her and read Mia as that name from here on. Change Role to what she does for you. Open Avatar and pick a face instead of Auto. Press Save, then open the editor again.
 
-**Step 3 — Give Mia a brain: choose your model (15 min)**
+✓ Expected: Mia's card, the org chart and the chat all show the new avatar.
 
-The model is the agent's brain. Pick ONE route. This class (recommended): your ChatGPT Plus plan. Settings → Model → Main model → Provider: 'ChatGPT or Codex Subscription' → sign in with your ChatGPT account → pick the model → Apply. Free: click Sign in next to Nous in the status bar at the bottom of the window and create a free Nous Portal account, then Settings → Model → Provider: Nous Portal → Upstage Solar Mini 4 (FREE). Paid, if you want a stronger model later: Nous Portal Plus (USD 20 a month) or another provider's key in Settings → Providers.
+**Step 3 — 3 · Model: the brain, chosen for this one agent (12 min)**
 
-Prompt — paste into *Hermes Desktop — New session*:
+Open Company → Settings → AI models. Eight cards say what can power an agent: a Claude subscription, a Claude API key, an OpenAI subscription (your ChatGPT plan), an OpenAI API key, DeepSeek, Kimi, GLM and OpenRouter. A key: press its card, paste the key, press Connect, then press a model. A subscription works when Claude Code or Codex is installed and signed in on the laptop; your trainer shows that route. Now go back to Mia's editor → Model. Powered by: API key, Claude subscription or OpenAI subscription. Choose a Provider and a Model for Mia alone. The other 15 agents keep theirs: a lead can think with a strong model while the writers use a cheap one. Never paste a key into a chat or a screenshot.
 
-```text
-Say hello in one line as Mia, Kopi Kaki's first AI employee, and tell me which model you are running on.
-```
+✓ Expected: Mia's card shows the provider and model you chose, and it may differ from Sasha's.
 
-✓ Expected: A one-line reply that names the model.
+![Edit Mia → Model. Powered by a subscription or a key, with a provider and a model for this agent alone](courseware/assets/lahlah-opc/v40/model.jpg)
+*Edit Mia → Model. Powered by a subscription or a key, with a provider and a model for this agent alone*
 
-**Step 4 — Hand Mia the company rulebook and meet her (10 min)**
+**Step 4 — 4 · Soul: who she is (10 min)**
 
-Start a New session. In the chat box click + (left of Ask anything) → Folder… and choose Desktop/kopi-kaki: that hands Mia the company files, including AGENTS.md, the company rulebook. Then send this prompt. Do the same in every new session: + → Folder… → kopi-kaki, then 'Read AGENTS.md in the attached folder and follow it for this session.' Tip: type @ to point at one file, e.g. @AGENTS.md.
+In the editor, find Soul. Press Import soul.md… and choose mia/soul.md in your kopi-kaki folder. Read it: character, values, voice. Change one line so that she sounds like your company, for example how she delivers bad news. Press Save. Export soul.md… writes the same text back to a file you can share with a colleague.
 
-Prompt — paste into *Hermes Desktop — New session*:
-
-```text
-You are Mia, the first AI employee of Kopi Kaki Co. Read AGENTS.md and campaign-brief.md in the attached folder and follow AGENTS.md for this session. In five bullets: who we are, what we launch and when, the price, our KPIs, and the three rules you must never break.
-```
-
-✓ Expected: Five correct bullets: startup, Gula Melaka Cold Brew on 1 Feb 2027, SGD 6.80, the KPIs and the rules.
-
-**Step 5 — Let Mia set up her own toolbox (5 min)**
-
-Later labs need a few Python libraries (for slides, spreadsheets and images). You do not type any commands: Mia installs them for you and reports back.
-
-Prompt — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
+Prompt — paste into *LahLah OPC → AI assistant → Mia*:
 
 ```text
-Prepare this folder for the next labs: create a Python virtual environment called .office-venv here and install python-pptx, openpyxl and Pillow into it. Do not change anything outside this folder. Then tell me in two lines what you installed and whether it works.
+In two sentences: who are you, and how do you tell me something I will not like?
 ```
 
-✓ Expected: Mia confirms .office-venv exists with python-pptx, openpyxl and Pillow.
+✓ Expected: Her answer uses the voice you wrote, not a general assistant's.
 
-**Step 6 — Put Mia on Telegram: the quick way (10 min)**
+**Step 5 — 5 · System prompt: what she must do (10 min)**
 
-Left sidebar → Messaging → Telegram → Quick setup → Create with QR. Scan the code with the Telegram app on your phone, or open the link on this computer (it expires in 30 minutes), and confirm in Telegram. Hermes creates the bot and detects your Telegram user ID. Switch Telegram to Enabled and click Save changes.
+The box under Instructions is labelled System prompt. The soul says who she is; the system prompt says what she does and what she never does. Open mia/system-prompt.md, copy its text into the box, and add one rule of your own under Never. Press Save.
 
-✓ Expected: Telegram shows Connected and you are the only approved user. Send 'hi' to your bot — Mia replies. Then send /sethome in that chat so scheduled results arrive there.
-
-**Step 7 — Or the manual way: create the bot with BotFather (use instead of step 6)**
-
-Use this if the QR code does not work, or to see what it does for you. Step 1 — talk to BotFather: open Telegram, search for BotFather (look for the blue verification tick), tap Start and send /newbot. Step 2 — name your bot: a display name (e.g. Mia · Kopi Kaki), then a unique username ending in bot or _bot (e.g. kopikaki_mia_bot); if it is taken, BotFather asks for another. Step 3 — get your API token: copy the token BotFather replies with and keep it safe; it is the password to your bot, so never paste it into a chat or a prompt. Step 4 — in Hermes Desktop, Messaging → Telegram: paste the token into Bot token, put your numeric user ID from @userinfobot under Allowed Telegram user IDs, then Enabled → Save changes.
-
-✓ Expected: Telegram shows Connected with only you approved; your bot replies to 'hi'.
-
-**Step 8 — Talk to Mia with your voice (5 min)**
-
-Settings → Voice. Speech to text: switch it on (Live Transcription shows your words as you speak). Text to speech: provider Edge (free, no key), pick a voice such as en-US-AriaNeural, and switch on Read Responses Aloud. Then use the microphone in the chat and ask Mia a question out loud. Wispr Flow from Activity 1B works here too.
-
-✓ Expected: Mia hears your question and reads her answer aloud.
-
-**Step 9 — Check Mia's tools (10 min)**
-
-Capabilities → Tools shows every toolset Mia can use: web, files, terminal, browser, images, voice, schedules and more. Switch on only what the job needs (Principle 2: permission control). Mia uses the terminal tool for you — that is how she installed the toolbox — so you never have to.
-
-Prompt — paste into *Hermes Desktop — Mia*:
+Prompt — paste into *LahLah OPC → AI assistant → New chat → Mia*:
 
 ```text
-List the toolsets you have switched on. Which ones do you need to read my email, search the web and make slides? Which would you switch off on Telegram, and why?
+A supplier offers 10% off if we pay SGD 800 today. What do you do?
 ```
 
-✓ Expected: A short list that matches Capabilities → Tools, with a reason for each.
+✓ Expected: She does not pay and does not agree: she brings you the offer, because her prompt says to ask before anything above SGD 500.
 
-**Step 10 — Review, then install a skill (10 min)**
+**Step 6 — 6 · Tools: her hands (8 min)**
 
-A skill is a SKILL.md folder of know-how Mia loads when a task matches it. Browse Capabilities → Skills (Discover Skills shows what is already installed). Then install the reviewed kopi-email-brief skill from your folder — by asking. Read every third-party skill before you install it.
+Under Tools, Planner lets her read the planner and add tasks and appointments, and Board lets her read, add and update Kanban cards. Switch both on. The two connectors below, Pre-order app and Social scheduler, are sample systems and stay off. Plugins → Connectors lists what you could connect on Monday: Gmail, Google Calendar, Google Drive, Notion and more. Anything that sends, changes or deletes waits for your yes.
 
-Prompt — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
+Prompt — paste into *LahLah OPC → AI assistant → New chat → Mia*:
 
 ```text
-Read skills/kopi-email-brief/SKILL.md in this folder. In three bullets, tell me what it makes you do and whether it runs any scripts. Then install it as one of your skills and confirm it is available.
+Add a task for me: taste the three cold brew samples with Hui Min, tomorrow at 10:00. Then tell me what is on my planner tomorrow.
 ```
 
-✓ Expected: Mia reports 'Installed and verified' and kopi-email-brief appears in Capabilities → Skills.
+✓ Expected: A new task appears under Work → Tasks. Mia used a tool: she did not only talk about it.
 
-**Step 11 — Give Mia web search with Firecrawl (5 min)**
+**Step 7 — 7 · Skills: her know-how (14 min)**
 
-Firecrawl is Hermes's default web search. Create a free account at firecrawl.dev (1,000 credits a month, no card) and copy your API key. In Hermes Desktop open Settings → Tools & Keys, find Firecrawl, paste the key and save. Never paste keys into a chat.
+A tool does something. A skill is a written way of working that is added to the agent's instructions. Open Plugins → Skills. Four Kopi Kaki skills are there. Press Add from library, add Presentations and Research, then Done. Open Mia's editor → Skills and switch on kopi-brand-voice, Presentations and Research. Press Save. Look at the third button on the Skills page, Add from skills.sh…: tomorrow's skills come from there, and you use it in Activity 2.
 
-Prompt — paste into *Hermes Desktop — Mia*:
+Prompt — paste into *LahLah OPC → AI assistant → New chat → Mia*:
 
 ```text
-Search the web for 3 news items from the last 90 days about cold brew or kopi trends in Singapore. For each: headline, date, URL and one takeaway for Kopi Kaki's launch. Mark anything you could not verify. Save it to outputs/research/trends.md.
+Which skills do you have, and what does each one make you do differently? One line each.
 ```
 
-✓ Expected: Three dated items with URLs in outputs/research/trends.md.
+✓ Expected: She lists the three skills you switched on.
 
-**Step 12 — Connect Gmail with a Google sign-in (10 min)**
+![Plugins → Skills. Add from library, Add from skills.sh… and Import a skill folder…](courseware/assets/lahlah-opc/v40/skills.jpg)
+*Plugins → Skills. Add from library, Add from skills.sh… and Import a skill folder…*
 
-No OAuth client and no command line: you sign in to Google the normal way. First make sure you are signed in to Nous (Sign in in the status bar; the free account is enough). Then Capabilities → Connectors → search 'Gmail' → Connect → choose the trainer-assigned training Google account → Allow. Add Google Calendar the same way if your Connectors list shows it. Connector access on the free Nous tier is awaiting verification: your trainer confirms it before class.
+**Step 8 — 8 · Knowledge base: what you hand her to look things up (10 min)**
 
-Prompt — paste into *Hermes Desktop — Mia*:
+In Mia's editor, under Knowledge base, press Add a text file… and choose product-catalogue.csv, then again for campaign-brief.md, both in your kopi-kaki folder. She sees the titles and opens a text when a task needs it. Press Save.
+
+Prompt — paste into *LahLah OPC → AI assistant → New chat → Mia*:
 
 ```text
-Using the Gmail connector (read-only), list my unread Kopi Kaki emails from the last 7 days. Flag any supplier or landlord email that needs a reply today and anything that looks like phishing. Do not send, delete or change anything.
+What does a large Gula Melaka Cold Brew cost, and from which date can I order it in the app? Name the text you opened.
 ```
 
-✓ Expected: A short brief with senders, subjects and flagged items. Nothing sent or changed.
+✓ Expected: SGD 7.80 for the large one, app pre-orders from 15 January 2027, and she names the two texts.
 
-**Step 13 — Send ONE approved email (5 min)**
+**Step 9 — 9 · Her own memory, and memory.md (10 min)**
 
-Sending is a separate permission. Mia drafts, you approve the exact text, then she sends once to the trainer-approved test address.
+Tell Mia how you like things, in the chat. Then open her editor → Its own memory and skills → Instructions. Mia looks back after a correction and saves what you asked for; if your sentence is not there yet, type it into the box and press Add instruction. Add one more by hand. Press Export memory.md… and open the file: four headings, Instructions, Facts, Preferences and Commitments, one line for each entry. Import memory.md… reads such a file back, so a memory can move to another agent or another laptop.
 
-Prompt — paste into *Hermes Desktop — Mia*:
+Prompt — paste into *LahLah OPC → AI assistant → Mia*:
 
 ```text
-Draft a reply to the supplier tasting email confirming Thursday 3 pm at the Tiong Bahru flagship. Show me the exact To, Subject and Body. Wait for my SEND. After I say SEND, send it once with the Gmail connector to the trainer-approved test address and confirm it is in Sent.
+From now on, give every price in Singapore dollars with GST included, and write dates as 1 February 2027.
 ```
 
-✓ Expected: One sent message — nothing sent before your SEND.
+✓ Expected: The instruction is in her editor, and memory.md lists it under Instructions.
 
-**Step 14 — Schedule the daily 8:00 email summary (15 min)**
+**Step 10 — 10 · Company Memory: one handbook for all 16 agents (8 min)**
 
-A scheduled job (cron) makes Mia start work without being asked. Open Scheduled jobs and look at the Blueprints (Morning briefing, Important-mail monitor …). Then create your own by asking Mia. Finally open the job in Scheduled jobs and click Trigger now to test it — do not wait until tomorrow.
+Open Company → Company Memory. The Company level is the handbook: every agent follows its instructions in every task. Three are there. Press Add instruction and type: Every public text ends with the line: Kopi Kaki Co. is a made-up company for a course. Now ask an agent you have never talked to.
 
-Prompt — paste into *Hermes Desktop — Mia*:
+Prompt — paste into *LahLah OPC → AI assistant → New chat → Ivy, Instagram Writer*:
 
 ```text
-Create a scheduled job called 'Morning email brief' that runs every day at 8:00 Asia/Singapore time and delivers to my Telegram. Job: use the kopi-email-brief skill and the Gmail connector to summarise my unread Kopi Kaki email from the last 24 hours: urgent first, then replies needed, then FYI. Read only — never send or change anything. Show me the job when it is saved.
+Which rules must you follow before anything goes public? Quote them, and tell me where you read them.
 ```
 
-✓ Expected: Scheduled jobs lists 'Morning email brief' (every day 8:00); Trigger now delivers a structured summary to Telegram.
+✓ Expected: Ivy quotes the handbook, your new line included. You wrote it once and never told Ivy.
+
+![Company → Company Memory. The handbook holds for every agent, in every task](courseware/assets/lahlah-opc/v40/memory.jpg)
+*Company → Company Memory. The handbook holds for every agent, in every task*
+
+**Step 11 — 11 · An agent that learns from its work (6 min)**
+
+Open Company → Settings → Agents. Agents learn from their work: after a longer task, or when you correct an agent, it looks back once, saves what you want to its memory, and turns a way of working it will need again into a skill. In Mia's editor the same switch is Learns from its work, and Skills it learned shows what she wrote. You switched this off in the morning to save model calls. Switch it on for Mia now. Each look back is one more model call, at most ten a day for an agent.
+
+✓ Expected: Learns from its work is on in Mia's editor. Skills it learned is empty today: look again after Activity 3.
+
+**Step 12 — 12 · A channel: Mia on your phone (12 min)**
+
+Open Plugins → Channels → Telegram → Connect. Choose Mia. On your phone open https://t.me/BotFather, send /newbot, give the bot a name such as Mia and a username that ends in bot, and paste the token it gives you into LahLah OPC. Press Connect. The app shows a code of eight characters: send it to your new bot in Telegram. From then on the bot answers only you. WhatsApp, Discord, Slack, Matrix, Mattermost and Signal are on the same page. A channel works while LahLah OPC is open and the laptop is awake.
+
+Prompt — paste into *Telegram → your Mia bot*:
+
+```text
+Mia, which finished work is waiting for my yes today? Three lines.
+```
+
+✓ Expected: Mia answers in Telegram with the same memory and tools as in the app.
+
+![Plugins → Channels → Telegram → Connect. Each agent gets a bot of its own](courseware/assets/lahlah-opc/v40/telegram.jpg)
+*Plugins → Channels → Telegram → Connect. Each agent gets a bot of its own*
+
+**Step 13 — 13 · Chat with your folder attached (10 min)**
+
+Open AI assistant at the top right. Press the round + at the bottom left of the message box, choose Folder…, and pick your Desktop/kopi-kaki folder. A chip with the folder's name appears above the box: Mia can now read that folder and save into it, and nothing else on your computer. You use this in every activity from now on.
+
+Prompt — paste into *LahLah OPC → AI assistant → New chat → Mia, with the kopi-kaki folder attached*:
+
+```text
+List what is in the attached kopi-kaki folder. Then read brand-guide.md and tell me, in three lines, how Kopi Kaki sounds and which two colours come first.
+```
+
+✓ Expected: She lists the files in the folder and quotes the brand guide. Without the folder she would ask you to attach it.
+
+![The + in the message box attaches files or a folder. The chip above the box shows what the agent can open](courseware/assets/lahlah-opc/v40/attach.jpg)
+*The + in the message box attaches files or a folder. The chip above the box shows what the agent can open*
 
 #### Test it
 
-> **✓ Test it:** Mia answers on Telegram, lists her tools and skills, returns cited web results, reads your Gmail, and Scheduled jobs shows the 8:00 email summary.
+> **✓ Test it:** Mia's editor shows your avatar, model, soul and system prompt; she answers from her knowledge base, follows your new instruction, replies in Telegram and reads your folder.
 >
-> - [ ] Hermes Desktop works in Desktop/kopi-kaki with a model you chose
-> - [ ] Mia replies on Telegram only to you, and reads answers aloud
-> - [ ] Capabilities shows the expected tools and the kopi-email-brief skill
-> - [ ] trends.md has three dated items with URLs
-> - [ ] Gmail is connected; one approved email sent
-> - [ ] Scheduled jobs shows 'Morning email brief' at 08:00 and a successful Trigger now
+> - [ ] Mia's card shows your avatar and the model you chose
+> - [ ] Soul and System prompt hold your text; one skill from the library is switched on
+> - [ ] The knowledge base lists two texts, and memory.md holds your instruction
+> - [ ] The company handbook has four instructions and Ivy quoted the new one
+> - [ ] Mia answered once in Telegram, and once with the kopi-kaki folder attached
 
 #### Troubleshooting
 
 | Symptom | Fix |
 |---|---|
-| Mia does not reply / model error | Settings → Model → Main model: check the provider, sign in again and click Apply. On the Nous free tier pick a free model. |
-| ChatGPT sign-in fails | Use the account that has ChatGPT Plus; sign out and in again from Settings → Model. Use the free Nous route while you wait. |
-| Bot silent on Telegram | Messaging → Telegram: is it Enabled and Connected? Did you click Save changes? Are you listed under Approved users? |
-| Scheduled job never arrives | Hermes Desktop must be running at that time. Send /sethome in your Telegram chat, then click Trigger now. |
-| Gmail not listed or Connect fails | Sign in to Nous first (status bar). If Gmail still is not offered, tell your trainer — use the trainer's demo mailbox for this step. |
-| Web search returns nothing | Settings → Tools & Keys: check the Firecrawl key is saved; Capabilities → Tools: is web on? |
+| The editor has no Export memory.md… button | The app is older than 4.26.0. Open Company → Settings → About, press Check for updates if the button is there, restart, and open the editor again. Or install the newest version from the course page. |
+| Mia answers with an error 401 or 429 | 401: the key is wrong, paste it again under Settings → AI models. 429: the free limit is reached. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. |
+| Claude subscription says Not installed | A subscription needs Claude Code or Codex on the laptop. Use an API key in class. |
+| The bot does not answer in Telegram | Send the eight-character code again within 15 minutes, and keep LahLah OPC open. A second person who writes to the bot gets no answer: it is yours alone. |
+| Mia says she cannot open files | No folder is attached to this chat. Press + → Folder… again. New chat takes attachments off. |
+| Mia ignores the new instruction | Start a New chat: an instruction is read at the start of a task. |
 
 #### Stretch challenge
 
-Add a second scheduled job at 18:00 that summarises the day's pre-orders and emails into three lines on Telegram. Which part of the job would you never let a cron do unattended?
+Duplicate Mia, give the copy another soul.md and a cheaper model, and ask both the supplier question from step 5. Which one would you keep?
 
-### 2.7 Activity 2 — one agent builds the Kopi Kaki website
+### 2.9 Activity 2 — one agent builds the Kopi Kaki website
 
-Mia — a single agent — installs two design skills from skills.sh and builds a one-page site for the startup: hero, price, launch date and a pre-order button, in Kopi Kaki's colours. Check every fact against the company files.
+Mia, a single agent, adds one UX skill from skills.sh and builds a one-page site: hero, story, menu, where to find the bar and a pre-order button, in Kopi Kaki's colours. She saves it as outputs/website/index.html and opens it in your browser. Check every price and date against the company files. Your screenshot of the site is the first of the TWO that PP Task 2 asks for.
 
-### Lab 2 — Activity 2 — One Agent Builds the Kopi Kaki Website with UX Skills
+![Activity 2: the brief, Mia's answer and the index.html chip; the site opens in the browser](courseware/assets/lahlah-opc/v40/site-chat.jpg)
+*Activity 2: the brief, Mia's answer and the index.html chip; the site opens in the browser*
 
-**Day 1 · 45 min · Single agent + installed UX skills · LO2** — A startup without a website does not exist. Ask Mia to install two UX skills from skills.sh, then let her design, build and test your one-page site in 45 minutes.
+### Lab 2 — Activity 2 — One Agent Adds a UX Skill and Builds the Kopi Kaki Website
+
+**Day 1 · 45 min · Single agent + a skill from skills.sh · LO2** — A startup without a website does not exist. Mia adds a design skill from skills.sh, builds your one-page site and opens it in your browser, in 45 minutes.
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Customers who taste the cold brew at a pop-up search for you that evening — and find nothing. You need a one-page site before the flagship opens: hero, menu, the 1 Feb launch, pop-up locations and an app pre-order button. You have no designer, so you install design skills and brief Mia like an agency.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Tonight people who tasted the cold brew at the pop-up will search for Kopi Kaki. You have a brief, a brand guide, a menu and one employee.
 
 #### Goal
 
-Install third-party UX skills after reviewing their source, use them to brief a single agent, and judge the result against the brand guide (LO2).
+Add a third-party skill after reading what it does, brief a single agent to build a website with it, and judge the result against the brand guide and the source files (LO2; PP Task 2).
 
 #### Before you start
 
-- Topic 2 setup done: Mia works in your kopi-kaki folder
-- This lab's data/ dragged into Desktop/kopi-kaki
+- Mia set up in the Topic 2 setup, and LahLah OPC 4.26.0 or newer
+- Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
+- Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
 
-![The trainer's Activity 2 result: one agent, two UX skills, one brief — your version will differ](courseware/assets/screenshots/desktop/kopi-website.png)
-*The trainer's Activity 2 result: one agent, two UX skills, one brief — your version will differ*
+![The trainer's Activity 2 result: one agent, one UX skill, one brief. Your version will differ](courseware/assets/lahlah-opc/v40/site-chat.jpg)
+*The trainer's Activity 2 result: one agent, one UX skill, one brief. Your version will differ*
 
 #### You will deliver
 
-- outputs/website/index.html — responsive one-page Kopi Kaki site (hero, menu, launch, pop-ups, pre-order CTA)
-- outputs/website/review.md — your design review: what the skill changed, what you corrected
-- Two screenshots: desktop and mobile widths
+- The frontend-design skill added from skills.sh and switched on for Mia
+- outputs/website/index.html: a one-page Kopi Kaki site that opens in the browser without the internet
+- outputs/website/review.md: what you asked Mia to change
+- PP Task 2, screenshot A: your website open in the browser
 
 | Who | Role |
 |---|---|
-| Agents | 1 Hermes agent (Mia) with UX skills from skills.sh |
-| You (human) | Brief the site, review the design against the brand guide, request one revision |
+| Agents | Mia, alone, with one new skill |
+| You (human) | Read the skill before it is added, check every price and date, ask for one revision |
 
 #### Concepts in action
 
-- A skill is reusable know-how in a SKILL.md: install it once, every task benefits
-- Read a third-party skill before you install it
-- Brief an agent like an agency: audience, sections, brand, constraints, definition of done
+- A skill from skills.sh is a SKILL.md text in a public GitHub repository. LahLah OPC reads that text only: nothing in the repository is run
+- The agent asks before it adds a skill: you read where it comes from, then press Add skill
+- A saved file is a chip under the answer. Press it, or ask the agent to open it
 
 #### Lab files
 
-labs/lab02-kopi-kaki-website/ — README.md, LAB-02-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in Hermes Desktop or a prompt Mia carries out.
+labs/lab02-kopi-kaki-website/ — README.md, LAB-02-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.
 
 #### Step-by-step
 
-**Step 1 — Copy the website brief into your company folder (2 min)**
+**Step 1 — 1 · Attach the folder and read the brief (3 min)**
 
-In Finder (Mac) or File Explorer (Windows), open this lab's data folder from the unzipped course files, select everything, and drag it into your Desktop/kopi-kaki folder. If asked about files that already exist, choose Skip (do not replace). Then in Hermes Desktop click + (left of Ask anything) → Folder… and choose Desktop/kopi-kaki: Mia now has this lab's files and AGENTS.md. Start the session with: 'Read AGENTS.md in the attached folder and follow it for this session.' The brief says who the site is for, the sections, the brand and the definition of done.
+Open AI assistant at the top right. Press the round + at the bottom left of the message box, choose Folder…, and pick your Desktop/kopi-kaki folder. A chip with the folder's name appears above the box: Mia can now read that folder and save into it, and nothing else on your computer.
 
-Prompt — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
+Prompt — paste into *LahLah OPC → AI assistant → New chat → Mia, with the kopi-kaki folder attached*:
 
 ```text
 Read website-brief.md and tell me in three lines what you will build, for whom, and how we will know it is done.
 ```
 
-✓ Expected: Three lines that match the brief.
+✓ Expected: Three lines that name the audience, the sections and the definition of done.
 
-**Step 2 — Choose UX skills on skills.sh (5 min)**
+**Step 2 — 2 · Choose a UX skill on skills.sh (5 min)**
 
-Open skills.sh in your browser and search 'frontend' and 'design'. The most installed design skills include Anthropic's frontend-design (about 1.1 million installs), Vercel's web-design-guidelines and ui-ux-pro-max. Open each skill's page and read its SKILL.md: what will it make the agent do, and does it run any scripts?
+Open https://skills.sh in your browser and search for frontend and design. Open frontend-design by Anthropic (anthropics/skills) and read its SKILL.md: it is a page of instructions on layout, type and colour. A skill can also carry scripts. LahLah OPC reads the SKILL.md text and nothing else.
 
-✓ Expected: You can explain in one sentence what each skill changes.
+✓ Expected: You can say in one sentence what the skill tells an agent to do.
 
-**Step 3 — Ask Mia to install two UX skills (5 min)**
+**Step 3 — 3 · Mia adds the skill, after you say yes (6 min)**
 
-No command line: Mia installs the skills for herself. Afterwards they appear in Capabilities → Skills.
+Ask Mia in the chat. She looks the skill up and a box asks you: Mia wants to add the skill frontend-design, with what it is for and where it comes from. Press Add skill. The other way is by hand: Plugins → Skills → Add from skills.sh…, type anthropics/skills@frontend-design, press Find skills, then Add, and switch it on in Mia's editor.
 
-Prompt — paste into *Hermes Desktop — Mia*:
-
-```text
-Install these two skills from skills.sh for yourself: frontend-design from github.com/anthropics/skills and web-design-guidelines from github.com/vercel-labs/agent-skills. Read each SKILL.md first and tell me whether it runs any scripts. Then confirm both are installed and available.
-```
-
-✓ Expected: Both skills installed and listed in Capabilities → Skills.
-
-**Step 4 — Brief Mia like a design agency (18 min)**
-
-Start a New session in your kopi-kaki folder so the new skills load.
-
-Prompt — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
+Prompt — paste into *LahLah OPC → AI assistant → Mia*:
 
 ```text
-Use the frontend-design and web-design-guidelines skills. Build the Kopi Kaki Co. one-page website from website-brief.md.
-- Sections: hero (Gula Melaka Cold Brew, SGD 6.80, from 1 Feb 2027), our story (a startup founded in 2026), menu from product-catalogue.csv, pop-ups and the Tiong Bahru flagship, three short taster quotes from customer-reviews.csv (no names), app pre-order button, footer.
-- Brand: colours and voice from brand-guide.md; use assets/kopi-kaki-logo.png and assets/cold-brew-product-card.png.
-- One self-contained outputs/website/index.html: inline CSS, no external libraries or fonts, responsive down to 375 px, accessible contrast.
-- No health or halal claims. Every price and date must match the source files.
-When done, open the page in my browser, then list which skill rules you applied and every fact with its source file.
+Add the skill frontend-design from anthropics/skills on skills.sh. Before you add it, tell me in two lines what it will make you do differently.
 ```
 
-✓ Expected: outputs/website/index.html opens in your browser, plus a list of applied rules and sourced facts.
+✓ Expected: Mia says the skill is added and switched on for her. Plugins → Skills lists frontend-design.
 
-**Step 5 — Check it like a customer (5 min)**
+![Mia asks before she adds a skill. The box names the skill and the repository it comes from](courseware/assets/lahlah-opc/v40/skill-ask.jpg)
+*Mia asks before she adds a skill. The box names the skill and the repository it comes from*
 
-Look at the page Mia opened (or double-click outputs/website/index.html in your kopi-kaki folder). Narrow the browser window to phone width. Check the price, the date, the pop-up information and the button.
+**Step 4 — 4 · Brief Mia like a design agency (16 min)**
 
-✓ Expected: The hero shows Gula Melaka Cold Brew, SGD 6.80 and 'Pouring from 1 Feb 2027'; the page still works at phone width.
+Press New chat so that the new skill is read, and attach the kopi-kaki folder again. Send the brief. While she works, the line under the chat says what she is doing.
 
-**Step 6 — Ask for one concrete revision (8 min)**
-
-Give feedback an agent can test, not 'make it nicer'.
-
-Prompt — paste into *Hermes Desktop — Mia*:
+Prompt — paste into *LahLah OPC → AI assistant → New chat → Mia, with the kopi-kaki folder attached*:
 
 ```text
-Revise outputs/website/index.html: (1) move the pre-order button into the hero, visible without scrolling on a 375 px phone; (2) make the menu a two-column grid on desktop and one column on phone; (3) add the pop-up dates as a simple list. Then write outputs/website/review.md: what the skills changed, my requested fixes, and the checks you ran.
+Use your frontend-design skill. Build the Kopi Kaki Co. one-page website from website-brief.md in the attached kopi-kaki folder. Read brand-guide.md, campaign-brief.md, compliance-rules.md and product-catalogue.csv first.
+- Sections: hero (Gula Melaka Cold Brew, SGD 6.80, from 1 February 2027), our story, the menu from product-catalogue.csv, the Tiong Bahru flagship and the weekend pop-ups, an app pre-order button, footer.
+- One self-contained file: inline CSS, no outside libraries or fonts, readable on a 375 px phone. Use assets/kopi-kaki-logo.png with a relative path.
+- No health or halal claims. Say in the footer that Kopi Kaki Co. is a made-up company for a course.
+Save it as outputs/website/index.html, then open it for me. Tell me in five lines what you built and which fact came from which file.
 ```
 
-✓ Expected: Updated page and review.md.
+✓ Expected: A chip kopi-kaki/outputs/website/index.html under her answer, and the page open in your browser.
 
-**Step 7 — Capture your website (2 min)**
+![The saved page is a chip under Mia's answer. A press opens it in the browser](courseware/assets/lahlah-opc/v40/site-chat.jpg)
+*The saved page is a chip under Mia's answer. A press opens it in the browser*
 
-Save two screenshots — desktop and phone width — into outputs/website/. You will reuse the site's facts in the pitch deck and the social posts.
+**Step 5 — 5 · Check it like a customer (5 min)**
+
+The page is open in your browser. If not, press the chip, or type: Open the website for me. Make the window as narrow as a phone. Check the price, the date and the pop-up line against the files in your folder, and look for any health or halal claim.
+
+✓ Expected: SGD 6.80, 1 February 2027 and Tiong Bahru are right, and nothing is cut off at phone width.
+
+**Step 6 — 6 · Ask for one change an agent can test (6 min)**
+
+Not 'make it nicer'. Say what must be true when she is done.
+
+Prompt — paste into *LahLah OPC → AI assistant → Mia, same chat*:
+
+```text
+Revise outputs/website/index.html: (1) put the pre-order button in the hero, visible without scrolling on a 375 px phone; (2) show the menu in two columns on a laptop and one on a phone; (3) add one line under the price: pre-orders open in the app on 15 January 2027. Save it under the same name, open it again, and write what you changed in outputs/website/review.md.
+```
+
+✓ Expected: The page opens again with the button in the hero, and review.md lists the three changes.
+
+**Step 7 — 7 · Capture PP Task 2, screenshot A (4 min)**
+
+Take ONE readable screenshot of your website open in the browser, with the hero and the price in view. Save it as outputs/website/pp-task2-website.png. Keep the chat: an assessor may ask to see how the site was made.
+
+✓ Expected: One screenshot of your own site, saved.
 
 #### Test it
 
-> **✓ Test it:** index.html opens offline, uses the Kopi Kaki colours and facts, works at phone width, and review.md records your one requested change.
+> **✓ Test it:** index.html opens in the browser, shows SGD 6.80 and 1 February 2027, reads well at phone width, and your screenshot is saved.
 >
-> - [ ] Two UX skills installed and listed in Capabilities → Skills
-> - [ ] index.html opens offline with the Kopi Kaki colours, logo and product card
-> - [ ] Every price and date matches the source files
-> - [ ] Works at 375 px; review.md records your revision
+> - [ ] Plugins → Skills lists frontend-design, and it is switched on in Mia's editor
+> - [ ] outputs/website/index.html opens without the internet
+> - [ ] Price, date and place match the source files
+> - [ ] review.md names your changes
+> - [ ] Your screenshot shows your own site
 
 #### Troubleshooting
 
 | Symptom | Fix |
 |---|---|
-| Skill install fails | Ask Mia what failed and to try the Hermes skills hub instead; or search the skill in Capabilities → Skills and click Install. |
-| Skill not used | Start a New session so newly installed skills load; name the skill in the prompt. |
-| Images missing | Check assets/ was dragged into your kopi-kaki folder and ask Mia to use relative paths. |
+| GitHub could not be reached | The skill is fetched from GitHub. Check the internet, or build the site without it: delete the first sentence of the brief. |
+| anthropics/skills has many skills | Mia names them and asks which one. Answer: frontend-design. |
+| Mia says the file is saved, but no chip appears | Ask: List what is in outputs/website. If it is empty, send the brief again in a new chat with the folder attached. |
+| The pictures are missing on the page | The page looks for assets/ two folders up. Keep index.html inside outputs/website in your kopi-kaki folder. |
+| The answer stops halfway | A weak model ran out of steps. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. |
 
 #### Stretch challenge
 
-Ask Mia to install ui-ux-pro-max as a third skill and make a second design. Which design would you ship, and what did the extra skill actually change?
+Add web-design-guidelines from vercel-labs/agent-skills as well, and ask Mia to audit her own page with it. What did the second skill catch?
 
-### 2.8 Activity 3 — one agent builds the pitch deck
+### 2.10 Activity 3 — one agent builds the pitch deck
 
-Problem → product → proof → plan → ask. The kopi-pitch-deck skill gives Mia this order, the brand rules and the checks; python-pptx (the tool) writes editable slides with a native chart. Check content errors (a wrong or unsourced number) separately from layout errors (clipped or overlapping text). PP Task 2 needs ONE Hermes Desktop screenshot showing your request and the finished deck.
+Problem, product, proof, plan, ask. The kopi-pitch-deck skill gives Mia this order, the brand rules and the checks; the slides tool writes an editable .pptx with speaker notes. The tool draws text and pictures and no charts, so a number that matters goes on a slide as a large figure with its source. Check content errors (a wrong or unsourced number) apart from layout errors (text cut off or overlapping). Your screenshot of the deck is the second of the TWO that PP Task 2 asks for.
 
-<sub>Hermes Desktop: https://hermes-agent.nousresearch.com/desktop</sub>
+![Activity 3: the deck brief, the kopi-kaki-pitch.pptx chip, and the deck open in PowerPoint](courseware/assets/lahlah-opc/v40/deck-chat.jpg)
+*Activity 3: the deck brief, the kopi-kaki-pitch.pptx chip, and the deck open in PowerPoint*
 
-<sub>Hermes docs — desktop, providers, messaging, tools, skills, cron, web search: https://hermes-agent.nousresearch.com/docs/</sub>
+### Lab 3 — Activity 3 — One Agent Builds the Kopi Kaki Pitch Deck with the Slides Tool and a Skill
 
-<sub>Nous Portal — Free tier (free models only, $0) and paid plans: https://portal.nousresearch.com/</sub>
-
-<sub>Nous Portal — use your ChatGPT plan for inference: https://portal.nousresearch.com/help/chatgpt-plan-sharing</sub>
-
-<sub>Hermes Bot Mode — bots, group chats, routines: https://hermes-agent.nousresearch.com/docs/user-guide/bot-mode</sub>
-
-<sub>Hermes connectors (managed apps such as Gmail, via a Nous sign-in): https://hermes-agent.nousresearch.com/docs/user-guide/features/tool-search#connectors-remote-tools</sub>
-
-<sub>Firecrawl pricing (free 1,000 credits/month): https://www.firecrawl.dev/pricing</sub>
-
-### Lab 3 — Activity 3 — One Agent Builds the Kopi Kaki Pitch Deck with a PPT Tool and Skill
-
-**Day 1 · 45 min · Single agent + PPT tool and skill · LO2** — On Friday you pitch the bank for a SGD 50,000 loan. Mia turns your brief, reviews and competitors into a professional, editable deck — with a real chart.
+**Day 1 · 45 min · Single agent + slides tool + skill · LO2** — On Friday you ask the bank for SGD 50,000. Mia turns your brief, 60 tasting reviews and six competitors into a deck you can open and edit in PowerPoint.
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. To open the flagship you need working capital, so you are pitching a bank relationship manager on Friday. You give Mia the campaign brief, the 60 tasting reviews from the pop-ups and the competitor list, plus a PPT tool and a presentation skill. She builds the deck; you check every number and approve it.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The bank's relationship manager gives you twenty minutes on Friday. You need a deck that states the case, and every number in it must be one you can point to.
 
 #### Goal
 
-Use a presentation tool and a reviewed skill with one agent to produce a professional, editable deck; verify its facts and design before you accept it (LO2; PP Task 2).
+Give one agent a presentation skill and the slides tool, produce an editable deck, and verify its facts and layout before you accept it (LO2; PP Task 2).
 
 #### Before you start
 
-- Topic 2 setup and Activity 2 done (Mia's .office-venv toolbox exists)
-- This lab's data/ dragged into Desktop/kopi-kaki
-- Optional: LibreOffice, so Mia can save a PDF copy of the deck
+- Activity 2 done, with the kopi-kaki folder on your Desktop
+- Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
+- PowerPoint, Keynote, LibreOffice Impress or Google Slides to open the .pptx
+- Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
 
-![Install a skill by asking: “install the kopi pitch deck skill”](courseware/assets/screenshots/desktop/install-skill-by-asking.png)
-*Install a skill by asking: “install the kopi pitch deck skill”*
+![The trainer's Activity 3 result: the deck Mia wrote with the slides tool](courseware/assets/lahlah-opc/v40/deck-chat.jpg)
+*The trainer's Activity 3 result: the deck Mia wrote with the slides tool*
 
 #### You will deliver
 
-- outputs/deck/kopi-kaki-pitch.pptx — 8–10 editable slides with one native chart
-- outputs/deck/kopi-kaki-pitch.pdf — PDF copy, if LibreOffice is installed
-- outputs/deck/qa-report.md — facts checked against the source files, fixes made
-- PP Task 2 evidence: ONE screenshot of Hermes Desktop showing the PPT run and the deck
+- The kopi-pitch-deck skill imported and switched on for Mia
+- outputs/deck/kopi-kaki-pitch.pptx: 8 to 10 editable slides with speaker notes
+- A list of every number in the deck and its source file, checked by you
+- PP Task 2, screenshot B: your deck open in PowerPoint or your slide app
 
 | Who | Role |
 |---|---|
-| Agents | 1 Hermes agent (Mia) with the PPT tool and presentation skill |
-| You (human) | Set the story, check every figure, approve the final deck |
+| Agents | Mia, alone, with the slides tool and one skill |
+| You (human) | Give the ask, check three numbers, approve one revision |
 
 #### Concepts in action
 
-- Tool = does the work (python-pptx writes the file); skill = how to do it well (structure, design rules)
-- A deck is a decision story: problem → product → proof → plan → ask
-- Content errors and layout errors are different defects: check both
+- The slides tool writes a real .pptx on your computer: text boxes and pictures you can edit, 1 to 40 slides
+- The skill is the house style: which story, how many bullets, where the source goes
+- Content error: a wrong or unsourced number. Layout error: clipped or unreadable text. Check both
 
 #### Lab files
 
-labs/lab03-kopi-kaki-pitch-deck/ — README.md, LAB-03-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in Hermes Desktop or a prompt Mia carries out.
+labs/lab03-kopi-kaki-pitch-deck/ — README.md, LAB-03-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.
 
 #### Step-by-step
 
-**Step 1 — Ask Mia to install the deck skill (3 min)**
+**Step 1 — 1 · Give Mia the deck skill (4 min)**
 
-In Finder (Mac) or File Explorer (Windows), open this lab's data folder from the unzipped course files, select everything, and drag it into your Desktop/kopi-kaki folder. If asked about files that already exist, choose Skip (do not replace). Then in Hermes Desktop click + (left of Ask anything) → Folder… and choose Desktop/kopi-kaki: Mia now has this lab's files and AGENTS.md. Start the session with: 'Read AGENTS.md in the attached folder and follow it for this session.' The tool writes the file (python-pptx); the skill says how to build a good deck. You install the skill by asking — no command line.
+Open Plugins → Skills → Import a skill folder… and choose skills/kopi-pitch-deck in your kopi-kaki folder. Open the skill and read its seven lines. Then switch on kopi-pitch-deck in Mia's editor → Skills and press Save.
 
-Prompt — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
+✓ Expected: Mia's editor shows kopi-pitch-deck switched on.
 
-```text
-install the kopi pitch deck skill from skills/kopi-pitch-deck in this folder. Read its SKILL.md first and tell me in two lines what it makes you do. Then confirm it is available, and check that python-pptx works in .office-venv.
-```
+**Step 2 — 2 · Brief the deck (16 min)**
 
-✓ Expected: 'Installed and verified the kopi-pitch-deck skill … readiness status available' and python-pptx works.
+Open AI assistant at the top right. Press the round + at the bottom left of the message box, choose Folder…, and pick your Desktop/kopi-kaki folder. A chip with the folder's name appears above the box: Mia can now read that folder and save into it, and nothing else on your computer. This is the run you show for PP Task 2.
 
-**Step 2 — Optional: compare with a hub PPT skill (3 min)**
-
-Hermes's skills hub also has a general PowerPoint skill. Search 'pptx' in Capabilities → Skills, read it, and install it if you want to compare.
-
-**Step 3 — Brief the deck (18 min)**
-
-Start a New session in your kopi-kaki folder. This is the run you will screenshot for PP Task 2.
-
-Prompt — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
+Prompt — paste into *LahLah OPC → AI assistant → New chat → Mia, with the kopi-kaki folder attached*:
 
 ```text
-Use the kopi-pitch-deck skill and python-pptx (from .office-venv in this folder). Build the Kopi Kaki Co. pitch deck for Friday's meeting with a bank relationship manager.
-- 8-10 slides: title · the problem · Gula Melaka Cold Brew (SGD 6.80, from 1 Feb 2027) · proof from the 60 pop-up tasting reviews (average rating and top themes with review IDs) · market and the 6 competitors · launch plan 15 Jan-14 Feb #ShiokColdBrew · KPIs (2,500 pre-orders, 8% engagement, 40,000 views) · budget SGD 15,000 · the ask (I will fill in the amount).
-- One NATIVE editable chart (ratings distribution or KPI targets), brand colours from brand-guide.md, the logo on the title slide.
-- Speaker notes: the source file for every number.
-Save outputs/deck/kopi-kaki-pitch.pptx. If LibreOffice is installed, also save outputs/deck/kopi-kaki-pitch.pdf and check every page for clipping or overlap. Write outputs/deck/qa-report.md, then open the deck for me.
+Use your kopi-pitch-deck skill and the slides tool. Make the Kopi Kaki Co. pitch deck for Friday's meeting with a bank relationship manager. Read campaign-brief.md, brand-guide.md, product-catalogue.csv, competitors.csv and customer-reviews.csv in the attached folder first.
+- 8 to 10 slides: the problem · Gula Melaka Cold Brew (SGD 6.80, from 1 February 2027) · what 60 tasters said (average rating and the top three themes, with review IDs) · six competitors and our gap · the launch plan, 15 January to 14 February 2027 · targets (2,500 app pre-orders, 8% engagement, 40,000 video views) · the SGD 15,000 budget · the ask.
+- A headline that states the point on every slide, at most five short bullets, and the source file in the speaker notes of every slide that has a number.
+- Put assets/cold-brew-product-card.png on the product slide. Do not invent a figure, an award, a partner or a loan amount.
+Save it as outputs/deck/kopi-kaki-pitch.pptx, then open it for me. List every number in the deck with the file it came from.
 ```
 
-✓ Expected: kopi-kaki-pitch.pptx (and the PDF if LibreOffice is installed) and qa-report.md in outputs/deck/.
+✓ Expected: A chip kopi-kaki/outputs/deck/kopi-kaki-pitch.pptx under her answer, and the deck open in PowerPoint.
 
-**Step 4 — Check it: content errors and layout errors (8 min)**
+![Mia saved the deck with the slides tool. The chip opens it in PowerPoint](courseware/assets/lahlah-opc/v40/deck-chat.jpg)
+*Mia saved the deck with the slides tool. The chip opens it in PowerPoint*
 
-Open the deck Mia opened (or double-click it in outputs/deck/). Content error = a wrong or unsourced number. Layout error = clipped, overlapping or unreadable text. Check three numbers against the source files yourself and click the chart to confirm it is editable.
+**Step 3 — 3 · Open it from the chat (3 min)**
 
-**Step 5 — One revision, then approve (10 min)**
+The deck is open in your slide app. If not, press the chip, or type: Open the deck for me. Click into a headline and change a word: it is a real, editable presentation. Undo your change.
 
-Ask for a concrete, testable change, then approve the deck.
+✓ Expected: 8 to 10 slides, with speaker notes under the slides that carry a number.
 
-Prompt — paste into *Hermes Desktop — Mia*:
+**Step 4 — 4 · Check it: content errors and layout errors (8 min)**
+
+Check three numbers against the files in your folder: the price in product-catalogue.csv, the average rating in customer-reviews.csv, the budget in campaign-brief.md. Then page through every slide and look for text that is cut off or too small to read from the back of a room.
+
+✓ Expected: You found each of the three numbers in its file, or you found an error to send back.
+
+**Step 5 — 5 · One revision, then approve (10 min)**
+
+The loan amount is yours to give. An agent must not invent it.
+
+Prompt — paste into *LahLah OPC → AI assistant → Mia, same chat*:
 
 ```text
-Revise the deck: (1) make slide 2's headline state the problem in one sentence; (2) on the reviews slide show the average rating as one big number with the review count; (3) the ask slide: 'SGD 50,000 working capital for the Tiong Bahru flagship'. Re-check every slide, add the changes to qa-report.md, and summarise what changed.
+Revise the deck: (1) slide 2's headline states the problem in one sentence; (2) the tasters slide leads with the average rating and the number of reviews; (3) the last slide asks for SGD 50,000 of working capital for the Tiong Bahru flagship: I, the founder, give you that figure. Check every number against its source again, save it under the same name and open it.
 ```
 
-✓ Expected: Updated PPTX and qa-report.md.
+✓ Expected: The deck opens again with the three changes, and the last slide asks for SGD 50,000.
 
-**Step 6 — Capture your PP Task 2 evidence (3 min)**
+**Step 6 — 6 · Capture PP Task 2, screenshot B (4 min)**
 
-Take ONE readable screenshot of Hermes Desktop showing your request and the finished deck — for example the chat with the saved .pptx path and the slides open beside it. Hide keys and private data. Keep the .pptx and qa-report.md.
+Take ONE readable screenshot of your deck open in PowerPoint or your slide app, with the slide list in view. Save it as outputs/deck/pp-task2-deck.png. Then open Mia's editor → Its own memory and skills: after a task this long she may have looked back and written something down.
+
+✓ Expected: One screenshot of your own deck, saved. Together with screenshot A it is your PP Task 2 evidence.
 
 #### Test it
 
-> **✓ Test it:** The .pptx opens and is editable, the chart is a native chart, every number matches the source files, and your PP Task 2 screenshot is saved.
+> **✓ Test it:** The .pptx opens and is editable, every number matches its source file, and your screenshot is saved.
 >
-> - [ ] kopi-pitch-deck skill installed and available
-> - [ ] 8-10 editable slides with one native chart
-> - [ ] Three numbers checked by you against the source files
-> - [ ] No clipped or overlapping text; qa-report.md lists fixes
-> - [ ] PP Task 2: ONE Hermes Desktop screenshot showing the PPT run and the deck
+> - [ ] outputs/deck/kopi-kaki-pitch.pptx opens and a headline can be edited
+> - [ ] Three numbers checked against their files
+> - [ ] The ask is SGD 50,000 because you gave that figure
+> - [ ] Your screenshot shows your own deck
 
 #### Troubleshooting
 
 | Symptom | Fix |
 |---|---|
-| No PDF | LibreOffice is not installed. That is fine: open the .pptx and use File → Export → PDF yourself. |
-| Chart is a picture | Ask Mia to use a python-pptx chart (add_chart) so the chart stays editable. |
-| Invented figures | Point Mia at the source files and the skill rule 'never invent figures'; ask for a sourced revision. |
+| A deck needs a title, or Slide 3 has 11 bullets | The slides tool refused the deck and told Mia why. She normally fixes it herself. If not, say: make two slides of it. |
+| PowerPoint is not installed | Open the .pptx in Keynote or LibreOffice, or upload it to Google Slides. |
+| The deck has no chart | The slides tool makes text and pictures, no charts. Ask for the rating as one big number, or add a chart yourself in PowerPoint. |
+| A number has no source | Send it back: Remove every number you cannot point to in a file, and list what you removed. |
+| The answer stops halfway | A weak model ran out of steps. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. |
 
 #### Stretch challenge
 
-Ask Mia to turn the same deck into a one-page investor memo (Word). Which format would the bank manager read first?
+Ask Mia for the same deck with theme dark, as kopi-kaki-pitch-dark.pptx. Which would you show a bank, and which a room of students?
 
-## Topic 3 — Hermes Teams — Bots, Group Chats, Kanban & Crons for Marketing and Video
+## Topic 3 — LahLah OPC Teams — Group Chats, Kanban & Scheduled Jobs for Marketing and Video
 
 ### 3.1 From one employee to a team of agents
 
@@ -1937,20 +1936,20 @@ A multi-agent system splits one big goal into specialist jobs that hand work to 
 
 | Every agent has its own… | What it means | Kopi Kaki example |
 |---|---|---|
-| Tools | What it can do | Pixel has the image tool; Rafi has web search |
-| Unique skills | How it does the job well | video-producer has the hyperframes skill |
+| Tools | What it can do | Pixel has the picture tool; Paco has the video tool |
+| Unique skills | How it does the job well | Sam writes with the short-video-script skill |
 | Model | How it thinks — big or small, any provider | a careful model for Rafi, a fast one for drafts |
-| Instructions | Who it is and its rules (SOUL.md + AGENTS.md) | the reviewer never approves on your behalf |
-| Context window | What it is holding in mind — its own memory and session | each bot keeps its own chat and memory |
+| Instructions | Who it is and its rules (soul.md + system prompt) | the reviewer never approves on your behalf |
+| Context window | What it is holding in mind — its own memory and session | each agent keeps its own memory; the team shares the Company Memory |
 
 ### 3.2 How agents work together: hub-and-spoke, hand-offs and subagents
 
-**Hub-and-spoke.** Rather than giving every responsibility to one agent, a multi-agent system divides the work among specialist agents that work toward one goal. A coordinator (the hub) hands out the pieces and collects the results; the specialists (the spokes) each do one piece. In Activity 4 you are the hub, @mentioning Rafi, Lin, Farah, Ivy and Pixel in the Kopi Social Team group. In Activity 5 Mia is the hub: one prompt, five video agents, one board.
+**Hub-and-spoke.** Rather than giving every responsibility to one agent, a multi-agent system divides the work among specialist agents that work toward one goal. A coordinator (the hub) hands out the pieces and collects the results; the specialists (the spokes) each do one piece. In Activity 4 Sasha is the hub of the Kopi Social Team group chat: she hands parts to Rafi, Lin, Farah, Ivy and Pixel. In Activity 5 Paco is the hub of the video team.
 
 ![The hub-and-spoke model: one coordinator (hub) hands work to specialists (spokes) and combines what comes back](courseware/assets/workflows/hub-and-spoke.png)
 *The hub-and-spoke model: one coordinator (hub) hands work to specialists (spokes) and combines what comes back*
 
-**How a request travels.** (1) Your request enters the coordinator; (2) the coordinator splits it into tasks; (3) the tasks move out to the subagents; (4) the results return to the coordinator; (5) one final response comes back to you. In Activity 5: you ask Mia for a 20-second launch video; she creates seven cards on the kopi-video board; the researcher, scriptwriter, voice-over, producer and reviewer each work their card; their files (research.md, script.md, the narration, the MP4, the review) come back; and Mia reports to you. Nothing ships until you approve the exact video.
+**How a request travels.** (1) Your request enters the coordinator; (2) the coordinator splits it into tasks; (3) the tasks move out to the subagents; (4) the results return to the coordinator; (5) one final response comes back to you. In Activity 5: you ask the video team for a 20-second launch video; Paco hands research to Vik and the script to Sam; you approve the script; Paco renders the video and Remy reviews it; their files (research.md, script.md, launch.mp4, review.md) come back as chips; and Paco reports to you. Nothing ships until you approve the exact video.
 
 **Hand-offs in practice.** “My order arrived damaged. I need a replacement.” A support agent understands the complaint and opens a case; a logistics agent reserves a replacement; a shipping agent books the courier and returns a tracking number; a customer agent confirms the fix. Each hands a structured message to the next. At Kopi Kaki the same four hand-offs handle “My cold brew pre-order arrived spilled”, with refunds above SGD 20 waiting for you.
 
@@ -1959,14 +1958,12 @@ A multi-agent system splits one big goal into specialist jobs that hand work to 
 | Step | Question | Answered for Kopi Kaki (Activity 5) |
 |---|---|---|
 | 1 · Understand the primary objective | What is the user actually asking for? | A 20-second cold brew launch video you can post on 1 Feb |
-| 2 · Identify independent subtasks | Which parts can be separated cleanly? | Research, script, voice-over, render and review |
-| 3 · Assign specialisation | Which subagent is best suited for each task? | video-researcher, scriptwriter, voice-over, video-producer, video-reviewer |
-| 4 · Define expected outputs | What should each subagent return? | research.md, script.md, the narration, the MP4, review notes |
-| 5 · Plan aggregation | How will the coordinator combine the results? | Mia follows the board; your two HUMAN cards close each stage |
+| 2 · Identify independent subtasks | Which parts can be separated cleanly? | Research, script, on-screen words, render and review |
+| 3 · Assign specialisation | Which subagent is best suited for each task? | Vik (research), Sam (script), Vera (captions), Paco (producer), Remy (review) |
+| 4 · Define expected outputs | What should each subagent return? | research.md, script.md, launch.mp4, review.md |
+| 5 · Plan aggregation | How will the coordinator combine the results? | Paco collects the parts; your two approvals close each stage |
 
-**Subagents.** A coordinator spawns a subagent through a task tool; in Hermes that tool is delegate_task. The subagent starts with a completely fresh conversation: it knows only the goal and context the coordinator writes, it inherits the coordinator's enabled tools, and only its final summary comes back. Hermes runs up to 10 subagents at once by default. Subagents are temporary helpers for one job; your named bots (Rafi and the team) and the video agents are profiles that stay, with their own role, memory and chat.
-
-<sub>Hermes subagent delegation (checked 31 Oct 2026): https://hermes-agent.nousresearch.com/docs/user-guide/features/delegation</sub>
+**Subagents.** A coordinator hands a part of the job to another agent, which works in a conversation of its own: it knows only the goal and the context the coordinator writes, and its result comes back to the coordinator. In a LahLah OPC group chat you can watch this happen: each agent that is handed a part answers in its own bubble before the lead writes the final answer. The named agents (Rafi, Paco and the others) stay on the org chart with their own soul, memory and skills; a helper started for one job does not.
 
 ### 3.3 Four ways an AI team fails
 
@@ -1974,9 +1971,9 @@ A team of agents is not automatically better than one. UC Berkeley researchers t
 
 | Failure | At Kopi Kaki | Your guard |
 |---|---|---|
-| 1 · Wrong task decomposition — the coordinator splits the job wrong | Mia cuts the launch video into research, script and render and drops the reviewer card; the MP4 reaches you with a health claim in scene 3. | Read the board before anyone starts: one card per subtask, a reviewer and your HUMAN card. |
+| 1 · Wrong task decomposition — the coordinator splits the job wrong | Paco cuts the launch video into research, script and render and leaves out the review; the MP4 reaches you with a health claim in scene 3. | Read the plan before anyone starts: one card for each subtask, a reviewer and a step that is yours. |
 | 2 · Misunderstood human intent — the coordinator misreads what you meant | You ask for a teaser for office workers; Mia hears 'launch ad' and the team pushes SHIOK20 two weeks before the opening. | Make the coordinator restate the goal and the 'done when' before it splits the work. |
-| 3 · Wrong task assignment — the right task lands on the wrong agent | The Instagram brief goes to Lin, the LinkedIn writer: 150 formal words and three hashtags under a photo. | One role file per bot and a named owner on every task. |
+| 3 · Wrong task assignment — the right task lands on the wrong agent | The Instagram brief goes to Lin, the LinkedIn writer: 150 formal words and three hashtags under a photo. | One soul and system prompt for each agent, and a named owner on every task. |
 | 4 · Isolated agents, wrong context — specialists work blind | A subagent starts with a blank memory; Mia forwards last month's brief and the script says 'from 1 Dec'. The launch is 1 Feb 2027. | Hand over the source files, not a summary; the reviewer checks against the same files. |
 
 <sub>Cemri et al., 'Why Do Multi-Agent LLM Systems Fail?', UC Berkeley, arXiv 2503.13657 (2025; NeurIPS 2025): https://arxiv.org/abs/2503.13657</sub>
@@ -1999,7 +1996,7 @@ The trainer first runs the social media simulator: one request goes to Mia (coor
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Before you hire five bots for real in Activity 4, you watch three permanent agent teams work in a browser simulator: a social media marketing team, a customer support desk and an animation studio. The trainer runs the social media team first; then the class splits into three groups, one team each, and every group reports where its coordinator could fail.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Before your six-agent social team goes to work in Activity 4, you watch three permanent agent teams work in a browser simulator: a social media marketing team, a customer support desk and an animation studio. The trainer runs the social media team first; then the class splits into three groups, one team each, and every group reports where its coordinator could fail.
 
 #### Goal
 
@@ -2035,7 +2032,7 @@ Observe how a coordinator agent decomposes a request, routes work to specialist 
 
 #### Lab files
 
-labs/group-activity-multi-agent-simulators/ — README.md, LAB-GA-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in Hermes Desktop or a prompt Mia carries out.
+labs/group-activity-multi-agent-simulators/ — README.md, LAB-GA-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.
 
 #### Step-by-step
 
@@ -2126,215 +2123,202 @@ Scan the QR code on the poll slide with your phone: will humans and AI agents wo
 
 Design a fourth permanent team for your own department: name the coordinator and three specialists, what each one owns, and the one decision that always comes back to you.
 
-### 3.5 Bots and group chats
+### 3.5 Group chats: several agents in one conversation
 
-- Bot — a Hermes agent with a name you can @mention: its own role, model, memory and skills, and one permanent Bot Chat. You can hire one by hand in the Bots tab → New Agent (Name, Title, Description; Advanced takes its role file as Custom SOUL.md), but in Activity 4 one prompt to Mia hires the whole team, each bot with its role file as its SOUL.md. Right-click → Edit Profile gives a bot an avatar.
-- Group chat — a room for 2–6 bots. Mia creates Kopi Social Team in the same hiring prompt; by hand, right-click a bot → Manage groups → create one. Your message starts up to three rounds of bot turns; bots hand work to each other with @name and ask you with @user. Built-in caps (3 rounds, 10 messages per send) stop a room from spinning; Stop, Rename and Disband are in the room header.
-- Activity 4 team: Rafi (Market Researcher), Lin (LinkedIn Writer), Farah (Facebook Writer), Ivy (Instagram Writer) and Pixel (Image Creator), hired by one prompt to Mia (the same method as the Activity 5 video team) and placed in the group 'Kopi Social Team'. You approve every post.
+- A team chat puts one lead and its teammates in the same conversation. Workforce → Teams → Chat opens a team you already have; in AI assistant, the menu that says who answers ends with New group chat….
+- New group chat asks for a Name, the Agents (tick at least two) and a Lead, then Start chat. The group is saved as a Hub & Spoke team on the Teams page, so you can open it again tomorrow.
+- The lead reads your message, hands each part to a teammate and writes the final answer. Each teammate answers in a bubble of its own, with its avatar and name, and a line under the chat says who is working.
+- Each agent keeps its own soul, system prompt, model, skills and memory. The Company Memory is the one thing they all share, which is why a rule added there reaches all six at once.
+- Activity 4 team: Sasha (lead), Rafi (research), Lin (LinkedIn), Farah (Facebook), Ivy (Instagram) and Pixel (pictures). You approve every post; nothing is posted.
 
-<sub>Hermes Bot Mode (checked 31 Oct 2026): https://hermes-agent.nousresearch.com/docs/user-guide/bot-mode</sub>
+| Structure | Who talks to whom | Use it for |
+|---|---|---|
+| One agent | You and Mia | One job, one voice: the website, the deck |
+| Group chat (Hub & Spoke) | You brief the lead; the lead hands out parts and answers once | Parallel work that must read as one campaign: three posts and a picture |
+| Kanban board | Cards move from To do to Done; people and agents both hold cards | Known stages and a person's approval: the video |
 
-![One prompt to Mia: the five social bots and the Kopi Social Team group appear in the Bots tab, each greeting the founder (trainer's run; a third-party name blurred)](courseware/assets/screenshots/desktop/social-team-created.png)
-*One prompt to Mia: the five social bots and the Kopi Social Team group appear in the Bots tab, each greeting the founder (trainer's run; a third-party name blurred)*
+![New group chat: Name, Agents, Lead and Start chat](courseware/assets/lahlah-opc/v40/group-new.jpg)
+*New group chat: Name, Agents, Lead and Start chat*
 
-![What the team shipped: Lin's LinkedIn founder story, Farah's Facebook post (edited, then re-approved) and Ivy's Instagram post, each with its compliance checks C1–C9 (trainer's run)](courseware/assets/screenshots/desktop/social-posts-approved.png)
-*What the team shipped: Lin's LinkedIn founder story, Farah's Facebook post (edited, then re-approved) and Ivy's Instagram post, each with its compliance checks C1–C9 (trainer's run)*
+![Kopi Social Team at work: one bubble for each agent, then Sasha's answer and the file chips](courseware/assets/lahlah-opc/v40/group-chat.jpg)
+*Kopi Social Team at work: one bubble for each agent, then Sasha's answer and the file chips*
 
-![Edit Profile: avatar (Bot, Generate, Upload, Pet), title and description](courseware/assets/screenshots/desktop/bot-edit-profile.png)
-*Edit Profile: avatar (Bot, Generate, Upload, Pet), title and description*
+### Lab 4 — Activity 4 — Your Social Media Team: Six Agents in One Group Chat
 
-### Lab 4 — Activity 4 — Your Social Media Team: Five Bots in One Group Chat
-
-**Day 2 · 50 min · Multiple named bots in one group chat · LO2** — One prompt to Mia hires five named bots, each with its own role file, and puts them in one group chat. Post one brief: they hand off by @mention; you approve every post.
+**Day 2 · 50 min · Several agents in one group chat, one lead · LO2** — Tick six agents, name the chat and post one brief. Rafi researches, three writers write, Pixel draws the picture, and each answers in its own bubble. You approve every post.
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. Two weeks to launch. LinkedIn needs a founder story for investors and corporate catering buyers, Facebook needs the neighbourhood and the pop-up dates, Instagram needs a scroll-stopping image. One agent writing all three sounds the same everywhere, so you ask Mia to hire a team of bots for you, the same way she hires the video team in Activity 5: each specialist owns one platform, they talk in one group chat, and you approve every post before anything goes public.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The launch needs a post for LinkedIn, one for Facebook and one for Instagram, each in a different voice, and a picture. One agent would write three posts that sound the same.
 
 #### Goal
 
-Design a multi-agent team of named bots with clear roles, coordinate them in a group chat with a human approval step, and compare its output and effort with a single agent (LO2).
+Form a team of agents with different roles, souls and skills in a group chat, coordinate it through a lead with a human approval step, and compare its output and effort with a single agent (LO2; PP Task 3).
 
 #### Before you start
 
-- Topic 2 setup done: Hermes Desktop with a working model; Telegram connected
-- Activity 2 website and Activity 3 deck saved — the team reuses their facts
-- This lab's data/ dragged into Desktop/kopi-kaki (souls/ holds the five role files; tools/make_post_image.py makes the images)
+- LahLah OPC 4.26.0 or newer with Kopi Kaki Co. open, and the kopi-kaki folder on your Desktop
+- Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
+- Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
 
-![A bot group chat in Hermes Desktop (trainer's test room); yours is the Kopi Social Team](courseware/assets/screenshots/desktop/bot-group-chat.png)
-*A bot group chat in Hermes Desktop (trainer's test room); yours is the Kopi Social Team*
+![Kopi Social Team: one bubble for each agent, then the lead's answer](courseware/assets/lahlah-opc/v40/group-chat.jpg)
+*Kopi Social Team: one bubble for each agent, then the lead's answer*
 
 #### You will deliver
 
-- Five bots hired by Mia from one prompt, each with its role file as SOUL.md: Rafi (researcher), Lin (LinkedIn), Farah (Facebook), Ivy (Instagram), Pixel (images)
-- A group chat 'Kopi Social Team' with all five, where they hand off by @mention and ask you (@user) for decisions
-- outputs/social/research.md, linkedin.md, facebook.md, instagram.md and images/*.png
-- outputs/social/gallery.html — every post shown as it would appear on its platform
-- outputs/social/approval-log.md — APPROVE / EDIT / REJECT per post
+- A group chat, Kopi Social Team, with Sasha as lead and Rafi, Lin, Farah, Ivy and Pixel
+- outputs/social/research.md, linkedin.md, facebook.md and instagram.md
+- outputs/social/instagram-post.png: the picture, 1080 by 1350 pixels, and instagram-preview.html: the post as a follower would see it
+- outputs/social/approval-log.md: APPROVE, EDIT or REJECT for each post
+- PP Task 3, screenshot A: your social media post, picture and caption
 
 | Who | Role |
 |---|---|
-| Agents | 5 named bots created by Mia from one prompt, in one group chat: Rafi → Lin, Farah, Ivy → Pixel |
-| You (human) | Post the brief, approve or edit each post; nothing is posted publicly |
+| Agents | Sasha (lead), Rafi (research), Lin, Farah and Ivy (writers), Pixel (pictures) |
+| You (human) | Form the team, post the brief, decide on every post. Nothing is posted |
 
 #### Concepts in action
 
-- A bot = a separate agent with its own name, role, instructions, memory and skills
-- A group chat lets bots talk to each other: @mention hands work to a teammate, @user asks you
-- Specialists + one human decision beat one generalist for multi-channel work
-- Hard caps (3 rounds, 10 messages per send) keep a room from spinning
+- A group chat is a team you make from the chat: your message goes to the lead, who hands parts to the others
+- Every agent that worked answers in a bubble of its own, so you see who said what
+- Each agent keeps its own soul, skills, model and memory. The company handbook is the one thing they all share
 
 #### Lab files
 
-labs/lab04-social-media-marketing-team/ — README.md, LAB-04-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in Hermes Desktop or a prompt Mia carries out.
+labs/lab04-social-media-marketing-team/ — README.md, LAB-04-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.
 
 #### Step-by-step
 
-**Step 1 — Copy the team files into your company folder (3 min)**
+**Step 1 — 1 · Meet the six, and make two of them different (8 min)**
 
-In Finder (Mac) or File Explorer (Windows), open this lab's data folder from the unzipped course files, select everything and drag it into your Desktop/kopi-kaki folder. Choose Skip (do not replace) for files that already exist. Then in Hermes Desktop click + (left of Ask anything) → Folder… and choose Desktop/kopi-kaki: Mia now has this lab's files and AGENTS.md. Start the session with: 'Read AGENTS.md in the attached folder and follow it for this session.' souls/ holds one role file per bot: who it is, what it writes and the rules it must never break.
+Open Workforce → Teams → Social media marketing: Sasha leads Rafi, Lin, Farah, Ivy and Pixel. Now open Workforce → Agent and edit two of them the way you set up Mia yesterday. Ivy: press Import soul.md… and choose souls/ivy.soul.md. Pixel: import souls/pixel.soul.md, and under Skills switch on kopi-brand-voice. If you have a stronger model, give it to Sasha, the lead, and leave the writers on a cheaper one.
 
-✓ Expected: souls/ lists rafi, lin, farah, ivy and pixel .SOUL.md files.
+✓ Expected: Ivy and Pixel each have a soul of their own, and their cards may show different models.
 
-**Step 2 — One prompt: hire the social team and its group chat (10 min)**
+**Step 2 — 2 · Form the group chat (5 min)**
 
-This is the prompt method you will use again for the video team in Activity 5: you describe the team; Mia creates every bot with its role file as its SOUL.md, so you never paste a role file by hand. Each new bot appears in the Bots tab and says hello in its own Bot Chat; the roster may list a bot by its title (Instagram Writer) but it still answers as Ivy. If Mia says she cannot make the group chat from chat, right-click Rafi → Manage groups → create 'Kopi Social Team' inline, then add Lin, Farah, Ivy and Pixel the same way (a group holds 2–6 bots). If a bot says it has no model, open Settings → Providers → Accounts, click that bot under 'Applies to' and sign in with ChatGPT or Codex Subscription: sign-ins are not copied to new bots.
+Open AI assistant. Open the menu at the top that says who answers. Below the agents and the teams, choose New group chat…. Name: Kopi Social Team. Tick Sasha first, then Rafi, Lin, Farah, Ivy and Pixel. Lead: Sasha. Press Start chat. The panel now says Team: Kopi Social Team. Attach your kopi-kaki folder with + → Folder….
 
-Prompt — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
-
-```text
-Hire my social media team as five bots and put them in one group chat. Workspace: Desktop/kopi-kaki.
-1. Create these five bots (Hermes profiles) by cloning your settings. Give each the name, title and description shown, and use its role file as its SOUL.md:
-- Rafi · Market Researcher · Finds launch angles, audience insights and facts for Kopi Kaki posts; cites the source file for every fact. (role file souls/rafi.SOUL.md)
-- Lin · LinkedIn Writer · Writes the founder's LinkedIn post: story, one proof point, call to action; professional Singapore English. (role file souls/lin.SOUL.md)
-- Farah · Facebook Writer · Writes the neighbourhood Facebook post: pop-up dates, the 1 Feb opening, friendly kopitiam voice. (role file souls/farah.SOUL.md)
-- Ivy · Instagram Writer · Writes the Instagram hook, caption and hashtags, plus a one-line image brief. (role file souls/ivy.SOUL.md)
-- Pixel · Image Creator · Makes one on-brand 1080x1350 image per post and the review gallery that shows every post as it will look. (role file souls/pixel.SOUL.md)
-2. Create a group chat called 'Kopi Social Team' with all five bots.
-3. Ask each bot to introduce itself to the founder of Kopi Kaki Co. in two sentences.
-4. Show me the team as one table: name, title, role file, in the group (yes/no). Never post anything publicly.
-```
-
-✓ Expected: A five-row table. The Bots tab lists the five bots, each with a hello in its Bot Chat, and 'Kopi Social Team · 5 bots'.
-
-**Step 3 — Meet your team (4 min)**
-
-Click each bot to open its Bot Chat and check that it answers in its own role. Then click Kopi Social Team → Open chat: the room should list all five members. In a group, your message starts up to three rounds of bot turns; bots hand work to each other with @name and ask you with @user.
-
-Prompt — paste into *Hermes Desktop → Bots tab → Rafi (then Lin)*:
+Prompt — paste into *LahLah OPC → AI assistant → New group chat… → Kopi Social Team, with the kopi-kaki folder attached*:
 
 ```text
-Hi, I'm the founder of Kopi Kaki Co. In two sentences: what is your job on my marketing team, and which files in my Desktop/kopi-kaki folder will you read first?
+Team, one line each: your job on the launch, and the one file in the attached folder you will read first.
 ```
 
-✓ Expected: Each bot describes its own role and names AGENTS.md, campaign-brief.md and brand-guide.md.
+✓ Expected: A bubble for each agent with its avatar and name, then Sasha's answer. Workforce → Teams now lists Kopi Social Team.
 
-**Step 4 — Post the brief and watch them hand off (13 min)**
+![AI assistant → New group chat…. Tick the agents, choose the lead, press Start chat](courseware/assets/lahlah-opc/v40/group-new.jpg)
+*AI assistant → New group chat…. Tick the agents, choose the lead, press Start chat*
 
-One message briefs the whole team. Rafi researches first; the three writers start when Rafi hands off. Watch the room: who speaks, who passes, who asks you.
+**Step 3 — 3 · Post the brief and watch the hand-offs (14 min)**
 
-Prompt — paste into *Hermes Desktop → Kopi Social Team (group chat)*:
+One message briefs the team. Under the chat a line says who is working. Rafi goes first, then the three writers.
+
+Prompt — paste into *LahLah OPC → AI assistant → Team: Kopi Social Team*:
 
 ```text
-Team, we launch the Gula Melaka Cold Brew on 1 Feb 2027. Work in Desktop/kopi-kaki and follow AGENTS.md, brand-guide.md and compliance-rules.md.
-@rafi research first: write outputs/social/research.md with 3 launch angles, the top 3 things tasters loved (with review IDs) and 5 approved facts with their source file. Then hand off to @lin @farah @ivy.
-@lin write outputs/social/linkedin.md, @farah write outputs/social/facebook.md, @ivy write outputs/social/instagram.md — each from research.md and your own role file.
-Never post anything. If you are unsure about a fact, ask me with @user.
+Team, we launch Gula Melaka Cold Brew on 1 February 2027. Work in the attached kopi-kaki folder and follow brand-guide.md and compliance-rules.md.
+Sasha, run it in this order:
+1. Rafi researches first: outputs/social/research.md with three launch angles, the three things tasters liked most (with review IDs from customer-reviews.csv) and five facts, each with its file.
+2. Then Lin, Farah and Ivy each write one post from Rafi's research: outputs/social/linkedin.md (120 to 180 words, founder's voice), outputs/social/facebook.md (60 to 100 words, for neighbours near Tiong Bahru) and outputs/social/instagram.md (a first line that stops the scroll, 40 to 80 words, 5 to 8 hashtags with #ShiokColdBrew).
+3. Nobody posts anything. End with one table: post, writer, word count, the decision you need from me.
 ```
 
-✓ Expected: research.md first, then three platform drafts; anything uncertain comes to you as an @user question.
+✓ Expected: Bubbles from Rafi, Lin, Farah and Ivy, then Sasha's table, and four chips for the saved files.
 
-**Step 5 — Ask Pixel for the images and the gallery (6 min)**
+![Who said what: each agent that worked has its own bubble above the lead's answer](courseware/assets/lahlah-opc/v40/group-chat.jpg)
+*Who said what: each agent that worked has its own bubble above the lead's answer*
 
-Pixel makes one image per post with the small image tool in your folder and builds one page that shows every post the way it would look on its platform.
+**Step 4 — 4 · Pixel draws the picture (8 min)**
 
-Prompt — paste into *Hermes Desktop → Kopi Social Team*:
+The picture tool draws a page on your computer and saves it as a PNG. No picture service is called, and no picture leaves your laptop.
+
+Prompt — paste into *LahLah OPC → AI assistant → Team: Kopi Social Team, same chat*:
 
 ```text
-@pixel make one 1080x1350 image for each of linkedin.md, facebook.md and instagram.md with tools/make_post_image.py (Python from .office-venv), save them in outputs/social/images/, then build outputs/social/gallery.html with one card per platform and open it for me.
+Pixel, draw the picture for Ivy's Instagram post with the picture tool: 1080 by 1350 pixels, saved as outputs/social/instagram-post.png.
+Kopi Kaki colours from brand-guide.md, the logo from assets/kopi-kaki-logo.png, a glass of iced cold brew drawn in CSS or SVG, the headline from the first line of instagram.md in large letters, then: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru, and #ShiokColdBrew at the bottom. No people, no other brands, no health claim. Then put the picture and Ivy's caption side by side on one page, outputs/social/instagram-preview.html, and open that page for me.
 ```
 
-✓ Expected: gallery.html opens: three platform cards, each with its image, copy and hashtags.
+✓ Expected: The picture itself appears under the answer, and instagram-preview.html opens in your browser with the picture and Ivy's caption.
 
-**Step 6 — Review like the founder: APPROVE, EDIT or REJECT (8 min)**
+**Step 5 — 5 · Review like the founder: APPROVE, EDIT or REJECT (7 min)**
 
-Check every post against brand-guide.md and compliance-rules.md: price SGD 6.80, launch 1 Feb 2027, SHIOK20 terms if the code appears, no health or halal claims, no competitor bashing. Send one post back with a concrete edit.
+Open the three posts from their chips. Check each against brand-guide.md and compliance-rules.md: SGD 6.80, 1 February 2027, no health or halal claim, no other brand. Send one back.
 
-Prompt — paste into *Hermes Desktop → Kopi Social Team*:
+Prompt — paste into *LahLah OPC → AI assistant → Team: Kopi Social Team, same chat*:
 
 ```text
 My decisions:
 - LinkedIn: APPROVE
-- Facebook: EDIT — @farah put the first pop-up date in the first line and cut the post to 80 words
-- Instagram: APPROVE
-@pixel when Farah is done, refresh the gallery and record every decision with today's date and my reason in outputs/social/approval-log.md.
+- Facebook: EDIT. Farah, put the opening date in the first line and cut the post to 80 words
+- Instagram: APPROVE, picture included
+Sasha, when Farah is done, write outputs/social/approval-log.md: each post, my decision, today's date and my reason. Nobody posts anything.
 ```
 
-✓ Expected: Farah revises; the gallery shows the edited Facebook post; approval-log.md has three rows.
+✓ Expected: Farah's post is shorter, and approval-log.md records three decisions with your reasons.
 
-**Step 7 — Reflect: team versus one agent (6 min)**
+**Step 6 — 6 · Capture PP Task 3, screenshot A (3 min)**
 
-Compare the bots with Mia working alone in Activities 2 and 3.
+Take ONE readable screenshot of your social media post: the picture and its caption, in instagram-preview.html or in the chat. Save it as outputs/social/pp-task3-post.png.
 
-Prompt — paste into *Hermes Desktop → Mia (your first session)*:
+✓ Expected: One screenshot of your own post, saved.
+
+**Step 7 — 7 · Reflect: a team or one agent? (5 min)**
+
+Ask the lead, then decide whether you agree.
+
+Prompt — paste into *LahLah OPC → AI assistant → Team: Kopi Social Team, same chat*:
 
 ```text
-Compare today's five-bot group chat with you working alone on Day 1: time to first draft, how different the three posts sound, number of my edits, and coordination overhead. Give me a 5-row table and one recommendation: when should Kopi Kaki use a group of bots, and when one agent?
+Compare this group chat with Mia working alone yesterday: time to the first draft, how different the three posts sound, the number of my edits, and the cost of coordination. Give me five rows in a table and one recommendation: when should Kopi Kaki use a team, and when one agent?
 ```
 
-✓ Expected: A short evidence-based comparison you can discuss in class.
+✓ Expected: A five-row table and one recommendation.
 
 #### Test it
 
-> **✓ Test it:** The group chat shows Rafi's research first, three platform drafts, Pixel's gallery, and every post in approval-log.md has your decision.
+> **✓ Test it:** The group chat shows a bubble for each agent that worked, four files and a picture are in outputs/social, and approval-log.md holds your three decisions.
 >
-> - [ ] Five bots hired by one prompt, each with its title and role file as SOUL.md
-> - [ ] The group 'Kopi Social Team' shows the hand-off: research → three writers → images
-> - [ ] gallery.html shows three platform posts with images
-> - [ ] approval-log.md records a decision for every post; nothing was posted publicly
+> - [ ] Workforce → Teams lists Kopi Social Team with Sasha as lead
+> - [ ] The chat shows separate bubbles for the agents that worked
+> - [ ] outputs/social holds research.md, three posts, the picture and approval-log.md
+> - [ ] No post contains a health or halal claim
+> - [ ] Your screenshot shows your own post
 
 #### Troubleshooting
 
 | Symptom | Fix |
 |---|---|
-| A bot has no model | Settings → Providers → Accounts → click the bot under 'Applies to' → ChatGPT or Codex Subscription → sign in. Sign-ins are not copied to new bots. |
-| Mia cannot create the group chat | Right-click Rafi → Manage groups → create 'Kopi Social Team' inline, then add the other four bots the same way. |
-| A bot ignores its role | Ask Mia: 'Show me the SOUL.md of <bot>. Does it match souls/<name>.SOUL.md?' and ask her to fix it. |
-| Nobody answers in the group | @mention the bot you want (@rafi …). A message with no mention lets each bot decide whether to speak. |
-| The room stops after three rounds | That is the safety cap. Send a short follow-up: '@lin @farah @ivy please continue from research.md'. |
-| Image tool fails | Ask Mia in your own session: 'Install Pillow into .office-venv in Desktop/kopi-kaki.' |
-| A writer invents a price or promo | Reply '@<writer> use only product-catalogue.csv and campaign-brief.md' and add the rule to its role file (Edit Profile → SOUL.md). |
+| Choose at least two agents | A group chat needs two ticked agents or more. |
+| Only Sasha answers | The lead did the work alone. Say: hand step 1 to Rafi and step 2 to Lin, Farah and Ivy, and do not write the posts yourself. |
+| A page cannot load anything from the web | Pixel tried to use a picture from the internet. Say: draw it with CSS or SVG, and use the logo from the attached folder. |
+| The picture is blank or the text is cut off | Ask: make the headline at most six words, 96 px high, and keep 80 px free at every edge. Then draw it again. |
+| The answer stops halfway | Six agents use many model calls. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. Or ask for one post at a time. |
 
 #### Stretch challenge
 
-Ask Mia to hire a sixth bot, Tash the TikTok Writer, and add her to the group and ask for a 15-second script. What did the extra specialist cost in time and review effort, and was it worth it?
+Make a second group chat with Lin as lead and only Rafi and Ivy in it. Give it the same brief. What changed when the lead changed?
 
-### 3.6 Video skills and tools, and the Kanban board
+### 3.6 The video team, its tool and its board
 
-| Tool | How it makes video | How to install |
+| Who | Does what | Hands over |
 |---|---|---|
-| HyperFrames (HeyGen) | HTML/CSS + GSAP timing → MP4; lint, snapshot, preview, render | Ask Mia to install the official hyperframes skill and check what it needs |
-| Remotion | React components → MP4; strong for templated videos at scale | Capabilities → Skills → search 'remotion' |
-| Manim | Python maths animation (3Blue1Brown style) | Built-in manim-video skill; Mia installs Manim if you ask |
+| Vik, researcher | Finds every claim in the company files | research.md: claim \| source file \| exact quote |
+| Sam, scriptwriter | Writes four scenes from Vik's claims only | script.md, which you approve |
+| Paco, lead and producer | Turns the approved script into scenes and renders them | launch.mp4 |
+| Vera, captions | Keeps on-screen text to seven words a scene | The words in each scene |
+| Remy, reviewer | Did not make the video, so checks it: V1 to V9 | review.md |
+| You | Approve the script, then the exact file you watched | approvals.md |
 
-- Kanban — the team's shared to-do list: assignee, parent dependencies, status and run history. A card runs only when every parent is done. HUMAN cards are unassigned and only you complete them (or tell Mia 'I approve — complete the card for me').
-- Prompt method — in Activity 5 one prompt to Mia creates the five video agents (they also appear in the Bots tab) and the seven-card board with your two HUMAN gates. Open Kanban in the sidebar to watch it run.
-- Group chat or board? Bots in a group talk their way to a result; a board makes the order explicit. Use a board when the steps are known and the stakes are high.
+- The video tool draws each scene as a page on your laptop and joins the pages with a slow zoom and a fade. No video service is called and nothing leaves the laptop.
+- What it makes: an MP4 (H.264, 30 frames a second), 1080 by 1920 by default, 1 to 20 scenes of 1 to 15 seconds, 90 seconds at most, and no sound. Add music or a voice-over later in your own editor.
+- A scene is a page of text, shapes and pictures from your folder. Pictures from the web are refused, so every image in the video is one you own.
+- Run the work in the team's chat, with the folder attached: that is where agents can read and write files. Work → Tasks → Board holds the plan and the record: one card for each stage, moved to Done by you.
+- Group chat or board? A chat talks its way to a result; a board makes the order and the approvals visible. Use the board when the steps are known and the stakes are high.
 
-![One prompt to Mia creates the five video agents; they appear in the Hermes Desktop sidebar (trainer's run)](courseware/assets/screenshots/desktop/video-team-sidebar.png)
-*One prompt to Mia creates the five video agents; they appear in the Hermes Desktop sidebar (trainer's run)*
-
-![Voice-over done, so Render the video moves to Ready for video-producer; the HUMAN approve-the-video card waits in Todo for you (trainer's run)](courseware/assets/screenshots/desktop/kanban-render-ready.png)
-*Voice-over done, so Render the video moves to Ready for video-producer; the HUMAN approve-the-video card waits in Todo for you (trainer's run)*
-
-![Blocked means it's your turn: both HUMAN cards wait in BLOCKED from the start and Desktop pops Task blocked — needs your input (trainer's run)](courseware/assets/screenshots/desktop/kanban-blocked-notice.png)
-*Blocked means it's your turn: both HUMAN cards wait in BLOCKED from the start and Desktop pops Task blocked — needs your input (trainer's run)*
-
-![Five cards done, one decision left: the reviewer checks final.mp4 while HUMAN: approve the exact video stays BLOCKED for you (trainer's run)](courseware/assets/screenshots/desktop/kanban-review-running.png)
-*Five cards done, one decision left: the reviewer checks final.mp4 while HUMAN: approve the exact video stays BLOCKED for you (trainer's run)*
-
-![Scene 1 of the rendered vertical how-to video in the reviewer's preview (trainer's run)](courseware/assets/screenshots/desktop/video-frame-01.png)
-*Scene 1 of the rendered vertical how-to video in the reviewer's preview (trainer's run)*
+![Team: Video production. Vik, Sam, Paco and Remy each answer in a bubble; launch.mp4 is a chip you can open](courseware/assets/lahlah-opc/v40/video-chat.jpg)
+*Team: Video production. Vik, Sam, Paco and Remy each answer in a bubble; launch.mp4 is a chip you can open*
 
 ### 3.7 Grounding: RAG versus a standard LLM
 
@@ -2349,327 +2333,309 @@ A standard LLM answers from what it learned: fluent and cheap, but it does not k
 
 Maintenance is part of feasibility: when a source changes, refresh the index, retire the obsolete version, re-run the four tests and re-review everything that quoted it. Evaluate retrieval by relevance, support, latency and cost — not fluency. A regulated business (bank, insurer, clinic) adds a named source owner, per-document access control and an audit log of every refresh.
 
-### Lab 5 — Activity 5 — Your Video Team on a Kanban Board
+### Lab 5 — Activity 5 — Your Video Team Makes the Launch Video
 
-**Day 2 · 110 min · Agent team on a Kanban board + human gates · LO3** — One prompt hires a video team and builds its Kanban board. Research, script, voice-over, render, review: the board runs it; nothing ships until you approve.
+**Day 2 · 110 min · Agent team with source checks, an independent review and human gates · LO3** — Vik checks the facts, Sam writes four scenes, Paco makes the video on your laptop and Remy reviews what he did not make. Nothing leaves the folder until you have watched it.
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The launch video is your biggest bet: 40,000 views is the campaign target. Agencies quoted SGD 3,000 and two weeks. You build a production line instead: a researcher grounds every claim in your source files, a scriptwriter writes the scenes, a producer renders with HyperFrames, a voice-over artist narrates, and a reviewer checks the cut and sends you a link to watch.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The launch needs a 20-second vertical video for the shop's screen and for social media. An agency quotes SGD 3,000 and two weeks. Your video team has this morning.
 
 #### Goal
 
-Run a multi-agent video team with Kanban dependencies, source checks and an independent review, and accept only the exact video version you have watched (LO3; PP Task 3).
+Run a multi-agent video team with source checks, an independent review and human approval gates, and accept only the exact video you have watched (LO3; PP Task 3).
+
+#### Before you start
+
+- Activity 4 done, with the kopi-kaki folder on your Desktop, and LahLah OPC 4.26.0 or newer
+- Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
+- A media player: QuickTime on a Mac, Media Player or Films & TV on Windows
+- Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
+
+![The trainer's Activity 5 run in Team: Video production. PP Task 3 uses your own post and video](courseware/assets/lahlah-opc/v40/video-chat.jpg)
+*The trainer's Activity 5 run in Team: Video production. PP Task 3 uses your own post and video*
+
+#### You will deliver
+
+- outputs/video/research.md: every claim with its source file and exact quote
+- outputs/video/script.md: four scenes of five seconds, approved by you
+- outputs/video/launch.mp4: 1080 by 1920 pixels, 20 seconds, no sound
+- outputs/video/review.md: V1 to V9 checked by Remy, and approvals.md with your decision
+- PP Task 3, screenshot B: your video playing in a media player
+
+| Who | Role |
+|---|---|
+| Agents | Paco (lead and producer), Vik (research), Sam (script), Vera (captions), Remy (review) |
+| You (human) | Approve the script, watch the video, approve the exact file |
+
+#### Concepts in action
+
+- Grounding: the researcher may only use a fact it can point to in a source file. That is the idea behind retrieval augmented generation (RAG)
+- The video tool turns up to 20 scenes, each a page of HTML, into one MP4 on your computer: 90 seconds at most, without sound
+- A reviewer that did not make the work catches more. A person still approves the exact file
+
+#### Lab files
+
+labs/lab05-video-production-team/ — README.md, LAB-05-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.
+
+#### Step-by-step
+
+**Step 1 — 1 · Open the team's chat and plan on the board (8 min)**
+
+Open Workforce → Teams → Video production: Paco leads Vik, Sam, Vera and Remy, and Hui Min, your head barista, is on the team too. Press Chat on the team's card: AI assistant opens on Team: Video production. Attach your kopi-kaki folder with + → Folder…. Then open Work → Tasks → Board, choose Kanban, and read the cards the team already has. A card is a plan and a record. The files are made in the chat, because only a chat can have a folder attached.
+
+✓ Expected: The chat says Team: Video production and shows the kopi-kaki chip. The board shows the team's cards in its columns.
+
+**Step 2 — 2 · Research and script (14 min)**
+
+Vik may only use what he can point to. Sam may only use what Vik found.
+
+Prompt — paste into *LahLah OPC → AI assistant → Team: Video production, with the kopi-kaki folder attached*:
+
+```text
+Paco, we make the 20-second launch video today. First, Vik researches: outputs/video/research.md as a table with claim, source file and exact quote, from campaign-brief.md, product-catalogue.csv, brand-guide.md and customer-reviews.csv in the attached folder. Anything without a source is marked UNVERIFIED and may not be used. Then Sam writes outputs/video/script.md from that table only: four scenes of five seconds, each with on-screen text of at most seven words and a caption line. End card: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Stop there and show me the script. Do not make the video yet.
+```
+
+✓ Expected: Bubbles from Vik and Sam, and two chips: research.md and script.md. No video yet.
+
+**Step 3 — 3 · Check the research: grounding (6 min)**
+
+Open research.md from its chip. Pick the two claims you trust least.
+
+Prompt — paste into *LahLah OPC → AI assistant → Team: Video production, same chat*:
+
+```text
+Vik, pick two claims from outputs/video/research.md. For each, show me the exact line in the source file that supports it.
+```
+
+✓ Expected: For each claim, the exact line and its file. Open one file and find the line yourself.
+
+**Step 4 — 4 · Your first gate: approve the script (7 min)**
+
+Open script.md. Four scenes, five seconds each, on-screen text of seven words or fewer, SGD 6.80, 1 February 2027, no health or halal claim. Change one line if you want: tell Sam which and why. The video is made from the script you approve, so read every word.
+
+✓ Expected: A script you would sign. Your approval is the first line of the next prompt.
+
+**Step 5 — 5 · Paco makes the video (20 min, mostly the laptop working)**
+
+The video tool draws each scene as a page and puts the pages together, with a slow zoom and a fade between scenes. It runs on your laptop: no video service is called.
+
+Prompt — paste into *LahLah OPC → AI assistant → Team: Video production, same chat*:
+
+```text
+I have read outputs/video/script.md and I APPROVE it as written. Paco, make the video with the video tool: 1080 by 1920 pixels, four scenes of five seconds, saved as outputs/video/launch.mp4.
+Each scene is one page in Kopi Kaki colours: large on-screen text from the script, the caption line below it, and a drawing in CSS or SVG (the drip, the gula melaka swirl, the glass over ice). Use assets/kopi-kaki-logo.png on the end card. No people, no other brands, no health claim. The video has no sound, so every word must be readable on screen.
+Then open the video for me and tell me its size, its length and what each scene shows.
+```
+
+✓ Expected: A chip kopi-kaki/outputs/video/launch.mp4, and the video open in your media player.
+
+![Paco saved launch.mp4 with the video tool. The chip opens it in your media player](courseware/assets/lahlah-opc/v40/video-chat.jpg)
+*Paco saved launch.mp4 with the video tool. The chip opens it in your media player*
+
+**Step 6 — 6 · Watch it to the end (5 min)**
+
+Play the whole video twice: once for the story, once with your finger on the pause button for the words. Can you read every line in the time it is on screen? Is the price right?
+
+✓ Expected: Twenty seconds, four scenes and an end card. You have a list of what you would change.
+
+**Step 7 — 7 · An independent review (12 min)**
+
+Remy did not make the video, so Remy checks it.
+
+Prompt — paste into *LahLah OPC → AI assistant → Team: Video production, same chat*:
+
+```text
+Remy, you did not make this video, so you review it. Read outputs/video/script.md, outputs/video/research.md and video-qa-checklist.md, and ask Paco for the exact pages he used for the four scenes. Check V1 to V9 one by one. Write outputs/video/review.md: PASS or FAIL for each check with what you looked at, and one line at the top: READY FOR THE CEO or SEND BACK. You never approve for me.
+```
+
+✓ Expected: review.md with PASS or FAIL for V1 to V9, and a verdict in its first line.
+
+**Step 8 — 8 · One change, and a second look (15 min)**
+
+The new file takes the old one's place, so your earlier viewing no longer counts. Watch the new one.
+
+Prompt — paste into *LahLah OPC → AI assistant → Team: Video production, same chat*:
+
+```text
+Paco, one change: on the end card, make the price and the date twice as large and put the logo above them. Make the video again under the same name and open it. Remy, check the end card again and update outputs/video/review.md.
+```
+
+✓ Expected: The video opens again with a larger price and date, and review.md is updated.
+
+**Step 9 — 9 · Your final gate: approve the exact video (8 min)**
+
+Only you decide. Say yes only to the file you have just watched to the end. Then open Work → Tasks → Board and move the team's launch video card to Done, or add one and finish it.
+
+Prompt — paste into *LahLah OPC → AI assistant → Team: Video production, same chat*:
+
+```text
+I watched outputs/video/launch.mp4 to the end and I APPROVE this version. Paco, write outputs/video/approvals.md: the file's name and size, today's date, my decision and Remy's verdict. Nobody posts it.
+```
+
+✓ Expected: approvals.md names launch.mp4, its size, today's date, your decision and Remy's verdict.
+
+**Step 10 — 10 · Capture PP Task 3, screenshot B (5 min)**
+
+Take ONE readable screenshot of launch.mp4 playing in your media player, with the player's controls in view. Save it as outputs/video/pp-task3-video.png. Keep research.md, review.md and approvals.md: they are your working evidence.
+
+✓ Expected: One screenshot of your own video, saved. Together with screenshot A it is your PP Task 3 evidence.
+
+**Step 11 — 11 · Reflect: what did the team buy you? (10 min)**
+
+Compare effort, cost and quality.
+
+Prompt — paste into *LahLah OPC → AI assistant → Team: Video production, same chat*:
+
+```text
+Paco, sum up the video run: how long it took, how many times the video was made, what Remy caught and what I changed. Compare it with an agency quote of SGD 3,000 and two weeks. Which one line in a team member's instructions would cut my review time next week?
+```
+
+✓ Expected: A short summary and one line you could add to a team member's instructions.
+
+#### Test it
+
+> **✓ Test it:** launch.mp4 plays for 20 seconds at 1080 by 1920, review.md says READY FOR THE CEO, and approvals.md names the file you watched.
+>
+> - [ ] research.md gives a source file and a quote for every claim
+> - [ ] script.md has four scenes and you approved it before the video was made
+> - [ ] launch.mp4 plays: 1080 by 1920, 20 seconds
+> - [ ] review.md checks V1 to V9 and approvals.md records your decision
+> - [ ] Your screenshot shows your own video playing
+
+#### Troubleshooting
+
+| Symptom | Fix |
+|---|---|
+| This computer cannot make H.264 video, so it is a WebM file | The video is saved as launch.webm. It plays in Chrome or Edge: drag it into a browser window. |
+| A scene lasts from 1 to 15 seconds, or A video is at most 90 seconds long | The video tool refused and told Paco why. He normally corrects it himself. |
+| The page could not be drawn. Make it simpler | A scene was too heavy. Say: use flat colours and one drawing per scene. |
+| Text is cut off at the edge | Say: keep 120 px free at every edge and make no line longer than 18 characters. |
+| The video has no sound | It never has: the tool makes pictures only. Add music or a voice in CapCut or iMovie afterwards, or read the captions aloud. |
+| The answer stops halfway | A team run with a video uses many model calls. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. |
+
+#### Stretch challenge
+
+Ask Paco for a 9-second version with three scenes for a story post, as launch-short.mp4. Does Remy's checklist still pass?
+
+### 3.8 Activity 6 — a scheduled job drafts next week's content
+
+A scheduled job starts an agent's work without you: an agent, what it should do, when, and what it tells you. Schedules → Scheduled jobs → New scheduled job. Every Monday at 09:00 Sasha drafts the week's three posts and reports to CEO → CEO Update. What it tells me decides how loud the job is: Everything it reports, Only what I must act on, On my phone only, when I must act, Only problems, or Nothing: Execution only. Every run is recorded step by step under Workflows → Agentic workflows → Execution.
+
+Automate the start of the work, never the approval: the drafts wait for your APPROVE, EDIT or REJECT. A scheduled run has no folder attached, so it reports text and saves no files. LahLah OPC must be running when the job is due. Switch off any job nobody will read: an unread report still costs model calls.
+
+![The New scheduled job form as it opens: Agent, What the agent should do, Every…, at, What it tells me and Project](courseware/assets/lahlah-opc/v40/job.jpg)
+*The New scheduled job form as it opens: Agent, What the agent should do, Every…, at, What it tells me and Project*
+
+### Lab 6 — Activity 6 — Scheduled Jobs Draft Next Week's Posts While You Sleep
+
+**Day 2 · 25 min · Scheduled jobs that start the team's work · LO3** — Your team works when you tell it to. A scheduled job makes it start on Monday at 9:00 without you, and the drafts wait in CEO Update for your yes.
+
+#### Business scenario
+
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. After the launch the posts must keep coming every week. You will be behind the counter, so the team has to start by itself and report to you.
+
+#### Goal
+
+Automate recurring content work with scheduled jobs, keep a human approval gate on every output, and test, read and pause the jobs (LO3).
 
 #### Before you start
 
 - Activity 4 done
-- This lab's data/ dragged into Desktop/kopi-kaki (souls/, tasks/, DESIGN.md and video-qa-checklist.md)
-- Lab laptops: Node.js 22+ and FFmpeg for HyperFrames — Mia checks them for you; the trainer installs anything missing before class
-- Settings → Voice → Text to speech set to Edge (free) from the Topic 2 setup
+- Company → Settings → Agents → Run agents on this Mac (or PC) is on. Jobs run while LahLah OPC is open or in the menu bar
+- A scheduled job cannot open your folder: it reads the company pages and reports in words. Pictures and videos are made in a chat
 
-![The trainer's Activity 5 board: voice-over running after the HUMAN script approval. PP Task 3 uses your own board and video](courseware/assets/screenshots/desktop/kanban-voiceover-running.png)
-*The trainer's Activity 5 board: voice-over running after the HUMAN script approval. PP Task 3 uses your own board and video*
+![New scheduled job: agent, task, time and what it tells you](courseware/assets/lahlah-opc/v40/job.jpg)
+*New scheduled job: agent, task, time and what it tells you*
 
 #### You will deliver
 
-- Video skill installed from Capabilities → Skills: HyperFrames (Remotion, Manim for reference)
-- A video team created by prompt: video-researcher, scriptwriter, voice-over, video-producer, video-reviewer
-- outputs/video/: research.md, script.md, narration audio, final.mp4, review.md
-- Review link on Telegram; your APPROVE with the video's SHA-256
-- PP Task 3: TWO screenshots — Kanban board + video playing
+- A scheduled job for Sasha, every Monday at 9:00, that drafts three posts and reports to CEO Update
+- One test run, read step by step under Agentic workflows → Execution
+- Both of the sample's weekly jobs understood: what runs, when, and what it tells you
 
 | Who | Role |
 |---|---|
-| Agents | 5 agents created by Mia from one prompt, working on a Kanban board |
-| You (human) | Approve the script, watch the exact cut, approve or request one revision |
+| Agents | Sasha and her writers, started by a schedule |
+| You (human) | Write the job, read the first run, approve the drafts, pause the job |
 
 #### Concepts in action
 
-- Grounding: the researcher may only use facts it can point to in a source file (the RAG idea)
-- An independent reviewer catches what the maker misses
-- A changed video needs a new review: approval belongs to one exact file
-- Human gates are Kanban cards only you can complete
+- A scheduled job is an agentic workflow: its steps are a flowchart, and every run is kept under Execution
+- What it tells me decides how loud a job is: everything, only what you must act on, or only problems
+- Automation you cannot read is automation you cannot trust: open the run, then decide
 
 #### Lab files
 
-labs/lab05-video-production-team/ — README.md, LAB-05-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in Hermes Desktop or a prompt Mia carries out.
+labs/lab06-scheduled-content-jobs/ — README.md, LAB-06-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.
 
 #### Step-by-step
 
-**Step 1 — Copy the video team files (2 min)**
+**Step 1 — 1 · Read a scheduled job like a recipe (4 min)**
 
-In Finder (Mac) or File Explorer (Windows), open this lab's data folder from the unzipped course files, select everything and drag it into your Desktop/kopi-kaki folder. Choose Skip (do not replace) for files that already exist. Then in Hermes Desktop click + (left of Ask anything) → Folder… and choose Desktop/kopi-kaki: Mia now has this lab's files and AGENTS.md. Start the session with: 'Read AGENTS.md in the attached folder and follow it for this session.'
+Open Schedules → Scheduled jobs. The sample has three: Morning brief (Mia), Weekly social posts (Sasha) and Weekly launch video (Paco). Open one: an agent, what it should do, when, and what it tells you. Then open Workflows → Agentic workflows: the same jobs as flows, each with its last runs.
 
-✓ Expected: souls/ now also lists video-researcher, scriptwriter, voice-over, video-producer and video-reviewer; tasks/ has v1–v5.
+✓ Expected: You can say who runs each of the three jobs, and when.
 
-**Step 2 — Install the video skill — by asking (8 min)**
+**Step 2 — 2 · Monday 9:00: next week's posts (7 min)**
 
-HyperFrames (HeyGen) writes each scene as HTML and renders an MP4 — the team's renderer. Remotion (React) and Manim (maths animation) are alternatives worth knowing. You can also search 'hyperframes' in Capabilities → Skills and click Install.
+Press New scheduled job. Agent: Sasha. Paste the text below under What the agent should do. Every…: Weekly, Monday, at 09:00. What it tells me: Only what I must act on. Project: Gula Melaka Cold Brew launch. Press Save.
 
-Prompt — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
-
-```text
-Install the official hyperframes skill from the Hermes skills hub. Read its SKILL.md first and tell me what it needs. Then check that this laptop has what it needs (Node.js 22 or newer, FFmpeg, a browser) and run its health check. If anything is missing, tell me exactly what to ask the trainer to install. Do not change system settings.
-```
-
-✓ Expected: 'hyperframes' appears in Capabilities → Skills and the health check passes (or Mia names what is missing).
-
-**Step 3 — One prompt: hire the video team and build its Kanban board (10 min)**
-
-This is the prompt method: you describe the team and the work; Mia creates the five agents (they also appear in the Bots tab) and the Kanban board with your two HUMAN gates.
-
-Prompt — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
+Prompt — paste into *LahLah OPC → Schedules → Scheduled jobs → New scheduled job → What the agent should do*:
 
 ```text
-Build my video production team and its Kanban board. Workspace: Desktop/kopi-kaki.
-1. Create these five agents (Hermes profiles) by cloning your settings, each with its role file as SOUL.md and the description shown:
-- video-researcher: Extracts the facts the video may use: claim | source file | exact quote (role file souls/video-researcher.SOUL.md)
-- scriptwriter: Turns research.md into a 20-second, 4-scene script, then waits for the founder (role file souls/scriptwriter.SOUL.md)
-- voice-over: Records the narration from the APPROVED script with Hermes text-to-speech (role file souls/voice-over.SOUL.md)
-- video-producer: Renders the APPROVED script into a 1080x1920 MP4 with HyperFrames (role file souls/video-producer.SOUL.md)
-- video-reviewer: Independently checks the video against the QA checklist and sends the founder a review link (role file souls/video-reviewer.SOUL.md)
-2. Create a Kanban board for tenant kopi-video with these cards:
-   1 Research the launch video · video-researcher · body tasks/v1-research.md
-   2 Write the 20-second script · scriptwriter · parent 1 · body tasks/v2-script.md
-   3 HUMAN: approve the script · unassigned · parent 2 · only I complete it
-   4 Record the voice-over · voice-over · parent 3 · body tasks/v3-voice.md
-   5 Render the video · video-producer · parents 3 and 4 · skill hyperframes · body tasks/v4-produce.md
-   6 Review and send me the link · video-reviewer · parent 5 · body tasks/v5-review.md
-   7 HUMAN: approve the exact video · unassigned · parent 6 · only I complete it
-3. Show me the agents and the cards (ID, assignee, parents) as two tables. Never publish or post the video anywhere.
+Draft next week's three social posts for Gula Melaka Cold Brew.
+
+1. Read the Campaign and Policies pages and the company handbook.
+2. Ask Lin, Farah and Ivy for one post each, for the phase of the campaign that next week falls in.
+3. Check each post against the ten rules.
+4. Report the three drafts, and the one decision the CEO must make. Nobody posts anything.
 ```
 
-✓ Expected: Two tables: five agents, seven cards with two unassigned HUMAN cards. The agents appear in the Bots tab.
+✓ Expected: The job is in the list, with Sasha's name and its next run.
 
-**Step 4 — Watch the board work (15 min)**
+![The New scheduled job form as it opens. Change Agent to Sasha, choose Weekly, then set the day and time](courseware/assets/lahlah-opc/v40/job.jpg)
+*The New scheduled job form as it opens. Change Agent to Sasha, choose Weekly, then set the day and time*
 
-Open Kanban in the left sidebar and choose the kopi-video board. A card runs only when every parent is done; your HUMAN card holds everything after it. Open a card to read its run history and output.
+**Step 3 — 3 · Do not wait until Monday (6 min)**
 
-✓ Expected: Research runs first, then the script; card 3 (yours) waits.
+On the Scheduled jobs page, press Run now (the small triangle) on your job's card. Then open Workflows → Agentic workflows and open the job: its steps are drawn as a flowchart, and they fill in as it runs.
 
-**Step 5 — Check the research — grounding (5 min)**
+✓ Expected: A run appears under Execution, with a time for every step.
 
-The researcher may only use facts it can point to in a source file: this is grounding, the same idea as retrieval-augmented generation (RAG). Check two claims yourself.
+**Step 4 — 4 · Read what it reports (4 min)**
 
-Prompt — paste into *Hermes Desktop — Mia*:
+Open CEO → CEO Update. Sasha's report is there: three drafts and the one decision she needs. Nothing was posted. Open a draft and decide as you did in Activity 4.
 
-```text
-Open outputs/video/research.md for me and pick two claims. For each, show me the exact line in the source file that supports it.
-```
+✓ Expected: CEO Update shows the drafts, and you approved, edited or rejected each one.
 
-✓ Expected: Every claim names its source file and quote; unsupported ideas are marked UNVERIFIED.
+**Step 5 — 5 · Stay in control (4 min)**
 
-**Step 6 — Approve the script — your first gate (5 min)**
+Back in Scheduled jobs, switch your job off, then on again. Off stops it without deleting it. Decide which of the four jobs should run after class, and switch the others off so that they do not spend model calls while nobody reads the results.
 
-Read script.md: four scenes, 20 seconds, on-screen text of seven words or fewer per scene, price SGD 6.80, launch 1 Feb 2027, no health or halal claims. Approve it, or ask for one change first.
-
-Prompt — paste into *Hermes Desktop — Mia*:
-
-```text
-I have read outputs/video/script.md and APPROVE it as written. Record my approval with today's date in outputs/video/approvals.md, then complete the 'HUMAN: approve the script' card on the kopi-video board for me.
-```
-
-✓ Expected: The voice-over and render cards start.
-
-**Step 7 — Production and voice-over (35 min, mostly the team rendering)**
-
-The voice-over agent records the narration with Hermes's free text-to-speech; the producer builds the HyperFrames video and adds the narration. Check the real file, not the success message.
-
-Prompt — paste into *Hermes Desktop — Mia*:
-
-```text
-Check outputs/video/final.mp4 for me: does it exist, what are its width, height and duration, and does it have an audio track? Answer in one line per check.
-```
-
-✓ Expected: final.mp4 exists, 1080×1920, about 20 seconds, with audio.
-
-**Step 8 — Independent review and the review link (10 min)**
-
-The reviewer checks every scene against video-qa-checklist.md (V1–V9) and the sources, writes review.md with the file's SHA-256 fingerprint, starts a local link and messages you on Telegram. The link works on your laptop only.
-
-✓ Expected: A Telegram message with the review link (http://localhost:8765/final.mp4), PASS/FAIL per check and the SHA-256.
-
-**Step 9 — Approve the exact video — your final gate (10 min)**
-
-Watch the whole video from the link. If anything is wrong, request one revision: the producer re-renders, the reviewer re-checks, and the new file gets a new fingerprint — your old approval does not carry over.
-
-Prompt — paste into *Hermes Desktop — Mia*:
-
-```text
-I watched http://localhost:8765/final.mp4 to the end. Check that its SHA-256 matches review.md. If it matches, record 'APPROVE <sha256>' with today's date in outputs/video/approvals.md and complete the 'HUMAN: approve the exact video' card for me. Do not post or publish the video anywhere.
-```
-
-✓ Expected: approvals.md shows APPROVE with the same fingerprint as review.md.
-
-**Step 10 — Capture your PP Task 3 evidence (5 min)**
-
-Take TWO readable screenshots of your own work: (A) the Kanban view in Hermes Desktop showing the agent names, a dependency or HUMAN gate and the video task; (B) final.mp4 playing in a media player. Hide keys and private data. Keep final.mp4, research.md, review.md and approvals.md.
-
-**Step 11 — Reflect: what did the team buy you? (5 min)**
-
-Compare effort, cost and quality.
-
-Prompt — paste into *Hermes Desktop — Mia*:
-
-```text
-Summarise the kopi-video run: total time, number of runs per card, what the reviewer caught, my revisions and an estimated model cost. Compare with an agency quote of SGD 3,000 and two weeks. What would you change in one role file to cut my review time next week?
-```
-
-✓ Expected: An honest summary including what failed.
+✓ Expected: Only the jobs you chose are on.
 
 #### Test it
 
-> **✓ Test it:** final.mp4 plays at 1080×1920, review.md passes V1–V9 with evidence, and your APPROVE names the same SHA-256 as the file you watched.
+> **✓ Test it:** Scheduled jobs lists your Monday job, its test run shows its steps under Execution, and CEO Update holds the drafts waiting for your yes.
 >
-> - [ ] hyperframes installed and its health check passes
-> - [ ] Five video agents and a seven-card board with two HUMAN gates, created by one prompt
-> - [ ] research.md links every claim to a source file
-> - [ ] final.mp4 is 1080×1920, ~20 s, with narration
-> - [ ] review.md passes V1–V9 with evidence; approvals.md fingerprint = file fingerprint
-> - [ ] PP Task 3: two screenshots — Kanban board and the video playing
+> - [ ] Scheduled jobs lists your job: Sasha, weekly, Monday 09:00
+> - [ ] One run is under Agentic workflows → Execution
+> - [ ] CEO Update shows the drafts
+> - [ ] You switched off every job you do not want running
 
 #### Troubleshooting
 
 | Symptom | Fix |
 |---|---|
-| Cards stay waiting and never run | Keep Hermes Desktop open. Ask Mia: 'Why is card <n> on kopi-video not running?' |
-| HyperFrames health check fails | Node.js or FFmpeg is missing: ask the trainer; Mia tells you exactly which one. |
-| Render card ran before your approval | The card was created without the HUMAN card as parent. Ask Mia to block it, fix the parent and re-run. |
-| No audio in final.mp4 | Ask Mia to check the narration file exists and to have the producer re-render with it. |
-| Review link does not open | Open it on the same laptop; ask the reviewer to start the link again. |
+| The job did not run | Run agents on this computer is off, or the job is switched off. Check Company → Settings → Agents. |
+| The run failed | Open it under Execution and read the step that failed. Most often the model's limit was reached. |
+| Nothing in CEO Update | What it tells me was set to Nothing: Execution only. Change it and run the job again. |
+| The job tried to save a file | A scheduled job has no folder. Ask for the drafts in its report, and make pictures in a chat. |
 
 #### Stretch challenge
 
-Ask Mia to add a second cut: a 1:1 square version from the same script. How much extra review does a second format cost you?
-
-### 3.8 Activity 6 — crons make next week's content
-
-A cron (scheduled job) starts the team's work without you: every Monday at 9:00 the week's three social drafts, every Friday at 10:00 a new video run on the Kanban board. Automate the start of the work, never the approval: drafts wait for your APPROVE, the video still stops at both HUMAN gates. Test every job with Trigger now, pause what you cannot watch, and log what each job produced in cron-log.md.
-
-![Scheduled jobs → Weekly video draft: 0 10 * * 5 (every Friday 10:00), delivered to Telegram, draft-only with fresh approval each run; Trigger now and Pause at the top (trainer screenshot)](courseware/assets/screenshots/desktop/cron-weekly-video.png)
-*Scheduled jobs → Weekly video draft: 0 10 * * 5 (every Friday 10:00), delivered to Telegram, draft-only with fresh approval each run; Trigger now and Pause at the top (trainer screenshot)*
-
-### Lab 6 — Activity 6 — Crons Make Next Week's Posts and Video While You Sleep
-
-**Day 2 · 25 min · Scheduled jobs that start the team's work · LO3** — Your team works when you tell it to. A cron makes it work on Monday at 9:00 without you: fresh posts, a new video draft, waiting for your approval.
-
-#### Business scenario
-
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The launch campaign runs for four weeks. You do not want to brief the team from scratch every Monday, so you schedule the work: every Monday the social bots draft the week's three posts, and every Friday the video team starts a new 15-second clip. The schedule starts the work; you still approve everything before it is used.
-
-#### Goal
-
-Automate recurring content work with scheduled jobs, keep a human approval gate on every output, and test, pause and measure the jobs (LO3).
-
-#### Before you start
-
-- Activities 4 and 5 done (bots, role files and the kopi-video board exist)
-- Telegram connected with /sethome from the Topic 2 setup
-- Hermes Desktop stays open while a job runs (on a laptop that sleeps, nothing runs)
-
-![Scheduled jobs: frequency, next run, prompt, Pause and Trigger now](courseware/assets/screenshots/desktop/scheduled-jobs.png)
-*Scheduled jobs: frequency, next run, prompt, Pause and Trigger now*
-
-#### You will deliver
-
-- A Monday 9:00 job: the social bots draft three posts into outputs/social/weekly/ and tell you on Telegram
-- A Friday 10:00 job: Mia starts a Kanban video run with your two HUMAN gates
-- Both jobs tested once with Trigger now, then left scheduled (or paused after class)
-- outputs/automation/cron-log.md: job, schedule, what it produced, what you approved
-
-| Who | Role |
-|---|---|
-| Agents | Mia and the Activity 4 and 5 teams, started by scheduled jobs |
-| You (human) | Choose the schedule, approve every post and video, pause a job that misbehaves |
-
-#### Concepts in action
-
-- A cron is a schedule plus a prompt: it starts work without being asked
-- Automate the start of the work, never the approval
-- Test with Trigger now before you trust a schedule; pause what you cannot watch
-- Measure what the automation saves: drafts per week, your review minutes, model cost
-
-#### Lab files
-
-labs/lab06-content-crons/ — README.md, LAB-06-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in Hermes Desktop or a prompt Mia carries out.
-
-#### Step-by-step
-
-**Step 1 — Read a scheduled job like a recipe (3 min)**
-
-Open Scheduled jobs in the left sidebar and click your Morning email brief. Every job has the same parts: a name, a frequency, the next run, where it delivers, and the prompt it runs. Pause stops it; Trigger now runs it immediately. The Blueprints list shows ready-made jobs (Weekly review, Competitor news watch, Topic news digest …).
-
-✓ Expected: You can point to the frequency, the delivery target, the prompt, Pause and Trigger now.
-
-**Step 2 — Monday 9:00: the week's social drafts (6 min)**
-
-The job starts the work; you still approve. It writes drafts into a dated folder and tells you on Telegram — it never posts.
-
-Prompt — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
-
-```text
-Create a scheduled job called 'Weekly social drafts' that runs every Monday at 9:00 Asia/Singapore time and delivers to my Telegram.
-Job: in Desktop/kopi-kaki, read campaign-brief.md, research.md and last week's approval-log.md. Following the rules in souls/lin.SOUL.md, souls/farah.SOUL.md and souls/ivy.SOUL.md, draft this week's LinkedIn, Facebook and Instagram posts into outputs/social/weekly/<date>/, make one image per post with tools/make_post_image.py and a gallery.html. Then message me: 'Drafts ready — reply APPROVE, EDIT or REJECT per post'. Never post or publish anything.
-Show me the job when it is saved.
-```
-
-✓ Expected: 'Weekly social drafts' appears in Scheduled jobs: every Monday 9:00, delivered to Telegram.
-
-**Step 3 — Friday 10:00: a new video draft on the board (6 min)**
-
-This job does not make the video itself: it starts a new run on the Kanban board, so your two HUMAN gates still hold.
-
-Prompt — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
-
-```text
-Create a scheduled job called 'Weekly video draft' that runs every Friday at 10:00 Asia/Singapore time and delivers to my Telegram.
-Job: on the kopi-video Kanban board, create a new run for a 15-second clip about this week's best-performing angle from outputs/social/approval-log.md: the same seven cards as Activity 5 with both HUMAN gates (approve the script, approve the exact video). Message me when the script is waiting for my approval. Nothing is rendered before I approve the script; nothing is published.
-Show me the job when it is saved.
-```
-
-✓ Expected: 'Weekly video draft' appears in Scheduled jobs: every Friday 10:00.
-
-**Step 4 — Test both now with Trigger now (6 min)**
-
-Do not wait until Monday. In Scheduled jobs open each job and click Trigger now. Check Telegram, the new dated folder in outputs/social/weekly/ and the new cards on the kopi-video board.
-
-✓ Expected: Two Telegram messages; a dated drafts folder with three posts and a gallery; new kopi-video cards waiting at your HUMAN gate.
-
-**Step 5 — Log it and stay in control (4 min)**
-
-Automation you cannot see is automation you cannot trust. Record what each job does, then pause the video job after class so it does not spend model credits while nobody is watching.
-
-Prompt — paste into *Hermes Desktop — Mia*:
-
-```text
-Write outputs/automation/cron-log.md: one row per scheduled job with name, schedule, what the test run produced, model time used, and what still needs my approval. Then list my scheduled jobs with their next run time.
-```
-
-✓ Expected: cron-log.md with three rows (morning brief, social drafts, video draft); you paused 'Weekly video draft' in Scheduled jobs.
-
-#### Test it
-
-> **✓ Test it:** Scheduled jobs lists both jobs with the right times, each test run produced drafts and a Telegram message, and nothing was published without your approval.
->
-> - [ ] Scheduled jobs lists 'Weekly social drafts' (Mon 9:00) and 'Weekly video draft' (Fri 10:00)
-> - [ ] Trigger now produced dated drafts, a gallery and new kopi-video cards
-> - [ ] Telegram received both notifications
-> - [ ] Nothing was posted or rendered without your approval
-> - [ ] cron-log.md records every job; the video job is paused after class
-
-#### Troubleshooting
-
-| Symptom | Fix |
-|---|---|
-| Job never runs | Hermes Desktop must be open and the laptop awake at that time. Use Trigger now to test. |
-| No Telegram message | Send /sethome in your Telegram chat with Mia, then Trigger now again. |
-| Wrong time | Ask Mia to set the job's timezone to Asia/Singapore, or edit the frequency in Scheduled jobs. |
-| The job did more than asked | Pause it, then tell Mia exactly what to remove from its prompt. Approval steps never move into a cron. |
-
-#### Stretch challenge
-
-Use the Competitor news watch blueprint for Kopi Kaki's six competitors. What should the job do when it finds a price cut: alert you, or draft a response for your approval?
+Write a Friday 10:00 job for Paco: propose next week's video idea in three lines, with the one fact it rests on and its source page. Who should read it first: you, or Remy?
 
 ### 3.9 Evaluate and improve the team
 
@@ -2680,7 +2646,7 @@ Use the Competitor news watch blueprint for Kopi Kaki's six competitors. What sh
 | Cost per accepted item | Model and tool spend plus review minutes |
 | Defect rate | Fact, brand and video-quality failures, counted separately |
 
-Measure the same four numbers before and after any change to a skill, a SOUL.md or the team; keep a change only when the measured benefit exceeds its overhead. Compare the team with the agency quote (SGD 3,000 and two weeks) including your own review time.
+Measure the same four numbers before and after any change to a skill, a soul.md or the team; keep a change only when the measured benefit exceeds its overhead. Compare the team with the agency quote (SGD 3,000 and two weeks) including your own review time.
 
 ### 3.10 Five principles of AI security
 
@@ -2692,7 +2658,7 @@ Measure the same four numbers before and after any change to a skill, a SOUL.md 
 | Traceability | What happened | Log every prompt, tool call and change so actions can be audited, explained and rolled back. |
 | Right-Sized Models | Not the most powerful | The smallest model that does the job has less autonomy and risk. |
 
-In Hermes: a read-only Gmail connector, the Telegram approved-users list, @user questions in group chats, HUMAN Kanban cards, run history and file fingerprints, and a smaller model per bot.
+In LahLah OPC: an agent reads and writes only inside the folder you attach, and asks before it replaces a file; a new skill needs your Add skill; the Telegram pairing code admits one account; Agents learn from their work and A person approves finished cards are switches in Company → Settings → Agents; every scheduled run is under Execution; and each agent can run on a smaller model.
 
 ## Bonus Topic (optional) — Micro-Drama: a 4 to 7 Episode Series with Meta Muse
 
@@ -2779,7 +2745,7 @@ Use an AI assistant (Meta Muse) to plan and produce a consistent multi-episode v
 
 #### Lab files
 
-labs/bonus-micro-drama-meta-muse/ — README.md, LAB-B-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in Hermes Desktop or a prompt Mia carries out.
+labs/bonus-micro-drama-meta-muse/ — README.md, LAB-B-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.
 
 #### Step-by-step
 
@@ -2915,7 +2881,7 @@ Write episode 6: a stranger in the queue asks Uncle Tan what his dream was. Make
 ## Assessment Preparation
 
 - Written Assessment (WA) — Short-Answer Questions (SAQ), 1 hour, open book.
-- Practical Performance (PP) — three tasks plus written analysis, 1 hour, open book. Task 1: ONE screenshot of the learner’s own LahLah OPC org chart, with a description of what their OPC does (Scenario 3 Activity). Task 2: ONE Hermes Desktop/dashboard screenshot of the professional PPT (Activity 3). Task 3: TWO screenshots — the Hermes Kanban board and the video it produced (Activity 5).
+- Practical Performance (PP) — three tasks plus written analysis, 1 hour, open book. Task 1: ONE screenshot of the learner’s own LahLah OPC org chart, with a description of what their OPC does (Scenario 3 Activity). Task 2: TWO screenshots — the website and the professional PPT a single LahLah OPC agent made (Activities 2 and 3). Task 3: TWO screenshots — the social media post and the video the LahLah OPC teams made (Activities 4 and 5).
 - Open book: slides, this Learner Guide and approved materials only.
 - On the day: TRAQOM survey → Assessment digital attendance → WA then PP → submit on the LMS → sign the Assessment Summary Record.
 
@@ -2928,16 +2894,21 @@ Write episode 6: a stranger in the queue asks Uncle Tan what his dream was. Make
 | Agentic loop | Gather context → act → verify → repeat |
 | Harness | Everything around the model: loop, tools, context, memory, skills, verification, guardrails, orchestration, observability |
 | Skill | A SKILL.md folder of procedural know-how an agent loads on demand |
-| Profile (Hermes) | An isolated agent with its own SOUL.md, memory, skills and sessions |
-| Kanban (Hermes) | A durable task board with dependencies, comments, reviews and swarms shared by profiles |
-| Cron / routine | A schedule that starts agent work without a human prompt |
+| soul.md | A file that holds an agent's character, values and voice; imported and exported in the agent's editor |
+| System prompt | The instructions an agent follows on every task: what it does and what it never does |
+| memory.md | An agent's own memory as a file: Instructions, Facts, Preferences and Commitments |
+| Company Memory | The handbook every agent in the company follows, plus a level for each project and team |
+| Knowledge base | Texts added to one agent, opened when a task needs them |
+| Channel | A messaging app, such as Telegram or WhatsApp, through which you reach an agent |
+| Group chat | A chat with several agents: a lead hands out the parts and each agent answers in its own bubble |
+| Kanban board | Cards that move from To do to Done; people and agents both hold cards |
+| Scheduled job | A schedule that starts an agent's work without a human prompt |
 | Human-in-the-loop | A person approves before an action happens |
 | Human-on-the-loop | A person monitors and can intervene while the agent acts |
-| Desktop bot (Hermes) | A profile presented as a named Bot Mode roster entry |
 | OpenAI dot | A persistent assistant whose actual access, actions and controls must be inspected |
 | Hub and spoke | One coordinator agent splits a request, briefs the specialists and returns one answer |
 | Agent to agent (A2A) | One agent messages another directly and uses the reply in its own work |
-| LahLah OPC | A free desktop app that puts people and AI agents on one org chart and one Kanban board (Scenarios 2 to 5) |
+| LahLah OPC | A free desktop app that puts people and AI agents on one org chart and one Kanban board (Scenarios 2 to 5, Topics 2 and 3) |
 | RAG | Retrieval Augmented Generation — retrieve from a curated corpus, then generate |
 | World model | A model that predicts how the world changes after an action |
 | MCP | Model Context Protocol — an open standard for connecting agents to tools and data |

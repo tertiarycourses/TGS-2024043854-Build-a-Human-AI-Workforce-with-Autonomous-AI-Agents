@@ -1,43 +1,32 @@
-LAB 4 — Activity 4 — Your Social Media Team: Five Bots in One Group Chat
+LAB 4 — Activity 4 — Your Social Media Team: Six Agents in One Group Chat
 Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
 ========================================================================
 
-[1] PROMPT — One prompt: hire the social team and its group chat (10 min)  (paste into: Hermes Desktop — Mia, folder Desktop/kopi-kaki)
+[1] PROMPT — 2 · Form the group chat (5 min)  (paste into: LahLah OPC → AI assistant → New group chat… → Kopi Social Team, with the kopi-kaki folder attached)
 ------------------------------------------------------------------------
-Hire my social media team as five bots and put them in one group chat. Workspace: Desktop/kopi-kaki.
-1. Create these five bots (Hermes profiles) by cloning your settings. Give each the name, title and description shown, and use its role file as its SOUL.md:
-- Rafi · Market Researcher · Finds launch angles, audience insights and facts for Kopi Kaki posts; cites the source file for every fact. (role file souls/rafi.SOUL.md)
-- Lin · LinkedIn Writer · Writes the founder's LinkedIn post: story, one proof point, call to action; professional Singapore English. (role file souls/lin.SOUL.md)
-- Farah · Facebook Writer · Writes the neighbourhood Facebook post: pop-up dates, the 1 Feb opening, friendly kopitiam voice. (role file souls/farah.SOUL.md)
-- Ivy · Instagram Writer · Writes the Instagram hook, caption and hashtags, plus a one-line image brief. (role file souls/ivy.SOUL.md)
-- Pixel · Image Creator · Makes one on-brand 1080x1350 image per post and the review gallery that shows every post as it will look. (role file souls/pixel.SOUL.md)
-2. Create a group chat called 'Kopi Social Team' with all five bots.
-3. Ask each bot to introduce itself to the founder of Kopi Kaki Co. in two sentences.
-4. Show me the team as one table: name, title, role file, in the group (yes/no). Never post anything publicly.
+Team, one line each: your job on the launch, and the one file in the attached folder you will read first.
 
-[2] PROMPT — Meet your team (4 min)  (paste into: Hermes Desktop → Bots tab → Rafi (then Lin))
+[2] PROMPT — 3 · Post the brief and watch the hand-offs (14 min)  (paste into: LahLah OPC → AI assistant → Team: Kopi Social Team)
 ------------------------------------------------------------------------
-Hi, I'm the founder of Kopi Kaki Co. In two sentences: what is your job on my marketing team, and which files in my Desktop/kopi-kaki folder will you read first?
+Team, we launch Gula Melaka Cold Brew on 1 February 2027. Work in the attached kopi-kaki folder and follow brand-guide.md and compliance-rules.md.
+Sasha, run it in this order:
+1. Rafi researches first: outputs/social/research.md with three launch angles, the three things tasters liked most (with review IDs from customer-reviews.csv) and five facts, each with its file.
+2. Then Lin, Farah and Ivy each write one post from Rafi's research: outputs/social/linkedin.md (120 to 180 words, founder's voice), outputs/social/facebook.md (60 to 100 words, for neighbours near Tiong Bahru) and outputs/social/instagram.md (a first line that stops the scroll, 40 to 80 words, 5 to 8 hashtags with #ShiokColdBrew).
+3. Nobody posts anything. End with one table: post, writer, word count, the decision you need from me.
 
-[3] PROMPT — Post the brief and watch them hand off (13 min)  (paste into: Hermes Desktop → Kopi Social Team (group chat))
+[3] PROMPT — 4 · Pixel draws the picture (8 min)  (paste into: LahLah OPC → AI assistant → Team: Kopi Social Team, same chat)
 ------------------------------------------------------------------------
-Team, we launch the Gula Melaka Cold Brew on 1 Feb 2027. Work in Desktop/kopi-kaki and follow AGENTS.md, brand-guide.md and compliance-rules.md.
-@rafi research first: write outputs/social/research.md with 3 launch angles, the top 3 things tasters loved (with review IDs) and 5 approved facts with their source file. Then hand off to @lin @farah @ivy.
-@lin write outputs/social/linkedin.md, @farah write outputs/social/facebook.md, @ivy write outputs/social/instagram.md — each from research.md and your own role file.
-Never post anything. If you are unsure about a fact, ask me with @user.
+Pixel, draw the picture for Ivy's Instagram post with the picture tool: 1080 by 1350 pixels, saved as outputs/social/instagram-post.png.
+Kopi Kaki colours from brand-guide.md, the logo from assets/kopi-kaki-logo.png, a glass of iced cold brew drawn in CSS or SVG, the headline from the first line of instagram.md in large letters, then: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru, and #ShiokColdBrew at the bottom. No people, no other brands, no health claim. Then put the picture and Ivy's caption side by side on one page, outputs/social/instagram-preview.html, and open that page for me.
 
-[4] PROMPT — Ask Pixel for the images and the gallery (6 min)  (paste into: Hermes Desktop → Kopi Social Team)
-------------------------------------------------------------------------
-@pixel make one 1080x1350 image for each of linkedin.md, facebook.md and instagram.md with tools/make_post_image.py (Python from .office-venv), save them in outputs/social/images/, then build outputs/social/gallery.html with one card per platform and open it for me.
-
-[5] PROMPT — Review like the founder: APPROVE, EDIT or REJECT (8 min)  (paste into: Hermes Desktop → Kopi Social Team)
+[4] PROMPT — 5 · Review like the founder: APPROVE, EDIT or REJECT (7 min)  (paste into: LahLah OPC → AI assistant → Team: Kopi Social Team, same chat)
 ------------------------------------------------------------------------
 My decisions:
 - LinkedIn: APPROVE
-- Facebook: EDIT — @farah put the first pop-up date in the first line and cut the post to 80 words
-- Instagram: APPROVE
-@pixel when Farah is done, refresh the gallery and record every decision with today's date and my reason in outputs/social/approval-log.md.
+- Facebook: EDIT. Farah, put the opening date in the first line and cut the post to 80 words
+- Instagram: APPROVE, picture included
+Sasha, when Farah is done, write outputs/social/approval-log.md: each post, my decision, today's date and my reason. Nobody posts anything.
 
-[6] PROMPT — Reflect: team versus one agent (6 min)  (paste into: Hermes Desktop → Mia (your first session))
+[5] PROMPT — 7 · Reflect: a team or one agent? (5 min)  (paste into: LahLah OPC → AI assistant → Team: Kopi Social Team, same chat)
 ------------------------------------------------------------------------
-Compare today's five-bot group chat with you working alone on Day 1: time to first draft, how different the three posts sound, number of my edits, and coordination overhead. Give me a 5-row table and one recommendation: when should Kopi Kaki use a group of bots, and when one agent?
+Compare this group chat with Mia working alone yesterday: time to the first draft, how different the three posts sound, the number of my edits, and the cost of coordination. Give me five rows in a table and one recommendation: when should Kopi Kaki use a team, and when one agent?

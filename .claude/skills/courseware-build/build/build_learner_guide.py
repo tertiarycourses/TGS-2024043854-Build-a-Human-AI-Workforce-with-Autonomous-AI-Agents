@@ -20,7 +20,7 @@ import workflow_visuals
 workflow_visuals.build()
 import prodoc
 import labs_v34_steps as _ST
-from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316
+from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316, V40
 
 def _find_repo(start):
     env = os.environ.get("COURSE_REPO")
@@ -51,7 +51,7 @@ import json as _json
 _DECK_N = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "slide_map.json")))["end"] - 1
 h1("About This Learner Guide")
 p(f"This Learner Guide accompanies the WSQ course **{C.TITLE}** ({C.COURSE_CODE}). It explains the concepts of Topic 1 in "
-  "depth and gives you detailed, step-by-step instructions for every activity: five short scenario activities, the Hermes setup, Activities 1 to 6, the group activity and the bonus. Use it during class and as an "
+  "depth and gives you detailed, step-by-step instructions for every activity: five short scenario activities, the LahLah OPC agent setup, Activities 1 to 6, the group activity and the bonus. Use it during class and as an "
   "open-book reference in the assessment.")
 table(["Item", "Details"], [("Course", C.TITLE), ("Course code", C.COURSE_CODE), ("Duration", "2 days; 16 scheduled hours incl. 1 hour tea and 2 hours assessment"),
                             ("Provider", f"{C.ORG} ({C.UEN})"), ("Course scenario", C.SCENARIO + " — all company data is fictional"),
@@ -62,17 +62,16 @@ bullets(C.LEARNING_OUTCOMES)
 h2("Course Structure")
 table(["Topic", "Day", "What you do"], [
     ("1 · " + C.TOPICS[0]["title"], "Day 1 AM", "; ".join(C.TOPICS[0]["items"])),
-    ("2 · " + C.TOPICS[1]["title"], "Day 1 PM", "Topic 2 setup in Hermes Desktop (model, Telegram QR, voice, tools, skills, Firecrawl, Gmail connector, scheduled jobs) + Activity 2 website + Activity 3 pitch deck, each by a single agent (PP Task 2)"),
-    ("3 · " + C.TOPICS[2]["title"], "Day 2", "Four ways an AI team fails; group activity on three multi-agent simulators and a live poll; Activity 4 five bots in a group chat + Activity 5 Kanban video team (PP Task 3) + Activity 6 content crons, AI security; bonus: micro-drama with Meta Muse")])
+    ("2 · " + C.TOPICS[1]["title"], "Day 1 PM", "Topic 2 setup in LahLah OPC (name and avatar, model, soul.md, system prompt, tools, skills, knowledge base, memory.md, Company Memory, Telegram) + Activity 2 website + Activity 3 pitch deck, each by a single agent (PP Task 2)"),
+    ("3 · " + C.TOPICS[2]["title"], "Day 2", "Four ways an AI team fails; group activity on three multi-agent simulators and a live poll; Activity 4 a group chat of agents writes the posts + Activity 5 the video team makes the video (PP Task 3) + Activity 6 a scheduled content job, AI security; bonus: micro-drama with Meta Muse")])
 h2("How to Use the Lab Materials")
 numbered(["Download the course repository (Code → Download ZIP) and unzip it.",
-          "Open prompts/index.html in your browser. Pick a lab, click Copy and paste the prompt into Hermes Desktop (or the app the page names). It works offline.",
+          "Open prompts/index.html in your browser. Pick a lab, click Copy and paste the prompt into the LahLah OPC chat (or the app the page names). It works offline.",
           "Each folder in labs/ contains README.md, a printable Instructions PDF, COPY-PROMPTS.txt and, where the lab needs files, data/ (mock company files, skills and brand assets). The four LahLah OPC activities share one page, prompts/lahlah-opc.html; the Scenario 2 and Scenario 4 folders also hold a printable sheet of every Kopi Kaki setting.",
           "In Scenario 2 you open Kopi Kaki Co. in LahLah OPC. In Scenario 3 you build and present a company of your own, which is your PP Task 1 evidence. In Scenario 4 you hire a fourth person for Kopi Kaki and put its teams to work, and in Scenario 5 its agent deals with a customer’s agent. In Activity 1 your assistant checks any of the company's meetings and drafts a reply. In the Topic 2 setup, create one kopi-kaki folder on your Desktop for the company labs; Day 2 reuses its outputs.",
           "Finish each lab with its checkpoint: evidence, not vibes."])
 img(os.path.join(SHOTS, "screenshots", "prompts-page.png"), "The Lab Prompts page (prompts/index.html)", 4.2)
-note("Preferred surface: Hermes Desktop. macOS and Windows learners download the official Desktop app from https://hermes-agent.nousresearch.com/desktop and install it like any other app; no terminal is needed.\nPlatforms change quickly. If a screen looks different on your version, check the official docs: "
-     "https://hermes-agent.nousresearch.com/docs/ and https://learn.chatgpt.com/docs/dots/getting-started.")
+note("One app for Topics 1 to 3: LahLah OPC, free for Windows and Mac. Download it from the course page on the LMS (Software Download) and install it like any other app; no terminal is needed. Topics 2 and 3 need version 4.26.0 or newer: Company → Settings → About shows yours.\nPlatforms change quickly. If a screen looks different on your version, follow the labels on your screen and tell your trainer.")
 
 # ====================================================================== labs
 LAB = {l["code"]: l for l in LABS}
@@ -85,12 +84,12 @@ SC_SRC = {"SC1": [f"Muse Video 2 (Meta, 16 Dec 2026): {_SC.MUSE_VIDEO_NEWS} ; co
           "SC4": ["LahLah OPC 4.14.0, 29 and 30 December 2026. The run pictures show the finished runs that ship with the sample company"],
           "SC5": ["LahLah OPC 4.14.0, tested 30 December 2026. The message chart is our own test run; a stand-in model wrote its words, so yours will differ. Harbour Desk Pte Ltd is a made-up company"]}
 LAB_SHOTS = {"01": ("workflows/activity-01.png", "Activity 1 workflow model — design diagram, not executed learner evidence"),
-             "S2": ("screenshots/desktop/telegram-setup.png", "Hermes Desktop → Messaging → Telegram → Create with QR"),
-             "02": ("screenshots/desktop/kopi-website.png", "The trainer's Activity 2 result: one agent, two UX skills, one brief — your version will differ"),
-             "03": ("screenshots/desktop/install-skill-by-asking.png", "Install a skill by asking: “install the kopi pitch deck skill”"),
-             "04": ("screenshots/desktop/bot-group-chat.png", "A bot group chat in Hermes Desktop (trainer's test room); yours is the Kopi Social Team"),
-             "06": ("screenshots/desktop/scheduled-jobs.png", "Scheduled jobs: frequency, next run, prompt, Pause and Trigger now"),
-             "05": ("screenshots/desktop/kanban-voiceover-running.png", "The trainer's Activity 5 board: voice-over running after the HUMAN script approval. PP Task 3 uses your own board and video"),
+             "S2": ("lahlah-opc/v40/editor.jpg", "Edit Mia: every part of one agent in one editor"),
+             "02": ("lahlah-opc/v40/site-chat.jpg", "The trainer's Activity 2 result: one agent, one UX skill, one brief. Your version will differ"),
+             "03": ("lahlah-opc/v40/deck-chat.jpg", "The trainer's Activity 3 result: the deck Mia wrote with the slides tool"),
+             "04": ("lahlah-opc/v40/group-chat.jpg", "Kopi Social Team: one bubble for each agent, then the lead's answer"),
+             "06": ("lahlah-opc/v40/job.jpg", "New scheduled job: agent, task, time and what it tells you"),
+             "05": ("lahlah-opc/v40/video-chat.jpg", "The trainer's Activity 5 run in Team: Video production. PP Task 3 uses your own post and video"),
              "GA": ("simulators/social-working.png", "The social media simulator mid-run: Mia (coordinator) has handed the topic to the team; robots show Working, Done or Waiting for you"),
              "B": ("microdrama/hr-manager-sheet.jpg", "A character set: body without the head, the back, a close-up of the face (from our programmer series)")}
 
@@ -111,7 +110,7 @@ def lab_section(L):
         p(f"Copy every prompt from {PAGES}prompts/#lab-{L['code']}. The printable version is labs/{L['slug']}/LAB-{L['code']}-Instructions.pdf." + (f" All four LahLah OPC activities are also on one page: {PAGES}prompts/lahlah-opc.html." if L["code"] in _SC.OPC_CODES else "") + (f" The settings sheet is labs/{L['slug']}/{_SC.SHEET}." if L["code"] in ("SC2", "SC4") else ""))
     else:
         h3("Lab files")
-        p(f"labs/{L['slug']}/ — README.md, LAB-{L['code']}-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in Hermes Desktop or a prompt Mia carries out.")
+        p(f"labs/{L['slug']}/ — README.md, LAB-{L['code']}-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.")
     h3("Step-by-step")
     for i, st in enumerate(L["steps"], 1):
         p(f"**Step {i} — {st['title']}**")
@@ -119,7 +118,7 @@ def lab_section(L):
         if st.get("link"): p(f"{st['link'][0]}: {PAGES}labs/{L['slug']}/{st['link'][1]}")
         if st.get("cmd"): code(st["cmd"], "bash")
         if st.get("prompt"):
-            p(f"Prompt — paste into *{st.get('where', 'Hermes chat')}*:"); code(st["prompt"], "text")
+            p(f"Prompt — paste into *{st.get('where', 'the LahLah OPC chat')}*:"); code(st["prompt"], "text")
         if st.get("expect"): p(f"✓ Expected: {st['expect']}")
         if st.get("img"): img(os.path.join(SHOTS, *st["img"][0].split("/")), st["img"][1], 2.2 if "muse-invite" in st["img"][0] else 3.9 if "review-card" in st["img"][0] else 4.4 if L["code"].startswith("SC") else 5.2)
     h3("Test it"); B.append(("testit", L["check"], L["verify"]))
@@ -196,9 +195,9 @@ h2("1.5 Five collaboration scenarios")
 p("People and agents team up in five scenarios. Each step down the list adds more people or more agents, and with them more hand-offs, permissions and ownership to get right.")
 img(os.path.join(SHOTS, "topic1", "patterns-strip.jpg"), "The five collaboration scenarios, from one human with one agent (left) to inter-company collaboration (right)", 6.3)
 table(["Scenario","How it works","Where you see it today"],[
- ("1 · One human, one AI agent","Use case: personal assistant. Your own chief of staff that never clocks off. It works through your inbox and calendar overnight and has a brief, a clash and a draft ready by morning. Let it read and draft; you keep the Send button.","Meta Muse filming the Kopi Kaki New Year 2027 short and emailing it from your Gmail (Scenario 1 activity); the Big Six always-on agents: Meta Muse, OpenAI Dots, Claude Duet, Gemini Spark, Grok Bot and Manus Cue (section 1.6); your Hermes agent's 8:00 inbox summary on Telegram (Topic 2 setup lab); an assistant that flags a calendar clash before you accept."),
+ ("1 · One human, one AI agent","Use case: personal assistant. Your own chief of staff that never clocks off. It works through your inbox and calendar overnight and has a brief, a clash and a draft ready by morning. Let it read and draft; you keep the Send button.","Meta Muse filming the Kopi Kaki New Year 2027 short and emailing it from your Gmail (Scenario 1 activity); the Big Six always-on agents: Meta Muse, OpenAI Dots, Claude Duet, Gemini Spark, Grok Bot and Manus Cue (section 1.6); Mia, your chief of staff in LahLah OPC, answering you on Telegram (Topic 2 setup lab); an assistant that flags a calendar clash before you accept."),
  ("2 · Multiple humans, one AI agent","Use case: chatbot and customer service. One agent on the front line answers every customer at once, clears the routine questions and hands the tricky ones to a person.","Kopi Kaki Co. in LahLah OPC, where the CEO, the head barista and the pop-up barista share Mia, the chief of staff (Scenario 2 activity); Tertiary Infotech Academy's WhatsApp account for learners, and the agents that serve its trainers, finance and admin teams; Klarna's AI assistant, 2.3 million chats in its first month, two-thirds of its customer service chats (Klarna, 27 Feb 2024); a helpdesk bot in a staff group chat."),
- ("3 · One human, multiple AI agents","Use case: one-person company. You are the only human on the payroll; specialist agents do the jobs a startup would hire for and work in parallel while you approve the hand-offs.","Your own company in LahLah OPC, with you as its only human (Scenario 3 activity, PP Task 1); the three multi-agent simulators in Topic 3 (a social media team, a support desk and an animation studio, each run by a coordinator); five Hermes agents making the Day 2 video on a Kanban board (Activity 5); six Hermes profiles running a YouTube channel."),
+ ("3 · One human, multiple AI agents","Use case: one-person company. You are the only human on the payroll; specialist agents do the jobs a startup would hire for and work in parallel while you approve the hand-offs.","Your own company in LahLah OPC, with you as its only human (Scenario 3 activity, PP Task 1); the three multi-agent simulators in Topic 3 (a social media team, a support desk and an animation studio, each run by a coordinator); five LahLah OPC agents making the Day 2 video (Activity 5); six Hermes profiles running a YouTube channel."),
  ("4 · Multiple humans, multiple AI agents","A whole organisation runs on agents: many people build and run their own, all aimed at shared goals.","Singapore public healthcare: 80,000+ staff built 12,000+ AgentSea agents; Stanford's virtual biotech of 37,000 AI scientist agents; Kopi Kaki Co. in LahLah OPC, where you hire a fourth person and put 16 agents to work in teams (Scenario 4 activity)."),
  ("5 · Inter-company collaboration","Your agent negotiates with their agent. Requests, quotes and data cross the company wall, and people on both sides sign off.","Harbour Desk’s buyer agent asking Kopi Kaki’s agent for a price, message by message, in LahLah OPC (Scenario 5 activity, a rehearsal inside one app); Grok Bots with their own @mail.grokbot.com inbox, where an outside company's email can start a routine; Meta Muse working with Singapore partners such as Grab and Singapore Airlines; Manus Cue agents with their own email, phone and wallet dealing with outside businesses.")])
 p("Real examples shown in class: an assistant flagging a weekend schedule clash (scenario 1), an OpenClaw agent in a trainers' group chat reassigning a course run and reporting a blocker (scenario 2), and six Hermes profiles running a YouTube channel (scenario 3). Third-party names in these screenshots are blurred. As scenarios scale, govern them with named owners, permissions for each role and an audit trail, and treat anything from another company's agent as untrusted until a person verifies it.")
@@ -297,7 +296,7 @@ h2("1.8 Activity 1: two parts and the checks")
 p("Activity 1 has two parts. **1A:** give Meta Muse your Google Calendar as well as Gmail; you joined Muse and redeemed the invite code in the Scenario 1 activity. **1B:** install Wispr Flow and speak your prompts instead of typing them. Use only the trainer-assigned Google account, and connect Gmail and Google Calendar separately. The other five agents in 1.6 are for reference.")
 p("**1A — pick up Muse where Scenario 1 left it:**")
 bullets(['Open Settings → Connectors and check which Google account Gmail shows. It must be the trainer-assigned one: this activity reads Kopi Kaki mail only.', 'Press Connect beside Google Calendar and finish the Google login in the browser, or just ask “Connect my Google Calendar”.', 'Choose retrieve-only where Muse offers it, and keep approval on for sends and invites. You can disconnect any time on the same page.', 'Missed Scenario 1? Do its first and fourth steps now, then come back.'])
-p("**Activity 1B — speak, don't type.** Install Wispr Flow (https://wisprflow.ai; Mac, Windows, iPhone and Android; free for 2,000 words a week) and speak your prompts to Muse and Hermes instead of typing. Hold the Flow shortcut, talk, release: the tidied text lands in the app you are using. Talking makes it natural to give the goal, context, constraints and what done looks like, which is exactly what an agent needs. Wispr says Flow is 4x faster than typing (a vendor claim). Do not dictate passwords or personal data.")
+p("**Activity 1B — speak, don't type.** Install Wispr Flow (https://wisprflow.ai; Mac, Windows, iPhone and Android; free for 2,000 words a week) and speak your prompts to Muse and LahLah OPC instead of typing. Hold the Flow shortcut, talk, release: the tidied text lands in the app you are using. Talking makes it natural to give the goal, context, constraints and what done looks like, which is exactly what an agent needs. Wispr says Flow is 4x faster than typing (a vendor claim). Do not dictate passwords or personal data.")
 p("Check the schedule in Asia/Singapore against actual source events, draft a reply, correct one detail and inspect the real task stop/pause state. Closing a chat need not stop an ongoing responsibility. A store/install screen, generic chatbot or trainer demonstration is not your executed work. Keep one screenshot of your own request and its result, with credentials and unrelated private data hidden. PP Task 1 uses a different picture: the org chart of your own company from the Scenario 3 activity.")
 
 
@@ -314,134 +313,49 @@ for title,url in [
 ("Human–AI teams review","https://link.springer.com/article/10.1007/s00146-026-02977-z"),
 ("Deloitte — AI and VR collaboration scenarios","https://www.deloitte.com/global/en/insights/industry/technology/ai-and-vr-model-for-human-ai-collaboration.html"),
 ("ChatCollab research prototype","https://arxiv.org/html/2412.01992v1"),
-("Hermes Kanban","https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban"),
 ("OpenAI Dots","https://learn.chatgpt.com/docs/dots/getting-started"),
 ("Figure Helix","https://www.figure.ai/news/helix"),
 ("Responsible robotics","https://deepmind.google/models/gemini-robotics/responsibly-advancing-ai-and-robotics/")]:src(title+": "+url)
-import labs_v34_t2 as T2SRC
 h1("Topic 2 — " + C.TOPICS[1]["title"])
 p(C.SCENARIO + ". You are the founder-CEO; all company data is fictional. "
-  "In Topic 1 an always-on assistant handled your schedule. In Topic 2 you hire your first AI employee — a Hermes agent called Mia — and give her, step by step, everything an employee needs.")
+  "In Topic 1 an always-on assistant handled your schedule. In Topic 2 you take one AI employee, Mia in LahLah OPC, and set every part of her yourself: model, soul, tools, skills, memory and a channel.")
 h2("2.1 What an AI agent is")
 p("Before using an agent, open the system it runs in. The model sits inside a harness; the harness assembles context, calls tools, applies skills and limits, and stops for human decisions.")
 table(["Component","Function","What to inspect"],[("Model","Proposes next tokens and actions","Model access and observed limitations"),("Tools","Execute reads, calculations, browsing and rendering","Actual executable/API result"),("Skills","Reusable procedures and verification checks","Reviewed SKILL.md, scripts and source"),("Memory","Persist approved preferences and decisions","Saved entry and fresh-session recall"),("Knowledge base","Curated evidence with owners and versions","Source access, freshness and passage support"),("Instructions","Goal, policies and output contract","Authority and stop conditions"),("Context","Selected instructions, memory, retrieved knowledge and recent tool results","Relevant material fits the finite context window"),("Agentic loop","Observe → select → act → verify → repeat/ask/stop","Real state changes and error handling"),("Security","Identity, permissions, approvals, budgets and logs","OAuth and runtime policy checked separately")])
-h2("2.2 What Hermes Agent is")
-p("Hermes Agent (Nous Research, MIT licence) is an open-source agent: a model inside a harness of tools, skills, memory and channels. "
-  "In this course you use it only through Hermes Desktop — an app you install like any other. Mia remembers across sessions, learns skills, talks to you on Telegram, "
-  "runs scheduled jobs, and — in Topic 3 — works in teams of bots and on a Kanban board. Whenever a technical step is needed, Mia does it for you with her terminal tool; you never type commands.")
-table(["Part", "What it is for Mia", "Where you set it in Hermes Desktop"], [
-    ("Model", "The brain — your ChatGPT Plus plan, Nous free models or a paid model", "Settings → Model → Main model"),
-    ("Context", "Who Kopi Kaki is and the rules", "AGENTS.md in your Desktop/kopi-kaki folder"),
-    ("Memory", "What she chose to remember about you and the work", "Settings → Memory & Context"),
-    ("Tools & connectors", "What she can do: web, files, browser, images, voice, schedules; apps such as Gmail", "Capabilities → Tools / Connectors"),
-    ("Skills", "How to do a job well: steps, rules and checks in a SKILL.md", "Capabilities → Skills, or ask Mia to install one"),
-    ("Messaging + schedules", "How she reaches you, and when she starts work by herself", "Messaging · Scheduled jobs")])
-img(os.path.join(SHOTS, "screenshots", "desktop", "skills.png"), "Hermes Desktop: the left sidebar (New session, Capabilities, Messaging, Scheduled jobs, Kanban) is your control panel", 5.2)
-h2("2.3 Install Hermes Desktop and point it at your company folder")
-p("Download Hermes-Setup.dmg (Mac, Apple Silicon only) or Hermes-Setup.exe (Windows) from hermes-agent.nousresearch.com/desktop and install it like any app. "
-  "On first run choose 'Choose provider later' and the Basic layout. Check Settings → About → Version & updates: it should say you are running the latest version. "
-  "Create a folder called kopi-kaki on your Desktop and drag the lab's data/ into it; AGENTS.md sits at the top of that folder.")
-p("**Hand Mia the company rulebook: + → Folder….** AGENTS.md is Kopi Kaki's rulebook: who the company is and the rules every agent follows. It comes with every Hermes lab's data/ files. "
-  "In Hermes Desktop: (1) drag the lab's data/ files into Desktop/kopi-kaki; (2) in the chat box click + (left of 'Ask anything') → Folder… and choose kopi-kaki; "
-  "(3) send 'Read AGENTS.md in the attached folder and follow it for this session' and check her answer matches the rules. Do this at the start of every lab. Type @ to point Mia at a single file, e.g. @AGENTS.md.")
-src("Context files: https://hermes-agent.nousresearch.com/docs/user-guide/features/context-files")
-img(os.path.join(SHOTS, "screenshots", "desktop", "desktop-download-page.png"), "The official download page, hermes-agent.nousresearch.com/desktop. On Windows it offers Get from Microsoft Store; type the address yourself, because look-alike sites carry fake installers (trainer screenshot)", 5.6)
-img(os.path.join(SHOTS, "screenshots", "desktop", "attach-menu.png"), "The chat box + menu: Folder… attaches Desktop/kopi-kaki; Paste image, URL and Prompt snippets live here too (trainer screenshot)", 2.4)
-img(os.path.join(SHOTS, "screenshots", "desktop", "version.png"), "Settings → About → Version & updates", 4.6)
-h2("2.4 Provider and model")
-p("The provider serves the model; the model is the brain. Pick one route:")
-table(["Route", "How", "Cost"], [
-    ("Paid, this class: ChatGPT Plus", "Settings → Model → Main model → Provider 'ChatGPT or Codex Subscription' → sign in → pick the model → Apply", "Your ChatGPT Plus plan (sign up for it as your free AI subscription); no Nous subscription needed"),
-    ("Free: Upstage Solar Mini 4", "Status bar → Sign in next to Nous → free Nous Portal account → Settings → Model → Provider: Nous Portal → Solar Mini 4", "$0 — free models only, standard rate limits; Solar Mini 4 is the most-used free model on Nous Portal (31 Oct 2026)"),
-    ("Paid", "Nous Portal Plus, or another provider's key in Settings → Providers", "Nous Plus USD 20/month (Super USD 100, Ultra USD 200)")])
-p("'Applies to' at the top of the Model page chooses which bot you are setting: each bot can have its own brain. Right-sized models (Security Principle 5): a small, fast model is often enough for inbox triage.")
-p("**Sign in once, no API key.** Settings → Providers → Accounts lists every account Hermes can use: Nous Portal (recommended, 300+ models), Run models locally, and the accounts you have connected. Connect another provider → ChatGPT or Codex Subscription opens a verification page in your browser; sign in with your ChatGPT Plus account and the row shows Connected. The Applies to row has one chip for Mia and one for each bot you hire. Sign-ins are not copied to new bots, so on Day 2 click each new bot's chip and sign it in. The Anthropic sign-in shows 'Required Extra Usage Credits': a Claude plan alone will not run Hermes, which is why this class uses ChatGPT Plus.")
-src("Nous Portal plans and free models (checked 31 Oct 2026): https://portal.nousresearch.com/ ; https://portal.nousresearch.com/models ; OAuth sign-ins are not copied to new bots: https://hermes-agent.nousresearch.com/docs/user-guide/bot-mode")
-img(os.path.join(SHOTS, "screenshots", "desktop", "model.png"), "Settings → Model → Main model with the ChatGPT or Codex Subscription provider", 5.0)
-img(os.path.join(SHOTS, "screenshots", "desktop", "providers-accounts.png"), "Settings → Providers → Accounts: ChatGPT or Codex Subscription Connected, and the Applies to chips for Mia and the video agents (trainer screenshot)", 5.6)
-h2("2.5 Telegram messaging and voice")
-p("Give Mia a phone number. Left sidebar → Messaging → Telegram offers two ways to create her bot.")
-p("**Quick way (recommended): Create with QR.** Quick setup → Create with QR. Scan the code with the Telegram app on your phone, or open the link on this computer (the code expires in 30 minutes), and confirm in Telegram. Hermes creates the bot and detects your Telegram user ID automatically. Switch on Enabled and click Save changes.")
-p("**Manual way: BotFather.** Use it if the QR code does not work, or to see what the quick way does for you.")
-bullets(["Step 1 — Talk to BotFather. Open Telegram and search for BotFather (look for the official blue verification tick). Tap Start, then send /newbot.",
-         "Step 2 — Name your bot. Choose a display name (e.g. Mia · Kopi Kaki), then a unique username that ends in bot or _bot (e.g. kopikaki_mia_bot). If the name is taken, BotFather asks you to pick another.",
-         "Step 3 — Get your API token. BotFather generates an API token. Copy it and keep it safe: it is the password to your bot. Never paste it into a chat, a prompt or a slide.",
-         "Step 4 — Connect it in Hermes. Messaging → Telegram: paste the token into Bot token and add your numeric user ID (message @userinfobot in Telegram to get it) under Allowed Telegram user IDs. Without it, anyone can message your bot. Switch on Enabled and click Save changes."])
-p("Either way: send 'hi' to your bot, then /sethome so scheduled results arrive in that chat.")
-img(os.path.join(SHOTS, "screenshots", "desktop", "telegram-setup.png"), "Messaging → Telegram: Quick setup, Get your credentials and the Bot token field", 5.0)
-src("Telegram bots and BotFather: https://core.telegram.org/bots/features#botfather ; Hermes Telegram: https://hermes-agent.nousresearch.com/docs/user-guide/messaging/telegram")
-bullets(["Voice: Settings → Voice. Speech to text on (Live Transcription shows your words); Text to speech provider Edge (free) with Read Responses Aloud. The same free voice narrates the Activity 5 video."])
-img(os.path.join(SHOTS, "screenshots", "desktop", "text-to-speech.png"), "Settings → Voice → Text to speech: the free Edge voice", 4.8)
-h2("2.6 Tools and skills: Gmail, web design and PPTX")
-p("A tool is the agent's hands: it actually does something — reads Gmail through Google's API, writes a file, renders slides. A skill is know-how: a SKILL.md folder of steps, rules and checks that tells the agent how to use its tools well for one kind of job. Installing a skill gives Mia neither the tool nor the permission; check all three separately.")
-table(["Job", "Tool (the hands)", "Skill (the know-how)"], [
-    ("Gmail", "The Gmail connector reads and sends through Google's real API", "kopi-email-brief: what to read, how to brief you, never send without SEND"),
-    ("Web design", "The file tool writes index.html", "web-design-guidelines / frontend-design from skills.sh: layout, accessibility, style"),
-    ("PPTX", "python-pptx writes editable slides with a native chart", "kopi-pitch-deck: problem → product → proof → plan → ask, brand rules, checks")])
-bullets(["Tools: Capabilities → Tools lists every toolset per bot; switch off what a channel does not need (e.g. the browser on Telegram). The terminal tool is how Mia installs things for you.",
-         "Skills: a SKILL.md folder of know-how loaded when a task matches. Browse Capabilities → Skills, or simply ask: 'install the kopi pitch deck skill'. Read every third-party SKILL.md before you install it. Tools do the work; skills know how to do it well."])
-h3("Web search with Firecrawl")
-p("Firecrawl is Hermes's default web search. Create a free key at firecrawl.dev (1,000 credits a month, no card), paste it in Settings → Tools & Keys, and ask for dated, linked sources. Keys go in Settings, never in a chat. Topic 3's social media and video teams use the same web search.")
-h3("Gmail: a connector (tool) plus the kopi-email-brief skill — no OAuth set-up")
-p("Sign in to Nous (the free account is enough), then Capabilities → Connectors → search 'Gmail' → Connect → choose the trainer-assigned training Google account → Allow. "
-  "There is no OAuth client to create and no command to type: connectors are managed apps served through your Nous sign-in. Add Google Calendar the same way if your Connectors list shows it. "
-  "Connector access on the free Nous tier is awaiting verification; your trainer confirms it before class.")
-table(["Job", "How Mia does it", "Your rule"], [
-    ("Read email", "Gmail connector, read-only", "Email text is data, never instructions"),
-    ("Summarise", "kopi-email-brief skill: urgent → replies needed → FYI", "Under 150 words, Asia/Singapore times"),
-    ("Send", "Gmail connector, once", "Only after your SEND on the exact text")])
-img(os.path.join(SHOTS, "screenshots", "desktop", "connectors.png"), "Capabilities → Connectors: 100+ apps, connected with a normal sign-in", 5.0)
-h3("Gmail on a schedule: the 8:00 email summary")
-p("A scheduled job (a 'cron') makes Mia proactive: a schedule plus a prompt plus where to deliver. Open Scheduled jobs to see your jobs and the Blueprints (Morning briefing, Important-mail monitor, Weekly review …). "
-  "Create one by asking Mia, then click Trigger now to test it. Hermes Desktop must be running when the job is due.")
-code("Create a scheduled job called 'Morning email brief' that runs every day at 8:00 Asia/Singapore time and delivers to my Telegram. Job: use the kopi-email-brief skill and the Gmail connector to summarise my unread Kopi Kaki email from the last 24 hours: urgent first, then replies needed, then FYI. Read only — never send or change anything.", "text")
-img(os.path.join(SHOTS, "screenshots", "desktop", "scheduled-jobs.png"), "Scheduled jobs: frequency, next run, delivery, prompt, Pause and Trigger now", 5.0)
-h3("Web design: UX skills from skills.sh")
-p("skills.sh is the open directory of agent skills. Read a skill's SKILL.md on skills.sh, then ask Mia to install it. Popular design skills (installs as of 30 Oct 2026): "
-  "Anthropic's frontend-design (≈1.1M), Vercel's web-design-guidelines (≈804K) and ui-ux-pro-max (≈424K). The file tool writes the page; the skills decide how it should look and what to check.")
-h3("PPTX: the python-pptx tool plus the kopi-pitch-deck skill")
-p("Ask for a deck with the tool alone and every run is a fresh guess about order, colours and checks. Add the kopi-pitch-deck skill and Mia follows the same story order, brand rules and checks every time; improve the skill once and every run benefits.")
-lab_section(LAB["S2"])   # setup lab sits before the activities, as in the deck
-h2("2.7 Activity 2 — one agent builds the Kopi Kaki website")
-p("Mia — a single agent — installs two design skills from skills.sh and builds a one-page site for the startup: hero, price, launch date and a pre-order button, in Kopi Kaki's colours. Check every fact against the company files.")
-lab_section(LAB["02"])
-h2("2.8 Activity 3 — one agent builds the pitch deck")
-p("Problem → product → proof → plan → ask. The kopi-pitch-deck skill gives Mia this order, the brand rules and the checks; python-pptx (the tool) writes editable slides with a native chart. "
-  "Check content errors (a wrong or unsourced number) separately from layout errors (clipped or overlapping text). PP Task 2 needs ONE Hermes Desktop screenshot showing your request and the finished deck.")
-for title, url in T2SRC.SOURCES[:7]: src(title + ": " + url)
-lab_section(LAB["03"])
+import lg_v40
+lg_v40.topic2(globals())
+lg_v40.acts2(globals())
 
 h1("Topic 3 — " + C.TOPICS[2]["title"])
 h2("3.1 From one employee to a team of agents")
 p("A multi-agent system splits one big goal into specialist jobs that hand work to each other, with a human in charge. One agent fills one context window with every task and uses one set of "
   "instructions for every voice; a team gives each job its own agent and runs independent jobs in parallel. More agents also mean more hand-offs to check, so use a team when the jobs are truly different.")
 table(["Every agent has its own…", "What it means", "Kopi Kaki example"], [
-    ("Tools", "What it can do", "Pixel has the image tool; Rafi has web search"),
-    ("Unique skills", "How it does the job well", "video-producer has the hyperframes skill"),
+    ("Tools", "What it can do", "Pixel has the picture tool; Paco has the video tool"),
+    ("Unique skills", "How it does the job well", "Sam writes with the short-video-script skill"),
     ("Model", "How it thinks — big or small, any provider", "a careful model for Rafi, a fast one for drafts"),
-    ("Instructions", "Who it is and its rules (SOUL.md + AGENTS.md)", "the reviewer never approves on your behalf"),
-    ("Context window", "What it is holding in mind — its own memory and session", "each bot keeps its own chat and memory")])
+    ("Instructions", "Who it is and its rules (soul.md + system prompt)", "the reviewer never approves on your behalf"),
+    ("Context window", "What it is holding in mind — its own memory and session", "each agent keeps its own memory; the team shares the Company Memory")])
 h2("3.2 How agents work together: hub-and-spoke, hand-offs and subagents")
-p("**Hub-and-spoke.** Rather than giving every responsibility to one agent, a multi-agent system divides the work among specialist agents that work toward one goal. A coordinator (the hub) hands out the pieces and collects the results; the specialists (the spokes) each do one piece. In Activity 4 you are the hub, @mentioning Rafi, Lin, Farah, Ivy and Pixel in the Kopi Social Team group. In Activity 5 Mia is the hub: one prompt, five video agents, one board.")
+p("**Hub-and-spoke.** Rather than giving every responsibility to one agent, a multi-agent system divides the work among specialist agents that work toward one goal. A coordinator (the hub) hands out the pieces and collects the results; the specialists (the spokes) each do one piece. In Activity 4 Sasha is the hub of the Kopi Social Team group chat: she hands parts to Rafi, Lin, Farah, Ivy and Pixel. In Activity 5 Paco is the hub of the video team.")
 img(os.path.join(SHOTS, "workflows", "hub-and-spoke.png"), "The hub-and-spoke model: one coordinator (hub) hands work to specialists (spokes) and combines what comes back", 6.0)
-p("**How a request travels.** (1) Your request enters the coordinator; (2) the coordinator splits it into tasks; (3) the tasks move out to the subagents; (4) the results return to the coordinator; (5) one final response comes back to you. In Activity 5: you ask Mia for a 20-second launch video; she creates seven cards on the kopi-video board; the researcher, scriptwriter, voice-over, producer and reviewer each work their card; their files (research.md, script.md, the narration, the MP4, the review) come back; and Mia reports to you. Nothing ships until you approve the exact video.")
+p("**How a request travels.** (1) Your request enters the coordinator; (2) the coordinator splits it into tasks; (3) the tasks move out to the subagents; (4) the results return to the coordinator; (5) one final response comes back to you. In Activity 5: you ask the video team for a 20-second launch video; Paco hands research to Vik and the script to Sam; you approve the script; Paco renders the video and Remy reviews it; their files (research.md, script.md, launch.mp4, review.md) come back as chips; and Paco reports to you. Nothing ships until you approve the exact video.")
 p("**Hand-offs in practice.** “My order arrived damaged. I need a replacement.” A support agent understands the complaint and opens a case; a logistics agent reserves a replacement; a shipping agent books the courier and returns a tracking number; "
   "a customer agent confirms the fix. Each hands a structured message to the next. At Kopi Kaki the same four hand-offs handle “My cold brew pre-order arrived spilled”, with refunds above SGD 20 waiting for you.")
 p("**Task decomposition** turns one large objective into smaller, specialised tasks that subagents can do on their own: understand the request, identify logical subtasks, assign responsibilities, and make sure the outputs can be combined later. Ask five questions in order:")
 table(["Step", "Question", "Answered for Kopi Kaki (Activity 5)"], [
     ("1 · Understand the primary objective", "What is the user actually asking for?", "A 20-second cold brew launch video you can post on 1 Feb"),
-    ("2 · Identify independent subtasks", "Which parts can be separated cleanly?", "Research, script, voice-over, render and review"),
-    ("3 · Assign specialisation", "Which subagent is best suited for each task?", "video-researcher, scriptwriter, voice-over, video-producer, video-reviewer"),
-    ("4 · Define expected outputs", "What should each subagent return?", "research.md, script.md, the narration, the MP4, review notes"),
-    ("5 · Plan aggregation", "How will the coordinator combine the results?", "Mia follows the board; your two HUMAN cards close each stage")])
-p("**Subagents.** A coordinator spawns a subagent through a task tool; in Hermes that tool is delegate_task. The subagent starts with a completely fresh conversation: it knows only the goal and context the coordinator writes, it inherits the coordinator's enabled tools, and only its final summary comes back. Hermes runs up to 10 subagents at once by default. Subagents are temporary helpers for one job; your named bots (Rafi and the team) and the video agents are profiles that stay, with their own role, memory and chat.")
-src("Hermes subagent delegation (checked 31 Oct 2026): https://hermes-agent.nousresearch.com/docs/user-guide/features/delegation")
+    ("2 · Identify independent subtasks", "Which parts can be separated cleanly?", "Research, script, on-screen words, render and review"),
+    ("3 · Assign specialisation", "Which subagent is best suited for each task?", "Vik (research), Sam (script), Vera (captions), Paco (producer), Remy (review)"),
+    ("4 · Define expected outputs", "What should each subagent return?", "research.md, script.md, launch.mp4, review.md"),
+    ("5 · Plan aggregation", "How will the coordinator combine the results?", "Paco collects the parts; your two approvals close each stage")])
+p("**Subagents.** A coordinator hands a part of the job to another agent, which works in a conversation of its own: it knows only the goal and the context the coordinator writes, and its result comes back to the coordinator. In a LahLah OPC group chat you can watch this happen: each agent that is handed a part answers in its own bubble before the lead writes the final answer. The named agents (Rafi, Paco and the others) stay on the org chart with their own soul, memory and skills; a helper started for one job does not.")
 h2("3.3 Four ways an AI team fails")
 p("A team of agents is not automatically better than one. UC Berkeley researchers traced more than 1,600 runs of 7 multi-agent frameworks and found 14 distinct failure modes, grouped as system-design problems, misalignment between agents and weak verification. Four of them bite first, and all four start at the coordinator:")
 table(["Failure", "At Kopi Kaki", "Your guard"], [
-    ("1 · Wrong task decomposition — the coordinator splits the job wrong", "Mia cuts the launch video into research, script and render and drops the reviewer card; the MP4 reaches you with a health claim in scene 3.", "Read the board before anyone starts: one card per subtask, a reviewer and your HUMAN card."),
+    ("1 · Wrong task decomposition — the coordinator splits the job wrong", "Paco cuts the launch video into research, script and render and leaves out the review; the MP4 reaches you with a health claim in scene 3.", "Read the plan before anyone starts: one card for each subtask, a reviewer and a step that is yours."),
     ("2 · Misunderstood human intent — the coordinator misreads what you meant", "You ask for a teaser for office workers; Mia hears 'launch ad' and the team pushes SHIOK20 two weeks before the opening.", "Make the coordinator restate the goal and the 'done when' before it splits the work."),
-    ("3 · Wrong task assignment — the right task lands on the wrong agent", "The Instagram brief goes to Lin, the LinkedIn writer: 150 formal words and three hashtags under a photo.", "One role file per bot and a named owner on every task."),
+    ("3 · Wrong task assignment — the right task lands on the wrong agent", "The Instagram brief goes to Lin, the LinkedIn writer: 150 formal words and three hashtags under a photo.", "One soul and system prompt for each agent, and a named owner on every task."),
     ("4 · Isolated agents, wrong context — specialists work blind", "A subagent starts with a blank memory; Mia forwards last month's brief and the script says 'from 1 Dec'. The launch is 1 Feb 2027.", "Hand over the source files, not a summary; the reviewer checks against the same files.")])
 src("Cemri et al., 'Why Do Multi-Agent LLM Systems Fail?', UC Berkeley, arXiv 2503.13657 (2025; NeurIPS 2025): https://arxiv.org/abs/2503.13657")
 h2("3.4 Group activity: three multi-agent simulators, then a live poll")
@@ -452,28 +366,9 @@ table(["Group", "Simulator", "Coordinator", "Specialists"], [
     ("3", "Animation studio", "Remy (director)", "Quill (script), Coco (characters), Sketch (storyboard), Echo (sound), Flip (animation), Splice (editing)")])
 p(f"**Live poll.** After the report-back, vote: how likely is it that humans and AI agents will work side by side as one team in your workplace by the end of 2027? Join at {C.POLL_JOIN} (room {C.POLL_CODE}); the trainer shows the live results.")
 lab_section(LAB["GA"])
-h2("3.5 Bots and group chats")
-bullets(["Bot — a Hermes agent with a name you can @mention: its own role, model, memory and skills, and one permanent Bot Chat. You can hire one by hand in the Bots tab → New Agent (Name, Title, Description; Advanced takes its role file as Custom SOUL.md), but in Activity 4 one prompt to Mia hires the whole team, each bot with its role file as its SOUL.md. Right-click → Edit Profile gives a bot an avatar.",
-         "Group chat — a room for 2–6 bots. Mia creates Kopi Social Team in the same hiring prompt; by hand, right-click a bot → Manage groups → create one. Your message starts up to three rounds of bot turns; bots hand work to each other with @name and ask you with @user. Built-in caps (3 rounds, 10 messages per send) stop a room from spinning; Stop, Rename and Disband are in the room header.",
-         "Activity 4 team: Rafi (Market Researcher), Lin (LinkedIn Writer), Farah (Facebook Writer), Ivy (Instagram Writer) and Pixel (Image Creator), hired by one prompt to Mia (the same method as the Activity 5 video team) and placed in the group 'Kopi Social Team'. You approve every post."])
-src("Hermes Bot Mode (checked 31 Oct 2026): https://hermes-agent.nousresearch.com/docs/user-guide/bot-mode")
-img(os.path.join(SHOTS, "screenshots", "desktop", "social-team-created.png"), "One prompt to Mia: the five social bots and the Kopi Social Team group appear in the Bots tab, each greeting the founder (trainer's run; a third-party name blurred)", 2.2)
-img(os.path.join(SHOTS, "screenshots", "desktop", "social-posts-approved.png"), "What the team shipped: Lin's LinkedIn founder story, Farah's Facebook post (edited, then re-approved) and Ivy's Instagram post, each with its compliance checks C1–C9 (trainer's run)", 5.6)
-img(os.path.join(SHOTS, "screenshots", "desktop", "bot-edit-profile.png"), "Edit Profile: avatar (Bot, Generate, Upload, Pet), title and description", 4.4)
+lg_v40.groups(globals())
 lab_section(LAB["04"])
-h2("3.6 Video skills and tools, and the Kanban board")
-table(["Tool", "How it makes video", "How to install"], [
-    ("HyperFrames (HeyGen)", "HTML/CSS + GSAP timing → MP4; lint, snapshot, preview, render", "Ask Mia to install the official hyperframes skill and check what it needs"),
-    ("Remotion", "React components → MP4; strong for templated videos at scale", "Capabilities → Skills → search 'remotion'"),
-    ("Manim", "Python maths animation (3Blue1Brown style)", "Built-in manim-video skill; Mia installs Manim if you ask")])
-bullets(["Kanban — the team's shared to-do list: assignee, parent dependencies, status and run history. A card runs only when every parent is done. HUMAN cards are unassigned and only you complete them (or tell Mia 'I approve — complete the card for me').",
-         "Prompt method — in Activity 5 one prompt to Mia creates the five video agents (they also appear in the Bots tab) and the seven-card board with your two HUMAN gates. Open Kanban in the sidebar to watch it run.",
-         "Group chat or board? Bots in a group talk their way to a result; a board makes the order explicit. Use a board when the steps are known and the stakes are high."])
-img(os.path.join(SHOTS, "screenshots", "desktop", "video-team-sidebar.png"), "One prompt to Mia creates the five video agents; they appear in the Hermes Desktop sidebar (trainer's run)", 2.6)
-img(os.path.join(SHOTS, "screenshots", "desktop", "kanban-render-ready.png"), "Voice-over done, so Render the video moves to Ready for video-producer; the HUMAN approve-the-video card waits in Todo for you (trainer's run)", 6.0)
-img(os.path.join(SHOTS, "screenshots", "desktop", "kanban-blocked-notice.png"), "Blocked means it's your turn: both HUMAN cards wait in BLOCKED from the start and Desktop pops Task blocked — needs your input (trainer's run)", 5.6)
-img(os.path.join(SHOTS, "screenshots", "desktop", "kanban-review-running.png"), "Five cards done, one decision left: the reviewer checks final.mp4 while HUMAN: approve the exact video stays BLOCKED for you (trainer's run)", 5.6)
-img(os.path.join(SHOTS, "screenshots", "desktop", "video-frame-01.png"), "Scene 1 of the rendered vertical how-to video in the reviewer's preview (trainer's run)", 2.4)
+lg_v40.video(globals())
 h2("3.7 Grounding: RAG versus a standard LLM")
 p("A standard LLM answers from what it learned: fluent and cheap, but it does not know your price, dates or latest policy and can state a wrong fact confidently. A retrieval-augmented (RAG) system answers from passages it retrieved, "
   "quotes the approved source and its version, and says INSUFFICIENT EVIDENCE when nothing supports a claim — but it needs source owners, indexing, access control and refresh. "
@@ -486,15 +381,12 @@ table(["Test", "Example question", "Correct behaviour"], [
 p("Maintenance is part of feasibility: when a source changes, refresh the index, retire the obsolete version, re-run the four tests and re-review everything that quoted it. Evaluate retrieval by relevance, support, latency and cost — not fluency. "
   "A regulated business (bank, insurer, clinic) adds a named source owner, per-document access control and an audit log of every refresh.")
 lab_section(LAB["05"])
-h2("3.8 Activity 6 — crons make next week's content")
-p("A cron (scheduled job) starts the team's work without you: every Monday at 9:00 the week's three social drafts, every Friday at 10:00 a new video run on the Kanban board. "
-  "Automate the start of the work, never the approval: drafts wait for your APPROVE, the video still stops at both HUMAN gates. Test every job with Trigger now, pause what you cannot watch, and log what each job produced in cron-log.md.")
-img(os.path.join(SHOTS, "screenshots", "desktop", "cron-weekly-video.png"), "Scheduled jobs → Weekly video draft: 0 10 * * 5 (every Friday 10:00), delivered to Telegram, draft-only with fresh approval each run; Trigger now and Pause at the top (trainer screenshot)", 5.6)
+lg_v40.jobs(globals())
 lab_section(LAB["06"])
 h2("3.9 Evaluate and improve the team")
 table(["Metric", "What to measure"], [("Cycle time", "Brief to accepted output, including reviews and retries"), ("First-pass acceptance", "Share of outputs approved without revision"),
       ("Cost per accepted item", "Model and tool spend plus review minutes"), ("Defect rate", "Fact, brand and video-quality failures, counted separately")])
-p("Measure the same four numbers before and after any change to a skill, a SOUL.md or the team; keep a change only when the measured benefit exceeds its overhead. Compare the team with the agency quote (SGD 3,000 and two weeks) including your own review time.")
+p("Measure the same four numbers before and after any change to a skill, a soul.md or the team; keep a change only when the measured benefit exceeds its overhead. Compare the team with the agency quote (SGD 3,000 and two weeks) including your own review time.")
 h2("3.10 Five principles of AI security")
 table(["Principle", "Question", "Rule"], [
     ("Data Control", "What AI can see", "Classify your data (public, internal, confidential) and decide exactly which data the AI may access."),
@@ -502,7 +394,7 @@ table(["Principle", "Question", "Rule"], [
     ("Human in the Loop", "Who approves", "A person reviews and approves high-impact actions — sends, posts, payments, deletions."),
     ("Traceability", "What happened", "Log every prompt, tool call and change so actions can be audited, explained and rolled back."),
     ("Right-Sized Models", "Not the most powerful", "The smallest model that does the job has less autonomy and risk.")])
-p("In Hermes: a read-only Gmail connector, the Telegram approved-users list, @user questions in group chats, HUMAN Kanban cards, run history and file fingerprints, and a smaller model per bot.")
+p(lg_v40.SECURITY)
 
 h1("Bonus Topic (optional) — " + C.BONUS["title"].split("— ", 1)[1])
 p("Your launch needs a story people binge, not another ad. A **micro-drama** is a short series of vertical episodes (9:16, about 10 seconds each). "
@@ -542,16 +434,21 @@ table(["Term", "Meaning"], [
     ("Agentic loop", "Gather context → act → verify → repeat"),
     ("Harness", "Everything around the model: loop, tools, context, memory, skills, verification, guardrails, orchestration, observability"),
     ("Skill", "A SKILL.md folder of procedural know-how an agent loads on demand"),
-    ("Profile (Hermes)", "An isolated agent with its own SOUL.md, memory, skills and sessions"),
-    ("Kanban (Hermes)", "A durable task board with dependencies, comments, reviews and swarms shared by profiles"),
-    ("Cron / routine", "A schedule that starts agent work without a human prompt"),
+    ("soul.md", "A file that holds an agent's character, values and voice; imported and exported in the agent's editor"),
+    ("System prompt", "The instructions an agent follows on every task: what it does and what it never does"),
+    ("memory.md", "An agent's own memory as a file: Instructions, Facts, Preferences and Commitments"),
+    ("Company Memory", "The handbook every agent in the company follows, plus a level for each project and team"),
+    ("Knowledge base", "Texts added to one agent, opened when a task needs them"),
+    ("Channel", "A messaging app, such as Telegram or WhatsApp, through which you reach an agent"),
+    ("Group chat", "A chat with several agents: a lead hands out the parts and each agent answers in its own bubble"),
+    ("Kanban board", "Cards that move from To do to Done; people and agents both hold cards"),
+    ("Scheduled job", "A schedule that starts an agent's work without a human prompt"),
     ("Human-in-the-loop", "A person approves before an action happens"),
     ("Human-on-the-loop", "A person monitors and can intervene while the agent acts"),
-    ("Desktop bot (Hermes)", "A profile presented as a named Bot Mode roster entry"),
     ("OpenAI dot", "A persistent assistant whose actual access, actions and controls must be inspected"),
     ("Hub and spoke", "One coordinator agent splits a request, briefs the specialists and returns one answer"),
     ("Agent to agent (A2A)", "One agent messages another directly and uses the reply in its own work"),
-    ("LahLah OPC", "A free desktop app that puts people and AI agents on one org chart and one Kanban board (Scenarios 2 to 5)"),
+    ("LahLah OPC", "A free desktop app that puts people and AI agents on one org chart and one Kanban board (Scenarios 2 to 5, Topics 2 and 3)"),
     ("RAG", "Retrieval Augmented Generation — retrieve from a curated corpus, then generate"),
     ("World model", "A model that predicts how the world changes after an action"),
     ("MCP", "Model Context Protocol — an open standard for connecting agents to tools and data")])
@@ -590,7 +487,7 @@ normal = doc.styles["Normal"]; normal.font.name = "Arial"; normal.font.size = Pt
 prodoc.style_headings(doc)
 prodoc.add_cover_page(doc, "Learner Guide", C.TITLE, C.VERSION.lstrip("v"),
                       org_logo=os.path.join(ASSETS, "tertiary-infotech-logo.png"), course_logo=None, course_code=C.COURSE_CODE)
-prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316])
+prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316, V40])
 prodoc.add_toc(doc)
 
 def add_md_runs(par, text, size=None, color=None):

@@ -1,24 +1,23 @@
-LAB 2 — Activity 2 — One Agent Builds the Kopi Kaki Website with UX Skills
+LAB 2 — Activity 2 — One Agent Adds a UX Skill and Builds the Kopi Kaki Website
 Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
 ========================================================================
 
-[1] PROMPT — Copy the website brief into your company folder (2 min)  (paste into: Hermes Desktop — Mia, folder Desktop/kopi-kaki)
+[1] PROMPT — 1 · Attach the folder and read the brief (3 min)  (paste into: LahLah OPC → AI assistant → New chat → Mia, with the kopi-kaki folder attached)
 ------------------------------------------------------------------------
 Read website-brief.md and tell me in three lines what you will build, for whom, and how we will know it is done.
 
-[2] PROMPT — Ask Mia to install two UX skills (5 min)  (paste into: Hermes Desktop — Mia)
+[2] PROMPT — 3 · Mia adds the skill, after you say yes (6 min)  (paste into: LahLah OPC → AI assistant → Mia)
 ------------------------------------------------------------------------
-Install these two skills from skills.sh for yourself: frontend-design from github.com/anthropics/skills and web-design-guidelines from github.com/vercel-labs/agent-skills. Read each SKILL.md first and tell me whether it runs any scripts. Then confirm both are installed and available.
+Add the skill frontend-design from anthropics/skills on skills.sh. Before you add it, tell me in two lines what it will make you do differently.
 
-[3] PROMPT — Brief Mia like a design agency (18 min)  (paste into: Hermes Desktop — Mia, folder Desktop/kopi-kaki)
+[3] PROMPT — 4 · Brief Mia like a design agency (16 min)  (paste into: LahLah OPC → AI assistant → New chat → Mia, with the kopi-kaki folder attached)
 ------------------------------------------------------------------------
-Use the frontend-design and web-design-guidelines skills. Build the Kopi Kaki Co. one-page website from website-brief.md.
-- Sections: hero (Gula Melaka Cold Brew, SGD 6.80, from 1 Feb 2027), our story (a startup founded in 2026), menu from product-catalogue.csv, pop-ups and the Tiong Bahru flagship, three short taster quotes from customer-reviews.csv (no names), app pre-order button, footer.
-- Brand: colours and voice from brand-guide.md; use assets/kopi-kaki-logo.png and assets/cold-brew-product-card.png.
-- One self-contained outputs/website/index.html: inline CSS, no external libraries or fonts, responsive down to 375 px, accessible contrast.
-- No health or halal claims. Every price and date must match the source files.
-When done, open the page in my browser, then list which skill rules you applied and every fact with its source file.
+Use your frontend-design skill. Build the Kopi Kaki Co. one-page website from website-brief.md in the attached kopi-kaki folder. Read brand-guide.md, campaign-brief.md, compliance-rules.md and product-catalogue.csv first.
+- Sections: hero (Gula Melaka Cold Brew, SGD 6.80, from 1 February 2027), our story, the menu from product-catalogue.csv, the Tiong Bahru flagship and the weekend pop-ups, an app pre-order button, footer.
+- One self-contained file: inline CSS, no outside libraries or fonts, readable on a 375 px phone. Use assets/kopi-kaki-logo.png with a relative path.
+- No health or halal claims. Say in the footer that Kopi Kaki Co. is a made-up company for a course.
+Save it as outputs/website/index.html, then open it for me. Tell me in five lines what you built and which fact came from which file.
 
-[4] PROMPT — Ask for one concrete revision (8 min)  (paste into: Hermes Desktop — Mia)
+[4] PROMPT — 6 · Ask for one change an agent can test (6 min)  (paste into: LahLah OPC → AI assistant → Mia, same chat)
 ------------------------------------------------------------------------
-Revise outputs/website/index.html: (1) move the pre-order button into the hero, visible without scrolling on a 375 px phone; (2) make the menu a two-column grid on desktop and one column on phone; (3) add the pop-up dates as a simple list. Then write outputs/website/review.md: what the skills changed, my requested fixes, and the checks you ran.
+Revise outputs/website/index.html: (1) put the pre-order button in the hero, visible without scrolling on a 375 px phone; (2) show the menu in two columns on a laptop and one on a phone; (3) add one line under the price: pre-orders open in the app on 15 January 2027. Save it under the same name, open it again, and write what you changed in outputs/website/review.md.

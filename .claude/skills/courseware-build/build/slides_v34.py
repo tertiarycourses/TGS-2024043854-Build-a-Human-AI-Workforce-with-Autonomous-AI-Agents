@@ -60,10 +60,10 @@ def before_after(D, kicker, title, sub, left, right, tipt=None):
 def topic3_open(D, C):
     section(D, 'Day 2 · Topic 3', C.TOPICS[2]['title'], C.TOPICS[2]['items'],
             sub='Recap: a CEO assistant, then your first AI employee. Today: AI teams that run on a schedule.')
-    big_number(D, 'Topic 3 · Two weeks to launch', '5 + 5',
-               'Five bots in a group chat. Five agents on a board.',
-               'Yesterday Mia worked alone. Today you hire a team: five named bots write the launch posts together in one group chat, '
-               'one prompt builds a video team on a Kanban board, and a cron sets both to work every week. You approve everything.')
+    big_number(D, 'Topic 3 · Two weeks to launch', '6 + 5',
+               'Six agents in one group chat. Five more on a video.',
+               'Yesterday Mia worked alone. Today you run teams in LahLah OPC: six agents write the launch posts and draw the picture in one group chat, '
+               'the video team researches, scripts and renders the launch video, and a scheduled job drafts next week’s posts. You approve everything.')
 
 def video_tools(D):
     s = D.new(); header(D, s, 'Topic 3 · Video skills and tools', 'Three Ways Your Agents Make Video with Code',
@@ -237,7 +237,7 @@ def video_team(D):
 # ---------------------------------------------------------------- grounding / RAG (WA K2) — before Activity 5
 def grounding(D):
     before_after(D, 'Topic 3 · Grounding', 'Grounded or Guessing? RAG versus a Standard LLM',
-                 'Your researcher bot is a small RAG system: it may only say what a source file supports.',
+                 'Your researcher agent is a small RAG system: it may only say what a source file supports.',
                  ('Standard LLM', 'Answers from what it learned', ['Fluent, fast, cheap to set up.', 'Does not know your price, dates or latest policy.', 'Can state a wrong fact confidently.']),
                  ('Retrieval-augmented (RAG)', 'Answers from passages it retrieved', ['Quotes the approved source and its version.', 'Says INSUFFICIENT EVIDENCE when nothing supports a claim.', 'Needs owners, indexing, access control and refresh.']),
                  tipt='In Activity 5 the researcher writes claim | source file | exact quote. That table is your RAG audit trail.')
@@ -292,7 +292,7 @@ def evaluation(D):
         ('First-pass acceptance', 'Share of outputs you approved without a revision.', 'check'),
         ('Cost per accepted item', 'Model and tool spend plus review minutes, per approved post or video.', 'coins'),
         ('Defect rate', 'Fact, brand and video-quality failures, counted separately.', 'alert')],
-        cols=2, sub='Measure the same four numbers before and after any change to a skill, a SOUL.md or the team.')
+        cols=2, sub='Measure the same four numbers before and after any change to a skill, a soul.md or the team.')
     tag(D, 'EVIDENCE', 'Course evaluation design')
 
 # ---------------------------------------------------------------- 5 principles of AI security
@@ -304,7 +304,7 @@ def security(D):
            ('Human in the Loop', 'Who approves', 'A person reviews and approves high-impact actions — sends, posts, payments, deletions.'),
            ('Traceability', 'What happened', 'Log every prompt, tool call and change so actions can be audited, explained and rolled back.'),
            ('Right-Sized Models', 'Not the most powerful', 'Do not use the most powerful model by default — the smallest model that does the job has less autonomy and risk.')],
-          'In Hermes: a read-only Gmail connector, a Telegram approved-users list, @user questions in group chats, HUMAN Kanban cards, file fingerprints, a smaller model per bot.')
+          'In LahLah OPC: agents write only inside the folder you attach, a new skill needs your Add skill, the Telegram pairing code admits one account, every scheduled run is under Execution, and each agent can run on a smaller model.')
     tag(D, 'POLICY', 'Walk each principle through one Kopi Kaki agent: what Mia may read, what she may send, who approves')
 
 # ====================================================================== Bonus · Paperclip
@@ -367,14 +367,14 @@ def multi_intro(D):
                  ('One agent (Topic 2)', 'Mia does everything', ['One context window fills up with every task.', 'One set of instructions for every voice and job.', 'Jobs run one after another.']),
                  ('Multiple agents (Topic 3)', 'A team of specialists', ['Each agent sees only what its job needs.', 'Each has its own instructions, skills and tools.', 'Independent jobs run in parallel; a board tracks hand-offs.']),
                  tipt='More agents also means more hand-offs to check. Use a team when the jobs are truly different, not just because you can.')
-    tag(D, 'CONCEPT', 'Course design; Hermes profiles and Kanban docs')
+    tag(D, 'CONCEPT', 'Course design; LahLah OPC agent editor')
     s = D.new(); header(D, s, 'Topic 3 · Multiple agents', 'Every Agent Brings Its Own Five Things',
-                        'In Hermes each agent is a bot (a profile). Change any of the five and you get a different employee.')
+                        'In LahLah OPC each agent has its own file. Change any of the five and you get a different employee.')
     five = [('tool', 'Tools', 'What it can do', 'web, terminal, image, voice …', 'Pixel: image tool on'),
-            ('puzzle', 'Unique skills', 'How it does the job well', 'its own SKILL.md set', 'video-producer: hyperframes'),
+            ('puzzle', 'Unique skills', 'How it does the job well', 'its own SKILL.md set', 'Sam: short-video-script'),
             ('brain', 'Model', 'How it thinks', 'big or small, any provider', 'Rafi: a careful model'),
-            ('file', 'Instructions', 'Who it is and its rules', 'SOUL.md + AGENTS.md', 'reviewer: never approves for you'),
-            ('layers', 'Context window', 'What it is holding in mind', 'its own memory and session', 'each bot keeps its own chat and memory')]
+            ('file', 'Instructions', 'Who it is and its rules', 'soul.md + system prompt', 'Remy: never approves for you'),
+            ('layers', 'Context window', 'What it is holding in mind', 'its own memory and session', 'each agent keeps its own memory')]
     for i, (ic, t, q, how, eg) in enumerate(five):
         x = .6 + i * 2.46; dark = i % 2 == 1
         card(s, x, 2.4, 2.3, 4.0, fill=CHAR if dark else WHITE)
@@ -384,21 +384,21 @@ def multi_intro(D):
         text(s, x + .15, 4.55, 2.0, .75, how, 12, SOFT if dark else MUTED, align='c', minpt=9)
         text(s, x + .15, 5.35, 2.0, .9, eg, 11, LIGHT if dark else INK, align='c', minpt=8.5)
     tip(D, s, 'Hire one by hand (Bots tab → New Agent), or ask Mia to hire a whole team from one prompt, as you will in Activities 4 and 5.', y=6.55)
-    tag(D, 'ARCH', HP)
+    tag(D, 'ARCH', 'Course design; LahLah OPC agent editor')
 
 def each_can(D):
     s = D.new(dark=True); header(D, s, 'Topic 3 · How agents talk', 'Each Agent Can…',
-                                 'That is why a team beats one big agent: every member is set up differently. In Hermes, each bot is one member.')
+                                 'That is why a team beats one big agent: every member is set up differently. In LahLah OPC, each agent on the org chart is one member.')
     for i, (ic, t, kk) in enumerate([('tool', 'have different tools', 'Pixel has the image tool; Rafi has web search.'),
                                      ('brain', 'access different knowledge', 'Farah knows the pop-up dates; Lin knows the founder story.'),
                                      ('lock', 'operate under different permissions', 'reviewer can read but not render; nobody can post — only you approve.'),
-                                     ('users', 'perform distinct roles', 'each SOUL.md says what the role owns and must never do.')]):
+                                     ('users', 'perform distinct roles', 'each soul and system prompt say what the role owns and must never do.')]):
         x = .6 + i * 3.08
         card(s, x, 2.5, 2.9, 3.85, fill=K.PANEL, shadow=False)
         icon(s, ic, x + .95, 2.8, 1.0)
         text(s, x + .2, 4.0, 2.5, .8, t, 17, WHITE, bold=True, font=SERIF, align='c', minpt=12)
         text(s, x + .25, 4.9, 2.4, 1.35, 'At Kopi Kaki: ' + kk, 12, SOFT, align='c', minpt=9)
-    tag(D, 'CONCEPT', 'Trainer slide (v3.3 hand edit) recreated; Hermes profiles docs')
+    tag(D, 'CONCEPT', 'Trainer slide (v3.3 hand edit) recreated')
 
 def handoff(D):
     s = D.new(dark=True); header(D, s, 'Topic 3 · How agents talk', '“My order arrived damaged. I need a replacement.”',
@@ -446,18 +446,18 @@ def hub_spoke(D):
         text(s, 10.85, y + .06, 1.8, .5, job, 11.5, SOFT, anchor='m', minpt=9)
     icon(s, 'user', hx, hy, hd)
     text(s, hx - .45, hy + hd + .1, hd + .9, .3, 'Coordinator (hub)', 13, WHITE, bold=True, font=SERIF, align='c', autofit=False)
-    text(s, hx - .45, hy + hd + .42, hd + .9, .3, 'Activity 4: you', 11, ACC, bold=True, align='c', autofit=False)
-    tip(D, s, 'Activity 5 has the same shape: Mia is the hub; the researcher, scriptwriter, voice-over, producer and reviewer are the spokes.', y=6.5, label='SAME SHAPE')
-    tag(D, 'CONCEPT', 'Redrawn from trainer-supplied screenshots (v3.5); ' + HK)
+    text(s, hx - .45, hy + hd + .42, hd + .9, .3, 'Activity 4: Sasha', 11, ACC, bold=True, align='c', autofit=False)
+    tip(D, s, 'Activity 5 has the same shape: Paco leads and makes the video; Vik researches, Sam scripts, Vera captions and Remy reviews. In the simulator, Mia plays the hub.', y=6.5, label='SAME SHAPE')
+    tag(D, 'CONCEPT', 'Redrawn from trainer-supplied screenshots (v3.5)')
 
 def comm_flow(D):
     s = D.new(dark=True); header(D, s, 'Topic 3 · How agents work together', 'Out to the Spokes, Back to the Hub',
                                  'Every request makes the same five-step round trip. Here it is with your Activity 5 video team.')
     steps = [('chat', 'Request in', 'Your request reaches the coordinator.', '“Make a 20-second launch video for the Gula Melaka Cold Brew.”'),
-             ('layers', 'Split', 'The coordinator breaks it into tasks.', 'Mia creates seven cards on the kopi-video board.'),
-             ('send', 'Fan out', 'Each task goes to a specialist.', 'Researcher, scriptwriter, voice-over, producer, reviewer.'),
-             ('file', 'Results back', 'Each specialist returns its output.', 'research.md, script.md, narration, MP4, review notes.'),
-             ('check', 'One answer', 'The coordinator answers you once.', 'Mia reports; nothing ships until you approve the exact video.')]
+             ('layers', 'Split', 'The coordinator breaks it into tasks.', 'Paco puts the cards on the video team’s Kanban board.'),
+             ('send', 'Fan out', 'Each task goes to a specialist.', 'Vik researches, Sam scripts, Vera captions, Remy reviews.'),
+             ('file', 'Results back', 'Each specialist returns its output.', 'research.md, script.md, launch.mp4, review.md.'),
+             ('check', 'One answer', 'The coordinator answers you once.', 'Paco reports; nothing ships until you approve the exact video.')]
     w, gap = 2.3, .15
     for lab, i0, i1, col in [('OUT TO THE SPOKES  →', 0, 2, ACC), ('←  BACK TO THE HUB', 3, 4, TEAL)]:
         x0 = .6 + i0 * (w + gap); x1 = .6 + i1 * (w + gap) + w
@@ -472,7 +472,7 @@ def comm_flow(D):
         card(s, x, 5.0, w, 1.45, fill=K.PANEL, shadow=False)
         text(s, x + .15, 5.1, w - .3, .25, 'ACTIVITY 5', 9.5, ACC if i < 3 else TEAL, bold=True, autofit=False)
         text(s, x + .15, 5.36, w - .3, 1.0, ex, 11.5, LIGHT, minpt=9)
-    tag(D, 'CONCEPT', 'Redrawn from trainer-supplied screenshot (v3.5); ' + HK)
+    tag(D, 'CONCEPT', 'Redrawn from trainer-supplied screenshot (v3.5)')
 
 def decomposition(D):
     s = D.new(dark=True); header(D, s, 'Topic 3 · Task decomposition', 'Break the Goal Before You Hand It Out',
@@ -507,9 +507,9 @@ def framework(D):
     from pptx.enum.shapes import MSO_SHAPE as _S
     steps = [(ACC, 'user', 'Understand the primary objective', 'What is the user actually asking for?', 'A 20-second cold brew launch video you can post on 1 Feb.'),
              (TEAL, 'search', 'Identify independent subtasks', 'Which parts can be separated cleanly?', 'Research, script, voice-over, render and review.'),
-             (PLUM, 'users', 'Assign specialisation', 'Which subagent suits each task best?', 'Researcher, scriptwriter, voice-over, producer, reviewer.'),
+             (PLUM, 'users', 'Assign specialisation', 'Which subagent suits each task best?', 'Vik researches, Sam scripts, Vera captions, Remy reviews.'),
              (OLIVE, 'file', 'Define expected outputs', 'What should each subagent return?', 'research.md · script.md · narration · MP4 · review notes.'),
-             (ACC_D, 'clipboard', 'Plan aggregation', 'How will the coordinator combine the results?', 'Mia follows the board; your two HUMAN cards close each stage.')]
+             (ACC_D, 'clipboard', 'Plan aggregation', 'How will the coordinator combine the results?', 'Paco collects the parts; your two approvals close each stage.')]
     w = 2.36
     for i, (col, ic, t, q, kk) in enumerate(steps):
         x = .6 + i * (w + .07)
@@ -525,25 +525,25 @@ def framework(D):
 
 def subagents(D):
     s = D.new(dark=True); header(D, s, 'Topic 3 · Subagents', 'Subagents Are Hired for One Job, Then Released',
-                                 'A coordinator spawns a subagent through a task tool. In Hermes that tool is delegate_task.')
-    nodes = [('robot', 'Coordinator', 'Mia writes the goal and every fact the helper needs.'),
-             ('tool', 'Task tool · delegate_task', 'Starts the helper with that goal and context: up to 10 at once by default.'),
-             ('user', 'Subagent', 'Starts with a blank conversation and Mia’s tools; returns only a summary.')]
+                                 'A coordinator hands a part of the job to another agent. In a LahLah OPC group chat you watch it happen, bubble by bubble.')
+    nodes = [('robot', 'Coordinator', 'The lead writes the goal and every fact the helper needs.'),
+             ('tool', 'Hand-off', 'Starts the helper with that goal and context, in a conversation of its own.'),
+             ('user', 'Subagent', 'Knows only what the lead wrote; its result goes back to the lead.')]
     for i, (ic, t, d) in enumerate(nodes):
         cx = 2.4 + i * 4.27
         icon(s, ic, cx - .6, 2.35, 1.2, fill=ACC if i != 1 else TEAL)
         if i < 2: line(s, cx + .8, 2.95, cx + 4.27 - .8, 2.95, LIGHT, 2.5, arrow=True)
         text(s, cx - 1.9, 3.65, 3.8, .38, t, 16, WHITE, bold=True, font=SERIF, align='c', autofit=False)
         text(s, cx - 1.8, 4.05, 3.6, .62, d, 12, SOFT, align='c', minpt=9.5)
-    text(s, .6, 4.72, 12.1, .32, 'Subagents are spawned on demand. Your named bots are hired once.', 13, LIGHT, italic=True, align='c', autofit=False)
-    for i, (col, lab, t, d) in enumerate([(TEAL, 'SUBAGENT', 'Spawned for one job', 'Blank memory · Mia’s tools · reports a summary · gone when the job ends.'),
-                                          (ACC, 'NAMED BOT', 'Rafi, Lin, the video team', 'Hired once · keeps its role, memory and chat · you @mention it again tomorrow.')]):
+    text(s, .6, 4.72, 12.1, .32, 'Subagents are started for one job. Your named agents stay on the org chart.', 13, LIGHT, italic=True, align='c', autofit=False)
+    for i, (col, lab, t, d) in enumerate([(TEAL, 'SUBAGENT', 'Started for one job', 'Knows only the brief · reports its result · gone when the job ends.'),
+                                          (ACC, 'NAMED AGENT', 'Rafi, Lin, the social team', 'On the org chart · keeps its soul, memory and skills · there again tomorrow.')]):
         x = .6 + i * 6.15
         card(s, x, 5.2, 5.95, 1.25, fill=K.PANEL, shadow=False); box(s, x, 5.2, .09, 1.25, fill=col)
         text(s, x + .3, 5.3, 1.6, .28, lab, 10.5, col, bold=True, autofit=False)
         text(s, x + 1.9, 5.27, 3.9, .34, t, 14, WHITE, bold=True, font=SERIF, minpt=11)
         text(s, x + .3, 5.7, 5.5, .65, d, 12, SOFT, minpt=9.5)
-    tag(D, 'ARCH', HD + ' ; redrawn from trainer-supplied screenshot (v3.5)')
+    tag(D, 'ARCH', 'Redrawn from trainer-supplied screenshot (v3.5); LahLah OPC group chat, spec section 60')
 
 
 def _numbered(*a, **k):

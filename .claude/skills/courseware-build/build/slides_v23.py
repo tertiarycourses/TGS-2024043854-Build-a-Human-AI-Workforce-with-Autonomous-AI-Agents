@@ -143,7 +143,7 @@ WISPR='https://wisprflow.ai/'
 def wispr(D,kick):
  """Activity 1B: speak to agents with Wispr Flow instead of typing (facts from wisprflow.ai, 30 Oct 2026)."""
  s=D.new();header(D,s,kick,'Activity 1B · Talk to Your Agents. Stop Typing to Them.',
-  'Wispr Flow turns your voice into clean text in any app, so every prompt to Muse, Mia or Hermes can be spoken.')
+  'Wispr Flow turns your voice into clean text in any app, so every prompt to Muse or to Mia in LahLah OPC can be spoken.')
  top,bot=2.2,5.9
  card(s,.6,top,3.35,bot-top,fill=CHAR)
  text(s,.85,top+.1,2.9,1.2,'4×',72,ACC,bold=True,font=SERIF,autofit=False)
@@ -162,7 +162,7 @@ def wispr(D,kick):
  rx,rw=9.2,3.5
  for i,(ti,de) in enumerate([('Get Flow','Download from wisprflow.ai and sign up; the free plan needs no card.'),
    ('Allow the mic','Grant microphone and accessibility access when asked.'),
-   ('Hold, speak, release','Hold your Flow shortcut, say the prompt, let go. The text lands in Muse, ChatGPT or Hermes.')]):
+   ('Hold, speak, release','Hold your Flow shortcut, say the prompt, let go. The text lands in Muse, ChatGPT or LahLah OPC.')]):
   yy=top+i*1.24;circle(s,rx,yy+.04,.46,ACC)
   text(s,rx,yy+.04,.46,.46,str(i+1),15,WHITE,bold=True,font=SERIF,align='c',anchor='m',autofit=False)
   text(s,rx+.6,yy-.02,rw-.6,.34,ti,14.5,INK,bold=True,font=SERIF,autofit=False)
@@ -286,7 +286,7 @@ def topic1(D,C,mark,acts=None):
  scenario(D,1,'One Human, One AI Agent','Your own chief of staff that never clocks off',
   'One person, one always-on agent. It works through your inbox and calendar overnight and has a brief, a clash and a draft waiting before you wake up.',
   [('sparkles','Always-on personal assistants','Meta Muse, OpenAI Dots, Claude Duet, Gemini Spark, Grok Bot and Manus Cue: meet all six on the next slides.'),
-   ('phone','A morning brief on your phone','Your Hermes agent reads Gmail and sends an 8:00 inbox summary to Telegram before you open your laptop (Topic 2 setup lab).'),
+   ('phone','Your chief of staff on your phone','Mia, your agent in LahLah OPC, answers you on Telegram wherever you are (Topic 2 setup lab).'),
    ('calendar','A guard on your calendar','It spots the double-booking before you say yes, like the weekend clash in the real chat on the right.')],
   'pattern1.jpg','p1-assistant-chat.png','Real example · names blurred',use='Personal assistant',
   tipt='Let it read your inbox and calendar, but keep the Send button: it drafts, you commit.')
@@ -304,8 +304,8 @@ def topic1(D,C,mark,acts=None):
  mark('sc3')
  scenario(D,3,'One Human, Multiple AI Agents','One founder, a whole AI staff',
   'You are the only human on the payroll. Specialist agents do the jobs a startup would hire for, in parallel, while you approve the hand-offs. In a moment you open a company like this yourself.',
-  [('users','A launch team in one group chat','Five named Hermes bots research and write the LinkedIn, Facebook and Instagram posts: Kopi Kaki in Activity 4.'),
-   ('kanban','A video studio on a Kanban board','Five Hermes agents take your Day 2 video from research to script, voice-over, render and review.'),
+  [('users','A launch team in one group chat','Six LahLah OPC agents research and write the LinkedIn, Facebook and Instagram posts: Kopi Kaki in Activity 4.'),
+   ('kanban','A video studio in one team chat','Five LahLah OPC agents take your Day 2 video from research to script, render and review.'),
    ('film','A YouTube channel with no staff','Six Hermes profiles run a channel from research to upload, shown on the right.')],
   'pattern3.jpg','p3-hermes-profiles.png','Real example · Hermes profiles',use='One-person company',
   tipt='One-person does not mean no oversight: you are the Board, and every spend and every post waits for your yes.')
@@ -476,13 +476,13 @@ def big_six_compare(D):
 def agent_components(D,kick):
  """What makes an AI agent (moved from Topic 1 to open Topic 2 in v3.6, trainer order)."""
  hub(D,kick,'What Makes an AI Agent: a Model Inside a Working System','AI agent',[
- ('brain','Model','Reasons and proposes the next action.'),('tool','Tools','Read, calculate, browse, render.'),('book','Skills','Reusable procedures and checks.'),('memory','Memory','Approved persistent facts.'),('folder','Knowledge base','Curated evidence and versions.'),('file','Instructions','Goal, policy and output contract.'),('shield','Runtime controls','Loop, permissions, limits and logs.')],foot='A more capable model cannot compensate for missing access, poor sources or an unverified action.');tag(D,'ARCH',HERMES)
+ ('brain','Model','Reasons and proposes the next action.'),('tool','Tools','Read, calculate, browse, render.'),('book','Skills','Reusable procedures and checks.'),('memory','Memory','Approved persistent facts.'),('folder','Knowledge base','Curated evidence and versions.'),('file','Instructions','Goal, policy and output contract.'),('shield','Runtime controls','Loop, permissions, limits and logs.')],foot='A more capable model cannot compensate for missing access, poor sources or an unverified action.');tag(D,'ARCH','Course design; LahLah OPC 4.26.0 member editor')
 
 def tools_vs_skills(D,kick):
  """The difference between tools and skills (moved from Topic 1 to Topic 2 · Tools and skills in v3.6)."""
  compare(D,kick,'Tools Execute. Skills Explain How.',
- ('Tool · the hands','tool',['Gmail: the connector reads and sends through Google’s real API.','Web design: the file tool writes index.html.','PPTX: python-pptx writes editable slides.']),
- ('Skill · the know-how','book',['Gmail: kopi-email-brief says what to read and how to brief you.','Web design: web-design-guidelines checks layout and accessibility.','PPTX: kopi-pitch-deck sets the story order and the checks.']),tipt='Installing a skill creates neither the executable nor Google permission. Verify all three separately.');tag(D,'ARCH',HERMES)
+ ('Tool · the hands','tool',['Website: the file tool writes index.html into your folder.','Deck: the slides tool writes an editable .pptx.','Video: the video tool renders a silent MP4.']),
+ ('Skill · the know-how','book',['Website: frontend-design sets layout, type and colour.','Deck: kopi-pitch-deck sets the story order and the checks.','Video: short-video-script sets the hook and seven words a scene.']),tipt='Adding a skill gives the agent neither the tool nor the permission. Check all three.');tag(D,'ARCH','LahLah OPC 4.26.0; https://skills.sh')
 
 def pp1_evidence(D,kick):
  """PP Task 1 evidence, shown inside Lab 1."""
@@ -507,4 +507,4 @@ def office_extra(D):
  ('Total Time Includes Setup and Human Review',[('clock','Setup','Installation, consent and source preparation.'),('robot','Run','Agent work and deterministic tool execution.'),('eyecheck','Review','Source checks, render inspection and corrections.'),('chart','Compare','Use total time per accepted artifact, not model speed alone.')]),
  ('Office Failures Should Stay Visible',[('alert','Missing service','Mark Calendar unavailable rather than empty.'),('chart','Mismatch','Stop when aggregates disagree with source rows.'),('file','Bad output','Open PPT/MP4; completion text is insufficient.'),('hand','Human decision','Repair or record incomplete; never manufacture evidence.')]),
  ('Create a Reusable Skill from a Real Correction',[('eyecheck','Observe','Find an actual calculation or layout defect.'),('book','Improve','Add a specific check to the reviewed skill.'),('loop','Repeat','Run a new bounded task from source.'),('check','Evaluate','Compare defect rate, review time and accepted output.')])]
- return {t:(lambda k,t=t,items=items:proof(D,k,t,items,HERMES)) for t,items in units}
+ return {t:(lambda k,t=t,items=items:proof(D,k,t,items,'Course design; LahLah OPC 4.26.0')) for t,items in units}

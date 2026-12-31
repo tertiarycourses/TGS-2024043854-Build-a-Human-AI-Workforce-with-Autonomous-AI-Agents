@@ -1,46 +1,33 @@
-LAB 5 — Activity 5 — Your Video Team on a Kanban Board
+LAB 5 — Activity 5 — Your Video Team Makes the Launch Video
 Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
 ========================================================================
 
-[1] PROMPT — Install the video skill — by asking (8 min)  (paste into: Hermes Desktop — Mia, folder Desktop/kopi-kaki)
+[1] PROMPT — 2 · Research and script (14 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, with the kopi-kaki folder attached)
 ------------------------------------------------------------------------
-Install the official hyperframes skill from the Hermes skills hub. Read its SKILL.md first and tell me what it needs. Then check that this laptop has what it needs (Node.js 22 or newer, FFmpeg, a browser) and run its health check. If anything is missing, tell me exactly what to ask the trainer to install. Do not change system settings.
+Paco, we make the 20-second launch video today. First, Vik researches: outputs/video/research.md as a table with claim, source file and exact quote, from campaign-brief.md, product-catalogue.csv, brand-guide.md and customer-reviews.csv in the attached folder. Anything without a source is marked UNVERIFIED and may not be used. Then Sam writes outputs/video/script.md from that table only: four scenes of five seconds, each with on-screen text of at most seven words and a caption line. End card: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Stop there and show me the script. Do not make the video yet.
 
-[2] PROMPT — One prompt: hire the video team and build its Kanban board (10 min)  (paste into: Hermes Desktop — Mia, folder Desktop/kopi-kaki)
+[2] PROMPT — 3 · Check the research: grounding (6 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
 ------------------------------------------------------------------------
-Build my video production team and its Kanban board. Workspace: Desktop/kopi-kaki.
-1. Create these five agents (Hermes profiles) by cloning your settings, each with its role file as SOUL.md and the description shown:
-- video-researcher: Extracts the facts the video may use: claim | source file | exact quote (role file souls/video-researcher.SOUL.md)
-- scriptwriter: Turns research.md into a 20-second, 4-scene script, then waits for the founder (role file souls/scriptwriter.SOUL.md)
-- voice-over: Records the narration from the APPROVED script with Hermes text-to-speech (role file souls/voice-over.SOUL.md)
-- video-producer: Renders the APPROVED script into a 1080x1920 MP4 with HyperFrames (role file souls/video-producer.SOUL.md)
-- video-reviewer: Independently checks the video against the QA checklist and sends the founder a review link (role file souls/video-reviewer.SOUL.md)
-2. Create a Kanban board for tenant kopi-video with these cards:
-   1 Research the launch video · video-researcher · body tasks/v1-research.md
-   2 Write the 20-second script · scriptwriter · parent 1 · body tasks/v2-script.md
-   3 HUMAN: approve the script · unassigned · parent 2 · only I complete it
-   4 Record the voice-over · voice-over · parent 3 · body tasks/v3-voice.md
-   5 Render the video · video-producer · parents 3 and 4 · skill hyperframes · body tasks/v4-produce.md
-   6 Review and send me the link · video-reviewer · parent 5 · body tasks/v5-review.md
-   7 HUMAN: approve the exact video · unassigned · parent 6 · only I complete it
-3. Show me the agents and the cards (ID, assignee, parents) as two tables. Never publish or post the video anywhere.
+Vik, pick two claims from outputs/video/research.md. For each, show me the exact line in the source file that supports it.
 
-[3] PROMPT — Check the research — grounding (5 min)  (paste into: Hermes Desktop — Mia)
+[3] PROMPT — 5 · Paco makes the video (20 min, mostly the laptop working)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
 ------------------------------------------------------------------------
-Open outputs/video/research.md for me and pick two claims. For each, show me the exact line in the source file that supports it.
+I have read outputs/video/script.md and I APPROVE it as written. Paco, make the video with the video tool: 1080 by 1920 pixels, four scenes of five seconds, saved as outputs/video/launch.mp4.
+Each scene is one page in Kopi Kaki colours: large on-screen text from the script, the caption line below it, and a drawing in CSS or SVG (the drip, the gula melaka swirl, the glass over ice). Use assets/kopi-kaki-logo.png on the end card. No people, no other brands, no health claim. The video has no sound, so every word must be readable on screen.
+Then open the video for me and tell me its size, its length and what each scene shows.
 
-[4] PROMPT — Approve the script — your first gate (5 min)  (paste into: Hermes Desktop — Mia)
+[4] PROMPT — 7 · An independent review (12 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
 ------------------------------------------------------------------------
-I have read outputs/video/script.md and APPROVE it as written. Record my approval with today's date in outputs/video/approvals.md, then complete the 'HUMAN: approve the script' card on the kopi-video board for me.
+Remy, you did not make this video, so you review it. Read outputs/video/script.md, outputs/video/research.md and video-qa-checklist.md, and ask Paco for the exact pages he used for the four scenes. Check V1 to V9 one by one. Write outputs/video/review.md: PASS or FAIL for each check with what you looked at, and one line at the top: READY FOR THE CEO or SEND BACK. You never approve for me.
 
-[5] PROMPT — Production and voice-over (35 min, mostly the team rendering)  (paste into: Hermes Desktop — Mia)
+[5] PROMPT — 8 · One change, and a second look (15 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
 ------------------------------------------------------------------------
-Check outputs/video/final.mp4 for me: does it exist, what are its width, height and duration, and does it have an audio track? Answer in one line per check.
+Paco, one change: on the end card, make the price and the date twice as large and put the logo above them. Make the video again under the same name and open it. Remy, check the end card again and update outputs/video/review.md.
 
-[6] PROMPT — Approve the exact video — your final gate (10 min)  (paste into: Hermes Desktop — Mia)
+[6] PROMPT — 9 · Your final gate: approve the exact video (8 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
 ------------------------------------------------------------------------
-I watched http://localhost:8765/final.mp4 to the end. Check that its SHA-256 matches review.md. If it matches, record 'APPROVE <sha256>' with today's date in outputs/video/approvals.md and complete the 'HUMAN: approve the exact video' card for me. Do not post or publish the video anywhere.
+I watched outputs/video/launch.mp4 to the end and I APPROVE this version. Paco, write outputs/video/approvals.md: the file's name and size, today's date, my decision and Remy's verdict. Nobody posts it.
 
-[7] PROMPT — Reflect: what did the team buy you? (5 min)  (paste into: Hermes Desktop — Mia)
+[7] PROMPT — 11 · Reflect: what did the team buy you? (10 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
 ------------------------------------------------------------------------
-Summarise the kopi-video run: total time, number of runs per card, what the reviewer caught, my revisions and an estimated model cost. Compare with an agency quote of SGD 3,000 and two weeks. What would you change in one role file to cut my review time next week?
+Paco, sum up the video run: how long it took, how many times the video was made, what Remy caught and what I changed. Compare it with an agency quote of SGD 3,000 and two weeks. Which one line in a team member's instructions would cut my review time next week?

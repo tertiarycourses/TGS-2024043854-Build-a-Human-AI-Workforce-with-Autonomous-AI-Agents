@@ -248,5 +248,5 @@ export default {
   renderSummary: ctx => `<p>${["lin", "farah", "ivy"].map(i => `<b>${esc(ctx.outputs[i]?.headline || "")}</b>`).join("<br>")}</p>`,
   doneLine: (id, o) => ({ rafi: `found ${o.angles?.length || 3} angles and ${o.claims?.length || 4} claims to verify`, lin: `LinkedIn post ready (${String(o.post || "").split(/\s+/).length} words)`, farah: `Facebook post ready (${String(o.post || "").split(/\s+/).length} words)`, ivy: `Instagram caption ready with ${o.hashtags?.length || 0} hashtags`, pixel: `${o.images?.length || 3} visuals rendered` }[id]),
   finalMessage: ctx => `All done. Three posts and three matching visuals are ready on the stage. Before you approve, check Rafi's <b>${ctx.outputs.rafi?.claims?.length || 4} claims to verify</b>: nothing is posted until you say so.`,
-  approvedMessage: () => `Approved and queued. In real life this is where the posts go to the scheduler (Activity 6 crons). The team is back on standby. 🎉`,
+  approvedMessage: () => `Approved and queued. In real life this is where the posts go to the scheduler (the Activity 6 scheduled job). The team is back on standby. 🎉`,
 };

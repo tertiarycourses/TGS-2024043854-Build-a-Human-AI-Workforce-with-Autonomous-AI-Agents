@@ -1,5 +1,16 @@
 # Courseware change history
 
+## v4.0 — 31 December 2026
+
+- **The whole course runs on LahLah OPC** (owner request). Topics 2 and 3 no longer use Hermes Agent: slides, Lesson Plan, Learner Guide, labs, the prompts page and the sources page are rewritten for LahLah OPC 4.26.0.
+- **Topic 2: one agent, set up part by part.** Name, role and avatar; model by API key, Claude subscription or OpenAI subscription; soul.md; system prompt; tools; skills from the library, from skills.sh or from a folder; knowledge base; the agent's own memory with Export and Import memory.md…; the shared Company Memory; learning from its work; a Telegram channel; chat with an attached folder.
+- **Activity 2 (website)**: Mia asks to add the frontend-design skill from skills.sh, the learner says yes, and she builds the site and opens it in the browser. **Activity 3 (pitch deck)**: the slides tool and the kopi-pitch-deck skill make an editable .pptx that opens from the chat.
+- **Activity 4 (social media)**: the learner forms Kopi Social Team, a group chat of six agents; the team writes three posts and Pixel draws the Instagram picture. **Activity 5 (video)**: the Video production team makes a 20-second launch video (no sound) and an agent that did not make it reviews it. **Activity 6**: a scheduled job drafts next week's posts.
+- **Sample outputs in the labs**: `labs/lab02…/outputs/website`, `lab03…/outputs/deck`, `lab04…/outputs/social`, `lab05…/outputs/video`, each made by LahLah OPC agents in a real run of the lab prompts.
+- **Assessment** (owner request): PP paper v11 and key v12 ask for two screenshots in Task 2 (website and PPT) and two in Task 3 (social media post and video), made with LahLah OPC. WA paper v9 and key v11 name LahLah OPC and scheduled jobs; slide references renumbered. Analysis questions and suggested analyses are unchanged. FG and AP v24.
+- Lab folders: `setup02-hermes-first-ai-employee` is now `setup02-lahlah-opc-first-ai-employee`; `lab06-content-crons` is now `lab06-scheduled-content-jobs`.
+- LU hours unchanged.
+
 ## v3.16 — 30 December 2026
 
 - **Scenario 1: a Kopi Kaki New Year 2027 short.** Meta Muse films 15 seconds in four scenes with a Kopi Kaki end card. New prompts connect Gmail and send the film; nothing goes out before the learner types SEND (20 min).

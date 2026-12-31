@@ -1,40 +1,41 @@
-# Lab 3 — Activity 3 — One Agent Builds the Kopi Kaki Pitch Deck with a PPT Tool and Skill
+# Lab 3 — Activity 3 — One Agent Builds the Kopi Kaki Pitch Deck with the Slides Tool and a Skill
 
-**Day 1 · Topic 2 · 45 min · Single agent + PPT tool and skill · LO2**
+**Day 1 · Topic 2 · 45 min · Single agent + slides tool + skill · LO2**
 
-> On Friday you pitch the bank for a SGD 50,000 loan. Mia turns your brief, reviews and competitors into a professional, editable deck — with a real chart.
+> On Friday you ask the bank for SGD 50,000. Mia turns your brief, 60 tasting reviews and six competitors into a deck you can open and edit in PowerPoint.
 
 ## Goal
-Use a presentation tool and a reviewed skill with one agent to produce a professional, editable deck; verify its facts and design before you accept it (LO2; PP Task 2).
+Give one agent a presentation skill and the slides tool, produce an editable deck, and verify its facts and layout before you accept it (LO2; PP Task 2).
 
 ## The business scenario
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. To open the flagship you need working capital, so you are pitching a bank relationship manager on Friday. You give Mia the campaign brief, the 60 tasting reviews from the pop-ups and the competitor list, plus a PPT tool and a presentation skill. She builds the deck; you check every number and approve it.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The bank's relationship manager gives you twenty minutes on Friday. You need a deck that states the case, and every number in it must be one you can point to.
 
 ## You will deliver
-- outputs/deck/kopi-kaki-pitch.pptx — 8–10 editable slides with one native chart
-- outputs/deck/kopi-kaki-pitch.pdf — PDF copy, if LibreOffice is installed
-- outputs/deck/qa-report.md — facts checked against the source files, fixes made
-- PP Task 2 evidence: ONE screenshot of Hermes Desktop showing the PPT run and the deck
+- The kopi-pitch-deck skill imported and switched on for Mia
+- outputs/deck/kopi-kaki-pitch.pptx: 8 to 10 editable slides with speaker notes
+- A list of every number in the deck and its source file, checked by you
+- PP Task 2, screenshot B: your deck open in PowerPoint or your slide app
 
 ## Who does what
-- **Agents:** 1 Hermes agent (Mia) with the PPT tool and presentation skill
-- **You (the human):** Set the story, check every figure, approve the final deck
+- **Agents:** Mia, alone, with the slides tool and one skill
+- **You (the human):** Give the ask, check three numbers, approve one revision
 
 ## Before you start
-- Topic 2 setup and Activity 2 done (Mia's .office-venv toolbox exists)
-- This lab's data/ dragged into Desktop/kopi-kaki
-- Optional: LibreOffice, so Mia can save a PDF copy of the deck
+- Activity 2 done, with the kopi-kaki folder on your Desktop
+- Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
+- PowerPoint, Keynote, LibreOffice Impress or Google Slides to open the .pptx
+- Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
 
 ## Concepts in action
-- Tool = does the work (python-pptx writes the file); skill = how to do it well (structure, design rules)
-- A deck is a decision story: problem → product → proof → plan → ask
-- Content errors and layout errors are different defects: check both
+- The slides tool writes a real .pptx on your computer: text boxes and pictures you can edit, 1 to 40 slides
+- The skill is the house style: which story, how many bullets, where the source goes
+- Content error: a wrong or unsourced number. Layout error: clipped or unreadable text. Check both
 
 ## Lab files (`data/`)
 
 | File | What it is |
 |---|---|
-| [`AGENTS.md`](data/AGENTS.md) | Company rulebook: attach this folder with + → Folder… and tell Mia to follow it |
+| [`AGENTS.md`](data/AGENTS.md) | Company rulebook: attach this folder with + → Folder… and ask the agent to read it first |
 | [`brand-guide.md`](data/brand-guide.md) | Brand voice, colours, platform formats |
 | [`campaign-brief.md`](data/campaign-brief.md) | Gula Melaka Cold Brew campaign brief (offer, KPIs, timeline) |
 | [`compliance-rules.md`](data/compliance-rules.md) | C1–C10 brand-safety and escalation rules |
@@ -44,7 +45,7 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 | [`assets/brand-palette.png`](data/assets/brand-palette.png) | Brand image asset |
 | [`assets/cold-brew-product-card.png`](data/assets/cold-brew-product-card.png) | Brand image asset |
 | [`assets/kopi-kaki-logo.png`](data/assets/kopi-kaki-logo.png) | Brand image asset |
-| [`skills/kopi-pitch-deck/SKILL.md`](data/skills/kopi-pitch-deck/SKILL.md) | Agent skill (SKILL.md) |
+| [`skills/kopi-pitch-deck/SKILL.md`](data/skills/kopi-pitch-deck/SKILL.md) | A skill folder: Plugins → Skills → Import a skill folder… |
 
 _All company data in this lab (Kopi Kaki Co., people, reviews, comments, metrics, competitors) is fictional and generated for training._
 
@@ -52,70 +53,74 @@ Copy-ready prompts: [`COPY-PROMPTS.txt`](COPY-PROMPTS.txt) or the course [Lab Pr
 
 ## Steps
 
-### 1. Ask Mia to install the deck skill (3 min)
-In Finder (Mac) or File Explorer (Windows), open this lab's data folder from the unzipped course files, select everything, and drag it into your Desktop/kopi-kaki folder. If asked about files that already exist, choose Skip (do not replace). Then in Hermes Desktop click + (left of Ask anything) → Folder… and choose Desktop/kopi-kaki: Mia now has this lab's files and AGENTS.md. Start the session with: 'Read AGENTS.md in the attached folder and follow it for this session.' The tool writes the file (python-pptx); the skill says how to build a good deck. You install the skill by asking — no command line.
+### 1 · Give Mia the deck skill (4 min)
+Open Plugins → Skills → Import a skill folder… and choose skills/kopi-pitch-deck in your kopi-kaki folder. Open the skill and read its seven lines. Then switch on kopi-pitch-deck in Mia's editor → Skills and press Save.
 
-**Prompt** — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
+✓ **Expected:** Mia's editor shows kopi-pitch-deck switched on.
 
-```text
-install the kopi pitch deck skill from skills/kopi-pitch-deck in this folder. Read its SKILL.md first and tell me in two lines what it makes you do. Then confirm it is available, and check that python-pptx works in .office-venv.
-```
+### 2 · Brief the deck (16 min)
+Open AI assistant at the top right. Press the round + at the bottom left of the message box, choose Folder…, and pick your Desktop/kopi-kaki folder. A chip with the folder's name appears above the box: Mia can now read that folder and save into it, and nothing else on your computer. This is the run you show for PP Task 2.
 
-✓ **Expected:** 'Installed and verified the kopi-pitch-deck skill … readiness status available' and python-pptx works.
-
-### 2. Optional: compare with a hub PPT skill (3 min)
-Hermes's skills hub also has a general PowerPoint skill. Search 'pptx' in Capabilities → Skills, read it, and install it if you want to compare.
-
-### 3. Brief the deck (18 min)
-Start a New session in your kopi-kaki folder. This is the run you will screenshot for PP Task 2.
-
-**Prompt** — paste into *Hermes Desktop — Mia, folder Desktop/kopi-kaki*:
+**Prompt** — paste into *LahLah OPC → AI assistant → New chat → Mia, with the kopi-kaki folder attached*:
 
 ```text
-Use the kopi-pitch-deck skill and python-pptx (from .office-venv in this folder). Build the Kopi Kaki Co. pitch deck for Friday's meeting with a bank relationship manager.
-- 8-10 slides: title · the problem · Gula Melaka Cold Brew (SGD 6.80, from 1 Feb 2027) · proof from the 60 pop-up tasting reviews (average rating and top themes with review IDs) · market and the 6 competitors · launch plan 15 Jan-14 Feb #ShiokColdBrew · KPIs (2,500 pre-orders, 8% engagement, 40,000 views) · budget SGD 15,000 · the ask (I will fill in the amount).
-- One NATIVE editable chart (ratings distribution or KPI targets), brand colours from brand-guide.md, the logo on the title slide.
-- Speaker notes: the source file for every number.
-Save outputs/deck/kopi-kaki-pitch.pptx. If LibreOffice is installed, also save outputs/deck/kopi-kaki-pitch.pdf and check every page for clipping or overlap. Write outputs/deck/qa-report.md, then open the deck for me.
+Use your kopi-pitch-deck skill and the slides tool. Make the Kopi Kaki Co. pitch deck for Friday's meeting with a bank relationship manager. Read campaign-brief.md, brand-guide.md, product-catalogue.csv, competitors.csv and customer-reviews.csv in the attached folder first.
+- 8 to 10 slides: the problem · Gula Melaka Cold Brew (SGD 6.80, from 1 February 2027) · what 60 tasters said (average rating and the top three themes, with review IDs) · six competitors and our gap · the launch plan, 15 January to 14 February 2027 · targets (2,500 app pre-orders, 8% engagement, 40,000 video views) · the SGD 15,000 budget · the ask.
+- A headline that states the point on every slide, at most five short bullets, and the source file in the speaker notes of every slide that has a number.
+- Put assets/cold-brew-product-card.png on the product slide. Do not invent a figure, an award, a partner or a loan amount.
+Save it as outputs/deck/kopi-kaki-pitch.pptx, then open it for me. List every number in the deck with the file it came from.
 ```
 
-✓ **Expected:** kopi-kaki-pitch.pptx (and the PDF if LibreOffice is installed) and qa-report.md in outputs/deck/.
+✓ **Expected:** A chip kopi-kaki/outputs/deck/kopi-kaki-pitch.pptx under her answer, and the deck open in PowerPoint.
 
-### 4. Check it: content errors and layout errors (8 min)
-Open the deck Mia opened (or double-click it in outputs/deck/). Content error = a wrong or unsourced number. Layout error = clipped, overlapping or unreadable text. Check three numbers against the source files yourself and click the chart to confirm it is editable.
+![Mia saved the deck with the slides tool. The chip opens it in PowerPoint](images/deck-chat.jpg)
+*Mia saved the deck with the slides tool. The chip opens it in PowerPoint*
 
-### 5. One revision, then approve (10 min)
-Ask for a concrete, testable change, then approve the deck.
+### 3 · Open it from the chat (3 min)
+The deck is open in your slide app. If not, press the chip, or type: Open the deck for me. Click into a headline and change a word: it is a real, editable presentation. Undo your change.
 
-**Prompt** — paste into *Hermes Desktop — Mia*:
+✓ **Expected:** 8 to 10 slides, with speaker notes under the slides that carry a number.
+
+### 4 · Check it: content errors and layout errors (8 min)
+Check three numbers against the files in your folder: the price in product-catalogue.csv, the average rating in customer-reviews.csv, the budget in campaign-brief.md. Then page through every slide and look for text that is cut off or too small to read from the back of a room.
+
+✓ **Expected:** You found each of the three numbers in its file, or you found an error to send back.
+
+### 5 · One revision, then approve (10 min)
+The loan amount is yours to give. An agent must not invent it.
+
+**Prompt** — paste into *LahLah OPC → AI assistant → Mia, same chat*:
 
 ```text
-Revise the deck: (1) make slide 2's headline state the problem in one sentence; (2) on the reviews slide show the average rating as one big number with the review count; (3) the ask slide: 'SGD 50,000 working capital for the Tiong Bahru flagship'. Re-check every slide, add the changes to qa-report.md, and summarise what changed.
+Revise the deck: (1) slide 2's headline states the problem in one sentence; (2) the tasters slide leads with the average rating and the number of reviews; (3) the last slide asks for SGD 50,000 of working capital for the Tiong Bahru flagship: I, the founder, give you that figure. Check every number against its source again, save it under the same name and open it.
 ```
 
-✓ **Expected:** Updated PPTX and qa-report.md.
+✓ **Expected:** The deck opens again with the three changes, and the last slide asks for SGD 50,000.
 
-### 6. Capture your PP Task 2 evidence (3 min)
-Take ONE readable screenshot of Hermes Desktop showing your request and the finished deck — for example the chat with the saved .pptx path and the slides open beside it. Hide keys and private data. Keep the .pptx and qa-report.md.
+### 6 · Capture PP Task 2, screenshot B (4 min)
+Take ONE readable screenshot of your deck open in PowerPoint or your slide app, with the slide list in view. Save it as outputs/deck/pp-task2-deck.png. Then open Mia's editor → Its own memory and skills: after a task this long she may have looked back and written something down.
+
+✓ **Expected:** One screenshot of your own deck, saved. Together with screenshot A it is your PP Task 2 evidence.
 
 ## Verification / checkpoint
-- [ ] kopi-pitch-deck skill installed and available
-- [ ] 8-10 editable slides with one native chart
-- [ ] Three numbers checked by you against the source files
-- [ ] No clipped or overlapping text; qa-report.md lists fixes
-- [ ] PP Task 2: ONE Hermes Desktop screenshot showing the PPT run and the deck
+- [ ] outputs/deck/kopi-kaki-pitch.pptx opens and a headline can be edited
+- [ ] Three numbers checked against their files
+- [ ] The ask is SGD 50,000 because you gave that figure
+- [ ] Your screenshot shows your own deck
 
-**Checkpoint:** The .pptx opens and is editable, the chart is a native chart, every number matches the source files, and your PP Task 2 screenshot is saved.
+**Checkpoint:** The .pptx opens and is editable, every number matches its source file, and your screenshot is saved.
 
 ## Troubleshooting
 
 | Symptom | Fix |
 |---|---|
-| No PDF | LibreOffice is not installed. That is fine: open the .pptx and use File → Export → PDF yourself. |
-| Chart is a picture | Ask Mia to use a python-pptx chart (add_chart) so the chart stays editable. |
-| Invented figures | Point Mia at the source files and the skill rule 'never invent figures'; ask for a sourced revision. |
+| A deck needs a title, or Slide 3 has 11 bullets | The slides tool refused the deck and told Mia why. She normally fixes it herself. If not, say: make two slides of it. |
+| PowerPoint is not installed | Open the .pptx in Keynote or LibreOffice, or upload it to Google Slides. |
+| The deck has no chart | The slides tool makes text and pictures, no charts. Ask for the rating as one big number, or add a chart yourself in PowerPoint. |
+| A number has no source | Send it back: Remove every number you cannot point to in a file, and list what you removed. |
+| The answer stops halfway | A weak model ran out of steps. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. |
 
 ## Stretch challenge
-Ask Mia to turn the same deck into a one-page investor memo (Word). Which format would the bank manager read first?
+Ask Mia for the same deck with theme dark, as kopi-kaki-pitch-dark.pptx. Which would you show a bank, and which a room of students?
 
 <sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2026 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>
