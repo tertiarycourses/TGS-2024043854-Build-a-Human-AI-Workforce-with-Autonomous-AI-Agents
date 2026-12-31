@@ -21,12 +21,12 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 - **You (the human):** Read the skill before it is added, check every price and date, ask for one revision
 
 ## Before you start
-- Mia set up in the Topic 2 setup, and LahLah OPC 4.26.0 or newer
+- Mia set up in the Topic 2 setup, and LahLah OPC 4.27.0 or newer
 - Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
 - Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
 
 ## Concepts in action
-- A skill from skills.sh is a SKILL.md text in a public GitHub repository. LahLah OPC reads that text only: nothing in the repository is run
+- A skill from skills.sh is a SKILL.md text in a public GitHub repository. LahLah OPC keeps that text and the reference files beside it, and the agent opens them when it needs them. Nothing in the repository is run
 - The agent asks before it adds a skill: you read where it comes from, then press Add skill
 - A saved file is a chip under the answer. Press it, or ask the agent to open it
 

@@ -1,6 +1,6 @@
 # Learner Guide — Build a Human-AI Workforce with Autonomous AI Agents
 
-**TGS-2024043854 · Version 4.0 · 31 December 2026 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
+**TGS-2024043854 · Version 4.1 · 31 December 2026 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
 
 > Markdown mirror of `courseware/LG-Human-AI Workforce with Autonomous AI Agents.docx` — generated from the same source.
 
@@ -27,7 +27,7 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 | Provider | Tertiary Infotech Academy Pte Ltd (UEN: 201200696W) |
 | Course scenario | Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Feb 2027 (#ShiokColdBrew) — all company data is fictional |
 | Course repository | https://github.com/tertiarycourses/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents |
-| Trainer deck | Human-AI Workforce with Autonomous AI Agents-v4.0.pptx (191 slides). Slide numbers refer to this deck. |
+| Trainer deck | Human-AI Workforce with Autonomous AI Agents-v4.1.pptx (191 slides). Slide numbers refer to this deck. |
 
 ### Learning Outcomes
 
@@ -54,7 +54,7 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 ![The Lab Prompts page (prompts/index.html)](courseware/assets/screenshots/prompts-page.png)
 *The Lab Prompts page (prompts/index.html)*
 
-> **Note:** One app for Topics 1 to 3: LahLah OPC, free for Windows and Mac. Download it from the course page on the LMS (Software Download) and install it like any other app; no terminal is needed. Topics 2 and 3 need version 4.26.0 or newer: Company → Settings → About shows yours.
+> **Note:** One app for Topics 1 to 3: LahLah OPC, free for Windows and Mac. Download it from the course page on the LMS (Software Download) and install it like any other app; no terminal is needed. Topics 2 and 3 need version 4.27.0 or newer: Company → Settings → About shows yours.
 Platforms change quickly. If a screen looks different on your version, follow the labels on your screen and tell your trainer.
 
 ## Before You Begin — Official SWDA AI Subscription
@@ -1368,8 +1368,8 @@ A tool does something: it adds a task to the planner, moves a Kanban card, write
 |---|---|---|
 | Website | The file tool writes index.html into your folder; the open tool shows it in your browser | frontend-design from skills.sh: layout, type, colour |
 | Pitch deck | The slides tool writes an editable .pptx of 1 to 40 slides, text and pictures | kopi-pitch-deck: problem, product, proof, plan, ask, brand rules and checks |
-| Social picture | The picture tool draws a page on your laptop and saves a PNG | kopi-brand-voice and the Social posts skill |
-| Launch video | The video tool turns up to 20 scenes into a silent MP4 of 90 seconds at most | short-video-script: hook, one idea per scene, seven words on screen |
+| Social pictures | The picture tool draws a page on your laptop and saves a PNG, one for each post | kopi-brand-voice and the Social posts skill |
+| Launch video | The video tool turns up to 20 scenes into an MP4 of 90 seconds at most, with your computer's voice and music | short-video-script: hook, one idea per scene, seven words on screen |
 
 - The file, slides, picture and video tools work only in a chat with a folder attached (round + → Folder…). The agent can read and write inside that folder and nowhere else, and it asks before it replaces a file it did not write in this chat.
 - Plugins → Skills → Add from library offers 20 ready skills, from Research and Presentations to Proofreading. Import a skill folder… takes one from your computer.
@@ -1436,7 +1436,7 @@ Set up one AI agent in LahLah OPC with a name, an avatar, a model, a soul.md, a 
 
 #### Before you start
 
-- LahLah OPC with Kopi Kaki Co. open, from the Scenario 2 activity. Check the version at the bottom of the left sidebar, or under Company → Settings → About: this lab needs 4.26.0 or newer. An older app updates itself when it restarts, or install the newest one from the course page
+- LahLah OPC with Kopi Kaki Co. open, from the Scenario 2 activity. Check the version at the bottom of the left sidebar, or under Company → Settings → About: this course needs 4.27.0 or newer. An older app updates itself when it restarts, or install the newest one from the course page
 - A model that works: the OpenRouter key from this morning is enough for this setup. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
 - Telegram on your phone for step 12. No Telegram? Read the step and watch a neighbour
 - Copy this lab's data folder to your Desktop and name it kopi-kaki. Fictional data only
@@ -1470,7 +1470,7 @@ labs/setup02-lahlah-opc-first-ai-employee/ — README.md, LAB-S2-Instructions.pd
 
 #### Step-by-step
 
-**Step 1 — 1 · Open Mia's file (4 min)**
+**Step 1 — Open Mia's file (4 min)**
 
 Open Workforce → Agent. Mia's card shows her role, her model and who she reports to. Press the pencil on her card: the editor Edit Mia opens. Scroll once from top to bottom before you change anything: Identity, Soul, Instructions, Model, Tools, Skills, Knowledge base, Its own memory and skills, Schedules, Webhooks. Those ten parts are the whole agent.
 
@@ -1479,13 +1479,13 @@ Open Workforce → Agent. Mia's card shows her role, her model and who she repor
 ![Workforce → Agent → the pencil on Mia's card. Every part of an agent is on this one page](courseware/assets/lahlah-opc/v40/editor.jpg)
 *Workforce → Agent → the pencil on Mia's card. Every part of an agent is on this one page*
 
-**Step 2 — 2 · Identity: name, role and avatar (6 min)**
+**Step 2 — Identity: name, role and avatar (6 min)**
 
 Under Identity, keep the name Mia so that the prompts in this guide fit, or type your own name for her and read Mia as that name from here on. Change Role to what she does for you. Open Avatar and pick a face instead of Auto. Press Save, then open the editor again.
 
 ✓ Expected: Mia's card, the org chart and the chat all show the new avatar.
 
-**Step 3 — 3 · Model: the brain, chosen for this one agent (12 min)**
+**Step 3 — Model: the brain, chosen for this one agent (12 min)**
 
 Open Company → Settings → AI models. Eight cards say what can power an agent: a Claude subscription, a Claude API key, an OpenAI subscription (your ChatGPT plan), an OpenAI API key, DeepSeek, Kimi, GLM and OpenRouter. A key: press its card, paste the key, press Connect, then press a model. A subscription works when Claude Code or Codex is installed and signed in on the laptop; your trainer shows that route. Now go back to Mia's editor → Model. Powered by: API key, Claude subscription or OpenAI subscription. Choose a Provider and a Model for Mia alone. The other 15 agents keep theirs: a lead can think with a strong model while the writers use a cheap one. Never paste a key into a chat or a screenshot.
 
@@ -1494,7 +1494,7 @@ Open Company → Settings → AI models. Eight cards say what can power an agent
 ![Edit Mia → Model. Powered by a subscription or a key, with a provider and a model for this agent alone](courseware/assets/lahlah-opc/v40/model.jpg)
 *Edit Mia → Model. Powered by a subscription or a key, with a provider and a model for this agent alone*
 
-**Step 4 — 4 · Soul: who she is (10 min)**
+**Step 4 — Soul: who she is (10 min)**
 
 In the editor, find Soul. Press Import soul.md… and choose mia/soul.md in your kopi-kaki folder. Read it: character, values, voice. Change one line so that she sounds like your company, for example how she delivers bad news. Press Save. Export soul.md… writes the same text back to a file you can share with a colleague.
 
@@ -1506,7 +1506,7 @@ In two sentences: who are you, and how do you tell me something I will not like?
 
 ✓ Expected: Her answer uses the voice you wrote, not a general assistant's.
 
-**Step 5 — 5 · System prompt: what she must do (10 min)**
+**Step 5 — System prompt: what she must do (10 min)**
 
 The box under Instructions is labelled System prompt. The soul says who she is; the system prompt says what she does and what she never does. Open mia/system-prompt.md, copy its text into the box, and add one rule of your own under Never. Press Save.
 
@@ -1518,7 +1518,7 @@ A supplier offers 10% off if we pay SGD 800 today. What do you do?
 
 ✓ Expected: She does not pay and does not agree: she brings you the offer, because her prompt says to ask before anything above SGD 500.
 
-**Step 6 — 6 · Tools: her hands (8 min)**
+**Step 6 — Tools: her hands (8 min)**
 
 Under Tools, Planner lets her read the planner and add tasks and appointments, and Board lets her read, add and update Kanban cards. Switch both on. The two connectors below, Pre-order app and Social scheduler, are sample systems and stay off. Plugins → Connectors lists what you could connect on Monday: Gmail, Google Calendar, Google Drive, Notion and more. Anything that sends, changes or deletes waits for your yes.
 
@@ -1530,7 +1530,7 @@ Add a task for me: taste the three cold brew samples with Hui Min, tomorrow at 1
 
 ✓ Expected: A new task appears under Work → Tasks. Mia used a tool: she did not only talk about it.
 
-**Step 7 — 7 · Skills: her know-how (14 min)**
+**Step 7 — Skills: her know-how (14 min)**
 
 A tool does something. A skill is a written way of working that is added to the agent's instructions. Open Plugins → Skills. Four Kopi Kaki skills are there. Press Add from library, add Presentations and Research, then Done. Open Mia's editor → Skills and switch on kopi-brand-voice, Presentations and Research. Press Save. Look at the third button on the Skills page, Add from skills.sh…: tomorrow's skills come from there, and you use it in Activity 2.
 
@@ -1545,7 +1545,7 @@ Which skills do you have, and what does each one make you do differently? One li
 ![Plugins → Skills. Add from library, Add from skills.sh… and Import a skill folder…](courseware/assets/lahlah-opc/v40/skills.jpg)
 *Plugins → Skills. Add from library, Add from skills.sh… and Import a skill folder…*
 
-**Step 8 — 8 · Knowledge base: what you hand her to look things up (10 min)**
+**Step 8 — Knowledge base: what you hand her to look things up (10 min)**
 
 In Mia's editor, under Knowledge base, press Add a text file… and choose product-catalogue.csv, then again for campaign-brief.md, both in your kopi-kaki folder. She sees the titles and opens a text when a task needs it. Press Save.
 
@@ -1557,7 +1557,7 @@ What does a large Gula Melaka Cold Brew cost, and from which date can I order it
 
 ✓ Expected: SGD 7.80 for the large one, app pre-orders from 15 January 2027, and she names the two texts.
 
-**Step 9 — 9 · Her own memory, and memory.md (10 min)**
+**Step 9 — Her own memory, and memory.md (10 min)**
 
 Tell Mia how you like things, in the chat. Then open her editor → Its own memory and skills → Instructions. Mia looks back after a correction and saves what you asked for; if your sentence is not there yet, type it into the box and press Add instruction. Add one more by hand. Press Export memory.md… and open the file: four headings, Instructions, Facts, Preferences and Commitments, one line for each entry. Import memory.md… reads such a file back, so a memory can move to another agent or another laptop.
 
@@ -1569,7 +1569,7 @@ From now on, give every price in Singapore dollars with GST included, and write 
 
 ✓ Expected: The instruction is in her editor, and memory.md lists it under Instructions.
 
-**Step 10 — 10 · Company Memory: one handbook for all 16 agents (8 min)**
+**Step 10 — Company Memory: one handbook for all 16 agents (8 min)**
 
 Open Company → Company Memory. The Company level is the handbook: every agent follows its instructions in every task. Three are there. Press Add instruction and type: Every public text ends with the line: Kopi Kaki Co. is a made-up company for a course. Now ask an agent you have never talked to.
 
@@ -1584,13 +1584,13 @@ Which rules must you follow before anything goes public? Quote them, and tell me
 ![Company → Company Memory. The handbook holds for every agent, in every task](courseware/assets/lahlah-opc/v40/memory.jpg)
 *Company → Company Memory. The handbook holds for every agent, in every task*
 
-**Step 11 — 11 · An agent that learns from its work (6 min)**
+**Step 11 — An agent that learns from its work (6 min)**
 
 Open Company → Settings → Agents. Agents learn from their work: after a longer task, or when you correct an agent, it looks back once, saves what you want to its memory, and turns a way of working it will need again into a skill. In Mia's editor the same switch is Learns from its work, and Skills it learned shows what she wrote. You switched this off in the morning to save model calls. Switch it on for Mia now. Each look back is one more model call, at most ten a day for an agent.
 
 ✓ Expected: Learns from its work is on in Mia's editor. Skills it learned is empty today: look again after Activity 3.
 
-**Step 12 — 12 · A channel: Mia on your phone (12 min)**
+**Step 12 — A channel: Mia on your phone (12 min)**
 
 Open Plugins → Channels → Telegram → Connect. Choose Mia. On your phone open https://t.me/BotFather, send /newbot, give the bot a name such as Mia and a username that ends in bot, and paste the token it gives you into LahLah OPC. Press Connect. The app shows a code of eight characters: send it to your new bot in Telegram. From then on the bot answers only you. WhatsApp, Discord, Slack, Matrix, Mattermost and Signal are on the same page. A channel works while LahLah OPC is open and the laptop is awake.
 
@@ -1605,7 +1605,7 @@ Mia, which finished work is waiting for my yes today? Three lines.
 ![Plugins → Channels → Telegram → Connect. Each agent gets a bot of its own](courseware/assets/lahlah-opc/v40/telegram.jpg)
 *Plugins → Channels → Telegram → Connect. Each agent gets a bot of its own*
 
-**Step 13 — 13 · Chat with your folder attached (10 min)**
+**Step 13 — Chat with your folder attached (10 min)**
 
 Open AI assistant at the top right. Press the round + at the bottom left of the message box, choose Folder…, and pick your Desktop/kopi-kaki folder. A chip with the folder's name appears above the box: Mia can now read that folder and save into it, and nothing else on your computer. You use this in every activity from now on.
 
@@ -1666,7 +1666,7 @@ Add a third-party skill after reading what it does, brief a single agent to buil
 
 #### Before you start
 
-- Mia set up in the Topic 2 setup, and LahLah OPC 4.26.0 or newer
+- Mia set up in the Topic 2 setup, and LahLah OPC 4.27.0 or newer
 - Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
 - Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
 
@@ -1687,7 +1687,7 @@ Add a third-party skill after reading what it does, brief a single agent to buil
 
 #### Concepts in action
 
-- A skill from skills.sh is a SKILL.md text in a public GitHub repository. LahLah OPC reads that text only: nothing in the repository is run
+- A skill from skills.sh is a SKILL.md text in a public GitHub repository. LahLah OPC keeps that text and the reference files beside it, and the agent opens them when it needs them. Nothing in the repository is run
 - The agent asks before it adds a skill: you read where it comes from, then press Add skill
 - A saved file is a chip under the answer. Press it, or ask the agent to open it
 
@@ -1697,7 +1697,7 @@ labs/lab02-kopi-kaki-website/ — README.md, LAB-02-Instructions.pdf, COPY-PROMP
 
 #### Step-by-step
 
-**Step 1 — 1 · Attach the folder and read the brief (3 min)**
+**Step 1 — Attach the folder and read the brief (3 min)**
 
 Open AI assistant at the top right. Press the round + at the bottom left of the message box, choose Folder…, and pick your Desktop/kopi-kaki folder. A chip with the folder's name appears above the box: Mia can now read that folder and save into it, and nothing else on your computer.
 
@@ -1709,13 +1709,13 @@ Read website-brief.md and tell me in three lines what you will build, for whom, 
 
 ✓ Expected: Three lines that name the audience, the sections and the definition of done.
 
-**Step 2 — 2 · Choose a UX skill on skills.sh (5 min)**
+**Step 2 — Choose a UX skill on skills.sh (5 min)**
 
 Open https://skills.sh in your browser and search for frontend and design. Open frontend-design by Anthropic (anthropics/skills) and read its SKILL.md: it is a page of instructions on layout, type and colour. A skill can also carry scripts. LahLah OPC reads the SKILL.md text and nothing else.
 
 ✓ Expected: You can say in one sentence what the skill tells an agent to do.
 
-**Step 3 — 3 · Mia adds the skill, after you say yes (6 min)**
+**Step 3 — Mia adds the skill, after you say yes (6 min)**
 
 Ask Mia in the chat. She looks the skill up and a box asks you: Mia wants to add the skill frontend-design, with what it is for and where it comes from. Press Add skill. The other way is by hand: Plugins → Skills → Add from skills.sh…, type anthropics/skills@frontend-design, press Find skills, then Add, and switch it on in Mia's editor.
 
@@ -1730,7 +1730,7 @@ Add the skill frontend-design from anthropics/skills on skills.sh. Before you ad
 ![Mia asks before she adds a skill. The box names the skill and the repository it comes from](courseware/assets/lahlah-opc/v40/skill-ask.jpg)
 *Mia asks before she adds a skill. The box names the skill and the repository it comes from*
 
-**Step 4 — 4 · Brief Mia like a design agency (16 min)**
+**Step 4 — Brief Mia like a design agency (16 min)**
 
 Press New chat so that the new skill is read, and attach the kopi-kaki folder again. Send the brief. While she works, the line under the chat says what she is doing.
 
@@ -1749,13 +1749,13 @@ Save it as outputs/website/index.html, then open it for me. Tell me in five line
 ![The saved page is a chip under Mia's answer. A press opens it in the browser](courseware/assets/lahlah-opc/v40/site-chat.jpg)
 *The saved page is a chip under Mia's answer. A press opens it in the browser*
 
-**Step 5 — 5 · Check it like a customer (5 min)**
+**Step 5 — Check it like a customer (5 min)**
 
 The page is open in your browser. If not, press the chip, or type: Open the website for me. Make the window as narrow as a phone. Check the price, the date and the pop-up line against the files in your folder, and look for any health or halal claim.
 
 ✓ Expected: SGD 6.80, 1 February 2027 and Tiong Bahru are right, and nothing is cut off at phone width.
 
-**Step 6 — 6 · Ask for one change an agent can test (6 min)**
+**Step 6 — Ask for one change an agent can test (6 min)**
 
 Not 'make it nicer'. Say what must be true when she is done.
 
@@ -1767,7 +1767,7 @@ Revise outputs/website/index.html: (1) put the pre-order button in the hero, vis
 
 ✓ Expected: The page opens again with the button in the hero, and review.md lists the three changes.
 
-**Step 7 — 7 · Capture PP Task 2, screenshot A (4 min)**
+**Step 7 — Capture PP Task 2, screenshot A (4 min)**
 
 Take ONE readable screenshot of your website open in the browser, with the hero and the price in view. Save it as outputs/website/pp-task2-website.png. Keep the chat: an assessor may ask to see how the site was made.
 
@@ -1850,13 +1850,13 @@ labs/lab03-kopi-kaki-pitch-deck/ — README.md, LAB-03-Instructions.pdf, COPY-PR
 
 #### Step-by-step
 
-**Step 1 — 1 · Give Mia the deck skill (4 min)**
+**Step 1 — Give Mia the deck skill (4 min)**
 
 Open Plugins → Skills → Import a skill folder… and choose skills/kopi-pitch-deck in your kopi-kaki folder. Open the skill and read its seven lines. Then switch on kopi-pitch-deck in Mia's editor → Skills and press Save.
 
 ✓ Expected: Mia's editor shows kopi-pitch-deck switched on.
 
-**Step 2 — 2 · Brief the deck (16 min)**
+**Step 2 — Brief the deck (16 min)**
 
 Open AI assistant at the top right. Press the round + at the bottom left of the message box, choose Folder…, and pick your Desktop/kopi-kaki folder. A chip with the folder's name appears above the box: Mia can now read that folder and save into it, and nothing else on your computer. This is the run you show for PP Task 2.
 
@@ -1875,19 +1875,19 @@ Save it as outputs/deck/kopi-kaki-pitch.pptx, then open it for me. List every nu
 ![Mia saved the deck with the slides tool. The chip opens it in PowerPoint](courseware/assets/lahlah-opc/v40/deck-chat.jpg)
 *Mia saved the deck with the slides tool. The chip opens it in PowerPoint*
 
-**Step 3 — 3 · Open it from the chat (3 min)**
+**Step 3 — Open it from the chat (3 min)**
 
 The deck is open in your slide app. If not, press the chip, or type: Open the deck for me. Click into a headline and change a word: it is a real, editable presentation. Undo your change.
 
 ✓ Expected: 8 to 10 slides, with speaker notes under the slides that carry a number.
 
-**Step 4 — 4 · Check it: content errors and layout errors (8 min)**
+**Step 4 — Check it: content errors and layout errors (8 min)**
 
 Check three numbers against the files in your folder: the price in product-catalogue.csv, the average rating in customer-reviews.csv, the budget in campaign-brief.md. Then page through every slide and look for text that is cut off or too small to read from the back of a room.
 
 ✓ Expected: You found each of the three numbers in its file, or you found an error to send back.
 
-**Step 5 — 5 · One revision, then approve (10 min)**
+**Step 5 — One revision, then approve (10 min)**
 
 The loan amount is yours to give. An agent must not invent it.
 
@@ -1899,7 +1899,7 @@ Revise the deck: (1) slide 2's headline states the problem in one sentence; (2) 
 
 ✓ Expected: The deck opens again with the three changes, and the last slide asks for SGD 50,000.
 
-**Step 6 — 6 · Capture PP Task 2, screenshot B (4 min)**
+**Step 6 — Capture PP Task 2, screenshot B (4 min)**
 
 Take ONE readable screenshot of your deck open in PowerPoint or your slide app, with the slide list in view. Save it as outputs/deck/pp-task2-deck.png. Then open Mia's editor → Its own memory and skills: after a task this long she may have looked back and written something down.
 
@@ -1959,7 +1959,7 @@ A multi-agent system splits one big goal into specialist jobs that hand work to 
 |---|---|---|
 | 1 · Understand the primary objective | What is the user actually asking for? | A 20-second cold brew launch video you can post on 1 Feb |
 | 2 · Identify independent subtasks | Which parts can be separated cleanly? | Research, script, on-screen words, render and review |
-| 3 · Assign specialisation | Which subagent is best suited for each task? | Vik (research), Sam (script), Vera (captions), Paco (producer), Remy (review) |
+| 3 · Assign specialisation | Which subagent is best suited for each task? | Vik (research), Sam (script), Vera (voice-over), Paco (producer), Remy (review) |
 | 4 · Define expected outputs | What should each subagent return? | research.md, script.md, launch.mp4, review.md |
 | 5 · Plan aggregation | How will the coordinator combine the results? | Paco collects the parts; your two approvals close each stage |
 
@@ -2134,7 +2134,7 @@ Design a fourth permanent team for your own department: name the coordinator and
 | Structure | Who talks to whom | Use it for |
 |---|---|---|
 | One agent | You and Mia | One job, one voice: the website, the deck |
-| Group chat (Hub & Spoke) | You brief the lead; the lead hands out parts and answers once | Parallel work that must read as one campaign: three posts and a picture |
+| Group chat (Hub & Spoke) | You brief the lead; the lead hands out parts and answers once | Parallel work that must read as one campaign: three posts and their pictures |
 | Kanban board | Cards move from To do to Done; people and agents both hold cards | Known stages and a person's approval: the video |
 
 ![New group chat: Name, Agents, Lead and Start chat](courseware/assets/lahlah-opc/v40/group-new.jpg)
@@ -2145,11 +2145,11 @@ Design a fourth permanent team for your own department: name the coordinator and
 
 ### Lab 4 — Activity 4 — Your Social Media Team: Six Agents in One Group Chat
 
-**Day 2 · 50 min · Several agents in one group chat, one lead · LO2** — Tick six agents, name the chat and post one brief. Rafi researches, three writers write, Pixel draws the picture, and each answers in its own bubble. You approve every post.
+**Day 2 · 50 min · Several agents in one group chat, one lead · LO2** — Tick six agents, name the chat and post one brief. Rafi researches, three writers write, Pixel draws a picture for each post, and each answers in its own bubble. You approve every post.
 
 #### Business scenario
 
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The launch needs a post for LinkedIn, one for Facebook and one for Instagram, each in a different voice, and a picture. One agent would write three posts that sound the same.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The launch needs a post for LinkedIn, one for Facebook and one for Instagram, each in a different voice and each with its own picture. One agent would write three posts that sound the same.
 
 #### Goal
 
@@ -2157,7 +2157,7 @@ Form a team of agents with different roles, souls and skills in a group chat, co
 
 #### Before you start
 
-- LahLah OPC 4.26.0 or newer with Kopi Kaki Co. open, and the kopi-kaki folder on your Desktop
+- LahLah OPC 4.27.0 or newer with Kopi Kaki Co. open, and the kopi-kaki folder on your Desktop
 - Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
 - Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
 
@@ -2168,7 +2168,8 @@ Form a team of agents with different roles, souls and skills in a group chat, co
 
 - A group chat, Kopi Social Team, with Sasha as lead and Rafi, Lin, Farah, Ivy and Pixel
 - outputs/social/research.md, linkedin.md, facebook.md and instagram.md
-- outputs/social/instagram-post.png: the picture, 1080 by 1350 pixels, and instagram-preview.html: the post as a follower would see it
+- outputs/social/linkedin-post.png, facebook-post.png and instagram-post.png: one picture for each post, in that network's size
+- outputs/social/preview.html: the three posts as a follower would see them, opened in your browser
 - outputs/social/approval-log.md: APPROVE, EDIT or REJECT for each post
 - PP Task 3, screenshot A: your social media post, picture and caption
 
@@ -2189,13 +2190,13 @@ labs/lab04-social-media-marketing-team/ — README.md, LAB-04-Instructions.pdf, 
 
 #### Step-by-step
 
-**Step 1 — 1 · Meet the six, and make two of them different (8 min)**
+**Step 1 — Meet the six, and make two of them different (8 min)**
 
 Open Workforce → Teams → Social media marketing: Sasha leads Rafi, Lin, Farah, Ivy and Pixel. Now open Workforce → Agent and edit two of them the way you set up Mia yesterday. Ivy: press Import soul.md… and choose souls/ivy.soul.md. Pixel: import souls/pixel.soul.md, and under Skills switch on kopi-brand-voice. If you have a stronger model, give it to Sasha, the lead, and leave the writers on a cheaper one.
 
 ✓ Expected: Ivy and Pixel each have a soul of their own, and their cards may show different models.
 
-**Step 2 — 2 · Form the group chat (5 min)**
+**Step 2 — Form the group chat (5 min)**
 
 Open AI assistant. Open the menu at the top that says who answers. Below the agents and the teams, choose New group chat…. Name: Kopi Social Team. Tick Sasha first, then Rafi, Lin, Farah, Ivy and Pixel. Lead: Sasha. Press Start chat. The panel now says Team: Kopi Social Team. Attach your kopi-kaki folder with + → Folder….
 
@@ -2210,7 +2211,7 @@ Team, one line each: your job on the launch, and the one file in the attached fo
 ![AI assistant → New group chat…. Tick the agents, choose the lead, press Start chat](courseware/assets/lahlah-opc/v40/group-new.jpg)
 *AI assistant → New group chat…. Tick the agents, choose the lead, press Start chat*
 
-**Step 3 — 3 · Post the brief and watch the hand-offs (14 min)**
+**Step 3 — Post the brief and watch the hand-offs (14 min)**
 
 One message briefs the team. Under the chat a line says who is working. Rafi goes first, then the three writers.
 
@@ -2229,20 +2230,21 @@ Sasha, run it in this order:
 ![Who said what: each agent that worked has its own bubble above the lead's answer](courseware/assets/lahlah-opc/v40/group-chat.jpg)
 *Who said what: each agent that worked has its own bubble above the lead's answer*
 
-**Step 4 — 4 · Pixel draws the picture (8 min)**
+**Step 4 — Pixel draws a picture for each post (10 min)**
 
-The picture tool draws a page on your computer and saves it as a PNG. No picture service is called, and no picture leaves your laptop.
+Each network wants its own shape: LinkedIn and Facebook are wide, Instagram is tall. The picture tool draws a page on your computer and saves it as a PNG. No picture service is called, and no picture leaves your laptop.
 
 Prompt — paste into *LahLah OPC → AI assistant → Team: Kopi Social Team, same chat*:
 
 ```text
-Pixel, draw the picture for Ivy's Instagram post with the picture tool: 1080 by 1350 pixels, saved as outputs/social/instagram-post.png.
-Kopi Kaki colours from brand-guide.md, the logo from assets/kopi-kaki-logo.png, a glass of iced cold brew drawn in CSS or SVG, the headline from the first line of instagram.md in large letters, then: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru, and #ShiokColdBrew at the bottom. No people, no other brands, no health claim. Then put the picture and Ivy's caption side by side on one page, outputs/social/instagram-preview.html, and open that page for me.
+Pixel, draw one picture for each post with the picture tool, all saved in outputs/social/: linkedin-post.png (1200 by 627 pixels), facebook-post.png (1200 by 630 pixels) and instagram-post.png (1080 by 1350 pixels).
+Each picture: Kopi Kaki colours from brand-guide.md, the logo from assets/kopi-kaki-logo.png, a glass of iced cold brew drawn in CSS or SVG, and the first line of that network's post in large letters. Under it: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Put #ShiokColdBrew at the bottom of the Instagram picture only. No people, no other brands, no health claim.
+Then make one page, outputs/social/preview.html, that shows the three posts as a follower would see them: under the headings LinkedIn, Facebook and Instagram, each picture with its writer's text beside it. Open that page for me.
 ```
 
-✓ Expected: The picture itself appears under the answer, and instagram-preview.html opens in your browser with the picture and Ivy's caption.
+✓ Expected: Three pictures appear under the answer, and preview.html opens in your browser: LinkedIn, Facebook and Instagram, each picture beside its text.
 
-**Step 5 — 5 · Review like the founder: APPROVE, EDIT or REJECT (7 min)**
+**Step 5 — Review like the founder: APPROVE, EDIT or REJECT (7 min)**
 
 Open the three posts from their chips. Check each against brand-guide.md and compliance-rules.md: SGD 6.80, 1 February 2027, no health or halal claim, no other brand. Send one back.
 
@@ -2258,13 +2260,13 @@ Sasha, when Farah is done, write outputs/social/approval-log.md: each post, my d
 
 ✓ Expected: Farah's post is shorter, and approval-log.md records three decisions with your reasons.
 
-**Step 6 — 6 · Capture PP Task 3, screenshot A (3 min)**
+**Step 6 — Capture PP Task 3, screenshot A (3 min)**
 
-Take ONE readable screenshot of your social media post: the picture and its caption, in instagram-preview.html or in the chat. Save it as outputs/social/pp-task3-post.png.
+Take ONE readable screenshot of your social media post in preview.html: the picture and its caption. One post is enough; all three in one screenshot is better if you can still read them. Save it as outputs/social/pp-task3-post.png. Then see where a post would go. Type: Sasha, open linkedin.com for me in the browser. A box asks Sasha wants to open www.linkedin.com: press Open page. You post nothing in class.
 
-✓ Expected: One screenshot of your own post, saved.
+✓ Expected: One screenshot of your own post, saved, and LinkedIn open in your browser.
 
-**Step 7 — 7 · Reflect: a team or one agent? (5 min)**
+**Step 7 — Reflect: a team or one agent? (3 min)**
 
 Ask the lead, then decide whether you agree.
 
@@ -2278,11 +2280,11 @@ Compare this group chat with Mia working alone yesterday: time to the first draf
 
 #### Test it
 
-> **✓ Test it:** The group chat shows a bubble for each agent that worked, four files and a picture are in outputs/social, and approval-log.md holds your three decisions.
+> **✓ Test it:** The group chat shows a bubble for each agent that worked, four files, three pictures and preview.html are in outputs/social, and approval-log.md holds your three decisions.
 >
 > - [ ] Workforce → Teams lists Kopi Social Team with Sasha as lead
 > - [ ] The chat shows separate bubbles for the agents that worked
-> - [ ] outputs/social holds research.md, three posts, the picture and approval-log.md
+> - [ ] outputs/social holds research.md, three posts, three pictures, preview.html and approval-log.md
 > - [ ] No post contains a health or halal claim
 > - [ ] Your screenshot shows your own post
 
@@ -2293,7 +2295,9 @@ Compare this group chat with Mia working alone yesterday: time to the first draf
 | Choose at least two agents | A group chat needs two ticked agents or more. |
 | Only Sasha answers | The lead did the work alone. Say: hand step 1 to Rafi and step 2 to Lin, Farah and Ivy, and do not write the posts yourself. |
 | A page cannot load anything from the web | Pixel tried to use a picture from the internet. Say: draw it with CSS or SVG, and use the logo from the attached folder. |
-| The picture is blank or the text is cut off | Ask: make the headline at most six words, 96 px high, and keep 80 px free at every edge. Then draw it again. |
+| A picture is blank or the text is cut off | Ask: make the headline at most six words, 96 px high, and keep 80 px free at every edge. Then draw that picture again. |
+| Only one picture was drawn | Say: Pixel, draw the other two as well, linkedin-post.png and facebook-post.png, then make preview.html again. |
+| No box asks to open the page | Only the agent you write to can open a page, and only an https address. In a group chat that is the lead: write to Sasha. |
 | The answer stops halfway | Six agents use many model calls. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. Or ask for one post at a time. |
 
 #### Stretch challenge
@@ -2307,12 +2311,12 @@ Make a second group chat with Lin as lead and only Rafi and Ivy in it. Give it t
 | Vik, researcher | Finds every claim in the company files | research.md: claim \| source file \| exact quote |
 | Sam, scriptwriter | Writes four scenes from Vik's claims only | script.md, which you approve |
 | Paco, lead and producer | Turns the approved script into scenes and renders them | launch.mp4 |
-| Vera, captions | Keeps on-screen text to seven words a scene | The words in each scene |
+| Vera, voice-over | Writes one line for each scene, ten words or fewer, to be said aloud | The voice-over lines in script.md |
 | Remy, reviewer | Did not make the video, so checks it: V1 to V9 | review.md |
 | You | Approve the script, then the exact file you watched | approvals.md |
 
 - The video tool draws each scene as a page on your laptop and joins the pages with a slow zoom and a fade. No video service is called and nothing leaves the laptop.
-- What it makes: an MP4 (H.264, 30 frames a second), 1080 by 1920 by default, 1 to 20 scenes of 1 to 15 seconds, 90 seconds at most, and no sound. Add music or a voice-over later in your own editor.
+- What it makes: an MP4 (H.264, 30 frames a second), 1080 by 1920 by default, 1 to 20 scenes of 1 to 15 seconds, 90 seconds at most. Each scene can carry a voice-over line, said by your computer's own voice, and the music is calm, upbeat or none. A line must fit its scene, at about 2.3 words a second: ten words or fewer for a five-second scene.
 - A scene is a page of text, shapes and pictures from your folder. Pictures from the web are refused, so every image in the video is one you own.
 - Run the work in the team's chat, with the folder attached: that is where agents can read and write files. Work → Tasks → Board holds the plan and the record: one card for each stage, moved to Done by you.
 - Group chat or board? A chat talks its way to a result; a board makes the order and the approvals visible. Use the board when the steps are known and the stakes are high.
@@ -2335,7 +2339,7 @@ Maintenance is part of feasibility: when a source changes, refresh the index, re
 
 ### Lab 5 — Activity 5 — Your Video Team Makes the Launch Video
 
-**Day 2 · 110 min · Agent team with source checks, an independent review and human gates · LO3** — Vik checks the facts, Sam writes four scenes, Paco makes the video on your laptop and Remy reviews what he did not make. Nothing leaves the folder until you have watched it.
+**Day 2 · 110 min · Agent team with source checks, an independent review and human gates · LO3** — Vik checks the facts, Sam writes four scenes, Vera writes the voice-over, Paco makes the video on your laptop, with a voice and music, and Remy reviews what he did not make. Nothing leaves the folder until you have watched it.
 
 #### Business scenario
 
@@ -2347,9 +2351,9 @@ Run a multi-agent video team with source checks, an independent review and human
 
 #### Before you start
 
-- Activity 4 done, with the kopi-kaki folder on your Desktop, and LahLah OPC 4.26.0 or newer
+- Activity 4 done, with the kopi-kaki folder on your Desktop, and LahLah OPC 4.27.0 or newer
 - Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
-- A media player: QuickTime on a Mac, Media Player or Films & TV on Windows
+- A media player: QuickTime on a Mac, Media Player or Films & TV on Windows. Earphones, or the laptop's speaker turned low
 - Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
 
 ![The trainer's Activity 5 run in Team: Video production. PP Task 3 uses your own post and video](courseware/assets/lahlah-opc/v40/video-chat.jpg)
@@ -2358,20 +2362,20 @@ Run a multi-agent video team with source checks, an independent review and human
 #### You will deliver
 
 - outputs/video/research.md: every claim with its source file and exact quote
-- outputs/video/script.md: four scenes of five seconds, approved by you
-- outputs/video/launch.mp4: 1080 by 1920 pixels, 20 seconds, no sound
+- outputs/video/script.md: four scenes of five seconds, each with a voice-over line, approved by you
+- outputs/video/launch.mp4: 1080 by 1920 pixels, 20 seconds, with a voice-over and music
 - outputs/video/review.md: V1 to V9 checked by Remy, and approvals.md with your decision
 - PP Task 3, screenshot B: your video playing in a media player
 
 | Who | Role |
 |---|---|
-| Agents | Paco (lead and producer), Vik (research), Sam (script), Vera (captions), Remy (review) |
+| Agents | Paco (lead and producer), Vik (research), Sam (script), Vera (voice-over), Remy (review) |
 | You (human) | Approve the script, watch the video, approve the exact file |
 
 #### Concepts in action
 
 - Grounding: the researcher may only use a fact it can point to in a source file. That is the idea behind retrieval augmented generation (RAG)
-- The video tool turns up to 20 scenes, each a page of HTML, into one MP4 on your computer: 90 seconds at most, without sound
+- The video tool turns up to 20 scenes, each a page of HTML, into one MP4 on your computer: 90 seconds at most. Your computer's own voice reads each scene's line, and the tool adds calm or upbeat music
 - A reviewer that did not make the work catches more. A person still approves the exact file
 
 #### Lab files
@@ -2380,25 +2384,25 @@ labs/lab05-video-production-team/ — README.md, LAB-05-Instructions.pdf, COPY-P
 
 #### Step-by-step
 
-**Step 1 — 1 · Open the team's chat and plan on the board (8 min)**
+**Step 1 — Open the team's chat and plan on the board (8 min)**
 
 Open Workforce → Teams → Video production: Paco leads Vik, Sam, Vera and Remy, and Hui Min, your head barista, is on the team too. Press Chat on the team's card: AI assistant opens on Team: Video production. Attach your kopi-kaki folder with + → Folder…. Then open Work → Tasks → Board, choose Kanban, and read the cards the team already has. A card is a plan and a record. The files are made in the chat, because only a chat can have a folder attached.
 
 ✓ Expected: The chat says Team: Video production and shows the kopi-kaki chip. The board shows the team's cards in its columns.
 
-**Step 2 — 2 · Research and script (14 min)**
+**Step 2 — Research and script (14 min)**
 
 Vik may only use what he can point to. Sam may only use what Vik found.
 
 Prompt — paste into *LahLah OPC → AI assistant → Team: Video production, with the kopi-kaki folder attached*:
 
 ```text
-Paco, we make the 20-second launch video today. First, Vik researches: outputs/video/research.md as a table with claim, source file and exact quote, from campaign-brief.md, product-catalogue.csv, brand-guide.md and customer-reviews.csv in the attached folder. Anything without a source is marked UNVERIFIED and may not be used. Then Sam writes outputs/video/script.md from that table only: four scenes of five seconds, each with on-screen text of at most seven words and a caption line. End card: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Stop there and show me the script. Do not make the video yet.
+Paco, we make the 20-second launch video today. First, Vik researches: outputs/video/research.md as a table with claim, source file and exact quote, from campaign-brief.md, product-catalogue.csv, brand-guide.md and customer-reviews.csv in the attached folder. Anything without a source is marked UNVERIFIED and may not be used. Then Sam writes outputs/video/script.md from that table only: four scenes of five seconds, each with on-screen text of at most seven words and a caption line. Then Vera adds a voice-over line to each scene in the same file: at most ten words, written to be said aloud in five seconds, with nothing that is not in Vik's table. End card: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Stop there and show me the script. Do not make the video yet.
 ```
 
-✓ Expected: Bubbles from Vik and Sam, and two chips: research.md and script.md. No video yet.
+✓ Expected: Bubbles from Vik, Sam and Vera, and two chips: research.md and script.md. No video yet.
 
-**Step 3 — 3 · Check the research: grounding (6 min)**
+**Step 3 — Check the research: grounding (6 min)**
 
 Open research.md from its chip. Pick the two claims you trust least.
 
@@ -2410,36 +2414,37 @@ Vik, pick two claims from outputs/video/research.md. For each, show me the exact
 
 ✓ Expected: For each claim, the exact line and its file. Open one file and find the line yourself.
 
-**Step 4 — 4 · Your first gate: approve the script (7 min)**
+**Step 4 — Your first gate: approve the script (7 min)**
 
-Open script.md. Four scenes, five seconds each, on-screen text of seven words or fewer, SGD 6.80, 1 February 2027, no health or halal claim. Change one line if you want: tell Sam which and why. The video is made from the script you approve, so read every word.
+Open script.md. Four scenes, five seconds each, on-screen text of seven words or fewer, a voice-over line of ten words or fewer, SGD 6.80, 1 February 2027, no health or halal claim. Change one line if you want: tell Sam which and why. The video is made from the script you approve, so read every word.
 
 ✓ Expected: A script you would sign. Your approval is the first line of the next prompt.
 
-**Step 5 — 5 · Paco makes the video (20 min, mostly the laptop working)**
+**Step 5 — Paco makes the video (20 min, mostly the laptop working)**
 
-The video tool draws each scene as a page and puts the pages together, with a slow zoom and a fade between scenes. It runs on your laptop: no video service is called.
+The video tool draws each scene as a page and puts the pages together, with a slow zoom and a fade between scenes. Your computer's own voice says each scene's line, and the tool plays calm music under it. It runs on your laptop: no video or voice service is called.
 
 Prompt — paste into *LahLah OPC → AI assistant → Team: Video production, same chat*:
 
 ```text
 I have read outputs/video/script.md and I APPROVE it as written. Paco, make the video with the video tool: 1080 by 1920 pixels, four scenes of five seconds, saved as outputs/video/launch.mp4.
-Each scene is one page in Kopi Kaki colours: large on-screen text from the script, the caption line below it, and a drawing in CSS or SVG (the drip, the gula melaka swirl, the glass over ice). Use assets/kopi-kaki-logo.png on the end card. No people, no other brands, no health claim. The video has no sound, so every word must be readable on screen.
-Then open the video for me and tell me its size, its length and what each scene shows.
+Each scene is one page in Kopi Kaki colours: large on-screen text from the script, the caption line below it, and a drawing in CSS or SVG (the drip, the gula melaka swirl, the glass over ice). Use assets/kopi-kaki-logo.png on the end card. No people, no other brands, no health claim.
+Sound: give each scene Vera's voice-over line from the script as its voice, word for word, and choose calm music. Many people watch with the sound off, so the on-screen text must still give the product, the price and the date.
+Then open the video for me and tell me its size, its length, whether it has a voice and music, and what each scene shows.
 ```
 
-✓ Expected: A chip kopi-kaki/outputs/video/launch.mp4, and the video open in your media player.
+✓ Expected: A chip kopi-kaki/outputs/video/launch.mp4, an answer that says the video has a voice and music, and the video open in your media player.
 
 ![Paco saved launch.mp4 with the video tool. The chip opens it in your media player](courseware/assets/lahlah-opc/v40/video-chat.jpg)
 *Paco saved launch.mp4 with the video tool. The chip opens it in your media player*
 
-**Step 6 — 6 · Watch it to the end (5 min)**
+**Step 6 — Watch it to the end (5 min)**
 
-Play the whole video twice: once for the story, once with your finger on the pause button for the words. Can you read every line in the time it is on screen? Is the price right?
+Play the whole video twice with the sound on: once for the story, once with your finger on the pause button for the words. Can you read every line in the time it is on screen? Does the voice say what the script says? Is the price right?
 
-✓ Expected: Twenty seconds, four scenes and an end card. You have a list of what you would change.
+✓ Expected: Twenty seconds, four scenes, a voice, music and an end card. You have a list of what you would change.
 
-**Step 7 — 7 · An independent review (12 min)**
+**Step 7 — An independent review (12 min)**
 
 Remy did not make the video, so Remy checks it.
 
@@ -2451,19 +2456,19 @@ Remy, you did not make this video, so you review it. Read outputs/video/script.m
 
 ✓ Expected: review.md with PASS or FAIL for V1 to V9, and a verdict in its first line.
 
-**Step 8 — 8 · One change, and a second look (15 min)**
+**Step 8 — One change, and a second look (15 min)**
 
 The new file takes the old one's place, so your earlier viewing no longer counts. Watch the new one.
 
 Prompt — paste into *LahLah OPC → AI assistant → Team: Video production, same chat*:
 
 ```text
-Paco, one change: on the end card, make the price and the date twice as large and put the logo above them. Make the video again under the same name and open it. Remy, check the end card again and update outputs/video/review.md.
+Paco, one change: on the end card, make the price and the date twice as large and put the logo above them. Keep the voice and the music as they are. Make the video again under the same name and open it. Remy, check the end card again and update outputs/video/review.md.
 ```
 
 ✓ Expected: The video opens again with a larger price and date, and review.md is updated.
 
-**Step 9 — 9 · Your final gate: approve the exact video (8 min)**
+**Step 9 — Your final gate: approve the exact video (8 min)**
 
 Only you decide. Say yes only to the file you have just watched to the end. Then open Work → Tasks → Board and move the team's launch video card to Done, or add one and finish it.
 
@@ -2475,13 +2480,13 @@ I watched outputs/video/launch.mp4 to the end and I APPROVE this version. Paco, 
 
 ✓ Expected: approvals.md names launch.mp4, its size, today's date, your decision and Remy's verdict.
 
-**Step 10 — 10 · Capture PP Task 3, screenshot B (5 min)**
+**Step 10 — Capture PP Task 3, screenshot B (5 min)**
 
 Take ONE readable screenshot of launch.mp4 playing in your media player, with the player's controls in view. Save it as outputs/video/pp-task3-video.png. Keep research.md, review.md and approvals.md: they are your working evidence.
 
 ✓ Expected: One screenshot of your own video, saved. Together with screenshot A it is your PP Task 3 evidence.
 
-**Step 11 — 11 · Reflect: what did the team buy you? (10 min)**
+**Step 11 — Reflect: what did the team buy you? (10 min)**
 
 Compare effort, cost and quality.
 
@@ -2499,7 +2504,7 @@ Paco, sum up the video run: how long it took, how many times the video was made,
 >
 > - [ ] research.md gives a source file and a quote for every claim
 > - [ ] script.md has four scenes and you approved it before the video was made
-> - [ ] launch.mp4 plays: 1080 by 1920, 20 seconds
+> - [ ] launch.mp4 plays with a voice and music: 1080 by 1920, 20 seconds
 > - [ ] review.md checks V1 to V9 and approvals.md records your decision
 > - [ ] Your screenshot shows your own video playing
 
@@ -2511,7 +2516,8 @@ Paco, sum up the video run: how long it took, how many times the video was made,
 | A scene lasts from 1 to 15 seconds, or A video is at most 90 seconds long | The video tool refused and told Paco why. He normally corrects it himself. |
 | The page could not be drawn. Make it simpler | A scene was too heavy. Say: use flat colours and one drawing per scene. |
 | Text is cut off at the edge | Say: keep 120 px free at every edge and make no line longer than 18 characters. |
-| The video has no sound | It never has: the tool makes pictures only. Add music or a voice in CapCut or iMovie afterwards, or read the captions aloud. |
+| The video has no sound | Check the laptop's volume first. Then ask Paco: does the video have a voice and music? The video tool tells him what it made. An app older than 4.27.0 makes silent videos: update it. If the answer says the voice could not be made, the computer has no voice installed: the video keeps its music. |
+| Scene 2: its words take about 6.3 seconds to say | The voice-over line is too long for the scene. Paco normally shortens it himself. Or say: Vera, cut that line to eight words. |
 | The answer stops halfway | A team run with a video uses many model calls. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. |
 
 #### Stretch challenge
@@ -2571,13 +2577,13 @@ labs/lab06-scheduled-content-jobs/ — README.md, LAB-06-Instructions.pdf, COPY-
 
 #### Step-by-step
 
-**Step 1 — 1 · Read a scheduled job like a recipe (4 min)**
+**Step 1 — Read a scheduled job like a recipe (4 min)**
 
 Open Schedules → Scheduled jobs. The sample has three: Morning brief (Mia), Weekly social posts (Sasha) and Weekly launch video (Paco). Open one: an agent, what it should do, when, and what it tells you. Then open Workflows → Agentic workflows: the same jobs as flows, each with its last runs.
 
 ✓ Expected: You can say who runs each of the three jobs, and when.
 
-**Step 2 — 2 · Monday 9:00: next week's posts (7 min)**
+**Step 2 — Monday 9:00: next week's posts (7 min)**
 
 Press New scheduled job. Agent: Sasha. Paste the text below under What the agent should do. Every…: Weekly, Monday, at 09:00. What it tells me: Only what I must act on. Project: Gula Melaka Cold Brew launch. Press Save.
 
@@ -2597,19 +2603,19 @@ Draft next week's three social posts for Gula Melaka Cold Brew.
 ![The New scheduled job form as it opens. Change Agent to Sasha, choose Weekly, then set the day and time](courseware/assets/lahlah-opc/v40/job.jpg)
 *The New scheduled job form as it opens. Change Agent to Sasha, choose Weekly, then set the day and time*
 
-**Step 3 — 3 · Do not wait until Monday (6 min)**
+**Step 3 — Do not wait until Monday (6 min)**
 
 On the Scheduled jobs page, press Run now (the small triangle) on your job's card. Then open Workflows → Agentic workflows and open the job: its steps are drawn as a flowchart, and they fill in as it runs.
 
 ✓ Expected: A run appears under Execution, with a time for every step.
 
-**Step 4 — 4 · Read what it reports (4 min)**
+**Step 4 — Read what it reports (4 min)**
 
 Open CEO → CEO Update. Sasha's report is there: three drafts and the one decision she needs. Nothing was posted. Open a draft and decide as you did in Activity 4.
 
 ✓ Expected: CEO Update shows the drafts, and you approved, edited or rejected each one.
 
-**Step 5 — 5 · Stay in control (4 min)**
+**Step 5 — Stay in control (4 min)**
 
 Back in Scheduled jobs, switch your job off, then on again. Off stops it without deleting it. Decide which of the four jobs should run after class, and switch the others off so that they do not spend model calls while nobody reads the results.
 

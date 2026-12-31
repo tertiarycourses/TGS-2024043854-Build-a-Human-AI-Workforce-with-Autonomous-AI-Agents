@@ -294,7 +294,7 @@ section(D, "Wrap-up", "Course Summary & Next Steps", ["What you can now do", "As
 cards(D, "Wrap-up", "Summary & Q&A", [
     ("Topic 1", "You tried five ways people and agents team up: a Muse short, one agent for three people, your own company, a 16-agent workforce and an agent-to-agent deal. Then an always-on assistant checked your schedule.", "brain"),
     ("Topic 2", "You set every part of one LahLah OPC agent, Mia: model, soul, system prompt, tools, skills, knowledge, memory and a Telegram channel. Then she built the website and the pitch deck.", "robot"),
-    ("Topic 3", "Six agents wrote the posts and drew the picture in one group chat, the video team made the launch video, and a scheduled job now drafts the posts every Monday; you approved everything. A group ran three simulated AI teams and named where each could fail. Bonus: the launch became a micro-drama.", "building"),
+    ("Topic 3", "Six agents wrote the posts and drew a picture for each in one group chat, the video team made the launch video, and a scheduled job now drafts the posts every Monday; you approved everything. A group ran three simulated AI teams and named where each could fail. Bonus: the launch became a micro-drama.", "building"),
     ("Your workforce", "Decide per task: agent, agent team or human — and where the human approves.", "handshake")],
     cols=4)
 rows(D, "Wrap-up", "Continue Building Your Human–AI Workforce", [

@@ -20,7 +20,7 @@ import workflow_visuals
 workflow_visuals.build()
 import prodoc
 import labs_v34_steps as _ST
-from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316, V40
+from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316, V40, V41
 
 def _find_repo(start):
     env = os.environ.get("COURSE_REPO")
@@ -71,7 +71,7 @@ numbered(["Download the course repository (Code → Download ZIP) and unzip it."
           "In Scenario 2 you open Kopi Kaki Co. in LahLah OPC. In Scenario 3 you build and present a company of your own, which is your PP Task 1 evidence. In Scenario 4 you hire a fourth person for Kopi Kaki and put its teams to work, and in Scenario 5 its agent deals with a customer’s agent. In Activity 1 your assistant checks any of the company's meetings and drafts a reply. In the Topic 2 setup, create one kopi-kaki folder on your Desktop for the company labs; Day 2 reuses its outputs.",
           "Finish each lab with its checkpoint: evidence, not vibes."])
 img(os.path.join(SHOTS, "screenshots", "prompts-page.png"), "The Lab Prompts page (prompts/index.html)", 4.2)
-note("One app for Topics 1 to 3: LahLah OPC, free for Windows and Mac. Download it from the course page on the LMS (Software Download) and install it like any other app; no terminal is needed. Topics 2 and 3 need version 4.26.0 or newer: Company → Settings → About shows yours.\nPlatforms change quickly. If a screen looks different on your version, follow the labels on your screen and tell your trainer.")
+note("One app for Topics 1 to 3: LahLah OPC, free for Windows and Mac. Download it from the course page on the LMS (Software Download) and install it like any other app; no terminal is needed. Topics 2 and 3 need version 4.27.0 or newer: Company → Settings → About shows yours.\nPlatforms change quickly. If a screen looks different on your version, follow the labels on your screen and tell your trainer.")
 
 # ====================================================================== labs
 LAB = {l["code"]: l for l in LABS}
@@ -113,7 +113,8 @@ def lab_section(L):
         p(f"labs/{L['slug']}/ — README.md, LAB-{L['code']}-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.")
     h3("Step-by-step")
     for i, st in enumerate(L["steps"], 1):
-        p(f"**Step {i} — {st['title']}**")
+        _t = re.sub(r"^\s*%d\s*·\s*" % i, "", st['title'])   # a title that carries its own number is not numbered twice
+        p(f"**Step {i} — {_t}**")
         if st.get("body"): p(st["body"])
         if st.get("link"): p(f"{st['link'][0]}: {PAGES}labs/{L['slug']}/{st['link'][1]}")
         if st.get("cmd"): code(st["cmd"], "bash")
@@ -346,7 +347,7 @@ p("**Task decomposition** turns one large objective into smaller, specialised ta
 table(["Step", "Question", "Answered for Kopi Kaki (Activity 5)"], [
     ("1 · Understand the primary objective", "What is the user actually asking for?", "A 20-second cold brew launch video you can post on 1 Feb"),
     ("2 · Identify independent subtasks", "Which parts can be separated cleanly?", "Research, script, on-screen words, render and review"),
-    ("3 · Assign specialisation", "Which subagent is best suited for each task?", "Vik (research), Sam (script), Vera (captions), Paco (producer), Remy (review)"),
+    ("3 · Assign specialisation", "Which subagent is best suited for each task?", "Vik (research), Sam (script), Vera (voice-over), Paco (producer), Remy (review)"),
     ("4 · Define expected outputs", "What should each subagent return?", "research.md, script.md, launch.mp4, review.md"),
     ("5 · Plan aggregation", "How will the coordinator combine the results?", "Paco collects the parts; your two approvals close each stage")])
 p("**Subagents.** A coordinator hands a part of the job to another agent, which works in a conversation of its own: it knows only the goal and the context the coordinator writes, and its result comes back to the coordinator. In a LahLah OPC group chat you can watch this happen: each agent that is handed a part answers in its own bubble before the lead writes the final answer. The named agents (Rafi, Paco and the others) stay on the org chart with their own soul, memory and skills; a helper started for one job does not.")
@@ -487,7 +488,7 @@ normal = doc.styles["Normal"]; normal.font.name = "Arial"; normal.font.size = Pt
 prodoc.style_headings(doc)
 prodoc.add_cover_page(doc, "Learner Guide", C.TITLE, C.VERSION.lstrip("v"),
                       org_logo=os.path.join(ASSETS, "tertiary-infotech-logo.png"), course_logo=None, course_code=C.COURSE_CODE)
-prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316, V40])
+prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316, V40, V41])
 prodoc.add_toc(doc)
 
 def add_md_runs(par, text, size=None, color=None):

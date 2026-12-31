@@ -1,5 +1,14 @@
 # Courseware change history
 
+## v4.1 — 31 December 2026
+
+- **LahLah OPC 4.27.0** (owner request): the launch video now has sound, and the social media activity makes a picture for every post.
+- **Activity 4 (social media)**: Pixel draws three pictures, `linkedin-post.png` (1200 × 627), `facebook-post.png` (1200 × 630) and `instagram-post.png` (1080 × 1350), and one page, `preview.html`, shows the three posts as a follower would see them. The lead opens a network's page in the browser after the learner presses Open page; nothing is posted.
+- **Activity 5 (video)**: Vera writes a voice-over line for each scene; the video tool has the computer's own voice say it and adds calm music. No voice or video service is called.
+- **Skills from skills.sh** bring their reference files; scripts in a skill are never run.
+- **Sample outputs** in `labs/lab04…/outputs/social` and `labs/lab05…/outputs/video` are replaced by a new real run on 4.27.0.
+- FG/AP v25: resources, preparation and facilitation notes. Assessment papers and answer keys unchanged. Slide count (191), timetable and LU hours unchanged.
+
 ## v4.0 — 31 December 2026
 
 - **The whole course runs on LahLah OPC** (owner request). Topics 2 and 3 no longer use Hermes Agent: slides, Lesson Plan, Learner Guide, labs, the prompts page and the sources page are rewritten for LahLah OPC 4.26.0.

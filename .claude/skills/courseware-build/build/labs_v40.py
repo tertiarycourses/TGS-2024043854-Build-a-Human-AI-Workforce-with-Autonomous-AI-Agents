@@ -8,8 +8,8 @@ S2   Topic 2 setup   make Mia yours: name, avatar, model, soul.md, system prompt
 05   Activity 5      the video team researches, scripts, makes the launch video with video_write and reviews it            (PP Task 3, screenshot B)
 06   Activity 6      scheduled jobs draft next week's posts and report to CEO Update
 
-LahLah OPC facts: version 4.26.0 (31 Dec 2026). slides_write, picture_write, video_write and file_open exist only in a chat with a folder attached; a
-scheduled job and a Kanban card cannot open files. A video has no sound. Everything is made on the learner's computer. Labels are from WORKFORCE-SPEC
+LahLah OPC facts: version 4.27.0 (31 Dec 2026). slides_write, picture_write, video_write and file_open exist only in a chat with a folder attached; a
+scheduled job and a Kanban card cannot open files. A video has a voice (the computer's own) and music since 4.27.0. Everything is made on the learner's computer. Labels are from WORKFORCE-SPEC
 sections 44, 57 to 60 and from driving the Mac build on 31 Dec 2026.
 """
 from labs_v34 import lab, STORY
@@ -61,26 +61,22 @@ P_POSTS = ("Team, we launch Gula Melaka Cold Brew on 1 February 2027. Work in th
            "2. Then Lin, Farah and Ivy each write one post from Rafi's research: outputs/social/linkedin.md (120 to 180 words, founder's voice), outputs/social/facebook.md (60 to 100 words, for neighbours near Tiong Bahru) "
            "and outputs/social/instagram.md (a first line that stops the scroll, 40 to 80 words, 5 to 8 hashtags with #ShiokColdBrew).\n"
            "3. Nobody posts anything. End with one table: post, writer, word count, the decision you need from me.")
-P_PICTURE = ("Pixel, draw the picture for Ivy's Instagram post with the picture tool: 1080 by 1350 pixels, saved as outputs/social/instagram-post.png.\n"
-             "Kopi Kaki colours from brand-guide.md, the logo from assets/kopi-kaki-logo.png, a glass of iced cold brew drawn in CSS or SVG, the headline from the first line of instagram.md in large letters, "
-             "then: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru, and #ShiokColdBrew at the bottom. No people, no other brands, no health claim. "
-             "Then put the picture and Ivy's caption side by side on one page, outputs/social/instagram-preview.html, and open that page for me.")
+P_PICTURE = ('Pixel, draw one picture for each post with the picture tool, all saved in outputs/social/: linkedin-post.png (1200 by 627 pixels), facebook-post.png (1200 by 630 pixels) and instagram-post.png (1080 by 1350 pixels).\n'
+             "Each picture: Kopi Kaki colours from brand-guide.md, the logo from assets/kopi-kaki-logo.png, a glass of iced cold brew drawn in CSS or SVG, and the first line of that network's post in large letters. Under it: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Put #ShiokColdBrew at the bottom of the Instagram picture only. No people, no other brands, no health claim.\n"
+             "Then make one page, outputs/social/preview.html, that shows the three posts as a follower would see them: under the headings LinkedIn, Facebook and Instagram, each picture with its writer's text beside it. Open that page for me.")
 P_APPROVE = ("My decisions:\n- LinkedIn: APPROVE\n- Facebook: EDIT. Farah, put the opening date in the first line and cut the post to 80 words\n- Instagram: APPROVE, picture included\n"
              "Sasha, when Farah is done, write outputs/social/approval-log.md: each post, my decision, today's date and my reason. Nobody posts anything.")
 P_REFLECT = ("Compare this group chat with Mia working alone yesterday: time to the first draft, how different the three posts sound, the number of my edits, and the cost of coordination. "
              "Give me five rows in a table and one recommendation: when should Kopi Kaki use a team, and when one agent?")
-P_RESEARCH = ("Paco, we make the 20-second launch video today. First, Vik researches: outputs/video/research.md as a table with claim, source file and exact quote, "
-              "from campaign-brief.md, product-catalogue.csv, brand-guide.md and customer-reviews.csv in the attached folder. Anything without a source is marked UNVERIFIED and may not be used. "
-              "Then Sam writes outputs/video/script.md from that table only: four scenes of five seconds, each with on-screen text of at most seven words and a caption line. "
-              "End card: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Stop there and show me the script. Do not make the video yet.")
+P_RESEARCH = ("Paco, we make the 20-second launch video today. First, Vik researches: outputs/video/research.md as a table with claim, source file and exact quote, from campaign-brief.md, product-catalogue.csv, brand-guide.md and customer-reviews.csv in the attached folder. Anything without a source is marked UNVERIFIED and may not be used. Then Sam writes outputs/video/script.md from that table only: four scenes of five seconds, each with on-screen text of at most seven words and a caption line. Then Vera adds a voice-over line to each scene in the same file: at most ten words, written to be said aloud in five seconds, with nothing that is not in Vik's table. End card: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Stop there and show me the script. Do not make the video yet.")
 P_GROUND = "Vik, pick two claims from outputs/video/research.md. For each, show me the exact line in the source file that supports it."
-P_VIDEO = ("I have read outputs/video/script.md and I APPROVE it as written. Paco, make the video with the video tool: 1080 by 1920 pixels, four scenes of five seconds, saved as outputs/video/launch.mp4.\n"
-           "Each scene is one page in Kopi Kaki colours: large on-screen text from the script, the caption line below it, and a drawing in CSS or SVG (the drip, the gula melaka swirl, the glass over ice). "
-           "Use assets/kopi-kaki-logo.png on the end card. No people, no other brands, no health claim. The video has no sound, so every word must be readable on screen.\n"
-           "Then open the video for me and tell me its size, its length and what each scene shows.")
+P_VIDEO = ('I have read outputs/video/script.md and I APPROVE it as written. Paco, make the video with the video tool: 1080 by 1920 pixels, four scenes of five seconds, saved as outputs/video/launch.mp4.\n'
+           'Each scene is one page in Kopi Kaki colours: large on-screen text from the script, the caption line below it, and a drawing in CSS or SVG (the drip, the gula melaka swirl, the glass over ice). Use assets/kopi-kaki-logo.png on the end card. No people, no other brands, no health claim.\n'
+           "Sound: give each scene Vera's voice-over line from the script as its voice, word for word, and choose calm music. Many people watch with the sound off, so the on-screen text must still give the product, the price and the date.\n"
+           'Then open the video for me and tell me its size, its length, whether it has a voice and music, and what each scene shows.')
 P_REVIEW = ("Remy, you did not make this video, so you review it. Read outputs/video/script.md, outputs/video/research.md and video-qa-checklist.md, and ask Paco for the exact pages he used for the four scenes. "
             "Check V1 to V9 one by one. Write outputs/video/review.md: PASS or FAIL for each check with what you looked at, and one line at the top: READY FOR THE CEO or SEND BACK. You never approve for me.")
-P_VIDEO_FIX = ("Paco, one change: on the end card, make the price and the date twice as large and put the logo above them. Make the video again under the same name and open it. "
+P_VIDEO_FIX = ("Paco, one change: on the end card, make the price and the date twice as large and put the logo above them. Keep the voice and the music as they are. Make the video again under the same name and open it. "
                "Remy, check the end card again and update outputs/video/review.md.")
 P_VIDEO_OK = ("I watched outputs/video/launch.mp4 to the end and I APPROVE this version. Paco, write outputs/video/approvals.md: the file's name and size, today's date, my decision and Remy's verdict. Nobody posts it.")
 P_VIDEO_REFLECT = ("Paco, sum up the video run: how long it took, how many times the video was made, what Remy caught and what I changed. "
@@ -109,7 +105,7 @@ def setup_t2():
                "A chat with your kopi-kaki folder attached, in which Mia reads brand-guide.md"],
  agents="1 agent: Mia, chief of staff", human="Choose every setting, keep the keys, approve every send and every new skill",
  data=["agents", "brand", "brief", "compliance", "catalogue", "competitors", "reviews"],
- prereq=["LahLah OPC with Kopi Kaki Co. open, from the Scenario 2 activity. Check the version at the bottom of the left sidebar, or under Company → Settings → About: this lab needs 4.26.0 or newer. An older app updates itself when it restarts, or install the newest one from the course page",
+ prereq=["LahLah OPC with Kopi Kaki Co. open, from the Scenario 2 activity. Check the version at the bottom of the left sidebar, or under Company → Settings → About: this course needs 4.27.0 or newer. An older app updates itself when it restarts, or install the newest one from the course page",
          "A model that works: the OpenRouter key from this morning is enough for this setup. " + MODEL_NOTE,
          "Telegram on your phone for step 12. No Telegram? Read the step and watch a neighbour",
          "Copy this lab's data folder to your Desktop and name it kopi-kaki. Fictional data only"],
@@ -220,9 +216,9 @@ def a2():
                "PP Task 2, screenshot A: your website open in the browser"],
  agents="Mia, alone, with one new skill", human="Read the skill before it is added, check every price and date, ask for one revision",
  data=["agents", "brand", "brief", "compliance", "catalogue"],
- prereq=["Mia set up in the Topic 2 setup, and LahLah OPC 4.26.0 or newer", MODEL_NOTE,
+ prereq=["Mia set up in the Topic 2 setup, and LahLah OPC 4.27.0 or newer", MODEL_NOTE,
          "Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there"],
- concepts=["A skill from skills.sh is a SKILL.md text in a public GitHub repository. LahLah OPC reads that text only: nothing in the repository is run",
+ concepts=["A skill from skills.sh is a SKILL.md text in a public GitHub repository. LahLah OPC keeps that text and the reference files beside it, and the agent opens them when it needs them. Nothing in the repository is run",
            "The agent asks before it adds a skill: you read where it comes from, then press Add skill",
            "A saved file is a chip under the answer. Press it, or ask the agent to open it"],
  flow=[("search", "Find", "Pick a UX skill on skills.sh.", "human"), ("puzzle", "Add", "Mia asks; you press Add skill.", "agent"), ("code", "Build", "Mia writes index.html.", "agent"),
@@ -327,24 +323,25 @@ def a4():
  num=4, code="04", label="Lab 4", day=2, topic=3, slug="lab04-social-media-marketing-team", icon="megaphone", lo="LO2",
  title="Activity 4 — Your Social Media Team: Six Agents in One Group Chat",
  short="Social team", minutes=50, paradigm="Several agents in one group chat, one lead",
- hook="Tick six agents, name the chat and post one brief. Rafi researches, three writers write, Pixel draws the picture, and each answers in its own bubble. You approve every post.",
- scenario=STORY + " The launch needs a post for LinkedIn, one for Facebook and one for Instagram, each in a different voice, and a picture. One agent would write three posts that sound the same.",
+ hook="Tick six agents, name the chat and post one brief. Rafi researches, three writers write, Pixel draws a picture for each post, and each answers in its own bubble. You approve every post.",
+ scenario=STORY + " The launch needs a post for LinkedIn, one for Facebook and one for Instagram, each in a different voice and each with its own picture. One agent would write three posts that sound the same.",
  objective="Form a team of agents with different roles, souls and skills in a group chat, coordinate it through a lead with a human approval step, and compare its output and effort with a single agent (LO2; PP Task 3).",
  deliverables=["A group chat, Kopi Social Team, with Sasha as lead and Rafi, Lin, Farah, Ivy and Pixel",
                "outputs/social/research.md, linkedin.md, facebook.md and instagram.md",
-               "outputs/social/instagram-post.png: the picture, 1080 by 1350 pixels, and instagram-preview.html: the post as a follower would see it",
+               "outputs/social/linkedin-post.png, facebook-post.png and instagram-post.png: one picture for each post, in that network's size",
+               "outputs/social/preview.html: the three posts as a follower would see them, opened in your browser",
                "outputs/social/approval-log.md: APPROVE, EDIT or REJECT for each post",
                "PP Task 3, screenshot A: your social media post, picture and caption"],
  agents="Sasha (lead), Rafi (research), Lin, Farah and Ivy (writers), Pixel (pictures)", human="Form the team, post the brief, decide on every post. Nothing is posted",
  data=["agents", "brand", "brief", "compliance", "catalogue", "competitors", "reviews", "comments"],
- prereq=["LahLah OPC 4.26.0 or newer with Kopi Kaki Co. open, and the kopi-kaki folder on your Desktop", MODEL_NOTE,
+ prereq=["LahLah OPC 4.27.0 or newer with Kopi Kaki Co. open, and the kopi-kaki folder on your Desktop", MODEL_NOTE,
          "Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there"],
  concepts=["A group chat is a team you make from the chat: your message goes to the lead, who hands parts to the others",
            "Every agent that worked answers in a bubble of its own, so you see who said what",
            "Each agent keeps its own soul, skills, model and memory. The company handbook is the one thing they all share"],
  flow=[("users", "Form", "Tick six agents; pick the lead.", "human"), ("search", "Research", "Rafi: facts with sources.", "agent"), ("pen", "Write", "Three posts, three voices.", "agent"),
-       ("image", "Picture", "Pixel draws the post.", "agent"), ("user", "Approve", "APPROVE, EDIT or REJECT.", "human")],
- check="The group chat shows a bubble for each agent that worked, four files and a picture are in outputs/social, and approval-log.md holds your three decisions.",
+       ("image", "Pictures", "Pixel draws one for each post.", "agent"), ("user", "Approve", "APPROVE, EDIT or REJECT.", "human")],
+ check="The group chat shows a bubble for each agent that worked, four files, three pictures and preview.html are in outputs/social, and approval-log.md holds your three decisions.",
  steps=[
   S("1 · Meet the six, and make two of them different (8 min)",
     "Open Workforce → Teams → Social media marketing: Sasha leads Rafi, Lin, Farah, Ivy and Pixel. Now open Workforce → Agent and edit two of them the way you set up Mia yesterday. "
@@ -363,26 +360,29 @@ def a4():
     where=CHAT + "Team: Kopi Social Team", prompt=P_POSTS,
     expect="Bubbles from Rafi, Lin, Farah and Ivy, then Sasha's table, and four chips for the saved files.") | {
       "img": (IMG + "group-chat.jpg", "Who said what: each agent that worked has its own bubble above the lead's answer")},
-  S("4 · Pixel draws the picture (8 min)",
-    "The picture tool draws a page on your computer and saves it as a PNG. No picture service is called, and no picture leaves your laptop.",
+  S("4 · Pixel draws a picture for each post (10 min)",
+    "Each network wants its own shape: LinkedIn and Facebook are wide, Instagram is tall. The picture tool draws a page on your computer and saves it as a PNG. No picture service is called, and no picture leaves your laptop.",
     where=CHAT + "Team: Kopi Social Team, same chat", prompt=P_PICTURE,
-    expect="The picture itself appears under the answer, and instagram-preview.html opens in your browser with the picture and Ivy's caption."),
+    expect="Three pictures appear under the answer, and preview.html opens in your browser: LinkedIn, Facebook and Instagram, each picture beside its text."),
   S("5 · Review like the founder: APPROVE, EDIT or REJECT (7 min)",
     "Open the three posts from their chips. Check each against brand-guide.md and compliance-rules.md: SGD 6.80, 1 February 2027, no health or halal claim, no other brand. Send one back.",
     where=CHAT + "Team: Kopi Social Team, same chat", prompt=P_APPROVE, expect="Farah's post is shorter, and approval-log.md records three decisions with your reasons."),
   S("6 · Capture PP Task 3, screenshot A (3 min)",
-    "Take ONE readable screenshot of your social media post: the picture and its caption, in instagram-preview.html or in the chat. Save it as outputs/social/pp-task3-post.png.",
-    expect="One screenshot of your own post, saved."),
-  S("7 · Reflect: a team or one agent? (5 min)", "Ask the lead, then decide whether you agree.",
+    "Take ONE readable screenshot of your social media post in preview.html: the picture and its caption. One post is enough; all three in one screenshot is better if you can still read them. Save it as outputs/social/pp-task3-post.png. "
+    "Then see where a post would go. Type: Sasha, open linkedin.com for me in the browser. A box asks Sasha wants to open www.linkedin.com: press Open page. You post nothing in class.",
+    expect="One screenshot of your own post, saved, and LinkedIn open in your browser."),
+  S("7 · Reflect: a team or one agent? (3 min)", "Ask the lead, then decide whether you agree.",
     where=CHAT + "Team: Kopi Social Team, same chat", prompt=P_REFLECT, expect="A five-row table and one recommendation.",
     decide="For which of your own tasks is a team worth the extra model calls?"),
  ],
  verify=["Workforce → Teams lists Kopi Social Team with Sasha as lead", "The chat shows separate bubbles for the agents that worked",
-         "outputs/social holds research.md, three posts, the picture and approval-log.md", "No post contains a health or halal claim", "Your screenshot shows your own post"],
+         "outputs/social holds research.md, three posts, three pictures, preview.html and approval-log.md", "No post contains a health or halal claim", "Your screenshot shows your own post"],
  trouble=[("Choose at least two agents", "A group chat needs two ticked agents or more."),
           ("Only Sasha answers", "The lead did the work alone. Say: hand step 1 to Rafi and step 2 to Lin, Farah and Ivy, and do not write the posts yourself."),
           ("A page cannot load anything from the web", "Pixel tried to use a picture from the internet. Say: draw it with CSS or SVG, and use the logo from the attached folder."),
-          ("The picture is blank or the text is cut off", "Ask: make the headline at most six words, 96 px high, and keep 80 px free at every edge. Then draw it again."),
+          ("A picture is blank or the text is cut off", "Ask: make the headline at most six words, 96 px high, and keep 80 px free at every edge. Then draw that picture again."),
+          ("Only one picture was drawn", "Say: Pixel, draw the other two as well, linkedin-post.png and facebook-post.png, then make preview.html again."),
+          ("No box asks to open the page", "Only the agent you write to can open a page, and only an https address. In a group chat that is the lead: write to Sasha."),
           ("The answer stops halfway", "Six agents use many model calls. " + MODEL_NOTE + ". Or ask for one post at a time.")],
  challenge="Make a second group chat with Lin as lead and only Rafi and Ivy in it. Give it the same brief. What changed when the lead changed?")
 
@@ -392,21 +392,21 @@ def a5():
  num=5, code="05", label="Lab 5", day=2, topic=3, slug="lab05-video-production-team", icon="video", lo="LO3",
  title="Activity 5 — Your Video Team Makes the Launch Video",
  short="Video team", minutes=110, paradigm="Agent team with source checks, an independent review and human gates",
- hook="Vik checks the facts, Sam writes four scenes, Paco makes the video on your laptop and Remy reviews what he did not make. Nothing leaves the folder until you have watched it.",
+ hook="Vik checks the facts, Sam writes four scenes, Vera writes the voice-over, Paco makes the video on your laptop, with a voice and music, and Remy reviews what he did not make. Nothing leaves the folder until you have watched it.",
  scenario=STORY + " The launch needs a 20-second vertical video for the shop's screen and for social media. An agency quotes SGD 3,000 and two weeks. Your video team has this morning.",
  objective="Run a multi-agent video team with source checks, an independent review and human approval gates, and accept only the exact video you have watched (LO3; PP Task 3).",
  deliverables=["outputs/video/research.md: every claim with its source file and exact quote",
-               "outputs/video/script.md: four scenes of five seconds, approved by you",
-               "outputs/video/launch.mp4: 1080 by 1920 pixels, 20 seconds, no sound",
+               "outputs/video/script.md: four scenes of five seconds, each with a voice-over line, approved by you",
+               "outputs/video/launch.mp4: 1080 by 1920 pixels, 20 seconds, with a voice-over and music",
                "outputs/video/review.md: V1 to V9 checked by Remy, and approvals.md with your decision",
                "PP Task 3, screenshot B: your video playing in a media player"],
- agents="Paco (lead and producer), Vik (research), Sam (script), Vera (captions), Remy (review)", human="Approve the script, watch the video, approve the exact file",
+ agents="Paco (lead and producer), Vik (research), Sam (script), Vera (voice-over), Remy (review)", human="Approve the script, watch the video, approve the exact file",
  data=["agents", "brand", "brief", "compliance", "catalogue", "reviews", "video_qa"],
- prereq=["Activity 4 done, with the kopi-kaki folder on your Desktop, and LahLah OPC 4.26.0 or newer", MODEL_NOTE,
-         "A media player: QuickTime on a Mac, Media Player or Films & TV on Windows",
+ prereq=["Activity 4 done, with the kopi-kaki folder on your Desktop, and LahLah OPC 4.27.0 or newer", MODEL_NOTE,
+         "A media player: QuickTime on a Mac, Media Player or Films & TV on Windows. Earphones, or the laptop's speaker turned low",
          "Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there"],
  concepts=["Grounding: the researcher may only use a fact it can point to in a source file. That is the idea behind retrieval augmented generation (RAG)",
-           "The video tool turns up to 20 scenes, each a page of HTML, into one MP4 on your computer: 90 seconds at most, without sound",
+           "The video tool turns up to 20 scenes, each a page of HTML, into one MP4 on your computer: 90 seconds at most. Your computer's own voice reads each scene's line, and the tool adds calm or upbeat music",
            "A reviewer that did not make the work catches more. A person still approves the exact file"],
  flow=[("search", "Research", "Claims with source and quote.", "agent"), ("pen", "Script", "Four scenes; you approve.", "human"), ("film", "Produce", "Paco makes the MP4.", "agent"),
        ("eyecheck", "Review", "Remy checks V1 to V9.", "agent"), ("user", "Approve", "Watch it; approve the file.", "human")],
@@ -419,22 +419,22 @@ def a5():
     expect="The chat says Team: Video production and shows the kopi-kaki chip. The board shows the team's cards in its columns."),
   S("2 · Research and script (14 min)", "Vik may only use what he can point to. Sam may only use what Vik found.",
     where=CHAT + "Team: Video production, with the kopi-kaki folder attached", prompt=P_RESEARCH,
-    expect="Bubbles from Vik and Sam, and two chips: research.md and script.md. No video yet."),
+    expect="Bubbles from Vik, Sam and Vera, and two chips: research.md and script.md. No video yet."),
   S("3 · Check the research: grounding (6 min)", "Open research.md from its chip. Pick the two claims you trust least.",
     where=CHAT + "Team: Video production, same chat", prompt=P_GROUND, expect="For each claim, the exact line and its file. Open one file and find the line yourself.",
     decide="A claim marked UNVERIFIED sounds great. Do you use it?"),
   S("4 · Your first gate: approve the script (7 min)",
-    "Open script.md. Four scenes, five seconds each, on-screen text of seven words or fewer, SGD 6.80, 1 February 2027, no health or halal claim. Change one line if you want: tell Sam which and why. "
+    "Open script.md. Four scenes, five seconds each, on-screen text of seven words or fewer, a voice-over line of ten words or fewer, SGD 6.80, 1 February 2027, no health or halal claim. Change one line if you want: tell Sam which and why. "
     "The video is made from the script you approve, so read every word.",
     expect="A script you would sign. Your approval is the first line of the next prompt."),
   S("5 · Paco makes the video (20 min, mostly the laptop working)",
-    "The video tool draws each scene as a page and puts the pages together, with a slow zoom and a fade between scenes. It runs on your laptop: no video service is called.",
+    "The video tool draws each scene as a page and puts the pages together, with a slow zoom and a fade between scenes. Your computer's own voice says each scene's line, and the tool plays calm music under it. It runs on your laptop: no video or voice service is called.",
     where=CHAT + "Team: Video production, same chat", prompt=P_VIDEO,
-    expect="A chip kopi-kaki/outputs/video/launch.mp4, and the video open in your media player.") | {
+    expect="A chip kopi-kaki/outputs/video/launch.mp4, an answer that says the video has a voice and music, and the video open in your media player.") | {
       "img": (IMG + "video-chat.jpg", "Paco saved launch.mp4 with the video tool. The chip opens it in your media player")},
   S("6 · Watch it to the end (5 min)",
-    "Play the whole video twice: once for the story, once with your finger on the pause button for the words. Can you read every line in the time it is on screen? Is the price right?",
-    expect="Twenty seconds, four scenes and an end card. You have a list of what you would change.", decide="Would you put this on the screen in your shop?"),
+    "Play the whole video twice with the sound on: once for the story, once with your finger on the pause button for the words. Can you read every line in the time it is on screen? Does the voice say what the script says? Is the price right?",
+    expect="Twenty seconds, four scenes, a voice, music and an end card. You have a list of what you would change.", decide="Would you put this on the screen in your shop?"),
   S("7 · An independent review (12 min)", "Remy did not make the video, so Remy checks it.",
     where=CHAT + "Team: Video production, same chat", prompt=P_REVIEW, expect="review.md with PASS or FAIL for V1 to V9, and a verdict in its first line."),
   S("8 · One change, and a second look (15 min)",
@@ -452,12 +452,13 @@ def a5():
     decide="Which step would you never hand to an agent?"),
  ],
  verify=["research.md gives a source file and a quote for every claim", "script.md has four scenes and you approved it before the video was made",
-         "launch.mp4 plays: 1080 by 1920, 20 seconds", "review.md checks V1 to V9 and approvals.md records your decision", "Your screenshot shows your own video playing"],
+         "launch.mp4 plays with a voice and music: 1080 by 1920, 20 seconds", "review.md checks V1 to V9 and approvals.md records your decision", "Your screenshot shows your own video playing"],
  trouble=[("This computer cannot make H.264 video, so it is a WebM file", "The video is saved as launch.webm. It plays in Chrome or Edge: drag it into a browser window."),
           ("A scene lasts from 1 to 15 seconds, or A video is at most 90 seconds long", "The video tool refused and told Paco why. He normally corrects it himself."),
           ("The page could not be drawn. Make it simpler", "A scene was too heavy. Say: use flat colours and one drawing per scene."),
           ("Text is cut off at the edge", "Say: keep 120 px free at every edge and make no line longer than 18 characters."),
-          ("The video has no sound", "It never has: the tool makes pictures only. Add music or a voice in CapCut or iMovie afterwards, or read the captions aloud."),
+          ("The video has no sound", "Check the laptop's volume first. Then ask Paco: does the video have a voice and music? The video tool tells him what it made. An app older than 4.27.0 makes silent videos: update it. If the answer says the voice could not be made, the computer has no voice installed: the video keeps its music."),
+          ("Scene 2: its words take about 6.3 seconds to say", "The voice-over line is too long for the scene. Paco normally shortens it himself. Or say: Vera, cut that line to eight words."),
           ("The answer stops halfway", "A team run with a video uses many model calls. " + MODEL_NOTE + ".")],
  challenge="Ask Paco for a 9-second version with three scenes for a story post, as launch-short.mp4. Does Remy's checklist still pass?")
 

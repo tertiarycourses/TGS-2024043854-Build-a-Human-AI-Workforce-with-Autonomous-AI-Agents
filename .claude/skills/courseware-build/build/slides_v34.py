@@ -62,7 +62,7 @@ def topic3_open(D, C):
             sub='Recap: a CEO assistant, then your first AI employee. Today: AI teams that run on a schedule.')
     big_number(D, 'Topic 3 · Two weeks to launch', '6 + 5',
                'Six agents in one group chat. Five more on a video.',
-               'Yesterday Mia worked alone. Today you run teams in LahLah OPC: six agents write the launch posts and draw the picture in one group chat, '
+               'Yesterday Mia worked alone. Today you run teams in LahLah OPC: six agents write the launch posts and draw a picture for each in one group chat, '
                'the video team researches, scripts and renders the launch video, and a scheduled job drafts next week’s posts. You approve everything.')
 
 def video_tools(D):
@@ -447,7 +447,7 @@ def hub_spoke(D):
     icon(s, 'user', hx, hy, hd)
     text(s, hx - .45, hy + hd + .1, hd + .9, .3, 'Coordinator (hub)', 13, WHITE, bold=True, font=SERIF, align='c', autofit=False)
     text(s, hx - .45, hy + hd + .42, hd + .9, .3, 'Activity 4: Sasha', 11, ACC, bold=True, align='c', autofit=False)
-    tip(D, s, 'Activity 5 has the same shape: Paco leads and makes the video; Vik researches, Sam scripts, Vera captions and Remy reviews. In the simulator, Mia plays the hub.', y=6.5, label='SAME SHAPE')
+    tip(D, s, 'Activity 5 has the same shape: Paco leads and makes the video; Vik researches, Sam scripts, Vera writes the voice-over and Remy reviews. In the simulator, Mia plays the hub.', y=6.5, label='SAME SHAPE')
     tag(D, 'CONCEPT', 'Redrawn from trainer-supplied screenshots (v3.5)')
 
 def comm_flow(D):
@@ -455,7 +455,7 @@ def comm_flow(D):
                                  'Every request makes the same five-step round trip. Here it is with your Activity 5 video team.')
     steps = [('chat', 'Request in', 'Your request reaches the coordinator.', '“Make a 20-second launch video for the Gula Melaka Cold Brew.”'),
              ('layers', 'Split', 'The coordinator breaks it into tasks.', 'Paco puts the cards on the video team’s Kanban board.'),
-             ('send', 'Fan out', 'Each task goes to a specialist.', 'Vik researches, Sam scripts, Vera captions, Remy reviews.'),
+             ('send', 'Fan out', 'Each task goes to a specialist.', 'Vik researches, Sam scripts, Vera writes the voice-over, Remy reviews.'),
              ('file', 'Results back', 'Each specialist returns its output.', 'research.md, script.md, launch.mp4, review.md.'),
              ('check', 'One answer', 'The coordinator answers you once.', 'Paco reports; nothing ships until you approve the exact video.')]
     w, gap = 2.3, .15
@@ -507,7 +507,7 @@ def framework(D):
     from pptx.enum.shapes import MSO_SHAPE as _S
     steps = [(ACC, 'user', 'Understand the primary objective', 'What is the user actually asking for?', 'A 20-second cold brew launch video you can post on 1 Feb.'),
              (TEAL, 'search', 'Identify independent subtasks', 'Which parts can be separated cleanly?', 'Research, script, voice-over, render and review.'),
-             (PLUM, 'users', 'Assign specialisation', 'Which subagent suits each task best?', 'Vik researches, Sam scripts, Vera captions, Remy reviews.'),
+             (PLUM, 'users', 'Assign specialisation', 'Which subagent suits each task best?', 'Vik researches, Sam scripts, Vera writes the voice-over, Remy reviews.'),
              (OLIVE, 'file', 'Define expected outputs', 'What should each subagent return?', 'research.md · script.md · narration · MP4 · review notes.'),
              (ACC_D, 'clipboard', 'Plan aggregation', 'How will the coordinator combine the results?', 'Paco collects the parts; your two approvals close each stage.')]
     w = 2.36

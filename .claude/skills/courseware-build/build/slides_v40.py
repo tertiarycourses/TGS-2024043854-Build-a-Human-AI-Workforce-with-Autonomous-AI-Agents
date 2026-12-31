@@ -9,7 +9,7 @@ from slides_2026 import tag
 from slides_v34 import asset, big_number, before_after
 
 KK = 'Topic 2 · Your first AI employee'
-APP = 'LahLah OPC 4.26.0, screens captured 31 Dec 2026 on the sample company Kopi Kaki Co.'
+APP = 'LahLah OPC 4.27.0; screens captured on 4.26.0 and 4.27.0, 31 Dec 2026, on the sample company Kopi Kaki Co.'
 def shot(n): return asset('lahlah-opc', 'v40', n)
 
 # ====================================================================== Topic 2
@@ -80,7 +80,7 @@ def tools(D):
                         'Two she always has, two sample connectors that stay off, and six that appear when you attach a folder to the chat.')
     ts = [('calendar', 'Planner', 'tasks, appointments', 0), ('kanban', 'Board', 'Kanban cards', 0), ('store', 'Pre-order app', 'sample connector', 2), ('megaphone', 'Social scheduler', 'sample connector', 2),
           ('puzzle', 'Add a skill', 'asks you first', 0),
-          ('folder', 'Files', 'read and write', 1), ('file', 'Slides', 'editable .pptx', 1), ('image', 'Picture', 'a PNG, drawn locally', 1), ('film', 'Video', 'a silent MP4', 1), ('eye', 'Open', 'browser or PowerPoint', 1)]
+          ('folder', 'Files', 'read and write', 1), ('file', 'Slides', 'editable .pptx', 1), ('image', 'Picture', 'a PNG, drawn locally', 1), ('film', 'Video', 'MP4 with voice and music', 1), ('eye', 'Open', 'browser or PowerPoint', 1)]
     for i, (ic, t, d, kind) in enumerate(ts):
         r, c = divmod(i, 5); x = .6 + c * 2.46; y = 2.35 + r * 1.55; off = kind == 2
         card(s, x, y, 2.3, 1.4, fill='EDEAE3' if off else (CHAR if kind == 1 else WHITE))
@@ -185,7 +185,7 @@ def social_team(D):
             ('linkedin', 'Lin', 'LinkedIn Writer', 'The founder story for investors and catering buyers.'),
             ('users', 'Farah', 'Facebook Writer', 'Neighbours, pop-up dates and the 1 Feb opening.'),
             ('image', 'Ivy', 'Instagram Writer', 'The scroll-stopping hook, caption and hashtags.'),
-            ('sparkles', 'Pixel', 'Image Creator', 'Draws the 1080 × 1350 picture with the picture tool.')]
+            ('sparkles', 'Pixel', 'Image Creator', 'Draws one picture for each post, in that network’s size.')]
     for i, (ic, n, ttl, d) in enumerate(team):
         r, c = divmod(i, 3); x = .6 + c * 4.1; y = 2.35 + r * 1.85; lead = i == 0
         card(s, x, y, 3.9, 1.7, fill=CHAR if lead else WHITE)
@@ -199,19 +199,19 @@ def social_team(D):
 def social_result(D):
     image(D, 'Topic 3 · Activity 4', 'One Brief, Six Agents: Watch the Hand-offs', shot('group-chat.jpg'),
           side=[('search', 'Rafi first', 'research.md: every fact with its source file.'), ('pen', 'Three writers', 'LinkedIn, Facebook and Instagram, each in its own voice.'),
-                ('image', 'Pixel', 'instagram-post.png, drawn on your laptop.'), ('megaphone', 'Sasha', 'One answer, and the one decision she needs from you.')],
+                ('image', 'Pixel', 'Three pictures, one for each post, drawn on your laptop.'), ('megaphone', 'Sasha', 'One answer, and the one decision she needs from you.')],
           caption='A line under the chat says who is working. Each bubble carries the agent’s avatar and name.')
     tag(D, 'SCREENSHOT', APP)
-    image(D, 'Topic 3 · Activity 4', 'What the Team Shipped: The Instagram Post', shot('out-post.jpg'),
-          caption='Caption by Ivy, picture by Pixel, both made in LahLah OPC and saved in labs/lab04…/outputs/social. PP Task 3, screenshot A, is your own post: the picture and its caption.')
-    tag(D, 'EVIDENCE', 'Our own run of Activity 4 in LahLah OPC 4.26.0, 31 Dec 2026. Files: labs/lab04-social-media-marketing-team/outputs/social/.')
+    image(D, 'Topic 3 · Activity 4', 'What the Team Shipped: Three Posts, Three Pictures', shot('out-post.jpg'),
+          caption='Text by Lin, Farah and Ivy, pictures by Pixel, all made in LahLah OPC and saved in labs/lab04…/outputs/social. PP Task 3, screenshot A, is your own post: the picture and its caption.')
+    tag(D, 'EVIDENCE', 'Our own run of Activity 4 in LahLah OPC 4.27.0, 31 Dec 2026. Files: labs/lab04-social-media-marketing-team/outputs/social/.')
 
 def video_tool(D):
     cards(D, 'Topic 3 · Activity 5', 'The Video Tool: Scenes In, an MP4 Out', [
         ('Scenes are pages', 'Each scene is a page of text, shapes and your own pictures, held for 1 to 15 seconds.', 'file'),
         ('Made on your laptop', 'No video service is called. Pictures from the web are refused, so every image is one you own.', 'lock'),
         ('What comes out', 'An MP4, 1080 × 1920 by default, 30 frames a second, 90 seconds at most, with a slow zoom and a fade.', 'film'),
-        ('No sound', 'The file is silent. Add music or a voice-over later in your own editor.', 'alert'),
+        ('Voice and music', 'Your computer’s own voice says each scene’s line. The music is calm, upbeat or none. No voice service is called.', 'chat'),
         ('Run it in the chat', 'File tools need an attached folder, so the team works in its chat. The board holds the plan.', 'chat'),
         ('You watch the exact file', 'A new render replaces the old one. Approve only what you watched to the end.', 'eyecheck')],
         cols=3, sub='Paco, the producer, turns the script you approved into scenes and renders them.')
@@ -219,9 +219,9 @@ def video_tool(D):
 
 def video_team(D):
     s = D.new(); header(D, s, 'Topic 3 · Activity 5', 'Your Production Line: Five Agents, Two Human Gates',
-                        'Research → script → YOU approve → scenes and render → independent review → YOU approve the exact file.')
-    steps = [('search', 'Vik', 'Claim | source | quote', False), ('pen', 'Sam', '4 scenes · 20 s', False), ('user', 'You', 'Approve the script', True),
-             ('chat', 'Vera', '7 words a scene', False), ('film', 'Paco', 'Scenes → launch.mp4', False), ('eyecheck', 'Remy', 'V1–V9 in review.md', False), ('user', 'You', 'Approve the file you watched', True)]
+                        'Research → script and voice-over → YOU approve → scenes and render → independent review → YOU approve the exact file.')
+    steps = [('search', 'Vik', 'Claim | source | quote', False), ('pen', 'Sam', '4 scenes · 20 s', False), ('chat', 'Vera', 'Voice-over: 10 words a scene', False),
+             ('user', 'You', 'Approve the script', True), ('film', 'Paco', 'Scenes → launch.mp4', False), ('eyecheck', 'Remy', 'V1–V9 in review.md', False), ('user', 'You', 'Approve the file you watched', True)]
     w = 1.58; gap = .14
     for i, (ic, t, d, human) in enumerate(steps):
         x = .6 + i * (w + gap)
@@ -242,22 +242,22 @@ def video_result(D):
                 ('film', 'Paco', 'launch.mp4, a chip you can open.'), ('eyecheck', 'Remy', 'review.md: V1 to V9.')],
           caption='Workforce → Teams → Video production → Chat, with your kopi-kaki folder attached.')
     tag(D, 'SCREENSHOT', APP)
-    s = D.new(); header(D, s, 'Topic 3 · Activity 5', 'What the Team Shipped: 20 Seconds, Zero Editing Software',
-                        'Research, script, scenes and render, all by agents. Click the clip to play it. You approved twice and never opened an editor.')
+    s = D.new(); header(D, s, 'Topic 3 · Activity 5', 'What the Team Shipped: 20 Seconds with Voice and Music, Zero Editing Software',
+                        'Research, script, voice-over, scenes and render, all by agents. Click the clip to play it. You approved twice and never opened an editor.')
     mov = s.shapes.add_movie(asset('video', 'kopi-kaki-v40-launch.mp4'), Inches(1.3), Inches(2.3), Inches(2.25), Inches(4.0),
                              poster_frame_image=asset('video', 'kopi-kaki-v40-launch-poster.jpg'), mime_type='video/mp4')
     mov.name = 'Kopi Kaki launch video made in LahLah OPC (MP4)'
     set_video_timing(s)
-    notes = [('01', 'Four scenes, five seconds each', 'A hook, the product, the price and the date, the call to pre-order. Seven words or fewer on screen.'),
+    notes = [('01', 'Four scenes, five seconds each', 'The cup, how it is made, the two prices, and an end card with the date. Seven words or fewer on screen.'),
              ('02', 'Every claim has a source', 'SGD 6.80 and 1 February 2027 come from the company files, quoted in research.md.'),
-             ('▶', 'Silent on purpose', 'The video tool writes no sound. PP Task 3, screenshot B, is your own video playing in a media player.')]
+             ('▶', 'A voice and music, made on the laptop', 'Vera wrote the lines; the computer’s own voice says them. PP Task 3, screenshot B, is your own video playing in a media player.')]
     for i, (num, head, body) in enumerate(notes):
         y = 2.35 + i * 1.32
         circle(s, 5.2, y, .55, ACC)
         text(s, 5.2, y, .55, .55, num, 15, WHITE, bold=True, align='c', anchor='m', autofit=False)
         text(s, 5.95, y - .05, 6.7, .4, head, 17, INK, bold=True, font=SERIF, minpt=12)
         text(s, 5.95, y + .38, 6.7, .8, body, 13, MUTED, minpt=10)
-    tag(D, 'EVIDENCE', 'Our own run of Activity 5 in LahLah OPC 4.26.0, 31 Dec 2026. The file is labs/lab05-video-production-team/outputs/video/launch.mp4.')
+    tag(D, 'EVIDENCE', 'Our own run of Activity 5 in LahLah OPC 4.27.0, 31 Dec 2026. The file is labs/lab05-video-production-team/outputs/video/launch.mp4.')
 
 def jobs(D):
     image(D, 'Topic 3 · Activity 6', 'A Scheduled Job: An Agent, a Task, a Time, and How Loud It Is', shot('job.jpg'),

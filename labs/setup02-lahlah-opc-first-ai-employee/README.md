@@ -22,7 +22,7 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 - **You (the human):** Choose every setting, keep the keys, approve every send and every new skill
 
 ## Before you start
-- LahLah OPC with Kopi Kaki Co. open, from the Scenario 2 activity. Check the version at the bottom of the left sidebar, or under Company → Settings → About: this lab needs 4.26.0 or newer. An older app updates itself when it restarts, or install the newest one from the course page
+- LahLah OPC with Kopi Kaki Co. open, from the Scenario 2 activity. Check the version at the bottom of the left sidebar, or under Company → Settings → About: this course needs 4.27.0 or newer. An older app updates itself when it restarts, or install the newest one from the course page
 - A model that works: the OpenRouter key from this morning is enough for this setup. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
 - Telegram on your phone for step 12. No Telegram? Read the step and watch a neighbour
 - Copy this lab's data folder to your Desktop and name it kopi-kaki. Fictional data only

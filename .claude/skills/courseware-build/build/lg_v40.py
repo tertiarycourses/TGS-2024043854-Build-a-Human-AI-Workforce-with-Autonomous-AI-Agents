@@ -55,8 +55,8 @@ def topic2(ns):
     table(["Job", "Tool (the hands)", "Skill (the know-how)"], [
         ("Website", "The file tool writes index.html into your folder; the open tool shows it in your browser", "frontend-design from skills.sh: layout, type, colour"),
         ("Pitch deck", "The slides tool writes an editable .pptx of 1 to 40 slides, text and pictures", "kopi-pitch-deck: problem, product, proof, plan, ask, brand rules and checks"),
-        ("Social picture", "The picture tool draws a page on your laptop and saves a PNG", "kopi-brand-voice and the Social posts skill"),
-        ("Launch video", "The video tool turns up to 20 scenes into a silent MP4 of 90 seconds at most", "short-video-script: hook, one idea per scene, seven words on screen")])
+        ("Social pictures", "The picture tool draws a page on your laptop and saves a PNG, one for each post", "kopi-brand-voice and the Social posts skill"),
+        ("Launch video", "The video tool turns up to 20 scenes into an MP4 of 90 seconds at most, with your computer's voice and music", "short-video-script: hook, one idea per scene, seven words on screen")])
     bullets(["The file, slides, picture and video tools work only in a chat with a folder attached (round + → Folder…). The agent can read and write inside that folder and nowhere else, and it asks before it replaces a file it did not write in this chat.",
              "Plugins → Skills → Add from library offers 20 ready skills, from Research and Presentations to Proofreading. Import a skill folder… takes one from your computer.",
              "Add from skills.sh… takes owner/repo, owner/repo@skill, a skills.sh link or a GitHub link. The dialog says what happens: Only the SKILL.md text of each skill is read. Nothing in the repository is run.",
@@ -115,7 +115,7 @@ def groups(ns):
              "Activity 4 team: Sasha (lead), Rafi (research), Lin (LinkedIn), Farah (Facebook), Ivy (Instagram) and Pixel (pictures). You approve every post; nothing is posted."])
     table(["Structure", "Who talks to whom", "Use it for"], [
         ("One agent", "You and Mia", "One job, one voice: the website, the deck"),
-        ("Group chat (Hub & Spoke)", "You brief the lead; the lead hands out parts and answers once", "Parallel work that must read as one campaign: three posts and a picture"),
+        ("Group chat (Hub & Spoke)", "You brief the lead; the lead hands out parts and answers once", "Parallel work that must read as one campaign: three posts and their pictures"),
         ("Kanban board", "Cards move from To do to Done; people and agents both hold cards", "Known stages and a person's approval: the video")])
     oimg("group-new.jpg", "New group chat: Name, Agents, Lead and Start chat", 4.2)
     oimg("group-chat.jpg", "Kopi Social Team at work: one bubble for each agent, then Sasha's answer and the file chips")
@@ -128,11 +128,11 @@ def video(ns):
         ("Vik, researcher", "Finds every claim in the company files", "research.md: claim | source file | exact quote"),
         ("Sam, scriptwriter", "Writes four scenes from Vik's claims only", "script.md, which you approve"),
         ("Paco, lead and producer", "Turns the approved script into scenes and renders them", "launch.mp4"),
-        ("Vera, captions", "Keeps on-screen text to seven words a scene", "The words in each scene"),
+        ("Vera, voice-over", "Writes one line for each scene, ten words or fewer, to be said aloud", "The voice-over lines in script.md"),
         ("Remy, reviewer", "Did not make the video, so checks it: V1 to V9", "review.md"),
         ("You", "Approve the script, then the exact file you watched", "approvals.md")])
     bullets(["The video tool draws each scene as a page on your laptop and joins the pages with a slow zoom and a fade. No video service is called and nothing leaves the laptop.",
-             "What it makes: an MP4 (H.264, 30 frames a second), 1080 by 1920 by default, 1 to 20 scenes of 1 to 15 seconds, 90 seconds at most, and no sound. Add music or a voice-over later in your own editor.",
+             "What it makes: an MP4 (H.264, 30 frames a second), 1080 by 1920 by default, 1 to 20 scenes of 1 to 15 seconds, 90 seconds at most. Each scene can carry a voice-over line, said by your computer's own voice, and the music is calm, upbeat or none. A line must fit its scene, at about 2.3 words a second: ten words or fewer for a five-second scene.",
              "A scene is a page of text, shapes and pictures from your folder. Pictures from the web are refused, so every image in the video is one you own.",
              "Run the work in the team's chat, with the folder attached: that is where agents can read and write files. Work → Tasks → Board holds the plan and the record: one card for each stage, moved to Done by you.",
              "Group chat or board? A chat talks its way to a result; a board makes the order and the approvals visible. Use the board when the steps are known and the stakes are high."])

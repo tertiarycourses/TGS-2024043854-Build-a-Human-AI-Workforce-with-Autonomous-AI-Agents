@@ -1,42 +1,52 @@
 # Script: Gula Melaka Cold Brew launch video
 
-20 seconds · 4 scenes of 5 s · 1080x1920 · claims only from outputs/video/research.md
-Offer (SHIOK20) and customer quotes are left out.
+20 seconds · four scenes of 5 s · 1080 × 1920 · drawn visuals, no real footage · from Confirmed rows of research.md
 
-## Scene 1 (0–5 s): the cup
-- **See:** From the first frame, a hand holds an iced cup of the cold brew, close up, in natural light against kopitiam tiles.
-- **Narration (7 words):** "A taste of the kopitiam, slow-brewed cold."
-- **On screen (4 words):** Gula Melaka Cold Brew
+## Scene 1 · 0–5 s · The cup
+- **See:** On a cream background, a drawn cup of iced cold brew fills the frame from the first frame (0 s).
+- **On screen:** Gula Melaka Cold Brew
 - **Caption:** A taste of the kopitiam, slow-brewed cold.
-- **Sources:** Name; Key message; Served over ice
+- **Voice-over (Vera):** Gula Melaka Cold Brew. A taste of the kopitiam.
 
-## Scene 2 (5–10 s): how it is made
-- **See:** Cold brew poured over ice, then gula melaka syrup, then coconut cream.
-- **Narration (12 words):** "Nanyang-roast coffee, steeped 12 hours. Then real gula melaka and coconut cream."
-- **On screen (6 words):** Steeped 12 hours · real gula melaka
-- **Caption:** Nanyang-roast coffee, gula melaka syrup and coconut cream.
-- **Sources:** Nanyang-roast coffee, steeped 12 hours; Gula melaka (palm sugar) syrup; Real gula melaka; Coconut cream; Served over ice
+## Scene 2 · 5–10 s · How it is made
+- **See:** Drawn in turn: Nanyang-roast coffee steeping beside a clock marked 12 hours, then gula melaka syrup and coconut cream poured over ice.
+- **On screen:** 12-hour cold brew · real gula melaka
+- **Caption:** Nanyang-roast coffee, steeped 12 hours, with coconut cream.
+- **Voice-over (Vera):** Steeped twelve hours. Real gula melaka. Coconut cream.
 
-## Scene 3 (10–15 s): the drink and price
-- **See:** The finished cup on a counter, a hand giving it a gentle turn so the ice moves.
-- **Narration (9 words):** "Served over ice. SGD 6.80 regular. Oat-milk option too."
-- **On screen (6 words):** SGD 6.80 regular · SGD 7.80 large
-- **Caption:** Over ice, with an oat-milk option.
-- **Sources:** Served over ice; Price SGD 6.80 (regular); Large size SGD 7.80; Oat-milk option
+## Scene 3 · 10–15 s · Price
+- **See:** Two drawn cups side by side, regular and large, each with its price, on a cream background.
+- **On screen:** Regular SGD 6.80 · Large SGD 7.80
+- **Caption:** Served over ice, with an oat-milk option.
+- **Voice-over (Vera):** Regular, six dollars eighty. Large, seven dollars eighty.
 
-## Scene 4 (15–20 s): end card
-- **See:** Plain Condensed-Milk Cream card with Kopi Brown text in a rounded sans.
-- **Narration (8 words):** "Find it at Tiong Bahru from 1 February."
-- **On screen (12 words, the one exception to the 7-word limit, in the CEO's exact wording):** Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru
-- **Caption:** SGD 6.80 regular. See you at Tiong Bahru. #ShiokColdBrew
-- **Sources:** Name; Price SGD 6.80 (regular); From 1 February 2027; Available at the Tiong Bahru flagship from that date; Hashtag #ShiokColdBrew
+## Scene 4 · 15–20 s · End card
+- **See:** Kopi Brown end card with the drawn cup above the text.
+- **On screen:** Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru
+- **Caption:** #ShiokColdBrew
+- **Voice-over (Vera):** From first February twenty twenty-seven, at Tiong Bahru.
 
 ## Post description
-SGD 6.80 regular. From 1 February 2027 at Tiong Bahru. #ShiokColdBrew
-AI voice-over
+Gula Melaka Cold Brew, from 1 February 2027. AI voice-over and AI-assisted visuals. #ShiokColdBrew
 
-## Production notes
-- Captions for scenes 1–3 show on screen as a smaller line. Scene 4's caption is not burned in, so the end card carries only its own text.
-- Keep "AI voice-over" if the voice is AI-made. Any AI-made picture needs its own label (compliance C9).
+## Compliance check (compliance-rules.md, script stage; voice-over checked)
+| Rule | Result |
+|---|---|
+| C1 health claims | PASS: none |
+| C2 prices and promos | PASS: SGD 6.80 and SGD 7.80 match the brief |
+| C3 promo terms | PASS: no code shown (SHIOK20 left out) |
+| C4 halal | PASS: no claim |
+| C5 competitors | PASS: none named or compared |
+| C6 personal data | PASS: no people, names or quotes |
+| C7 brand voice | PASS: one Singlish word (in the hashtag), no emojis, no all-caps words (SGD is the currency code) |
+| C8 alcohol, gambling | PASS: none |
+| C9 AI disclosure | PASS: in the post description |
+| C10 sources | PASS: claims come from Confirmed rows |
+
+## Notes for the CEO
+- **Word limit:** the end card is over seven words. It is your exact wording, so it is kept.
+- **Allergens:** compliance-rules.md sets no allergen label (it only says to escalate allergic reactions). The company's Products page says the drink contains coconut; "coconut cream" is in scene 2's caption.
+- **Call to action:** video-qa-checklist.md (V8) wants an approved one in the last scene. The end card has none, and none was added.
+- **Hashtags:** only #ShiokColdBrew is sourced; the brand guide asks for 3–5 on Instagram.
 
 Waiting for the CEO's approval

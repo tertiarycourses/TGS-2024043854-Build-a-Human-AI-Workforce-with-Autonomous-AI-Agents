@@ -1,11 +1,13 @@
-Cold brew, meet gula melaka. 🧊
+Gula melaka, meet coconut cream. 🥥
 
-Nanyang-roast coffee, steeped 12 hours, poured over ice with gula melaka syrup and coconut cream. Oat-milk option available.
+It's our 12-hour cold brew of Nanyang-roast coffee, served over ice.
 
-SGD 6.80 regular, SGD 7.80 large.
+From 1 February 2027 at our Tiong Bahru flagship. Pre-order in the app from 15 January, collect from 1 February.
 
-Pre-order in the Kopi Kaki app and collect from 1 February 2027. 🥥
+Regular SGD 6.80, large SGD 7.80.
+
+Which size is yours?
 
 Picture made with AI.
 
-#ShiokColdBrew #GulaMelaka #ColdBrew #TiongBahru #SGCoffee
+#ShiokColdBrew #GulaMelakaColdBrew #ColdBrewSG #TiongBahru #SGCafe

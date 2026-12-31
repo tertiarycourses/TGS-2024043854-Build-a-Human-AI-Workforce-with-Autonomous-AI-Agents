@@ -2,18 +2,19 @@
 
 **Day 2 · Topic 3 · 50 min · Several agents in one group chat, one lead · LO2**
 
-> Tick six agents, name the chat and post one brief. Rafi researches, three writers write, Pixel draws the picture, and each answers in its own bubble. You approve every post.
+> Tick six agents, name the chat and post one brief. Rafi researches, three writers write, Pixel draws a picture for each post, and each answers in its own bubble. You approve every post.
 
 ## Goal
 Form a team of agents with different roles, souls and skills in a group chat, coordinate it through a lead with a human approval step, and compare its output and effort with a single agent (LO2; PP Task 3).
 
 ## The business scenario
-You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The launch needs a post for LinkedIn, one for Facebook and one for Instagram, each in a different voice, and a picture. One agent would write three posts that sound the same.
+You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The launch needs a post for LinkedIn, one for Facebook and one for Instagram, each in a different voice and each with its own picture. One agent would write three posts that sound the same.
 
 ## You will deliver
 - A group chat, Kopi Social Team, with Sasha as lead and Rafi, Lin, Farah, Ivy and Pixel
 - outputs/social/research.md, linkedin.md, facebook.md and instagram.md
-- outputs/social/instagram-post.png: the picture, 1080 by 1350 pixels, and instagram-preview.html: the post as a follower would see it
+- outputs/social/linkedin-post.png, facebook-post.png and instagram-post.png: one picture for each post, in that network's size
+- outputs/social/preview.html: the three posts as a follower would see them, opened in your browser
 - outputs/social/approval-log.md: APPROVE, EDIT or REJECT for each post
 - PP Task 3, screenshot A: your social media post, picture and caption
 
@@ -22,7 +23,7 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 - **You (the human):** Form the team, post the brief, decide on every post. Nothing is posted
 
 ## Before you start
-- LahLah OPC 4.26.0 or newer with Kopi Kaki Co. open, and the kopi-kaki folder on your Desktop
+- LahLah OPC 4.27.0 or newer with Kopi Kaki Co. open, and the kopi-kaki folder on your Desktop
 - Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
 - Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
 
@@ -92,17 +93,18 @@ Sasha, run it in this order:
 ![Who said what: each agent that worked has its own bubble above the lead's answer](images/group-chat.jpg)
 *Who said what: each agent that worked has its own bubble above the lead's answer*
 
-### 4 · Pixel draws the picture (8 min)
-The picture tool draws a page on your computer and saves it as a PNG. No picture service is called, and no picture leaves your laptop.
+### 4 · Pixel draws a picture for each post (10 min)
+Each network wants its own shape: LinkedIn and Facebook are wide, Instagram is tall. The picture tool draws a page on your computer and saves it as a PNG. No picture service is called, and no picture leaves your laptop.
 
 **Prompt** — paste into *LahLah OPC → AI assistant → Team: Kopi Social Team, same chat*:
 
 ```text
-Pixel, draw the picture for Ivy's Instagram post with the picture tool: 1080 by 1350 pixels, saved as outputs/social/instagram-post.png.
-Kopi Kaki colours from brand-guide.md, the logo from assets/kopi-kaki-logo.png, a glass of iced cold brew drawn in CSS or SVG, the headline from the first line of instagram.md in large letters, then: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru, and #ShiokColdBrew at the bottom. No people, no other brands, no health claim. Then put the picture and Ivy's caption side by side on one page, outputs/social/instagram-preview.html, and open that page for me.
+Pixel, draw one picture for each post with the picture tool, all saved in outputs/social/: linkedin-post.png (1200 by 627 pixels), facebook-post.png (1200 by 630 pixels) and instagram-post.png (1080 by 1350 pixels).
+Each picture: Kopi Kaki colours from brand-guide.md, the logo from assets/kopi-kaki-logo.png, a glass of iced cold brew drawn in CSS or SVG, and the first line of that network's post in large letters. Under it: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Put #ShiokColdBrew at the bottom of the Instagram picture only. No people, no other brands, no health claim.
+Then make one page, outputs/social/preview.html, that shows the three posts as a follower would see them: under the headings LinkedIn, Facebook and Instagram, each picture with its writer's text beside it. Open that page for me.
 ```
 
-✓ **Expected:** The picture itself appears under the answer, and instagram-preview.html opens in your browser with the picture and Ivy's caption.
+✓ **Expected:** Three pictures appear under the answer, and preview.html opens in your browser: LinkedIn, Facebook and Instagram, each picture beside its text.
 
 ### 5 · Review like the founder: APPROVE, EDIT or REJECT (7 min)
 Open the three posts from their chips. Check each against brand-guide.md and compliance-rules.md: SGD 6.80, 1 February 2027, no health or halal claim, no other brand. Send one back.
@@ -120,11 +122,11 @@ Sasha, when Farah is done, write outputs/social/approval-log.md: each post, my d
 ✓ **Expected:** Farah's post is shorter, and approval-log.md records three decisions with your reasons.
 
 ### 6 · Capture PP Task 3, screenshot A (3 min)
-Take ONE readable screenshot of your social media post: the picture and its caption, in instagram-preview.html or in the chat. Save it as outputs/social/pp-task3-post.png.
+Take ONE readable screenshot of your social media post in preview.html: the picture and its caption. One post is enough; all three in one screenshot is better if you can still read them. Save it as outputs/social/pp-task3-post.png. Then see where a post would go. Type: Sasha, open linkedin.com for me in the browser. A box asks Sasha wants to open www.linkedin.com: press Open page. You post nothing in class.
 
-✓ **Expected:** One screenshot of your own post, saved.
+✓ **Expected:** One screenshot of your own post, saved, and LinkedIn open in your browser.
 
-### 7 · Reflect: a team or one agent? (5 min)
+### 7 · Reflect: a team or one agent? (3 min)
 Ask the lead, then decide whether you agree.
 
 **Prompt** — paste into *LahLah OPC → AI assistant → Team: Kopi Social Team, same chat*:
@@ -138,11 +140,11 @@ Compare this group chat with Mia working alone yesterday: time to the first draf
 ## Verification / checkpoint
 - [ ] Workforce → Teams lists Kopi Social Team with Sasha as lead
 - [ ] The chat shows separate bubbles for the agents that worked
-- [ ] outputs/social holds research.md, three posts, the picture and approval-log.md
+- [ ] outputs/social holds research.md, three posts, three pictures, preview.html and approval-log.md
 - [ ] No post contains a health or halal claim
 - [ ] Your screenshot shows your own post
 
-**Checkpoint:** The group chat shows a bubble for each agent that worked, four files and a picture are in outputs/social, and approval-log.md holds your three decisions.
+**Checkpoint:** The group chat shows a bubble for each agent that worked, four files, three pictures and preview.html are in outputs/social, and approval-log.md holds your three decisions.
 
 ## Troubleshooting
 
@@ -151,7 +153,9 @@ Compare this group chat with Mia working alone yesterday: time to the first draf
 | Choose at least two agents | A group chat needs two ticked agents or more. |
 | Only Sasha answers | The lead did the work alone. Say: hand step 1 to Rafi and step 2 to Lin, Farah and Ivy, and do not write the posts yourself. |
 | A page cannot load anything from the web | Pixel tried to use a picture from the internet. Say: draw it with CSS or SVG, and use the logo from the attached folder. |
-| The picture is blank or the text is cut off | Ask: make the headline at most six words, 96 px high, and keep 80 px free at every edge. Then draw it again. |
+| A picture is blank or the text is cut off | Ask: make the headline at most six words, 96 px high, and keep 80 px free at every edge. Then draw that picture again. |
+| Only one picture was drawn | Say: Pixel, draw the other two as well, linkedin-post.png and facebook-post.png, then make preview.html again. |
+| No box asks to open the page | Only the agent you write to can open a page, and only an https address. In a group chat that is the lead: write to Sasha. |
 | The answer stops halfway | Six agents use many model calls. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. Or ask for one post at a time. |
 
 ## Stretch challenge

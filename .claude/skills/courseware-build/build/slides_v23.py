@@ -481,7 +481,7 @@ def agent_components(D,kick):
 def tools_vs_skills(D,kick):
  """The difference between tools and skills (moved from Topic 1 to Topic 2 · Tools and skills in v3.6)."""
  compare(D,kick,'Tools Execute. Skills Explain How.',
- ('Tool · the hands','tool',['Website: the file tool writes index.html into your folder.','Deck: the slides tool writes an editable .pptx.','Video: the video tool renders a silent MP4.']),
+ ('Tool · the hands','tool',['Website: the file tool writes index.html into your folder.','Deck: the slides tool writes an editable .pptx.','Video: the video tool renders an MP4 with a voice and music.']),
  ('Skill · the know-how','book',['Website: frontend-design sets layout, type and colour.','Deck: kopi-pitch-deck sets the story order and the checks.','Video: short-video-script sets the hook and seven words a scene.']),tipt='Adding a skill gives the agent neither the tool nor the permission. Check all three.');tag(D,'ARCH','LahLah OPC 4.26.0; https://skills.sh')
 
 def pp1_evidence(D,kick):
@@ -507,4 +507,4 @@ def office_extra(D):
  ('Total Time Includes Setup and Human Review',[('clock','Setup','Installation, consent and source preparation.'),('robot','Run','Agent work and deterministic tool execution.'),('eyecheck','Review','Source checks, render inspection and corrections.'),('chart','Compare','Use total time per accepted artifact, not model speed alone.')]),
  ('Office Failures Should Stay Visible',[('alert','Missing service','Mark Calendar unavailable rather than empty.'),('chart','Mismatch','Stop when aggregates disagree with source rows.'),('file','Bad output','Open PPT/MP4; completion text is insufficient.'),('hand','Human decision','Repair or record incomplete; never manufacture evidence.')]),
  ('Create a Reusable Skill from a Real Correction',[('eyecheck','Observe','Find an actual calculation or layout defect.'),('book','Improve','Add a specific check to the reviewed skill.'),('loop','Repeat','Run a new bounded task from source.'),('check','Evaluate','Compare defect rate, review time and accepted output.')])]
- return {t:(lambda k,t=t,items=items:proof(D,k,t,items,'Course design; LahLah OPC 4.26.0')) for t,items in units}
+ return {t:(lambda k,t=t,items=items:proof(D,k,t,items,'Course design; LahLah OPC 4.27.0')) for t,items in units}

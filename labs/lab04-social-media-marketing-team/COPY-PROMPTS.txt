@@ -14,10 +14,11 @@ Sasha, run it in this order:
 2. Then Lin, Farah and Ivy each write one post from Rafi's research: outputs/social/linkedin.md (120 to 180 words, founder's voice), outputs/social/facebook.md (60 to 100 words, for neighbours near Tiong Bahru) and outputs/social/instagram.md (a first line that stops the scroll, 40 to 80 words, 5 to 8 hashtags with #ShiokColdBrew).
 3. Nobody posts anything. End with one table: post, writer, word count, the decision you need from me.
 
-[3] PROMPT — 4 · Pixel draws the picture (8 min)  (paste into: LahLah OPC → AI assistant → Team: Kopi Social Team, same chat)
+[3] PROMPT — 4 · Pixel draws a picture for each post (10 min)  (paste into: LahLah OPC → AI assistant → Team: Kopi Social Team, same chat)
 ------------------------------------------------------------------------
-Pixel, draw the picture for Ivy's Instagram post with the picture tool: 1080 by 1350 pixels, saved as outputs/social/instagram-post.png.
-Kopi Kaki colours from brand-guide.md, the logo from assets/kopi-kaki-logo.png, a glass of iced cold brew drawn in CSS or SVG, the headline from the first line of instagram.md in large letters, then: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru, and #ShiokColdBrew at the bottom. No people, no other brands, no health claim. Then put the picture and Ivy's caption side by side on one page, outputs/social/instagram-preview.html, and open that page for me.
+Pixel, draw one picture for each post with the picture tool, all saved in outputs/social/: linkedin-post.png (1200 by 627 pixels), facebook-post.png (1200 by 630 pixels) and instagram-post.png (1080 by 1350 pixels).
+Each picture: Kopi Kaki colours from brand-guide.md, the logo from assets/kopi-kaki-logo.png, a glass of iced cold brew drawn in CSS or SVG, and the first line of that network's post in large letters. Under it: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Put #ShiokColdBrew at the bottom of the Instagram picture only. No people, no other brands, no health claim.
+Then make one page, outputs/social/preview.html, that shows the three posts as a follower would see them: under the headings LinkedIn, Facebook and Instagram, each picture with its writer's text beside it. Open that page for me.
 
 [4] PROMPT — 5 · Review like the founder: APPROVE, EDIT or REJECT (7 min)  (paste into: LahLah OPC → AI assistant → Team: Kopi Social Team, same chat)
 ------------------------------------------------------------------------
@@ -27,6 +28,6 @@ My decisions:
 - Instagram: APPROVE, picture included
 Sasha, when Farah is done, write outputs/social/approval-log.md: each post, my decision, today's date and my reason. Nobody posts anything.
 
-[5] PROMPT — 7 · Reflect: a team or one agent? (5 min)  (paste into: LahLah OPC → AI assistant → Team: Kopi Social Team, same chat)
+[5] PROMPT — 7 · Reflect: a team or one agent? (3 min)  (paste into: LahLah OPC → AI assistant → Team: Kopi Social Team, same chat)
 ------------------------------------------------------------------------
 Compare this group chat with Mia working alone yesterday: time to the first draft, how different the three posts sound, the number of my edits, and the cost of coordination. Give me five rows in a table and one recommendation: when should Kopi Kaki use a team, and when one agent?

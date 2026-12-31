@@ -4,7 +4,7 @@ Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
 
 [1] PROMPT — 2 · Research and script (14 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, with the kopi-kaki folder attached)
 ------------------------------------------------------------------------
-Paco, we make the 20-second launch video today. First, Vik researches: outputs/video/research.md as a table with claim, source file and exact quote, from campaign-brief.md, product-catalogue.csv, brand-guide.md and customer-reviews.csv in the attached folder. Anything without a source is marked UNVERIFIED and may not be used. Then Sam writes outputs/video/script.md from that table only: four scenes of five seconds, each with on-screen text of at most seven words and a caption line. End card: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Stop there and show me the script. Do not make the video yet.
+Paco, we make the 20-second launch video today. First, Vik researches: outputs/video/research.md as a table with claim, source file and exact quote, from campaign-brief.md, product-catalogue.csv, brand-guide.md and customer-reviews.csv in the attached folder. Anything without a source is marked UNVERIFIED and may not be used. Then Sam writes outputs/video/script.md from that table only: four scenes of five seconds, each with on-screen text of at most seven words and a caption line. Then Vera adds a voice-over line to each scene in the same file: at most ten words, written to be said aloud in five seconds, with nothing that is not in Vik's table. End card: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Stop there and show me the script. Do not make the video yet.
 
 [2] PROMPT — 3 · Check the research: grounding (6 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
 ------------------------------------------------------------------------
@@ -13,8 +13,9 @@ Vik, pick two claims from outputs/video/research.md. For each, show me the exact
 [3] PROMPT — 5 · Paco makes the video (20 min, mostly the laptop working)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
 ------------------------------------------------------------------------
 I have read outputs/video/script.md and I APPROVE it as written. Paco, make the video with the video tool: 1080 by 1920 pixels, four scenes of five seconds, saved as outputs/video/launch.mp4.
-Each scene is one page in Kopi Kaki colours: large on-screen text from the script, the caption line below it, and a drawing in CSS or SVG (the drip, the gula melaka swirl, the glass over ice). Use assets/kopi-kaki-logo.png on the end card. No people, no other brands, no health claim. The video has no sound, so every word must be readable on screen.
-Then open the video for me and tell me its size, its length and what each scene shows.
+Each scene is one page in Kopi Kaki colours: large on-screen text from the script, the caption line below it, and a drawing in CSS or SVG (the drip, the gula melaka swirl, the glass over ice). Use assets/kopi-kaki-logo.png on the end card. No people, no other brands, no health claim.
+Sound: give each scene Vera's voice-over line from the script as its voice, word for word, and choose calm music. Many people watch with the sound off, so the on-screen text must still give the product, the price and the date.
+Then open the video for me and tell me its size, its length, whether it has a voice and music, and what each scene shows.
 
 [4] PROMPT — 7 · An independent review (12 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
 ------------------------------------------------------------------------
@@ -22,7 +23,7 @@ Remy, you did not make this video, so you review it. Read outputs/video/script.m
 
 [5] PROMPT — 8 · One change, and a second look (15 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
 ------------------------------------------------------------------------
-Paco, one change: on the end card, make the price and the date twice as large and put the logo above them. Make the video again under the same name and open it. Remy, check the end card again and update outputs/video/review.md.
+Paco, one change: on the end card, make the price and the date twice as large and put the logo above them. Keep the voice and the music as they are. Make the video again under the same name and open it. Remy, check the end card again and update outputs/video/review.md.
 
 [6] PROMPT — 9 · Your final gate: approve the exact video (8 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
 ------------------------------------------------------------------------
