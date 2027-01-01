@@ -1,5 +1,13 @@
 # Courseware change history
 
+## v4.2 — 2 January 2027
+
+- **Topic 2 opens with a guided tour of LahLah OPC** (owner request): 30 slides walk the sidebar from top to bottom on Kopi Kaki Co. Company (profile, ontology, memory, AI providers, settings), CEO (update, goals, appointments, notes), the workforce (org chart, people and agents, the six tabs of an agent, teams and their three structures), projects, tasks, scheduled jobs and agentic workflows, then connectors, skills and channels. It takes 25 minutes inside Topic 2 Part A.
+- **Learner Guide 2.0** lists the same pages with what each is for, the Kopi Kaki example and one thing to try.
+- **Labels follow LahLah OPC 4.34.0** in every lab, slide and guide page: AI Providers, Company Setting, Routines, the company menu, and New company for your own business. Kopi Kaki Co. stays open beside it. The labs need 4.34.0 or newer.
+- FG/AP v26: resources, preparation and facilitation notes. Assessment papers and questions are unchanged; the WA answer key has new slide numbers only.
+- 221 slides. Timetable, lab minutes and LU hours unchanged.
+
 ## v4.1 — 31 December 2026
 
 - **LahLah OPC 4.27.0** (owner request): the launch video now has sound, and the social media activity makes a picture for every post.

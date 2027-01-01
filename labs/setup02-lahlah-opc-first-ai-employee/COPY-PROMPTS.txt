@@ -2,19 +2,19 @@ TOPIC 2 SETUP — Hire Your First AI Employee: Make Mia Yours in LahLah OPC
 Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
 ========================================================================
 
-[1] PROMPT — 4 · Soul: who she is (10 min)  (paste into: LahLah OPC → AI assistant → Mia)
+[1] PROMPT — 4 · Soul: who she is (9 min)  (paste into: LahLah OPC → AI assistant → Mia)
 ------------------------------------------------------------------------
 In two sentences: who are you, and how do you tell me something I will not like?
 
-[2] PROMPT — 5 · System prompt: what she must do (10 min)  (paste into: LahLah OPC → AI assistant → New chat → Mia)
+[2] PROMPT — 5 · System prompt: what she must do (9 min)  (paste into: LahLah OPC → AI assistant → New chat → Mia)
 ------------------------------------------------------------------------
 A supplier offers 10% off if we pay SGD 800 today. What do you do?
 
-[3] PROMPT — 6 · Tools: her hands (8 min)  (paste into: LahLah OPC → AI assistant → New chat → Mia)
+[3] PROMPT — 6 · Tools: her hands (7 min)  (paste into: LahLah OPC → AI assistant → New chat → Mia)
 ------------------------------------------------------------------------
 Add a task for me: taste the three cold brew samples with Hui Min, tomorrow at 10:00. Then tell me what is on my planner tomorrow.
 
-[4] PROMPT — 7 · Skills: her know-how (14 min)  (paste into: LahLah OPC → AI assistant → New chat → Mia)
+[4] PROMPT — 7 · Skills: her know-how (13 min)  (paste into: LahLah OPC → AI assistant → New chat → Mia)
 ------------------------------------------------------------------------
 Which skills do you have, and what does each one make you do differently? One line each.
 
@@ -22,18 +22,18 @@ Which skills do you have, and what does each one make you do differently? One li
 ------------------------------------------------------------------------
 What does a large Gula Melaka Cold Brew cost, and from which date can I order it in the app? Name the text you opened.
 
-[6] PROMPT — 9 · Her own memory, and memory.md (10 min)  (paste into: LahLah OPC → AI assistant → Mia)
+[6] PROMPT — 9 · Her own memory, and memory.md (8 min)  (paste into: LahLah OPC → AI assistant → Mia)
 ------------------------------------------------------------------------
 From now on, give every price in Singapore dollars with GST included, and write dates as 1 February 2027.
 
-[7] PROMPT — 10 · Company Memory: one handbook for all 16 agents (8 min)  (paste into: LahLah OPC → AI assistant → New chat → Ivy, Instagram Writer)
+[7] PROMPT — 10 · Company Memory: one handbook for all 16 agents (6 min)  (paste into: LahLah OPC → AI assistant → New chat → Ivy, Instagram Writer)
 ------------------------------------------------------------------------
 Which rules must you follow before anything goes public? Quote them, and tell me where you read them.
 
-[8] PROMPT — 12 · A channel: Mia on your phone (12 min)  (paste into: Telegram → your Mia bot)
+[8] PROMPT — 12 · A channel: Mia on your phone (6 min)  (paste into: Telegram → your Mia bot)
 ------------------------------------------------------------------------
 Mia, which finished work is waiting for my yes today? Three lines.
 
-[9] PROMPT — 13 · Chat with your folder attached (10 min)  (paste into: LahLah OPC → AI assistant → New chat → Mia, with the kopi-kaki folder attached)
+[9] PROMPT — 13 · Chat with your folder attached (6 min)  (paste into: LahLah OPC → AI assistant → New chat → Mia, with the kopi-kaki folder attached)
 ------------------------------------------------------------------------
 List what is in the attached kopi-kaki folder. Then read brand-guide.md and tell me, in three lines, how Kopi Kaki sounds and which two colours come first.

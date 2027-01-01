@@ -22,7 +22,7 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 - **You (the human):** Approve the script, watch the video, approve the exact file
 
 ## Before you start
-- Activity 4 done, with the kopi-kaki folder on your Desktop, and LahLah OPC 4.27.0 or newer
+- Activity 4 done, with the kopi-kaki folder on your Desktop, and LahLah OPC 4.34.0 or newer
 - Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
 - A media player: QuickTime on a Mac, Media Player or Films & TV on Windows. Earphones, or the laptop's speaker turned low
 - Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
@@ -181,4 +181,4 @@ Paco, sum up the video run: how long it took, how many times the video was made,
 ## Stretch challenge
 Ask Paco for a 9-second version with three scenes for a story post, as launch-short.mp4. Does Remy's checklist still pass?
 
-<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2026 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>
+<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2027 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>

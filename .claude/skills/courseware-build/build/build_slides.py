@@ -79,7 +79,7 @@ cards(D, "Housekeeping", "Ground Rules", [
 
 s = D.new(); header(D, s, "Roadmap", "Course Outline", "You are the founder of Kopi Kaki Co. Three topics of agents help you start it; a bonus topic tells the launch as a micro-drama.")
 OUTLINE = [["How an agent works: model, harness, tools, loop", "Five team-ups tried on the spot: Muse, then LahLah OPC", "Your own one-person company (PP Task 1)", "The Big Six always-on agents", "Activity 1 · Your CEO assistant"],
-           ["LahLah OPC: model, soul, system prompt", "Tools, skills from skills.sh, memory, Telegram", "Activity 2 · Kopi Kaki website (PP Task 2)", "Activity 3 · Pitch deck (PP Task 2)"],
+           ["LahLah OPC, every menu explained", "One agent: model, soul, tools, skills, memory", "Activity 2 · Kopi Kaki website (PP Task 2)", "Activity 3 · Pitch deck (PP Task 2)"],
            ["Hub-and-spoke teams and four ways they fail", "Group activity · Simulators", "Activity 4 · Social team group chat (PP Task 3)", "Activity 5 · Video team (PP Task 3)", "Activity 6 · Scheduled content jobs", "AI security, RAG, evaluation"],
            ["Hook, build-up, twist in every episode", "One storyboard, one character set", "Demo: Uncle Tan's Biggest Dream", "The class votes on story and video"]]   # short on purpose: the full items sit on the section slides
 for i, tp in enumerate(C.TOPICS + [C.BONUS]):
@@ -98,7 +98,7 @@ cards(D, "What you'll achieve", "Learning Outcomes", [
 
 # Slide only: the full LU1 wording (LP, FG) runs the table into the footer.
 LU1_SHORT = ("Topic 1: AI history, harness, the Big Six, five collaboration scenarios with an activity each, Activity 1 always-on assistant. "
-             "Topic 2 Part A: what an AI agent is, LahLah OPC, provider and model, Telegram channel")
+             "Topic 2 Part A: every LahLah OPC menu explained; what an AI agent is, its model, soul and system prompt")
 table(D, "What you'll achieve", "Learning Units, Topics and Labs", ["LU", "Learning unit", "Delivered through", "K & A", "Hours"],
       [(u["lu"], u["title"], LU1_SHORT if u["lu"] == "LU1" else u["covers"], ", ".join(u["codes"]), f"{u['hours']} h") for u in C.LUS] +
       [("Assess", "WA-SAQ (1 h) + Practical Performance (1 h)", "Day 2, 4:30–6:30 PM", "K1–K6 · A1–A6", "2 h")],
@@ -129,7 +129,7 @@ for i, L in enumerate([L for L in LABS if not L["code"].startswith("SC")]):   # 
     icon(s, L["icon"], x + 0.15, y + 0.4, 0.42, fill=ACC if dark else TEAL)
     text(s, x + 0.68, y + 0.37, 1.55, 0.5, L["short"], 12.5, WHITE if dark else INK, bold=True, font=SERIF, minpt=9.5, lh=1.0)
     text(s, x + 0.15, y + 0.92, 2.02, 0.56, L["paradigm"], 9.5, SOFT if dark else MUTED, minpt=8, lh=1.05)
-tip(D, s, "PP evidence: Task 1 = Scenario 3, your own LahLah OPC org chart · Task 2 = Activities 2 and 3, website + PPT · Task 3 = Activities 4 and 5, social post + video. All made with LahLah OPC. The bonus is optional.", y=6.6)
+tip(D, s, "PP evidence, all from LahLah OPC: Task 1 = your org chart (Scenario 3) · Task 2 = website + PPT (Activities 2, 3) · Task 3 = post + video (Activities 4, 5)", y=6.6)
 
 s = D.new(); header(D, s, "Roadmap · Hands-on", "Lab Materials & the Lab Prompts Page",
                     "Everything you need is in the course repo: instructions PDF, mock data, skills and copy-ready prompts for every lab.")
@@ -252,6 +252,8 @@ import slides_v34 as V34, slides_v40 as T2   # v4.0: Topics 2 and 3 on LahLah OP
 T2S = {**U.office(D), **V23.office_extra(D)}   # reuse two reviewed concept slides (skill correction; content vs layout errors)
 mark("t2")
 T2.open_(D, C)
+import opc_tour   # v4.2 (owner, 2 Jan 2027): every LahLah OPC menu explained, shared with the one-person-company course
+opc_tour.tour(D, "Topic 2", mark)
 T2.pack(D)
 # Topic 2 order (v4.0): what an agent is -> eleven settings -> model -> soul and system prompt
 #   -> tools and skills -> knowledge, memory, Company Memory, learning -> channel -> chat -> activities (website, PPT)
@@ -294,7 +296,7 @@ section(D, "Wrap-up", "Course Summary & Next Steps", ["What you can now do", "As
 cards(D, "Wrap-up", "Summary & Q&A", [
     ("Topic 1", "You tried five ways people and agents team up: a Muse short, one agent for three people, your own company, a 16-agent workforce and an agent-to-agent deal. Then an always-on assistant checked your schedule.", "brain"),
     ("Topic 2", "You set every part of one LahLah OPC agent, Mia: model, soul, system prompt, tools, skills, knowledge, memory and a Telegram channel. Then she built the website and the pitch deck.", "robot"),
-    ("Topic 3", "Six agents wrote the posts and drew a picture for each in one group chat, the video team made the launch video, and a scheduled job now drafts the posts every Monday; you approved everything. A group ran three simulated AI teams and named where each could fail. Bonus: the launch became a micro-drama.", "building"),
+    ("Topic 3", "Six agents wrote and illustrated the posts, a video team made the launch video, and a scheduled job drafts next week’s posts. You approved everything, and named four ways an AI team fails.", "building"),
     ("Your workforce", "Decide per task: agent, agent team or human — and where the human approves.", "handshake")],
     cols=4)
 rows(D, "Wrap-up", "Continue Building Your Human–AI Workforce", [

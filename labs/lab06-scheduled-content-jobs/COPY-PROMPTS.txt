@@ -2,7 +2,7 @@ LAB 6 — Activity 6 — Scheduled Jobs Draft Next Week's Posts While You Sleep
 Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
 ========================================================================
 
-[1] PROMPT — 2 · Monday 9:00: next week's posts (7 min)  (paste into: LahLah OPC → Schedules → Scheduled jobs → New scheduled job → What the agent should do)
+[1] PROMPT — 2 · Monday 9:00: next week's posts (7 min)  (paste into: LahLah OPC → Routines → Scheduled Jobs → New scheduled job → What the agent should do)
 ------------------------------------------------------------------------
 Draft next week's three social posts for Gula Melaka Cold Brew.
 

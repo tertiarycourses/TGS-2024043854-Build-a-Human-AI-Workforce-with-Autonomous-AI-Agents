@@ -287,7 +287,7 @@ Score each item PASS / FAIL with a one-line reason. Any FAIL → `request-change
 | # | Check |
 |---|---|
 | V1 | Hook lands in the first 2 seconds |
-| V2 | Match approved duration: Activities 5/8 = 15 s. Always 9:16, 1080×1920 |
+| V2 | Matches the approved script: 20 s, four scenes of 5 s. Always 9:16, 1080×1920 |
 | V3 | Brand colours and logo (cream or brown background) used correctly |
 | V4 | Main on-screen text readable (≥ 48 px), max 7 words per main line; disclosure remains readable |
 | V5 | Approved price/date match the brief. If SHIOK20 is used, include all its exact terms; otherwise promo terms are not required |

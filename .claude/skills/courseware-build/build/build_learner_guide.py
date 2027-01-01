@@ -20,7 +20,7 @@ import workflow_visuals
 workflow_visuals.build()
 import prodoc
 import labs_v34_steps as _ST
-from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316, V40, V41
+from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316, V40, V41, V42
 
 def _find_repo(start):
     env = os.environ.get("COURSE_REPO")
@@ -42,7 +42,7 @@ def bullets(xs): B.append(("bullets", list(xs)))
 def numbered(xs): B.append(("numbered", list(xs)))
 def code(t, lang="bash"): B.append(("code", t, lang))
 def note(t): B.append(("note", t))
-def table(head, rows): B.append(("table", head, rows))
+def table(head, rows, widths=None): B.append(("table", head, rows, widths))   # widths in inches, one per column
 def img(path, caption, width=6.0): B.append(("img", path, caption, width))
 def src(t): B.append(("src", t))
 
@@ -62,7 +62,7 @@ bullets(C.LEARNING_OUTCOMES)
 h2("Course Structure")
 table(["Topic", "Day", "What you do"], [
     ("1 · " + C.TOPICS[0]["title"], "Day 1 AM", "; ".join(C.TOPICS[0]["items"])),
-    ("2 · " + C.TOPICS[1]["title"], "Day 1 PM", "Topic 2 setup in LahLah OPC (name and avatar, model, soul.md, system prompt, tools, skills, knowledge base, memory.md, Company Memory, Telegram) + Activity 2 website + Activity 3 pitch deck, each by a single agent (PP Task 2)"),
+    ("2 · " + C.TOPICS[1]["title"], "Day 1 PM", "A tour of every LahLah OPC menu; Topic 2 setup (name and avatar, model, soul.md, system prompt, tools, skills, knowledge base, memory.md, Company Memory, Telegram) + Activity 2 website + Activity 3 pitch deck, each by a single agent (PP Task 2)"),
     ("3 · " + C.TOPICS[2]["title"], "Day 2", "Four ways an AI team fails; group activity on three multi-agent simulators and a live poll; Activity 4 a group chat of agents writes the posts + Activity 5 the video team makes the video (PP Task 3) + Activity 6 a scheduled content job, AI security; bonus: micro-drama with Meta Muse")])
 h2("How to Use the Lab Materials")
 numbered(["Download the course repository (Code → Download ZIP) and unzip it.",
@@ -71,24 +71,24 @@ numbered(["Download the course repository (Code → Download ZIP) and unzip it."
           "In Scenario 2 you open Kopi Kaki Co. in LahLah OPC. In Scenario 3 you build and present a company of your own, which is your PP Task 1 evidence. In Scenario 4 you hire a fourth person for Kopi Kaki and put its teams to work, and in Scenario 5 its agent deals with a customer’s agent. In Activity 1 your assistant checks any of the company's meetings and drafts a reply. In the Topic 2 setup, create one kopi-kaki folder on your Desktop for the company labs; Day 2 reuses its outputs.",
           "Finish each lab with its checkpoint: evidence, not vibes."])
 img(os.path.join(SHOTS, "screenshots", "prompts-page.png"), "The Lab Prompts page (prompts/index.html)", 4.2)
-note("One app for Topics 1 to 3: LahLah OPC, free for Windows and Mac. Download it from the course page on the LMS (Software Download) and install it like any other app; no terminal is needed. Topics 2 and 3 need version 4.27.0 or newer: Company → Settings → About shows yours.\nPlatforms change quickly. If a screen looks different on your version, follow the labels on your screen and tell your trainer.")
+note("One app for Topics 1 to 3: LahLah OPC, free for Windows and Mac. Download it from the course page on the LMS (Software Download) and install it like any other app; no terminal is needed. Topics 2 and 3 need version 4.34.0 or newer: Company → Company Setting → About shows yours.\nPlatforms change quickly. If a screen looks different on your version, follow the labels on your screen and tell your trainer.")
 
 # ====================================================================== labs
 LAB = {l["code"]: l for l in LABS}
 PAGES = "https://tertiarycourses.github.io/" + C.REPO_URL.rstrip("/").split("/")[-1] + "/"
 import labs_v313 as _SC
 SC_SRC = {"SC1": [f"Muse Video 2 (Meta, 16 Dec 2026): {_SC.MUSE_VIDEO_NEWS} ; connectors: https://www.meta.com/help/superintelligence/1687253048996149/"],
-          "SC3": ["LahLah OPC 4.14.0, tested 30 December 2026. Teh Time Pte Ltd is a made-up example"],
+          "SC3": ["LahLah OPC 4.14.0, tested 30 December 2026; New company and the company menu tested in 4.34.0, 2 January 2027. Teh Time is a made-up example"],
           "SC2": ["Screens and settings read in LahLah OPC 4.14.0, 29 December 2026: https://github.com/alfredang/lahlahopc_windows (Windows) ; https://github.com/alfredang/lahlahopc (Mac and iPhone)",
                   f"OpenRouter free models and limits (checked 26 Dec 2026): {_SC.OR_FREE} ; {_SC.OR_LIMITS}"],
           "SC4": ["LahLah OPC 4.14.0, 29 and 30 December 2026. The run pictures show the finished runs that ship with the sample company"],
           "SC5": ["LahLah OPC 4.14.0, tested 30 December 2026. The message chart is our own test run; a stand-in model wrote its words, so yours will differ. Harbour Desk Pte Ltd is a made-up company"]}
 LAB_SHOTS = {"01": ("workflows/activity-01.png", "Activity 1 workflow model — design diagram, not executed learner evidence"),
-             "S2": ("lahlah-opc/v40/editor.jpg", "Edit Mia: every part of one agent in one editor"),
+             "S2": ("lahlah-opc/v434/agent-profile.jpg", "Edit Mia: every part of one agent, behind six tabs"),
              "02": ("lahlah-opc/v40/site-chat.jpg", "The trainer's Activity 2 result: one agent, one UX skill, one brief. Your version will differ"),
              "03": ("lahlah-opc/v40/deck-chat.jpg", "The trainer's Activity 3 result: the deck Mia wrote with the slides tool"),
              "04": ("lahlah-opc/v40/group-chat.jpg", "Kopi Social Team: one bubble for each agent, then the lead's answer"),
-             "06": ("lahlah-opc/v40/job.jpg", "New scheduled job: agent, task, time and what it tells you"),
+             "06": ("lahlah-opc/v434/new-job.jpg", "New scheduled job: agent, task, time and what it tells you"),
              "05": ("lahlah-opc/v40/video-chat.jpg", "The trainer's Activity 5 run in Team: Video production. PP Task 3 uses your own post and video"),
              "GA": ("simulators/social-working.png", "The social media simulator mid-run: Mia (coordinator) has handed the topic to the team; robots show Working, Done or Waiting for you"),
              "B": ("microdrama/hr-manager-sheet.jpg", "A character set: body without the head, the back, a close-up of the face (from our programmer series)")}
@@ -132,20 +132,20 @@ def opc_settings():
     h3("How LahLah OPC is organised")
     p("The sidebar follows two lines. **Who works here:** Company → CEO → Org Chart → Human and Agent → Teams, and each team works as Hub & Spoke, Kanban or A2A. **What gets done:** Project → Task → Scheduled job → Agentic workflow.")
     img(os.path.join(SHOTS, "lahlah-opc", "structure.jpg"), "Two lines through the app: who works here, and what gets done", 6.3)
-    img(os.path.join(SHOTS, "lahlah-opc", "org-19.jpg"), "Kopi Kaki Co.: three people, 16 AI agents, three teams", 6.3)
+    img(os.path.join(SHOTS, "lahlah-opc", "v434", "org.jpg"), "Kopi Kaki Co.: three people, 16 AI agents, three teams", 6.3)
     table(["Structure", "How the work travels", "Pick it when", "At Kopi Kaki"], [
         ("Hub & Spoke", "The lead splits the job, collects the parts and answers once", "The result must read as one voice", "Social media marketing, led by Sasha"),
         ("Kanban", "Cards move from To do to Done; people and agents both hold cards", "Work passes through stages and needs a person's approval", "Video production, led by Paco"),
         ("A2A (agent to agent)", "Teammates message each other directly", "Specialists need answers from each other", "Business development, led by Bella")])
     h3("Every Kopi Kaki setting")
     p(f"The sample company fills these in for you. Use the tables to check a value or to type one back in. The printable copy is labs/{LAB['SC2']['slug']}/{_SC.SHEET}; the Scenario 4 folder holds the same sheet.")
-    p("**Company → Settings**"); table(["Where", "Set it to", "Good to know"], O.SETTINGS)
+    p("**Company → AI Providers and Company Setting**"); table(["Where", "Set it to", "Good to know"], O.SETTINGS)
     p("**Company → Company Profile**"); table(["Field", "Value"], O.COMPANY)
-    p("**CEO → CEO Goal**"); bullets(O.GOALS)
+    p("**CEO → CEO Goals**"); bullets(O.GOALS)
     p("**Workforce → Human and Agent**"); table(["Name", "Kind", "Role", "Reports to", "Team"], [m[:5] for m in O.MEMBERS])
     p("**Workforce → Teams**"); table(["Team", "Structure", "Lead", "Members"], O.TEAMS)
     p("**Work → Projects**"); table(["Project", "Goal", "About"], O.PROJECTS)
-    p("**Schedules → Scheduled jobs** (all off in class)"); table(["Job", "Agent", "Runs at", "Status"], [(j, a, O._JOB_AT[j], st) for j, a, st in O.JOBS])
+    p("**Routines → Scheduled Jobs** (all off in class)"); table(["Job", "Agent", "Runs at", "Status"], [(j, a, O._JOB_AT[j], st) for j, a, st in O.JOBS])
 
 # ====================================================================== TOPIC 1
 from data_2026 import CASE_GROUPS, PATTERNS, SOURCES, VIDEOS
@@ -320,6 +320,7 @@ for title,url in [
 h1("Topic 2 — " + C.TOPICS[1]["title"])
 p(C.SCENARIO + ". You are the founder-CEO; all company data is fictional. "
   "In Topic 1 an always-on assistant handled your schedule. In Topic 2 you take one AI employee, Mia in LahLah OPC, and set every part of her yourself: model, soul, tools, skills, memory and a channel.")
+import opc_tour; opc_tour.lg(globals(), "2.0")
 h2("2.1 What an AI agent is")
 p("Before using an agent, open the system it runs in. The model sits inside a harness; the harness assembles context, calls tools, applies skills and limits, and stops for human decisions.")
 table(["Component","Function","What to inspect"],[("Model","Proposes next tokens and actions","Model access and observed limitations"),("Tools","Execute reads, calculations, browsing and rendering","Actual executable/API result"),("Skills","Reusable procedures and verification checks","Reviewed SKILL.md, scripts and source"),("Memory","Persist approved preferences and decisions","Saved entry and fresh-session recall"),("Knowledge base","Curated evidence with owners and versions","Source access, freshness and passage support"),("Instructions","Goal, policies and output contract","Authority and stop conditions"),("Context","Selected instructions, memory, retrieved knowledge and recent tool results","Relevant material fits the finite context window"),("Agentic loop","Observe → select → act → verify → repeat/ask/stop","Real state changes and error handling"),("Security","Identity, permissions, approvals, budgets and logs","OAuth and runtime policy checked separately")])
@@ -488,7 +489,7 @@ normal = doc.styles["Normal"]; normal.font.name = "Arial"; normal.font.size = Pt
 prodoc.style_headings(doc)
 prodoc.add_cover_page(doc, "Learner Guide", C.TITLE, C.VERSION.lstrip("v"),
                       org_logo=os.path.join(ASSETS, "tertiary-infotech-logo.png"), course_logo=None, course_code=C.COURSE_CODE)
-prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316, V40, V41])
+prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316, V40, V41, V42])
 prodoc.add_toc(doc)
 
 def add_md_runs(par, text, size=None, color=None):
@@ -504,6 +505,7 @@ def shade_par(par, hexc):
     pPr = par._p.get_or_add_pPr(); shd = OxmlElement("w:shd")
     shd.set(qn("w:val"), "clear"); shd.set(qn("w:color"), "auto"); shd.set(qn("w:fill"), hexc); pPr.append(shd)
 
+last_cap = None
 for b in B:
     k = b[0]
     if k in ("h1", "h2", "h3"):
@@ -546,11 +548,11 @@ for b in B:
         par = doc.add_paragraph(); add_md_runs(par, b[1], size=8.5, color=RGBColor(0x6B, 0x68, 0x62))
     elif k == "img":
         if os.path.exists(b[1]):
-            if doc.paragraphs and not doc.paragraphs[-1].text.startswith("✓ Expected"): doc.paragraphs[-1].paragraph_format.keep_with_next = True   # lead-in stays with its image; an Expected line stays with its step instead
+            if doc.paragraphs and doc.paragraphs[-1]._p is not last_cap and not doc.paragraphs[-1].text.startswith("✓ Expected"): doc.paragraphs[-1].paragraph_format.keep_with_next = True   # lead-in stays with its image; an Expected line stays with its step instead
             par = doc.add_paragraph(); par.alignment = WD_ALIGN_PARAGRAPH.CENTER; par.paragraph_format.keep_with_next = True
             par.add_run().add_picture(b[1], width=Inches(b[3]))
             cap = doc.add_paragraph(); cap.alignment = WD_ALIGN_PARAGRAPH.CENTER
-            add_md_runs(cap, b[2], size=9, color=RGBColor(0x6B, 0x68, 0x62))
+            add_md_runs(cap, b[2], size=9, color=RGBColor(0x6B, 0x68, 0x62)); last_cap = cap._p   # a caption is not a lead-in: two pictures in a row may part (half-blank page, 2 Jan 2027)
     elif k == "table":
         head, rows = b[1], b[2]
         t = doc.add_table(rows=1, cols=len(head)); t.style = "Table Grid"
@@ -565,8 +567,11 @@ for b in B:
             tr._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))   # a row never breaks across two pages
             for i, v in enumerate(row):
                 cells[i].text = ""; r = cells[i].paragraphs[0].add_run(str(v)); r.font.size = Pt(9.5)
+        if len(b) > 3 and b[3]: prodoc.set_widths(t, b[3])
         doc.add_paragraph().paragraph_format.space_after = Pt(2)
 
 prodoc.add_page_numbers(doc); prodoc.enable_update_fields(doc)
 OUT = os.path.join(REPO, "courseware", f"LG-{C.SHORT_TITLE}.docx")
+doc.core_properties.author = "Tertiary Infotech Academy Pte Ltd"
+doc.core_properties.title = f"Learner Guide - {C.TITLE} ({C.COURSE_CODE})"
 doc.save(OUT); print("Saved", OUT, "and LG markdown")

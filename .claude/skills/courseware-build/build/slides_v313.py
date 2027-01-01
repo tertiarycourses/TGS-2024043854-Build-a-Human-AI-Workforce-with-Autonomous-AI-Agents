@@ -88,7 +88,7 @@ def _shot(s, f, alt, x, y, maxw, maxh):
     r = picture(s, opc(f), x, y, maxw=maxw, maxh=maxh); _alt(s, alt); return r
 
 def _structure(D, kick):
-    """Company -> CEO -> Org Chart -> Human, Agent -> Teams -> three structures; Projects -> Tasks -> Scheduled jobs -> Agentic workflows."""
+    """Company -> CEO -> Org Chart -> Human, Agent -> Teams -> three structures; Projects -> Tasks -> Scheduled Jobs -> Agentic Workflows."""
     s = D.new(dark=True); header(D, s, kick, "B · Read the Sidebar from the Top: It Is the Company",
                                  "LahLah OPC lists a business in the order you would build one. Two lines to follow: who works here, and what gets done.")
     def node(x, y, w, h, ic, t, d, fill=PANEL, col=WHITE, dc=SOFT):
@@ -117,7 +117,7 @@ def _structure(D, kick):
         x = 0.6 + i * (w + 0.327); node(x, y, w, h, ic, t, d)
         if i < 3: arr(x + w + 0.015, y + 0.42)
     tip(D, s, "Scenario 2 walks the top line. In Scenario 3 you build one of your own. Scenario 4 follows the bottom line, and Scenario 5 puts two companies on one chart.", y=6.2, label="TODAY")
-    s.notes_slide.notes_text_frame.text = ("Structure read in LahLah OPC 4.14.0 on 29 Dec 2026 and checked again in 4.26.0 on 31 Dec 2026. Sidebar groups: Company, CEO, Workforce (Org Chart, Teams, Human, Agent), Work (Projects, Tasks), Schedules, Workflows, Plugins. "
+    s.notes_slide.notes_text_frame.text = ("Structure read in LahLah OPC 4.14.0 on 29 Dec 2026 and checked again in 4.26.0 on 31 Dec 2026. Sidebar groups: Company, CEO, Workforce (Org Chart, Teams, Human, Agent), Work (Projects, Tasks, Archive), Routines, Workflows, Plugins (read again in 4.34.0 on 2 Jan 2027). "
         "Hub & Spoke, Kanban and A2A are the three buttons above a task and the setting on each card under Teams.")
     return s
 
@@ -170,7 +170,7 @@ def sc2(D, L, pb, link, mark):
     card(s, 7.65, 5.45, 5.05, 0.95, fill=ACC_D, shadow=False)
     text(s, 7.85, 5.5, 4.7, 0.34, "Then click “Sample company: Kopi Kaki Co.”", 14, WHITE, bold=True, font=SERIF, minpt=11)
     text(s, 7.85, 5.86, 4.7, 0.5, "It sits beside the black button in this picture. Drama Mama, a micro-drama studio, can wait until tonight.", 11, WHITE, minpt=9)
-    tip(D, s, "Already running your own team in LahLah OPC? Export it first, or use another computer: loading a company replaces the team.", y=6.55, label="BEFORE YOU CLICK")
+    tip(D, s, "Already running your own team in LahLah OPC? It stays as it is: Kopi Kaki Co. opens as a second company beside yours.", y=6.55, label="BEFORE YOU CLICK")
     pb(s, L)
     s.notes_slide.notes_text_frame.text = (
         f"Scenario 2 activity (owner request, v3.16). Windows: {A.OPC_WIN} . Mac: {A.OPC_MAC} . Both links serve the latest release (4.14.0 on 29 Dec 2026). Ask learners to start the download before the tea break. "
@@ -191,10 +191,10 @@ def sc2(D, L, pb, link, mark):
     pb(_org(D, kick), L)   # C
     # D · model
     s = D.new(dark=True); header(D, s, kick, "D · One Free Key Switches On All Sixteen",
-                                 "Company → Settings. Save an OpenRouter key, choose openrouter/free, and move the whole company to it in one click.")
-    for i, (f, alt, t, d) in enumerate((("key-crop.jpg", "OpenRouter key saved in Settings", "Connect the key", "AI models → OpenRouter API key. Paste, Connect, and look for Key set."),
+                                 "Company → AI Providers. Save an OpenRouter key, choose openrouter/free, and move the whole company to it in one click.")
+    for i, (f, alt, t, d) in enumerate((("key-crop.jpg", "OpenRouter key saved in Settings", "Connect the key", "Click the OpenRouter API key card. Paste, Connect, and look for Key set."),
                                         ("use-for-all-crop.jpg", "Use this model for all AI agents dialog", "Move everyone", "Choose a model: type openrouter/free and click it. Then Use for all 16 AI agents…"),
-                                        ("agents-settings-crop.jpg", "Agents settings with learning switched off", "Two switches", "On the Agents tab. Agents learn from their work: off, to save calls. Then Agree to send tasks to model providers."))):
+                                        ("agents-settings-crop.jpg", "Agents settings with learning switched off", "Two switches", "Company Setting → Agents. Agents learn from their work: off, to save calls. Then Agree to send tasks to model providers."))):
         x = 0.6 + i * 4.1
         card(s, x, 2.4, 3.9, 3.95, fill=PANEL, shadow=False); _shot(s, f, alt, x + 0.15, 2.55, 3.6, 2.15)
         _num(s, x + 0.18, 4.95, i + 1); text(s, x + 0.75, 4.92, 3.0, 0.36, t, 15, WHITE, bold=True, font=SERIF, autofit=False); text(s, x + 0.75, 5.28, 3.0, 1.0, d, 12, SOFT, minpt=9.5)
@@ -255,30 +255,30 @@ def sc3(D, L, pb, link, mark):
         "Then give the one-minute pitch on the slide in your own words. Learners stay in LahLah OPC from Scenario 2 and only watch. Timing: F demo 5, G open 4, H staff 5, I screenshot and description 4, J present 7.")
     # G + H · open and staff it
     s = D.new(); header(D, s, kick, "G, H · Open Your Company and Hire Its Agents",
-                        "Settings → Data → Team file → Clear sample data, twice. Then Start with people and AI agents: a chief of staff and four specialists arrive.")
-    _shot(s, "own-profile.jpg", "Company Profile of the example company Teh Time Pte Ltd", 0.6, 2.4, 5.95, 3.35)
-    _shot(s, "own-edit.jpg", "Edit dialog of an AI agent: name, role, responsibilities and reports to", 6.75, 2.4, 5.95, 3.35)
+                        "Company Profile → New company → Add company, then Agent → Start with people and AI agents.")
+    _shot(s, "v434/own-profile.jpg", "Company Profile of the example company Teh Time", 0.6, 2.4, 5.95, 3.35)
+    _shot(s, "v434/own-edit.jpg", "Edit dialog of an AI agent: name, role, responsibilities and reports to", 6.75, 2.4, 5.95, 3.35)
     _num(s, 0.6, 5.9, "G"); _code(s, L, 1.2, 5.88, 5.35, 0.98, A.OWN_ABOUT, link=u, size=11.5, head="COMPANY PROFILE → ABOUT THE BUSINESS  ·  click to copy")
     _num(s, 6.75, 5.9, "H"); text(s, 7.35, 5.84, 5.35, 0.32, "Hire one, rename the rest, let one go", 15, INK, bold=True, font=SERIF, autofit=False)
     text(s, 7.35, 6.17, 5.35, 0.7, "Agent → Add from a template… for Finance, Marketing or Sales. Then click any box in the Org Chart and write its job under Responsibilities.", 11.5, MUTED, minpt=9.5)
     pb(s, L)
     s.notes_slide.notes_text_frame.text = (
-        "Steps G and H. None of this calls an AI model, so a missing key stops nobody. After clearing, the start button is in Settings → Data → Team file, not on the Tasks page. The key and the default model stay. "
-        "The start team: Atlas (Chief of Staff), Oracle (Strategy Advisor), Nova (Market Researcher), Forge (Product Developer), Echo (Customer Service Lead). Templates add Finance, Marketing or Sales (the new agents are named Ledger, Muse and Mercury). Teh Time Pte Ltd is our made-up example.")
+        "Steps G and H. None of this calls an AI model, so a missing key stops nobody. Keep Use the AI model keys and default model of the open company ticked, so the key comes along. Kopi Kaki stays in the menu under the LahLah OPC name. "
+        "The start team: Atlas (Chief of Staff), Oracle (Strategy Advisor), Nova (Market Researcher), Forge (Product Developer), Echo (Customer Service Lead). Templates add Finance, Marketing or Sales (the new agents are named Ledger, Muse and Mercury). Teh Time is our made-up example.")
     # I · evidence
     s = D.new(); header(D, s, kick, "I · One Founder, Six Agents, One Screenshot",
                         "This chart is your PP Task 1 evidence. The other half of the task is telling us what the company does.")
-    _shot(s, "own-chart.jpg", "Example org chart: one founder, a chief of staff and five specialist agents", 0.6, 2.4, 7.1, 3.95)
+    _shot(s, "v434/own-chart.jpg", "Example org chart: one founder, a chief of staff and five specialist agents", 0.6, 2.4, 7.1, 3.95)
     for i, (t, d) in enumerate((("Maximise the window", "Every box in view, from you down to the last agent."), ("Take ONE screenshot", "No key, no email address, no real customer in the picture."),
                                 ("Describe the business", "What you sell, to whom, and what they pay."), ("Give every box a job", "One line for each agent. Can’t find a line? Let the agent go."),
-                                ("Export team file…", "Settings → Data → Team file. Kopi Kaki comes back in Scenario 4."))):
+                                ("Export team file…", "Company Setting → Data. A backup of your company to take home."))):
         y = 2.36 + i * 0.8; hot = i in (1, 2, 3); _num(s, 8.0, y + 0.02, i + 1, d=0.44, fill=ACC_D if hot else ACC)
         text(s, 8.58, y - 0.04, 4.15, 0.32, t, 14, ACC_D if hot else INK, bold=True, font=SERIF, autofit=False); text(s, 8.58, y + 0.27, 4.15, 0.48, d, 11.5, MUTED, minpt=9.5)
     tip(D, s, "Save the picture and your description now: you hand in both on Day 2. A copy of our tea company, or of Kopi Kaki, does not count.", y=6.5, label="PP TASK 1")
     pb(s, L)
     s.notes_slide.notes_text_frame.text = (
         "Step I. Do not move on until every learner has a screenshot of their own org chart and a written description (Practical Performance, Task 1). You, the founder, are the only person on the chart: that is what one-person company means. "
-        "Exporting matters: Scenario 4 loads Kopi Kaki again and replaces the company on screen. Import team file… brings the learner's own company back. Learners who shared a laptop each build and capture their own chart.")
+        "Each company stays in the menu under the LahLah OPC name; the exported file is the backup to take home. Learners who shared a laptop each build and capture their own chart.")
     # J · present
     s = D.new(dark=True); header(D, s, kick, "J · Sixty Seconds: Pitch Your Company",
                                  "In threes, one minute each, chart on screen. Then two volunteers face the whole room.")
@@ -290,7 +290,7 @@ def sc3(D, L, pb, link, mark):
     _code(s, L, 7.5, 2.4, 5.2, 3.25, A.OWN_PITCH, link=u, size=11.5, head="YOUR PITCH, AND YOUR PP TASK 1 NOTES  ·  click to copy")
     card(s, 0.6, 5.88, 12.1, 0.62, fill=ACC_D, shadow=False)
     text(s, 0.85, 5.88, 11.6, 0.62, "Listeners ask one question: “Which agent would you switch off first, and why?”", 15.5, WHITE, bold=True, font=SERIF, anchor="m", minpt=12)
-    tip(D, s, "Finished early? Give your company a goal under CEO → CEO Goal, hand it to Atlas and strike out the step you would not allow.", y=6.62, label="EXTRA")
+    tip(D, s, "Finished early? Give your company a goal under CEO → CEO Goals, hand it to Atlas and strike out the step you would not allow.", y=6.62, label="EXTRA")
     pb(s, L)
     s.notes_slide.notes_text_frame.text = ("Step J, 7 minutes: three one-minute pitches in each group with one question after each, then two volunteers for the class. Listen for the third part: learners who cannot name a decision they keep have handed over too much.")
 
@@ -311,19 +311,19 @@ def sc4(D, L, pb, link, mark):
         card(s, 7.15, y, 5.55, 0.69, fill=ACC_D if hot else WHITE); _num(s, 7.27, y + 0.13, n, d=0.43, fill=CHAR if hot else ACC)
         text(s, 7.85, y, 1.85, 0.69, t, 14.5, WHITE if hot else INK, bold=True, font=SERIF, anchor="m", minpt=11)
         text(s, 9.7, y, 2.25, 0.69, d, 11.5, WHITE if hot else MUTED, anchor="m", minpt=9.5); text(s, 11.9, y, 0.72, 0.69, f"{m} min", 11, WHITE if hot else ACC_D, bold=True, align="r", anchor="m", autofit=False)
-    tip(D, s, "Export your own company first (Scenario 3, step I). Bringing Kopi Kaki back replaces whatever is on screen.", y=6.5, label="BEFORE YOU START")
+    tip(D, s, "Open the menu under the LahLah OPC name and switch to Kopi Kaki Co. Your own company stays exactly as you left it.", y=6.5, label="BEFORE YOU START")
     pb(s, L)
     s.notes_slide.notes_text_frame.text = ("Scenario 4 activity (owner request, 30 Dec 2026): learners expand the Kopi Kaki company from the demo. Out of free requests? K and M need no AI model. "
                                            "Everyone, the whole company, also has a structure: Hub & Spoke, led by Mia. The A2A structure, which Bella's team uses, has its own turn in Scenario 5.")
     # K · back to Kopi Kaki, a fourth person
     s = D.new(); header(D, s, kick, "K · Your Neighbour Just Got a Job at Kopi Kaki",
                         "Sixteen agents can plan a pop-up. None of them can stand in the sun and run it. Hire a person.")
-    _shot(s, "load-sample.jpg", "Load a sample company dialog with Kopi Kaki Co. selected", 0.6, 2.4, 5.95, 3.35); _shot(s, "human-4.jpg", "Human page with a fourth person, the pop-up manager", 6.75, 2.4, 5.95, 3.35)
-    for x, t, d in ((0.6, "Bring the company back", "Settings → Data → Team file → Load a sample company… → Kopi Kaki Co. → Replace team. Your key stays."),
+    _shot(s, "v434/own-menu.jpg", "The company menu with your company and Kopi Kaki Co.", 0.6, 2.4, 5.95, 3.35); _shot(s, "human-4.jpg", "Human page with a fourth person, the pop-up manager", 6.75, 2.4, 5.95, 3.35)
+    for x, t, d in ((0.6, "Switch company", "The menu under the LahLah OPC name → Kopi Kaki Co. Your own company and your key stay."),
                     (6.75, "Add your neighbour", "Human → Add human: first name, Pop-up Manager, reports to You. Now find the new box in the Org Chart.")):
         _num(s, x, 5.95, 1 if x < 1 else 2); text(s, x + 0.6, 5.88, 5.3, 0.32, t, 15, INK, bold=True, font=SERIF, autofit=False); text(s, x + 0.6, 6.21, 5.3, 0.62, d, 12, MUTED, minpt=10)
     pb(s, L)
-    s.notes_slide.notes_text_frame.text = ("Step K. Load a sample company asks before it replaces the team; the learner's own company is in the exported file. Priya is our made-up neighbour. Four people now: You, Hui Min, Faizal and the pop-up manager. "
+    s.notes_slide.notes_text_frame.text = ("Step K. In 4.34.0 every company, sample or own, has its own agents, memory, tasks and board; the menu switches between them. Priya is our made-up neighbour. Four people now: You, Hui Min, Faizal and the pop-up manager. "
                                            "The neighbour changes sides in Scenario 5, so leave Faizal where he is on the chart.")
     # L hub
     s = D.new(); header(D, s, kick, "L · Hub & Spoke: Every Arrow Runs Through Sasha",
@@ -357,7 +357,7 @@ def sc4(D, L, pb, link, mark):
     s.notes_slide.notes_text_frame.text = "Step N. A project groups tasks under a goal, and agents on it read what it is about and what it remembers. Assign the task to Business development; it runs in that team's structure, A2A."
     # O job -> workflow
     s = D.new(dark=True); header(D, s, kick, "O · Type 1, 2, 3 and Get a Workflow",
-                                 "Scheduled jobs → New scheduled job → Mia, daily at 08:30. Open it under Agentic workflows: every numbered line became a step.")
+                                 "Scheduled Jobs → New scheduled job → Mia, daily at 08:30. Open it under Agentic Workflows: every numbered line became a step.")
     _shot(s, "job-form-crop.jpg", "New scheduled job form for the pop-up countdown", 0.6, 2.36, 4.6, 2.5); _shot(s, "workflow.jpg", "Pop-up countdown as an agentic workflow", 5.75, 2.4, 6.95, 4.05)
     text(s, 5.2, 3.45, 0.55, 0.5, "→", 26, PEACH, bold=True, align="c", anchor="m", autofit=False)
     _code(s, L, 0.6, 5.0, 4.95, 1.58, A.JOB_PROMPT.replace("\n\n", "\n"), link=u, size=9.5, minpt=8)

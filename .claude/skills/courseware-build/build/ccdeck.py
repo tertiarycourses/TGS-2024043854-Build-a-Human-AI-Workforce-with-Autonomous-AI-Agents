@@ -100,6 +100,10 @@ class Deck:
                 timing = s.element.find(qn('p:timing'))
                 if timing is not None: timing.addprevious(etree.fromstring(trans))
                 else: s.element.append(etree.fromstring(trans))
+        import datetime, course_data as _C
+        cp = self.prs.core_properties; org = "Tertiary Infotech Academy Pte Ltd"   # File > Info showed the python-pptx defaults
+        cp.title, cp.author, cp.last_modified_by, cp.comments = f"{_C.TITLE} ({_C.COURSE_CODE})", org, org, ""
+        cp.created = cp.modified = datetime.datetime.now()
         self.prs.save(path)
 
 # ---------------------------------------------------------------- shape helpers

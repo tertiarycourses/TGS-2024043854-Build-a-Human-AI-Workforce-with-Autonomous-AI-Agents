@@ -9,7 +9,7 @@ from slides_2026 import tag
 from slides_v34 import asset, big_number, before_after
 
 KK = 'Topic 2 · Your first AI employee'
-APP = 'LahLah OPC 4.27.0; screens captured on 4.26.0 and 4.27.0, 31 Dec 2026, on the sample company Kopi Kaki Co.'
+APP = 'LahLah OPC; labels read on 4.34.0 on 2 Jan 2027; screens captured on 4.26.0 to 4.34.0 on the sample company Kopi Kaki Co.'
 def shot(n): return asset('lahlah-opc', 'v40', n)
 
 # ====================================================================== Topic 2
@@ -31,46 +31,46 @@ def pack(D):
 
 def eleven(D):
     table(D, KK, 'One Agent, Eleven Things You Can Set', ['Part', 'What it gives Mia', 'Where you set it'],
-          [('Name, role, avatar', 'Who the team sees', 'Edit Mia → Identity'),
-           ('Model', 'The brain: an API key or a subscription', 'Edit Mia → Model'),
-           ('Soul', 'Character, values, voice: soul.md', 'Edit Mia → Soul'),
-           ('System prompt', 'What she does, and never does', 'Edit Mia → Instructions'),
-           ('Tools', 'Her hands: planner, board, files', 'Edit Mia → Tools'),
+          [('Name, role, avatar', 'Who the team sees', 'Edit Mia → Profile'),
+           ('Model', 'The brain: an API key or a subscription', 'Edit Mia → AI Model'),
+           ('Soul', 'Character, values, voice: soul.md', 'Edit Mia → Profile → Persona'),
+           ('System prompt', 'What she does, and never does', 'Edit Mia → Profile → System prompt'),
+           ('Tools', 'Her hands: planner, board, files', 'Edit Mia → Tools & Skills'),
            ('Skills', 'Written ways of working', 'Plugins → Skills'),
-           ('Knowledge base', 'Texts she looks things up in', 'Edit Mia → Knowledge base'),
-           ('Her own memory', 'What she keeps about you: memory.md', 'Edit Mia → Its own memory and skills'),
+           ('Knowledge base', 'Texts she looks things up in', 'Edit Mia → AI Model → Knowledge base'),
+           ('Her own memory', 'What she keeps about you: memory.md', 'Edit Mia → Memory'),
            ('Company Memory', 'One handbook for all 16 agents', 'Company → Company Memory'),
            ('Channel', 'Telegram, WhatsApp and five more', 'Plugins → Channels'),
-           ('Learning', 'Lessons and skills from her own work', 'Company → Settings → Agents')],
+           ('Learning', 'Lessons and skills from her own work', 'Company → Company Setting → Agents')],
           colw=[2.9, 4.9, 4.3], size=11.5, sub='Change any one and you have a different employee. Workforce → Agent → the pencil on Mia’s card.')
     tag(D, 'ARCH', APP)
-    image(D, KK, 'Edit Mia: Her Whole File in One Editor', shot('editor.jpg'),
-          side=[('user', 'Identity', 'Name, role, avatar, who she reports to.'), ('heart', 'Soul · Instructions', 'Who she is; what she must do.'),
-                ('brain', 'Model', 'API key or subscription, for this agent only.'), ('tool', 'Tools · Skills', 'Hands and know-how.'),
-                ('memory', 'Knowledge · Memory', 'What she can look up; what she keeps.')],
-          caption='Scroll once from top to bottom before you change anything. Press Save at the bottom when you do.')
+    image(D, KK, 'Edit Mia: Her Whole File in One Editor', asset('lahlah-opc', 'v434', 'agent-profile.jpg'),
+          side=[('user', 'Profile', 'Name, role, avatar, who she reports to; persona and system prompt.'),
+                ('brain', 'AI Model', 'API key or subscription, for this agent only; her knowledge base.'), ('tool', 'Tools & Skills', 'Hands and know-how.'),
+                ('memory', 'Memory', 'What she keeps, and the skills she learned.'), ('clock', 'Channels · Routines', 'Where she answers; what she starts alone.')],
+          caption='Visit all six tabs before you change anything. Press Save at the bottom when you do.')
     tag(D, 'SCREENSHOT', APP)
 
 def model(D):
     s = D.new(); header(D, s, KK + ' · Model', 'The Brain: Bring a Key, or Bring a Subscription',
-                        'LahLah OPC sells no model. Company → Settings → AI models shows eight ways to power an agent.')
+                        'LahLah OPC sells no model. Company → AI Providers shows nine ways to power an agent.')
     routes = [('LEARNERS · API KEY', 'OpenRouter, Claude or OpenAI key', 'Paste the key into its card, press a model. OpenRouter’s free models allow 50 requests a day without credit.', True),
               ('TRAINER DEMO · SUBSCRIPTION', 'Claude plan or ChatGPT plan', 'Signed in through Claude Code or Codex on the same computer. Those are developer tools, so learners skip this route.', False),
-              ('ONE AGENT, ITS OWN BRAIN', 'Edit Mia → Model', 'Powered by, Provider, Model, Effort. A careful model for research, a fast one for drafts.', False)]
+              ('ONE AGENT, ITS OWN BRAIN', 'Edit Mia → AI Model', 'Powered by, Provider, Model, Effort. A careful model for research, a fast one for drafts.', False)]
     for i, (lab, t, d, hi) in enumerate(routes):
         y = 2.3 + i * 1.38
         card(s, .6, y, 5.0, 1.25, fill=CHAR if hi else WHITE)
         text(s, .85, y + .1, 4.5, .28, lab, 10.5, ACC, bold=True, autofit=False)
         text(s, .85, y + .36, 4.5, .4, t, 16, WHITE if hi else INK, bold=True, font=SERIF, minpt=11)
         text(s, .85, y + .76, 4.6, .45, d, 11, SOFT if hi else MUTED, minpt=8.5)
-    picture(s, shot('model.jpg'), 5.95, 2.3, maxw=6.75, maxh=4.0)
-    tip(D, s, 'Use for all… → Change 16 agents moves the whole company in one step. A key is a password: paste it into its card and nowhere else.', y=6.45)
+    picture(s, asset('lahlah-opc', 'v434', 'providers.jpg'), 5.95, 2.3, maxw=6.75, maxh=4.0)
+    tip(D, s, 'Use for all 16 AI agents… → Change 16 agents moves the whole company in one step. A key is a password: paste it into its card and nowhere else.', y=6.45)
     tag(D, 'SETUP', APP + ' ; OpenRouter limits: https://openrouter.ai/docs/api-reference/limits (checked 26 Dec 2026)')
 
 def soul(D):
     compare(D, KK + ' · Soul and system prompt', 'Two Texts Steer Her: Who She Is, and What She Does',
             ('soul.md: who are you?', 'heart', ['Warm, brief, Singapore English', 'Says what she does not know', 'Bad news first, then the fix', 'Import soul.md… / Export soul.md…', 'Lab file: mia/soul.md']),
-            ('System prompt: what is your job?', 'clipboard', ['Check every price against product-catalogue.csv', 'Never send or post without the CEO’s word', 'Reports are five lines or fewer', 'Edit Mia → Instructions', 'Lab file: mia/system-prompt.md']),
+            ('System prompt: what is your job?', 'clipboard', ['Check every price against product-catalogue.csv', 'Never send or post without the CEO’s word', 'Reports are five lines or fewer', 'Edit Mia → Profile → System prompt', 'Lab file: mia/system-prompt.md']),
             sub='Keep them apart and you can change her voice without touching her rules.',
             tipt='Export soul.md… writes the soul to a file, so the same character can move to another agent or another company.')
     tag(D, 'CONCEPT', APP)
@@ -91,11 +91,11 @@ def tools(D):
     tag(D, 'SETUP', APP)
 
 def skills(D):
-    image(D, KK + ' · Skills', 'Skills Are the Know-how: Three Ways to Add One', shot('skills.jpg'),
+    image(D, KK + ' · Skills', 'Skills Are the Know-how: Three Ways to Add One', asset('lahlah-opc', 'v434', 'skills.jpg'),
           side=[('book', 'Add from library', '20 ready skills, from Research and Presentations to Proofreading.'),
                 ('globe', 'Add from skills.sh…', 'Type owner/repo or paste a skills.sh link. Only the SKILL.md text is read; nothing is run.'),
                 ('folder', 'Import a skill folder…', 'A skill on your computer, such as skills/kopi-pitch-deck.'),
-                ('check', 'Then switch it on for Mia', 'Edit Mia → Skills. A skill nobody is given does nothing.')],
+                ('check', 'Then switch it on for Mia', 'Edit Mia → Tools & Skills. A skill nobody is given does nothing.')],
           caption='A skill gives Mia neither the tool nor the permission. Check all three.')
     tag(D, 'SCREENSHOT', APP + ' ; https://skills.sh')
     image(D, KK + ' · Skills', 'Mia Can Ask for a Skill. You Say Yes or No', shot('skill-ask.jpg'),
@@ -127,7 +127,7 @@ def memory(D):
         ('tool', 'A longer task', 'Or a correction from you.'), ('eye', 'One look back', 'What went well, what you changed.'),
         ('memory', 'A memory', 'What you will want again, saved with its date.'), ('puzzle', 'A skill', 'A way of working it will need again; 15 at most.'),
         ('eyecheck', 'You review', 'Open Skills it learned. Delete what you would not have taught.')],
-        sub='Company → Settings → Agents → Agents learn from their work. On for the whole company, or off.',
+        sub='Company → Company Setting → Agents → Agents learn from their work. On for the whole company, or off.',
         tipt='Learning is not approval. A skill the agent wrote for itself is still yours to read.')
     tag(D, 'ARCH', APP)
 
@@ -260,10 +260,10 @@ def video_result(D):
     tag(D, 'EVIDENCE', 'Our own run of Activity 5 in LahLah OPC 4.27.0, 31 Dec 2026. The file is labs/lab05-video-production-team/outputs/video/launch.mp4.')
 
 def jobs(D):
-    image(D, 'Topic 3 · Activity 6', 'A Scheduled Job: An Agent, a Task, a Time, and How Loud It Is', shot('job.jpg'),
+    image(D, 'Topic 3 · Activity 6', 'A Scheduled Job: An Agent, a Task, a Time, and How Loud It Is', asset('lahlah-opc', 'v434', 'new-job.jpg'),
           side=[('user', 'Agent', 'Sasha, the social lead.'), ('pen', 'What the agent should do', 'Draft next week’s three posts from the campaign brief.'),
                 ('clock', 'Every…', 'Weekly, Monday, at 09:00.'), ('megaphone', 'What it tells me', 'Only what I must act on. It lands in CEO → CEO Update.')],
-          caption='The form as it opens: change Agent to Sasha, choose Weekly and set the time. Every run is recorded step by step under Workflows → Agentic workflows → Execution.')
+          caption='The form as it opens: change Agent to Sasha, choose Weekly and set the time. Every run is recorded step by step under Workflows → Agentic Workflows → Execution.')
     tag(D, 'SCREENSHOT', APP)
     rows(D, 'Topic 3 · Activity 6', 'Automate the Start of the Work, Never the Approval', [
         ('clock', 'The job starts without you', 'Monday 09:00: three drafts are waiting when you open your laptop. LahLah OPC must be running.'),

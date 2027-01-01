@@ -21,7 +21,7 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 - **You (the human):** Read the skill before it is added, check every price and date, ask for one revision
 
 ## Before you start
-- Mia set up in the Topic 2 setup, and LahLah OPC 4.27.0 or newer
+- Mia set up in the Topic 2 setup, and LahLah OPC 4.34.0 or newer
 - Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
 - Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
 
@@ -141,4 +141,4 @@ Take ONE readable screenshot of your website open in the browser, with the hero 
 ## Stretch challenge
 Add web-design-guidelines from vercel-labs/agent-skills as well, and ask Mia to audit her own page with it. What did the second skill catch?
 
-<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2026 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>
+<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2027 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>

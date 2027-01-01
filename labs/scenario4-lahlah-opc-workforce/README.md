@@ -20,8 +20,8 @@ Back to Kopi Kaki Co., the company your trainer demonstrated. It opens on 1 Febr
 - **You (the human):** You approve, Hui Min films, Faizal runs the counter, your neighbour manages the pop-up
 
 ## Before you start
-- The Scenario 3 activity finished, with your own team file exported: loading Kopi Kaki replaces the company on screen
-- All agents on openrouter/free, and Agree clicked in Settings (Scenario 2, step D)
+- The Scenario 3 activity finished. Kopi Kaki Co. is still there, in the menu under the LahLah OPC name
+- All agents on openrouter/free, and Agree clicked in Company Setting (Scenario 2, step D)
 - No key, or no requests left? Do steps K, M, N and O: they need no model, apart from pressing Send and Run now
 
 ## Concepts in action
@@ -42,12 +42,12 @@ Copy-ready prompts: [`COPY-PROMPTS.txt`](COPY-PROMPTS.txt) or the course [Lab Pr
 ## Steps
 
 ### 1. K · Bring Kopi Kaki back and add your neighbour (4 min)
-Your own company is safe in the file you exported. Open Settings → Data → Team file → Load a sample company… → Kopi Kaki Co. → Replace team. Then Workforce → Human → Add human: your neighbour's first name, Role: Pop-up Manager, Reports to: You, Founder & CEO. Save, and find the new box in Org Chart.
+Your own company stays as you left it. Open the menu under the LahLah OPC name and choose Kopi Kaki Co. Then Workforce → Human → Add human: your neighbour's first name, Role: Pop-up Manager, Reports to: You, Founder & CEO. Save, and find the new box in Org Chart.
 
 ✓ **Expected:** Four people and 16 AI agents: Kopi Kaki has grown by one.
 
-![Settings → Data → Team file → Load a sample company… Your API key stays on this computer](images/load-sample.jpg)
-*Settings → Data → Team file → Load a sample company… Your API key stays on this computer*
+![The menu under the LahLah OPC name switches company. Yours and Kopi Kaki each keep their own agents, memory and tasks](images/own-menu.jpg)
+*The menu under the LahLah OPC name switches company. Yours and Kopi Kaki each keep their own agents, memory and tasks*
 
 ### 2. L · Team → Hub & Spoke: Sasha's social media team (5 min)
 Open Workforce → Teams first: each team shows its structure and its lead. Then go to Work → Tasks → Live team, choose Hub & Spoke, set Assign to: Social media marketing, paste the job and click Send. Watch the robots: Sasha hands out the parts, waits, then answers once. Scroll down for the message chart and the answer.
@@ -92,9 +92,9 @@ Write the packing list for our pop-up on Saturday 30 January 2027: cold brew keg
 *The new task already belongs to the 30 January pop-up project*
 
 ### 5. O · Scheduled job → Agentic workflow: a daily countdown (4 min)
-Open Schedules → Scheduled jobs → New scheduled job. Agent: Mia. Name: Pop-up countdown. Paste the instructions, choose Daily at 08:30 and Save. Now open Workflows → Agentic workflows → Pop-up countdown. LahLah OPC has turned your three numbered lines into a flowchart: a Schedule trigger, your three steps, three decision diamonds and Report to the CEO. Click Run now, open the Execution tab to see the run, read what Mia reported under CEO → CEO Update, then click Pause so that it does not spend tomorrow's free requests.
+Open Routines → Scheduled Jobs → New scheduled job. Agent: Mia. Name: Pop-up countdown. Paste the instructions, choose Daily at 08:30 and Save. Now open Workflows → Agentic Workflows → Pop-up countdown. LahLah OPC has turned your three numbered lines into a flowchart: a Schedule trigger, your three steps, three decision diamonds and Report to the CEO. Click Run now, open the Execution tab to see the run, read what Mia reported under CEO → CEO Update, then click Pause so that it does not spend tomorrow's free requests.
 
-**Prompt** — paste into *LahLah OPC → Scheduled jobs → New scheduled job → What the agent should do*:
+**Prompt** — paste into *LahLah OPC → Scheduled Jobs → New scheduled job → What the agent should do*:
 
 ```text
 Prepare the pop-up countdown for the CEO.
@@ -121,14 +121,14 @@ Prepare the pop-up countdown for the CEO.
 
 | Symptom | Fix |
 |---|---|
-| A run fails with 401 | The key is wrong or incomplete. Create a new one at https://openrouter.ai/settings/keys and connect it again in Settings → AI models → OpenRouter API key. |
+| A run fails with 401 | The key is wrong or incomplete. Create a new one at https://openrouter.ai/settings/keys and connect it again in Company → AI Providers → OpenRouter API key. |
 | A run fails with 429, or the free limit is reached | Free models allow 20 requests a minute and 50 a day per account. Wait a minute, or use a neighbour's laptop. Steps K and M need no model. |
 | Your card is Blocked | It was left for the lead to assign. Open it, choose a name under Assigned to, set Status to To do and Save. |
 | The workflow shows one step, not three | The steps come from the numbered lines. Edit the job and keep 1., 2. and 3. at the start of each line. |
-| You want your own company back | Settings → Data → Team file → Import team file… → choose the .json you exported → Replace team. Export Kopi Kaki first if you want to keep your changes. |
+| You want your own company back | Open the menu under the LahLah OPC name and choose it. Kopi Kaki keeps your changes until you come back. |
 | The answers look different from the slides | They should. openrouter/free picks a different free model each time, and some follow instructions less well than others. Send it again. |
 
 ## Stretch challenge
 Kopi Kaki needs a fifth person or a seventeenth agent before the opening. Which one would you add, who would they report to, and why not the other?
 
-<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2026 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>
+<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2027 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>

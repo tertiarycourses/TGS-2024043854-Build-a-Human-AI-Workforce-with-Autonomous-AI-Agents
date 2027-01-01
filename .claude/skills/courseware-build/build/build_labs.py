@@ -34,7 +34,7 @@ REPO = _find_repo(HERE)
 LABS_DIR = os.path.join(REPO, "labs")
 CHROME = os.environ.get("CHROME", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
 def TOPIC(L): return 'Bonus topic' if L['topic'] == 4 else f"Topic {L['topic']}"
-FOOT = f"Part of the WSQ course <b>{C.TITLE}</b> ({C.COURSE_CODE}) · © 2026 {C.ORG} · www.tertiarycourses.com.sg"
+FOOT = f"Part of the WSQ course <b>{C.TITLE}</b> ({C.COURSE_CODE}) · © 2027 {C.ORG} · www.tertiarycourses.com.sg"
 PAGES = "https://tertiarycourses.github.io/" + C.REPO_URL.rstrip("/").split("/")[-1] + "/"
 SHOTS = os.path.join(REPO, "courseware", "assets")
 SYNTH = "All company data in this lab (Kopi Kaki Co., people, reviews, comments, metrics, competitors) is fictional and generated for training."
@@ -229,8 +229,11 @@ def to_pdf(html_text, out_pdf):
         src = os.path.join(td, "page.html")
         for zoom in (1, .97, .94, .91):   # shrink slightly when the last page would hold only a line or two
             open(src, "w", encoding="utf-8").write(html_text.replace("</style>", f".wrap{{zoom:{zoom}}}</style>", 1) if zoom != 1 else html_text)
-            subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
-                            f"--print-to-pdf={out_pdf}", "file://" + src], check=True, capture_output=True)
+            for _try in range(4):   # own profile per run: two headless Chromes sharing one profile make the second exit 2 (2 Jan 2027)
+                r = subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--no-pdf-header-footer", f"--user-data-dir={os.path.join(td, 'chrome')}",
+                                    f"--print-to-pdf={out_pdf}", "file://" + src], capture_output=True)
+                if r.returncode == 0: break
+            r.check_returncode()
             pages = subprocess.run(["pdftotext", str(out_pdf), "-"], check=True, capture_output=True, text=True).stdout.rstrip("\f").split("\f")
             if len(pages) == 1 or len(pages[-1].split()) >= 60: break
         subprocess.run(["python3", str(__import__("pathlib").Path.home() / ".claude/skills/wsq-courseware/scripts/pdf_compat.py"), "--fix", str(out_pdf)], check=True, capture_output=True)   # Chrome prints PDF 1.4, unlinearised; learners get linearised 1.5 (TGS-2024042309 QA, 1 Dec 2026)
@@ -296,14 +299,14 @@ def settings_html():
             f"<div class='cover'><p class='k'>{C.COURSE_CODE} · Day 1 · for the LahLah OPC activities (Scenarios 2, 4 and 5)</p><h1>Kopi Kaki Co. in LahLah OPC: every setting on paper</h1>"
             f"<p class='meta'>Read from LahLah OPC 4.14.0 on 29 December 2026. The sample company fills all of this in for you, except the key.</p></div>"
             "<p class='hook'>Something changed by accident? Find the row, open the page named above it and type the value back in.</p>"
-            f"<div class='keep'><h2>Company → Settings</h2>{table(('Where', 'Set it to', 'Good to know'), O.SETTINGS)}</div>"
+            f"<div class='keep'><h2>Company → AI Providers and Company Setting</h2>{table(('Where', 'Set it to', 'Good to know'), O.SETTINGS)}</div>"
             f"<div class='keep'><h2>Company → Company Profile</h2>{table(('Field', 'Value'), O.COMPANY)}</div>"
-            f"<div class='keep'><h2>CEO → CEO Goal</h2><ul>{''.join(f'<li>{e(g)}</li>' for g in O.GOALS)}</ul></div>"
+            f"<div class='keep'><h2>CEO → CEO Goals</h2><ul>{''.join(f'<li>{e(g)}</li>' for g in O.GOALS)}</ul></div>"
             f"<h2>Workforce → Org Chart, Human and Agent</h2>{table(('Name', 'Kind', 'Role', 'Reports to', 'Team', 'Responsibilities'), O.MEMBERS)}"
             f"<div class='keep'><h2>Workforce → Teams</h2>{table(('Team', 'Structure', 'Lead', 'Members'), O.TEAMS)}</div>"
             f"<div class='keep'><h2>Work → Projects</h2>{table(('Project', 'Goal', 'About'), O.PROJECTS)}</div>"
             f"<div class='keep'><h2>Work → Tasks → Kanban board</h2>{table(('Card', 'Column', 'Assigned to'), O.CARDS)}</div>"
-            f"<div class='keep'><h2>Schedules → Scheduled jobs</h2>{table(('Job', 'Agent', 'Runs at', 'Status'), [(j, a_, O._JOB_AT[j], st) for j, a_, st in O.JOBS])}"
+            f"<div class='keep'><h2>Routines → Scheduled Jobs</h2>{table(('Job', 'Agent', 'Runs at', 'Status'), [(j, a_, O._JOB_AT[j], st) for j, a_, st in O.JOBS])}"
             "<p>All three stay off in class. A job that is on spends free requests whenever LahLah OPC is open or running in the background.</p></div>"
             f"<h2>Company → Company Ontology</h2><p>Six pages that every agent reads. These lines are what you check an answer against.</p>{pages}"
             f"<p class='foot'>{e(SYNTH)}<br>{FOOT}</p></div></body></html>")

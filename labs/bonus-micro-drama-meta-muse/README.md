@@ -168,4 +168,4 @@ Each team plays its episodes in order on the big screen (about 1 minute per team
 ## Stretch challenge
 Write episode 6: a stranger in the queue asks Uncle Tan what his dream was. Make it the hook for a second season.
 
-<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2026 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>
+<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2027 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>

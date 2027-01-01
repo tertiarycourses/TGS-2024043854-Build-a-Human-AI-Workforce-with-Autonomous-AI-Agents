@@ -11,8 +11,8 @@ Plan, Learner Guide, labs/ folder, lab PDFs and the Lab Prompts page.
 TITLE        = "Build a Human-AI Workforce with Autonomous AI Agents"
 SHORT_TITLE  = "Human-AI Workforce with Autonomous AI Agents"   # used in output filenames
 COURSE_CODE  = "TGS-2024043854"
-VERSION      = "v4.1"
-VERSION_DATE = "31 December 2026"
+VERSION      = "v4.2"
+VERSION_DATE = "2 January 2027"
 ORG          = "Tertiary Infotech Academy Pte Ltd"
 UEN          = "UEN: 201200696W"
 TRAINER      = "Dr. Alfred Ang"
@@ -40,7 +40,7 @@ LEARNING_OUTCOMES = [
 # ------------------------------------------------------------------ topics
 TOPICS = [
  dict(num=1,code="01",weighting="30%",title="Human–AI Collaboration & Always-On AI Agents",short="Landscape & Always-On",items=["Brief AI history and what agentic AI is", "Under the hood: the model in a harness, tools, skills and the agentic loop; humans decide", "Five collaboration scenarios, each tried on the spot: a Kopi Kaki New Year 2027 short made by Muse, then LahLah OPC with one shared agent, your own one-person company (PP Task 1), Kopi Kaki's teams of people and agents, and an A2A deal between two companies", "Inside Scenario 1, the Big Six always-on agents: Meta Muse, OpenAI Dots, Claude Duet, Gemini Spark, Grok Bot and Manus Cue", "Where this is heading, animated: agents take the routine, one person runs a company of agents, agents carry staff passes, policies become code", "Business use cases and AI for Science", "Activity 1 · Meta Muse checks your schedule and drafts your email"]),
- dict(num=2,code="02",weighting="35%",title="LahLah OPC Agent — Your First AI Employee: Model, Soul, Tools, Skills, Memory & Channels",short="LahLah OPC Agent",items=["What an AI agent is, part by part; open Mia’s file in LahLah OPC and make her yours: name, avatar, model, soul.md and system prompt", "Model: an API key (OpenRouter, Claude, OpenAI) for learners; a Claude or OpenAI subscription in the trainer demo", "Tools, skills from skills.sh, a knowledge base, her own memory.md, the shared Company Memory, and a Telegram channel", "Activity 2 · One agent + a UX skill build the Kopi Kaki website and open it in your browser (PP Task 2)", "Activity 3 · One agent + the slides tool and a deck skill build the Kopi Kaki PPT (PP Task 2)"]),
+ dict(num=2,code="02",weighting="35%",title="LahLah OPC Agent — Your First AI Employee: Model, Soul, Tools, Skills, Memory & Channels",short="LahLah OPC Agent",items=["LahLah OPC from top to bottom: every menu explained on Kopi Kaki Co.", "One AI agent, part by part: make Mia yours, from her name to her system prompt", "Her model: your own API key, or a subscription in the trainer demo", "Her tools, skills, knowledge base, memory and Telegram channel", "Activity 2 · One agent + a UX skill build the Kopi Kaki website and open it in your browser (PP Task 2)", "Activity 3 · One agent + the slides tool and a deck skill build the Kopi Kaki PPT (PP Task 2)"]),
  dict(num=3,code="03",weighting="35%",title="LahLah OPC Teams — Group Chats, Kanban & Scheduled Jobs for Marketing and Video",short="LahLah OPC Teams",items=["Multiple agents: hub-and-spoke, task decomposition and subagents", "Four ways an AI team fails: wrong split, misread intent, wrong agent, wrong context", "Group activity: three multi-agent simulators, then a live poll", "Activity 4 · Six agents write the posts and draw a picture for each (PP Task 3)", "Activity 5 · The video team researches, scripts, renders and audits the launch video (PP Task 3)", "Activity 6 · A scheduled job drafts next week’s posts, behind your approval", "Five principles of AI security"]),
 ]
 BONUS = dict(num=4,code="B",title="Bonus (optional) — Micro-Drama: a 4 to 7 Episode Series with Meta Muse",short="Bonus · Micro-drama",items=["Every episode: hook, build-up, twist", "Storyboard: the series in one table", "Character set: one face, every clip", "One video prompt per episode", "Demo: Uncle Tan's biggest dream", "Story B: film a job changing hands", "Premiere: two votes, live"])
@@ -52,7 +52,7 @@ CONTACT_TIME_NOTE = "9:30 am–6:30 pm both days. 16 scheduled course hours excl
 LUS = [
     dict(lu="LU1", hours=5, codes=["K1", "K6", "A1", "A3"], lo=0,
          title="Foundations of autonomous AI agents and single-agent LLM applications",
-         covers="Topic 1 history, harness, five collaboration scenarios, each with a short activity (Muse short; LahLah OPC with one shared agent, the learner’s own one-person company, mixed teams, an A2A deal) and the Big Six always-on agents + Activity 1 always-on assistant + Topic 2 Part A: what an AI agent is, then one LahLah OPC agent made yours: name, avatar, model (API key or subscription), soul.md and system prompt"),
+         covers="Topic 1 history, harness, five collaboration scenarios, each with a short activity (Muse short; LahLah OPC with one shared agent, the learner’s own one-person company, mixed teams, an A2A deal) and the Big Six always-on agents + Activity 1 always-on assistant + Topic 2 Part A: every menu of LahLah OPC explained on Kopi Kaki Co., what an AI agent is, then one LahLah OPC agent made yours: name, avatar, model (API key or subscription), soul.md and system prompt"),
     dict(lu="LU2", hours=5, codes=["K4", "K5", "A2", "A6"], lo=1,
          title="Agent and multi-agent design for efficiency, with humans in the loop",
          covers="Topic 2 Parts B–C: tools vs skills, skills from skills.sh, the knowledge base, memory.md and the shared Company Memory, learning from its work, a Telegram channel, the company folder in chat + Activities 2–3 (single-agent website and PPT) + Topic 3 multi-agent design, four failure modes, the simulator group activity, group chats + Activity 4 social media team"),
@@ -75,7 +75,7 @@ SCHEDULE = {
   ("12:55", "13:25", 30, "lab", "Lab 1: Activity 1 — 1A add Google Calendar to Meta Muse; 1B speak prompts with Wispr Flow; Kopi Kaki schedule check and email draft", "LU1"),
   ("13:25", "13:30", 5, "activity", "Activity 1 checkpoint and results review — source accuracy, approval controls, limits and actual stop state", "LU1"),
   ("13:30", "14:30", 60, "lunch", "Lunch break", ""),
-  ("14:30", "15:30", 60, "topic", "Topic 2 (Part A) — what an AI agent is (its components); one agent, ten things you can set; Setup lab part 1: open Mia’s file in LahLah OPC and set her name and avatar, model (API key; subscriptions in the trainer demo), soul.md and system prompt", "LU1"),
+  ("14:30", "15:30", 60, "topic", "Topic 2 (Part A) — a guided tour of LahLah OPC on Kopi Kaki Co.: Company → CEO → AI agents → teams, projects → tasks → routines, connectors, skills and channels (25 min, about 50 seconds a page with the app open); then Setup lab part 1 (35 min, with the slides on what an AI agent is and the eleven things you can set shown at the step they explain): open Mia’s file in LahLah OPC and set her name and avatar, model (API key; subscriptions in the trainer demo), soul.md and system prompt", "LU1"),
   ("15:30", "16:00", 30, "topic", "Topic 2 (Part B) — tools vs skills; Setup lab part 2: Mia’s tools, skills from the library and from skills.sh, and her knowledge base", "LU2"),
   ("16:00", "16:15", 15, "break", "Tea break (included in scheduled LU time)", "LU2"),
   ("16:15", "16:45", 30, "topic", "Topic 2 (Part C) — memory and reach; Setup lab part 3: Mia’s memory.md, the Company Memory every agent shares, learning from her own work, a Telegram channel, and a chat with the company folder attached", "LU2"),

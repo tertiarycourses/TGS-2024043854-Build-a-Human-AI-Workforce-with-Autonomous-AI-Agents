@@ -98,7 +98,7 @@ Revise the deck: (1) slide 2's headline states the problem in one sentence; (2) 
 ✓ **Expected:** The deck opens again with the three changes, and the last slide asks for SGD 50,000.
 
 ### 6 · Capture PP Task 2, screenshot B (4 min)
-Take ONE readable screenshot of your deck open in PowerPoint or your slide app, with the slide list in view. Save it as outputs/deck/pp-task2-deck.png. Then open Mia's editor → Its own memory and skills: after a task this long she may have looked back and written something down.
+Take ONE readable screenshot of your deck open in PowerPoint or your slide app, with the slide list in view. Save it as outputs/deck/pp-task2-deck.png. Then open Mia's editor → Memory: after a task this long she may have looked back and written something down.
 
 ✓ **Expected:** One screenshot of your own deck, saved. Together with screenshot A it is your PP Task 2 evidence.
 
@@ -123,4 +123,4 @@ Take ONE readable screenshot of your deck open in PowerPoint or your slide app, 
 ## Stretch challenge
 Ask Mia for the same deck with theme dark, as kopi-kaki-pitch-dark.pptx. Which would you show a bank, and which a room of students?
 
-<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2026 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>
+<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2027 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>

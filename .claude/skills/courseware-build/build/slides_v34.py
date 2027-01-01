@@ -383,7 +383,7 @@ def multi_intro(D):
         text(s, x + .15, 3.95, 2.0, .55, q, 12, ACC, bold=True, align='c', minpt=9)
         text(s, x + .15, 4.55, 2.0, .75, how, 12, SOFT if dark else MUTED, align='c', minpt=9)
         text(s, x + .15, 5.35, 2.0, .9, eg, 11, LIGHT if dark else INK, align='c', minpt=8.5)
-    tip(D, s, 'Hire one by hand (Bots tab → New Agent), or ask Mia to hire a whole team from one prompt, as you will in Activities 4 and 5.', y=6.55)
+    tip(D, s, 'Hire one by hand (Workforce → Agent → Add agent), or start with the teams that already work at Kopi Kaki, as you do in Activities 4 and 5.', y=6.55)
     tag(D, 'ARCH', 'Course design; LahLah OPC agent editor')
 
 def each_can(D):

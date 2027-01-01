@@ -95,4 +95,4 @@ Inspect active tasks/responsibilities and pause or stop the specific task using 
 ## Stretch challenge
 Run the same schedule check twice: once typed, once spoken with Wispr Flow. Compare the detail you gave, the source accuracy and the time it took.
 
-<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2026 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>
+<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2027 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>

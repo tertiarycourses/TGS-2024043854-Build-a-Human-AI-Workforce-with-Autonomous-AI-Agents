@@ -23,7 +23,7 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 - A Windows 10 or 11 PC (64-bit) or a Mac with macOS 13 or newer, and permission to install an app. Start the download before the tea break
 - An email address for a free OpenRouter account. ChatGPT Plus does not include a key for other apps
 - Fictional data only. Free models may log or train on prompts, depending on your settings at https://openrouter.ai/settings/privacy
-- Already using LahLah OPC for real work? Use another computer, or export your own team file first: a sample company or an import replaces the team on that device
+- Already using LahLah OPC for real work? A sample opens as a company of its own, so yours is safe. Importing a team file replaces the open company: switch to the right one first
 
 ## Concepts in action
 - Many people, one agent: Mia reads the same company pages for everyone, so the facts match
@@ -48,13 +48,13 @@ Windows 10 or 11 (64-bit): download https://github.com/alfredang/lahlahopc_windo
 ✓ **Expected:** LahLah OPC opens on Tasks, with a card that says Build your team.
 
 ### 2. B · Company → CEO: open Kopi Kaki Co. (4 min)
-On the Build your team card, click Sample company: Kopi Kaki Co. Then walk down the sidebar from the top. Company → Company Profile: the mission, the vision and what the business does. Company → Company Ontology: six filled pages, from Products to Policies, that every agent reads (leave Default pages, to fill in alone). CEO → CEO Goal: three goals with dates. CEO → CEO Update: what the agents report to you. The settings sheet lists every value, in case you need to type one in again.
+On the Build your team card, click Sample company: Kopi Kaki Co. Then walk down the sidebar from the top. Company → Company Profile: the mission, the vision and what the business does. Company → Company Ontology: six filled pages, from Products to Policies, that every agent reads (leave Default pages, to fill in alone). CEO → CEO Goals: three goals with dates. CEO → CEO Update: what the agents report to you. The settings sheet lists every value, in case you need to type one in again.
 
 [Print the Kopi Kaki settings sheet](LAHLAH-OPC-Kopi-Kaki-Settings.pdf)
 
-✓ **Expected:** The profile says Kopi Kaki Co., and CEO Goal shows three goals. The first is 2,500 app pre-orders by 31 January 2027.
+✓ **Expected:** The profile says Kopi Kaki Co., and CEO Goals shows three goals. The first is 2,500 app pre-orders by 31 January 2027.
 
-![Company → Company Profile. Every agent reads this page before each task](images/company.jpg)
+![Company → Company Profile. Every agent reads this page before each task](images/profile.jpg)
 *Company → Company Profile. Every agent reads this page before each task*
 
 ### 3. C · Org Chart → Human, Agent (3 min)
@@ -62,16 +62,16 @@ Workforce → Org Chart shows who reports to whom. Scroll sideways: the chart is
 
 ✓ **Expected:** You can say who Mia reports to, and which three agents report to her.
 
-![Workforce → Agent. Sixteen AI agents in two groups; Mia is the coordinator](images/agent.jpg)
+![Workforce → Agent. Sixteen AI agents in two groups; Mia is the coordinator](images/agents.jpg)
 *Workforce → Agent. Sixteen AI agents in two groups; Mia is the coordinator*
 
-### 4. D · Settings: one free model for all 16 agents (4 min)
-Sign up at https://openrouter.ai, open https://openrouter.ai/settings/keys, create a key and copy it. In LahLah OPC open Company → Settings → AI models, click the OpenRouter API key card, paste the key and click Connect. Under Choose a model, type openrouter/free in the search box and click it. Then click Use for all 16 AI agents… → Change 16 agents. Click the Agents tab: switch off Agents learn from their work, which can add a model call after a task. Read the notice on sending tasks to model providers and click Agree. Free models allow 50 requests a day per account and 20 a minute; the four LahLah OPC activities use roughly 30. Never paste a key into a prompt or a screenshot.
+### 4. D · AI Providers: one free model for all 16 agents (4 min)
+Sign up at https://openrouter.ai, open https://openrouter.ai/settings/keys, create a key and copy it. In LahLah OPC open Company → AI Providers, click the OpenRouter API key card, paste the key and click Connect. Under Choose a model, type openrouter/free in the search box and click it. Then click Use for all 16 AI agents… → Change 16 agents. Now open Company → Company Setting → Agents: switch off Agents learn from their work, which can add a model call after a task. Read the notice on sending tasks to model providers and click Agree. Free models allow 50 requests a day per account and 20 a minute; the four LahLah OPC activities use roughly 30. Never paste a key into a prompt or a screenshot.
 
 ✓ **Expected:** OpenRouter says Key set, and every agent shows OpenRouter · openrouter/free.
 
-![Settings → AI models → Use for all 16 AI agents…](images/use-for-all.jpg)
-*Settings → AI models → Use for all 16 AI agents…*
+![Company → AI Providers. Click the OpenRouter API key card, connect your key, then press Use for all 16 AI agents…](images/providers.jpg)
+*Company → AI Providers. Click the OpenRouter API key card, connect your key, then press Use for all 16 AI agents…*
 
 ### 5. E1 · You, the CEO, ask Mia (2 min)
 Click AI assistant at the top right (Ctrl+J, or Cmd+J on a Mac). The chat opens with Mia. In a group of three, take one role each and pass the laptop.
@@ -122,15 +122,15 @@ This is Faizal, at the pop-up counter. On Saturday 30 January a customer wants t
 | Symptom | Fix |
 |---|---|
 | Windows protected your PC | The installer is not signed yet. If it came from the link above, choose More info → Run anyway. If your company blocks it, pair up. |
-| The sample company button is gone | You already have a team. Open Settings → Data → Team file: the sample buttons are there. Export your own team first if you want to keep it. |
+| The sample company button is gone | You already have a team. Open the menu under the LahLah OPC name and choose Kopi Kaki Co. It opens as a company of its own, so yours stays as it is. |
 | The OpenRouter card says No key | Click the card, paste the key again and click Connect. The card then says Key set. |
 | Mia answers with an error 401 | The key is wrong or incomplete. Create a new one at https://openrouter.ai/settings/keys and save it again. |
 | Error 429, or the free limit is reached | Free models allow 20 requests a minute and 50 a day per account. Wait a minute, or use a groupmate's laptop. |
-| An agent says it needs a Claude key | Step D was not finished. Open Settings → AI models and click Use for all 16 AI agents… again. |
+| An agent says it needs a Claude key | Step D was not finished. Open Company → AI Providers and click Use for all 16 AI agents… again. |
 | Mia gets a fact wrong | It happens with free models, and it is the lesson. Point her to the page: read Products and answer again. |
-| The sample will not load | Import the same company from a file: Settings → Data → Team file → Import team file…, with kopi-kaki-workforce.json from this lab's data folder. |
+| The sample will not load | Import the same company from a file: Company → Company Setting → Data → Import team file…, with kopi-kaki-workforce.json from this lab's data folder. |
 
 ## Stretch challenge
 Ask Mia something no page answers, such as whether the cold brew is halal. A good agent says the certification is pending and passes it to you. Does yours?
 
-<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2026 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>
+<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2027 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>

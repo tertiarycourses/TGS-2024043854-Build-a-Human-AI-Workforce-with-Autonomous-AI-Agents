@@ -123,4 +123,4 @@ Scan the QR code on the poll slide with your phone: will humans and AI agents wo
 ## Stretch challenge
 Design a fourth permanent team for your own department: name the coordinator and three specialists, what each one owns, and the one decision that always comes back to you.
 
-<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2026 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>
+<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2027 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>

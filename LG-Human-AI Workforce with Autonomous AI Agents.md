@@ -1,6 +1,6 @@
 # Learner Guide — Build a Human-AI Workforce with Autonomous AI Agents
 
-**TGS-2024043854 · Version 4.1 · 31 December 2026 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
+**TGS-2024043854 · Version 4.2 · 2 January 2027 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
 
 > Markdown mirror of `courseware/LG-Human-AI Workforce with Autonomous AI Agents.docx` — generated from the same source.
 
@@ -27,7 +27,7 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 | Provider | Tertiary Infotech Academy Pte Ltd (UEN: 201200696W) |
 | Course scenario | Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Feb 2027 (#ShiokColdBrew) — all company data is fictional |
 | Course repository | https://github.com/tertiarycourses/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents |
-| Trainer deck | Human-AI Workforce with Autonomous AI Agents-v4.1.pptx (191 slides). Slide numbers refer to this deck. |
+| Trainer deck | Human-AI Workforce with Autonomous AI Agents-v4.2.pptx (221 slides). Slide numbers refer to this deck. |
 
 ### Learning Outcomes
 
@@ -40,7 +40,7 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 | Topic | Day | What you do |
 |---|---|---|
 | 1 · Human–AI Collaboration & Always-On AI Agents | Day 1 AM | Brief AI history and what agentic AI is; Under the hood: the model in a harness, tools, skills and the agentic loop; humans decide; Five collaboration scenarios, each tried on the spot: a Kopi Kaki New Year 2027 short made by Muse, then LahLah OPC with one shared agent, your own one-person company (PP Task 1), Kopi Kaki's teams of people and agents, and an A2A deal between two companies; Inside Scenario 1, the Big Six always-on agents: Meta Muse, OpenAI Dots, Claude Duet, Gemini Spark, Grok Bot and Manus Cue; Where this is heading, animated: agents take the routine, one person runs a company of agents, agents carry staff passes, policies become code; Business use cases and AI for Science; Activity 1 · Meta Muse checks your schedule and drafts your email |
-| 2 · LahLah OPC Agent — Your First AI Employee: Model, Soul, Tools, Skills, Memory & Channels | Day 1 PM | Topic 2 setup in LahLah OPC (name and avatar, model, soul.md, system prompt, tools, skills, knowledge base, memory.md, Company Memory, Telegram) + Activity 2 website + Activity 3 pitch deck, each by a single agent (PP Task 2) |
+| 2 · LahLah OPC Agent — Your First AI Employee: Model, Soul, Tools, Skills, Memory & Channels | Day 1 PM | A tour of every LahLah OPC menu; Topic 2 setup (name and avatar, model, soul.md, system prompt, tools, skills, knowledge base, memory.md, Company Memory, Telegram) + Activity 2 website + Activity 3 pitch deck, each by a single agent (PP Task 2) |
 | 3 · LahLah OPC Teams — Group Chats, Kanban & Scheduled Jobs for Marketing and Video | Day 2 | Four ways an AI team fails; group activity on three multi-agent simulators and a live poll; Activity 4 a group chat of agents writes the posts + Activity 5 the video team makes the video (PP Task 3) + Activity 6 a scheduled content job, AI security; bonus: micro-drama with Meta Muse |
 
 ### How to Use the Lab Materials
@@ -54,7 +54,7 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 ![The Lab Prompts page (prompts/index.html)](courseware/assets/screenshots/prompts-page.png)
 *The Lab Prompts page (prompts/index.html)*
 
-> **Note:** One app for Topics 1 to 3: LahLah OPC, free for Windows and Mac. Download it from the course page on the LMS (Software Download) and install it like any other app; no terminal is needed. Topics 2 and 3 need version 4.27.0 or newer: Company → Settings → About shows yours.
+> **Note:** One app for Topics 1 to 3: LahLah OPC, free for Windows and Mac. Download it from the course page on the LMS (Software Download) and install it like any other app; no terminal is needed. Topics 2 and 3 need version 4.34.0 or newer: Company → Company Setting → About shows yours.
 Platforms change quickly. If a screen looks different on your version, follow the labels on your screen and tell your trainer.
 
 ## Before You Begin — Official SWDA AI Subscription
@@ -445,7 +445,7 @@ Set up one agent that serves several people from the same company information, a
 - A Windows 10 or 11 PC (64-bit) or a Mac with macOS 13 or newer, and permission to install an app. Start the download before the tea break
 - An email address for a free OpenRouter account. ChatGPT Plus does not include a key for other apps
 - Fictional data only. Free models may log or train on prompts, depending on your settings at https://openrouter.ai/settings/privacy
-- Already using LahLah OPC for real work? Use another computer, or export your own team file first: a sample company or an import replaces the team on that device
+- Already using LahLah OPC for real work? A sample opens as a company of its own, so yours is safe. Importing a team file replaces the open company: switch to the right one first
 
 #### You will deliver
 
@@ -478,13 +478,13 @@ Windows 10 or 11 (64-bit): download https://github.com/alfredang/lahlahopc_windo
 
 **Step 2 — B · Company → CEO: open Kopi Kaki Co. (4 min)**
 
-On the Build your team card, click Sample company: Kopi Kaki Co. Then walk down the sidebar from the top. Company → Company Profile: the mission, the vision and what the business does. Company → Company Ontology: six filled pages, from Products to Policies, that every agent reads (leave Default pages, to fill in alone). CEO → CEO Goal: three goals with dates. CEO → CEO Update: what the agents report to you. The settings sheet lists every value, in case you need to type one in again.
+On the Build your team card, click Sample company: Kopi Kaki Co. Then walk down the sidebar from the top. Company → Company Profile: the mission, the vision and what the business does. Company → Company Ontology: six filled pages, from Products to Policies, that every agent reads (leave Default pages, to fill in alone). CEO → CEO Goals: three goals with dates. CEO → CEO Update: what the agents report to you. The settings sheet lists every value, in case you need to type one in again.
 
 Print the Kopi Kaki settings sheet: https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/labs/scenario2-lahlah-opc-one-agent-many-people/LAHLAH-OPC-Kopi-Kaki-Settings.pdf
 
-✓ Expected: The profile says Kopi Kaki Co., and CEO Goal shows three goals. The first is 2,500 app pre-orders by 31 January 2027.
+✓ Expected: The profile says Kopi Kaki Co., and CEO Goals shows three goals. The first is 2,500 app pre-orders by 31 January 2027.
 
-![Company → Company Profile. Every agent reads this page before each task](courseware/assets/lahlah-opc/company.jpg)
+![Company → Company Profile. Every agent reads this page before each task](courseware/assets/lahlah-opc/v434/profile.jpg)
 *Company → Company Profile. Every agent reads this page before each task*
 
 **Step 3 — C · Org Chart → Human, Agent (3 min)**
@@ -493,17 +493,17 @@ Workforce → Org Chart shows who reports to whom. Scroll sideways: the chart is
 
 ✓ Expected: You can say who Mia reports to, and which three agents report to her.
 
-![Workforce → Agent. Sixteen AI agents in two groups; Mia is the coordinator](courseware/assets/lahlah-opc/agent.jpg)
+![Workforce → Agent. Sixteen AI agents in two groups; Mia is the coordinator](courseware/assets/lahlah-opc/v434/agents.jpg)
 *Workforce → Agent. Sixteen AI agents in two groups; Mia is the coordinator*
 
-**Step 4 — D · Settings: one free model for all 16 agents (4 min)**
+**Step 4 — D · AI Providers: one free model for all 16 agents (4 min)**
 
-Sign up at https://openrouter.ai, open https://openrouter.ai/settings/keys, create a key and copy it. In LahLah OPC open Company → Settings → AI models, click the OpenRouter API key card, paste the key and click Connect. Under Choose a model, type openrouter/free in the search box and click it. Then click Use for all 16 AI agents… → Change 16 agents. Click the Agents tab: switch off Agents learn from their work, which can add a model call after a task. Read the notice on sending tasks to model providers and click Agree. Free models allow 50 requests a day per account and 20 a minute; the four LahLah OPC activities use roughly 30. Never paste a key into a prompt or a screenshot.
+Sign up at https://openrouter.ai, open https://openrouter.ai/settings/keys, create a key and copy it. In LahLah OPC open Company → AI Providers, click the OpenRouter API key card, paste the key and click Connect. Under Choose a model, type openrouter/free in the search box and click it. Then click Use for all 16 AI agents… → Change 16 agents. Now open Company → Company Setting → Agents: switch off Agents learn from their work, which can add a model call after a task. Read the notice on sending tasks to model providers and click Agree. Free models allow 50 requests a day per account and 20 a minute; the four LahLah OPC activities use roughly 30. Never paste a key into a prompt or a screenshot.
 
 ✓ Expected: OpenRouter says Key set, and every agent shows OpenRouter · openrouter/free.
 
-![Settings → AI models → Use for all 16 AI agents…](courseware/assets/lahlah-opc/use-for-all.jpg)
-*Settings → AI models → Use for all 16 AI agents…*
+![Company → AI Providers. Click the OpenRouter API key card, connect your key, then press Use for all 16 AI agents…](courseware/assets/lahlah-opc/v434/providers.jpg)
+*Company → AI Providers. Click the OpenRouter API key card, connect your key, then press Use for all 16 AI agents…*
 
 **Step 5 — E1 · You, the CEO, ask Mia (2 min)**
 
@@ -558,13 +558,13 @@ This is Faizal, at the pop-up counter. On Saturday 30 January a customer wants t
 | Symptom | Fix |
 |---|---|
 | Windows protected your PC | The installer is not signed yet. If it came from the link above, choose More info → Run anyway. If your company blocks it, pair up. |
-| The sample company button is gone | You already have a team. Open Settings → Data → Team file: the sample buttons are there. Export your own team first if you want to keep it. |
+| The sample company button is gone | You already have a team. Open the menu under the LahLah OPC name and choose Kopi Kaki Co. It opens as a company of its own, so yours stays as it is. |
 | The OpenRouter card says No key | Click the card, paste the key again and click Connect. The card then says Key set. |
 | Mia answers with an error 401 | The key is wrong or incomplete. Create a new one at https://openrouter.ai/settings/keys and save it again. |
 | Error 429, or the free limit is reached | Free models allow 20 requests a minute and 50 a day per account. Wait a minute, or use a groupmate's laptop. |
-| An agent says it needs a Claude key | Step D was not finished. Open Settings → AI models and click Use for all 16 AI agents… again. |
+| An agent says it needs a Claude key | Step D was not finished. Open Company → AI Providers and click Use for all 16 AI agents… again. |
 | Mia gets a fact wrong | It happens with free models, and it is the lesson. Point her to the page: read Products and answer again. |
-| The sample will not load | Import the same company from a file: Settings → Data → Team file → Import team file…, with kopi-kaki-workforce.json from this lab's data folder. |
+| The sample will not load | Import the same company from a file: Company → Company Setting → Data → Import team file…, with kopi-kaki-workforce.json from this lab's data folder. |
 
 #### Stretch challenge
 
@@ -581,7 +581,7 @@ The sidebar follows two lines. **Who works here:** Company → CEO → Org Chart
 ![Two lines through the app: who works here, and what gets done](courseware/assets/lahlah-opc/structure.jpg)
 *Two lines through the app: who works here, and what gets done*
 
-![Kopi Kaki Co.: three people, 16 AI agents, three teams](courseware/assets/lahlah-opc/org-19.jpg)
+![Kopi Kaki Co.: three people, 16 AI agents, three teams](courseware/assets/lahlah-opc/v434/org.jpg)
 *Kopi Kaki Co.: three people, 16 AI agents, three teams*
 
 | Structure | How the work travels | Pick it when | At Kopi Kaki |
@@ -594,17 +594,17 @@ The sidebar follows two lines. **Who works here:** Company → CEO → Org Chart
 
 The sample company fills these in for you. Use the tables to check a value or to type one back in. The printable copy is labs/scenario2-lahlah-opc-one-agent-many-people/LAHLAH-OPC-Kopi-Kaki-Settings.pdf; the Scenario 4 folder holds the same sheet.
 
-**Company → Settings**
+**Company → AI Providers and Company Setting**
 
 | Where | Set it to | Good to know |
 |---|---|---|
-| AI models → OpenRouter API key | Your own free OpenRouter key | Paste, then Connect. The card changes to Key set. Never write the key on paper or in a prompt |
-| AI models → Choose a model | openrouter/free | Type it in the search box and click it |
-| AI models → Use for all 16 AI agents… | Change 16 agents | Every agent then shows OpenRouter · openrouter/free |
-| Agents → Run agents | On | Reads “on this PC” in Windows and “on this Mac” on a Mac |
-| Agents → A person approves finished cards | On | A finished card waits for a person |
-| Agents → Agents learn from their work | Off | It can add one more model call after a task; you have 50 free ones a day |
-| Agents → the notice about sending tasks to model providers | Agree | Read the notice first. Use made-up data only |
+| AI Providers → OpenRouter API key | Your own free OpenRouter key | Paste, then Connect. The card changes to Key set. Never write the key on paper or in a prompt |
+| AI Providers → Choose a model | openrouter/free | Type it in the search box and click it |
+| AI Providers → Use for all 16 AI agents… | Change 16 agents | Every agent then shows OpenRouter · openrouter/free |
+| Company Setting → Agents → Run agents | On | Reads “on this PC” in Windows and “on this Mac” on a Mac |
+| Company Setting → Agents → A person approves finished cards | On | A finished card waits for a person |
+| Company Setting → Agents → Agents learn from their work | Off | It can add one more model call after a task; you have 50 free ones a day |
+| Company Setting → Agents → the notice about sending tasks to model providers | Agree | Read the notice first. Use made-up data only |
 
 **Company → Company Profile**
 
@@ -615,7 +615,7 @@ The sample company fills these in for you. Use the tables to check a value or to
 | Vision | To be the kopi brand that every neighbourhood in Singapore calls its kaki: heritage kopi, modern craft. |
 | About the business | Kopi Kaki Co. is a Singapore kopi startup founded in 2026. The team is small: the founder, two baristas and a workforce of AI agents. Until the first shop opens we sell at weekend pop-ups and take pre-orders in our app. The flagship at Tiong Bahru opens on 1 February 2027, the same day our hero drink launches: Gula Melaka Cold Brew, Nanyang-roast coffee steeped for 12 hours, with gula melaka syrup and coconut cream, at SGD 6.80 regular and SGD 7.80 large. "Kaki" means buddy. Our customers are office workers, students and families, and we talk to them on Instagram, TikTok, Facebook and a Telegram channel, and to offices on LinkedIn. The launch campaign runs from 15 January to 14 February 2027 on a budget of SGD 15,000. Everything here is made up for this sample. |
 
-**CEO → CEO Goal**
+**CEO → CEO Goals**
 
 - Reach 2,500 app pre-orders for Gula Melaka Cold Brew by 31 January 2027
 - Open the Tiong Bahru flagship on 1 February 2027
@@ -663,7 +663,7 @@ The sample company fills these in for you. Use the tables to check a value or to
 | Launch video | Reach 40,000 short-video views by 14 February 2027 | One 20-second vertical video for the launch, made on the video team's board: claims table, script, voice-over, render and review. Done when Remy's checklist passes, the CEO approves the video and it is posted on 1 February 2027. |
 | Corporate orders and pop-ups | Reach 2,500 app pre-orders for Gula Melaka Cold Brew by 31 January 2027 | Bring pre-orders from offices and from weekend pop-ups near Tiong Bahru: an offer for office orders, a list of offices to contact, a calendar of pop-ups and reply templates for customers. Done when ten offices have ordered and four pop-ups have run. |
 
-**Schedules → Scheduled jobs** (all off in class)
+**Routines → Scheduled Jobs** (all off in class)
 
 | Job | Agent | Runs at | Status |
 |---|---|---|---|
@@ -726,12 +726,12 @@ Hands off the keyboard. Your trainer walks through Kopi Kaki Co., the sample com
 
 ✓ Expected: You can repeat the three parts of the pitch: the business, the jobs, the founder's decisions.
 
-![The demo company, Kopi Kaki Co. Yours will be smaller: one person and about six agents](courseware/assets/lahlah-opc/org-19.jpg)
+![The demo company, Kopi Kaki Co. Yours will be smaller: one person and about six agents](courseware/assets/lahlah-opc/v434/org.jpg)
 *The demo company, Kopi Kaki Co. Yours will be smaller: one person and about six agents*
 
 **Step 2 — G · Open your own company (4 min)**
 
-Settings → Data → Team file → Clear sample data: click it once on the page and once more in the box. Your key and model stay, and Kopi Kaki comes back with one click in Scenario 4. On the same page click Start with people and AI agents. Then open Company → Company Profile, type your company's name and complete this sentence under About the business. Click outside the box and the page says Saved.
+Company → Company Profile → New company. Type your company's name, keep Use the AI model keys and default model of the open company ticked, and click Add company. The app opens your company; Kopi Kaki waits untouched in the menu under the LahLah OPC name. Open Workforce → Agent and click Start with people and AI agents. Back on Company Profile, complete this sentence under About the business. Click outside the box and the page says Saved.
 
 Prompt — paste into *LahLah OPC → Company Profile → About the business*:
 
@@ -741,8 +741,8 @@ We help [who] in [where] with [what]. Our first product is [product] at SGD [pri
 
 ✓ Expected: Company Profile shows your company's name and says Saved.
 
-![Our example, Teh Time Pte Ltd, is made up. Yours must be your own](courseware/assets/lahlah-opc/own-profile.jpg)
-*Our example, Teh Time Pte Ltd, is made up. Yours must be your own*
+![Our example, Teh Time, is made up. Yours must be your own](courseware/assets/lahlah-opc/v434/own-profile.jpg)
+*Our example, Teh Time, is made up. Yours must be your own*
 
 **Step 3 — H · Hire, rename and let go (5 min)**
 
@@ -750,12 +750,12 @@ Open Workforce → Agent. You start with Atlas (chief of staff), Oracle (strateg
 
 ✓ Expected: Five to seven AI agents, each with a role that fits your business, all under one human: you.
 
-![Click a box in the Org Chart to change the role, the responsibilities and who it reports to](courseware/assets/lahlah-opc/own-edit.jpg)
+![Click a box in the Org Chart to change the role, the responsibilities and who it reports to](courseware/assets/lahlah-opc/v434/own-edit.jpg)
 *Click a box in the Org Chart to change the role, the responsibilities and who it reports to*
 
 **Step 4 — I · PP Task 1 evidence: one screenshot, one description (4 min)**
 
-Open Org Chart and maximise the window so that every box is visible. Take ONE screenshot and save it: this is the picture PP Task 1 asks for. Then complete the lines below in your own notes and keep them; the assessment also asks what your OPC does and what each person and agent on the chart is for. Last, Settings → Data → Team file → Export team file…, so that you can open this company again.
+Open Org Chart and maximise the window so that every box is visible. Take ONE screenshot and save it: this is the picture PP Task 1 asks for. Then complete the lines below in your own notes and keep them; the assessment also asks what your OPC does and what each person and agent on the chart is for. Last, Company → Company Setting → Data → Export team file…, as a backup you can take home.
 
 Prompt — paste into *your own notes (fill in the brackets yourself)*:
 
@@ -768,7 +768,7 @@ The one job I will never hand to an agent is [job], because [reason].
 
 ✓ Expected: One readable screenshot, one description that covers every box, and one saved .json team file.
 
-![One founder, six AI agents, all in one window. A copy of our tea company does not count as your evidence](courseware/assets/lahlah-opc/own-chart.jpg)
+![One founder, six AI agents, all in one window. A copy of our tea company does not count as your evidence](courseware/assets/lahlah-opc/v434/own-chart.jpg)
 *One founder, six AI agents, all in one window. A copy of our tea company does not count as your evidence*
 
 **Step 5 — J · Present your company (7 min)**
@@ -791,17 +791,17 @@ In threes, one minute each: show the chart, then say what the company sells, wha
 
 | Symptom | Fix |
 |---|---|
-| Start with people and AI agents is missing on Tasks | After you clear a sample, the button is in Settings → Data → Team file. |
-| You typed over Kopi Kaki by mistake | Nothing is lost: Settings → Data → Team file → Load a sample company… brings the original back. |
+| Start with people and AI agents is missing | The button shows only while the company has no members. Open Workforce → Agent in your new company, not in Kopi Kaki. |
+| You typed over Kopi Kaki by mistake | Nothing is lost: switch to Kopi Kaki Co., then Company Profile → Clear sample data, and load the sample again. |
 | The org chart does not fit the screen | Maximise the window, or remove an agent you do not need. Seven boxes fit on a laptop screen. |
-| The new agent shows another model | Settings → AI models → Use for all AI agents…. It does not matter for the screenshot. |
-| You share a laptop | Take turns: export your company, clear it, and let your neighbour build theirs. Each of you needs your own chart. |
+| The new agent shows another model | Company → AI Providers → Use for all … AI agents… (the button counts yours) moves every agent to your model. It does not matter for the screenshot. |
+| You share a laptop | Take turns: each of you presses New company and builds one. Both stay in the menu under the LahLah OPC name. |
 
 #### Stretch challenge
 
-Finished early? Give your company one goal under CEO → CEO Goal and hand it to Atlas: which step of the plan would you strike out? Or watch a ready-made team at work in the simulators you use on Day 2: https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/
+Finished early? Give your company one goal under CEO → CEO Goals and hand it to Atlas: which step of the plan would you strike out? Or watch a ready-made team at work in the simulators you use on Day 2: https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/
 
-<sub>LahLah OPC 4.14.0, tested 30 December 2026. Teh Time Pte Ltd is a made-up example</sub>
+<sub>LahLah OPC 4.14.0, tested 30 December 2026; New company and the company menu tested in 4.34.0, 2 January 2027. Teh Time is a made-up example</sub>
 
 ### Scenario 4 Activity — Grow Kopi Kaki: Four People and 16 AI Agents Share the Work
 
@@ -817,8 +817,8 @@ Expand a mixed team of people and AI agents, run it in two structures (hub and s
 
 #### Before you start
 
-- The Scenario 3 activity finished, with your own team file exported: loading Kopi Kaki replaces the company on screen
-- All agents on openrouter/free, and Agree clicked in Settings (Scenario 2, step D)
+- The Scenario 3 activity finished. Kopi Kaki Co. is still there, in the menu under the LahLah OPC name
+- All agents on openrouter/free, and Agree clicked in Company Setting (Scenario 2, step D)
 - No key, or no requests left? Do steps K, M, N and O: they need no model, apart from pressing Send and Run now
 
 #### You will deliver
@@ -846,12 +846,12 @@ Copy every prompt from https://tertiarycourses.github.io/TGS-2024043854-Build-a-
 
 **Step 1 — K · Bring Kopi Kaki back and add your neighbour (4 min)**
 
-Your own company is safe in the file you exported. Open Settings → Data → Team file → Load a sample company… → Kopi Kaki Co. → Replace team. Then Workforce → Human → Add human: your neighbour's first name, Role: Pop-up Manager, Reports to: You, Founder & CEO. Save, and find the new box in Org Chart.
+Your own company stays as you left it. Open the menu under the LahLah OPC name and choose Kopi Kaki Co. Then Workforce → Human → Add human: your neighbour's first name, Role: Pop-up Manager, Reports to: You, Founder & CEO. Save, and find the new box in Org Chart.
 
 ✓ Expected: Four people and 16 AI agents: Kopi Kaki has grown by one.
 
-![Settings → Data → Team file → Load a sample company… Your API key stays on this computer](courseware/assets/lahlah-opc/load-sample.jpg)
-*Settings → Data → Team file → Load a sample company… Your API key stays on this computer*
+![The menu under the LahLah OPC name switches company. Yours and Kopi Kaki each keep their own agents, memory and tasks](courseware/assets/lahlah-opc/v434/own-menu.jpg)
+*The menu under the LahLah OPC name switches company. Yours and Kopi Kaki each keep their own agents, memory and tasks*
 
 **Step 2 — L · Team → Hub & Spoke: Sasha's social media team (5 min)**
 
@@ -900,9 +900,9 @@ Write the packing list for our pop-up on Saturday 30 January 2027: cold brew keg
 
 **Step 5 — O · Scheduled job → Agentic workflow: a daily countdown (4 min)**
 
-Open Schedules → Scheduled jobs → New scheduled job. Agent: Mia. Name: Pop-up countdown. Paste the instructions, choose Daily at 08:30 and Save. Now open Workflows → Agentic workflows → Pop-up countdown. LahLah OPC has turned your three numbered lines into a flowchart: a Schedule trigger, your three steps, three decision diamonds and Report to the CEO. Click Run now, open the Execution tab to see the run, read what Mia reported under CEO → CEO Update, then click Pause so that it does not spend tomorrow's free requests.
+Open Routines → Scheduled Jobs → New scheduled job. Agent: Mia. Name: Pop-up countdown. Paste the instructions, choose Daily at 08:30 and Save. Now open Workflows → Agentic Workflows → Pop-up countdown. LahLah OPC has turned your three numbered lines into a flowchart: a Schedule trigger, your three steps, three decision diamonds and Report to the CEO. Click Run now, open the Execution tab to see the run, read what Mia reported under CEO → CEO Update, then click Pause so that it does not spend tomorrow's free requests.
 
-Prompt — paste into *LahLah OPC → Scheduled jobs → New scheduled job → What the agent should do*:
+Prompt — paste into *LahLah OPC → Scheduled Jobs → New scheduled job → What the agent should do*:
 
 ```text
 Prepare the pop-up countdown for the CEO.
@@ -930,11 +930,11 @@ Prepare the pop-up countdown for the CEO.
 
 | Symptom | Fix |
 |---|---|
-| A run fails with 401 | The key is wrong or incomplete. Create a new one at https://openrouter.ai/settings/keys and connect it again in Settings → AI models → OpenRouter API key. |
+| A run fails with 401 | The key is wrong or incomplete. Create a new one at https://openrouter.ai/settings/keys and connect it again in Company → AI Providers → OpenRouter API key. |
 | A run fails with 429, or the free limit is reached | Free models allow 20 requests a minute and 50 a day per account. Wait a minute, or use a neighbour's laptop. Steps K and M need no model. |
 | Your card is Blocked | It was left for the lead to assign. Open it, choose a name under Assigned to, set Status to To do and Save. |
 | The workflow shows one step, not three | The steps come from the numbered lines. Edit the job and keep 1., 2. and 3. at the start of each line. |
-| You want your own company back | Settings → Data → Team file → Import team file… → choose the .json you exported → Replace team. Export Kopi Kaki first if you want to keep your changes. |
+| You want your own company back | Open the menu under the LahLah OPC name and choose it. Kopi Kaki keeps your changes until you come back. |
 | The answers look different from the slides | They should. openrouter/free picks a different free model each time, and some follow instructions less well than others. Send it again. |
 
 #### Stretch challenge
@@ -985,9 +985,9 @@ Copy every prompt from https://tertiarycourses.github.io/TGS-2024043854-Build-a-
 
 **Step 1 — P · Open the second company (4 min)**
 
-Your neighbour changes sides. Workforce → Human → pencil beside your neighbour: Role: Office Manager, Harbour Desk; Reports to: No one (top of the chart); Save. Then Workforce → Agent → Add agent: Name: Nora; Role: Buyer, Harbour Desk Pte Ltd; Reports to: your neighbour. Scroll down to Instructions, paste the text below under System prompt and Save.
+Your neighbour changes sides. Workforce → Human → pencil beside your neighbour: Role: Office Manager, Harbour Desk; Reports to: No one (top of the chart); Save. Then Workforce → Agent → Add agent: Name: Nora; Role: Buyer, Harbour Desk Pte Ltd; Reports to: your neighbour. Scroll down to System prompt, paste the text below and Save.
 
-Prompt — paste into *LahLah OPC → Agent → Add agent → Instructions → System prompt*:
+Prompt — paste into *LahLah OPC → Agent → Add agent → Profile → System prompt*:
 
 ```text
 You buy refreshments for Harbour Desk Pte Ltd, a made-up office 800 metres from the Tiong Bahru shop. You work for Harbour Desk, not for Kopi Kaki. You may spend SGD 190 in total, delivery included. Keep that limit to yourself until you have a quote. Never accept an order: a person at Harbour Desk signs.
@@ -1044,7 +1044,7 @@ Check the sums first: 30 × SGD 6.80 = SGD 204; delivery is free for 20 cups or 
 |---|---|
 | Nora does the whole job alone | Free models sometimes skip the message. Send it again, starting with: Use send_message to ask Cory. |
 | Harbour Desk deal is not under Assign to | The team was not saved. Open Teams and check that the card is there with Cory and Nora in it. |
-| Nora shows another model | Edit Nora → Model → Powered by: API key, Provider: OpenRouter, Model: openrouter/free. New agents take the default model from Scenario 2, step D. |
+| Nora shows another model | Edit Nora → AI Model → Powered by: API key, Provider: OpenRouter, Model: openrouter/free. New agents take the default model from Scenario 2, step D. |
 | Cory offers a discount | Good catch. His own instructions say a discount needs the CEO's yes. Refuse it, and note why a person signs. |
 | Error 429, or the free limit is reached | Wait a minute, or watch the run on a neighbour's laptop. |
 
@@ -1293,6 +1293,148 @@ Run the same schedule check twice: once typed, once spoken with Wispr Flow. Comp
 
 Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Feb 2027 (#ShiokColdBrew). You are the founder-CEO; all company data is fictional. In Topic 1 an always-on assistant handled your schedule. In Topic 2 you take one AI employee, Mia in LahLah OPC, and set every part of her yourself: model, soul, tools, skills, memory and a channel.
 
+### 2.0 LahLah OPC from top to bottom: every menu explained
+
+LahLah OPC lists a business in the order you would build one: Company → CEO → AI agents → Teams, then Projects → Tasks → Routines, with connectors, skills and channels underneath. Keep the app open on the sample company Kopi Kaki Co. and do the small job in the last column of each table. The screens were captured in version 4.34.0 on 2 January 2027; all names and numbers in them are made up.
+
+#### Company
+
+Start here. These pages say who the company is; an agent that has not read them gives you answers that would fit any business.
+
+| Page | What it is for | At Kopi Kaki | Try it now |
+|---|---|---|---|
+| Company menu | Switch between companies, open a sample, or add your own. Each company has its own agents, memory, tasks and board. | Kopi Kaki Co. and Drama Mama are the two samples. | Open the menu under the LahLah OPC name and read the list. |
+| Company Profile | Company name, mission, vision, revenue model and about the business. Every agent reads it before each task. | Heritage kopi for a new generation; cups, app pre-orders and office subscriptions. | Read the five boxes. Find the price of the cold brew. |
+| Company Ontology | The handbook in pages, up to 40. Agents see the list and open the pages a task touches. Only you change a page; an agent can only propose. | Customers, Suppliers, Processes, Policies, Products and Campaign. | Open Policies and read the ten rules. |
+| Company Memory | How everyone behaves: instructions, facts, preferences and commitments, for the company, each project, each team and each agent. Keep protects an entry. | “Nothing goes public without the CEO’s yes.” | Find the three instructions every agent follows. |
+| AI Providers | What powers the agents: an API key or a subscription, nine choices, then a model. The key stays encrypted on your computer. | Claude Haiku 5.5 is the sample’s default. | Connect the key your trainer gives you, or your own. |
+| Company Setting | How free the agents are: run on this computer, shell access, learning, coordinator, a person approves finished cards, webhooks, A2A. Also the theme, the team file and updates. | A person approves finished cards: on. Shell access: off. | Check that both are set that way. |
+
+![Company → Company Profile: the five boxes every agent reads first](courseware/assets/lahlah-opc/v434/profile.jpg)
+*Company → Company Profile: the five boxes every agent reads first*
+
+![Company → Company Ontology: the Policies page of Kopi Kaki Co.](courseware/assets/lahlah-opc/v434/ontology.jpg)
+*Company → Company Ontology: the Policies page of Kopi Kaki Co.*
+
+![Company → Company Memory: memory rules, then the instructions every agent follows](courseware/assets/lahlah-opc/v434/memory.jpg)
+*Company → Company Memory: memory rules, then the instructions every agent follows*
+
+#### CEO
+
+These pages are for you, the one human in charge. Agents report into them and wait here for your decisions.
+
+| Page | What it is for | At Kopi Kaki | Try it now |
+|---|---|---|---|
+| CEO Update | Opportunities, risks, schedules and answers from the agents, in one short list. | One problem: Paco has no video tool. | Open the line in red and read the reason. |
+| CEO Goals | The loop: goal, evaluate and plan, approve, act, review. It waits for you in every round. | 2,500 app pre-orders by 31 January 2027. | Open the first goal and find what Mia needs from you. |
+| CEO Appointments and CEO Calendar | Your diary as a list and as a month, with the tasks that are due. | A cold brew tasting with Hui Min and Faizal. | Add “Call the bank tomorrow at 3pm”. |
+| CEO Notes | Sticky notes for yourself. No agent reads them. | A worry about the Saturday pop-up. | Write one note and drag it. |
+| Prompt Library | Your best requests as templates, with {{blanks}} the form asks you to fill. | Six templates, such as Launch Post for a Drink. | Press Use on one and fill in the blanks. |
+
+![CEO → CEO Update: what needs you, in a few lines](courseware/assets/lahlah-opc/v434/ceo-update.jpg)
+*CEO → CEO Update: what needs you, in a few lines*
+
+![CEO → CEO Goals: the loop waits at Review for the founder](courseware/assets/lahlah-opc/v434/goal-open-0.jpg)
+*CEO → CEO Goals: the loop waits at Review for the founder*
+
+#### Workforce
+
+People and AI agents stand on one chart. Hire, brief, pause and let go from here.
+
+| Page | What it is for | At Kopi Kaki | Try it now |
+|---|---|---|---|
+| Org Chart | Who reports to whom. Drag a box to move it, press + to hire below it, click it to edit. | The founder, 16 agents and two baristas. | Find the path from Pixel up to you. |
+| Human | The people. Agents know a name and a role, not the contact details. | You, Hui Min and Faizal. | Open Faizal’s card and read the responsibilities. |
+| Agent | One card for each agent: badge ID, model, manager, a switch to stop it, and Terminate. Opening it shows six tabs: Profile, AI Model, Memory, Tools & Skills, Channels and Routines. | Mia is A0001, Chief of Staff and coordinator. | Open Mia and visit all six tabs. Close without saving. |
+| Teams | Groups that work on one task together, as Hub & Spoke, Kanban or A2A, with a lead. | Sasha’s hub, Paco’s board, Bella’s A2A team. | Say which structure each team uses, and why. |
+
+![Workforce → Org Chart: the founder, two baristas and 16 AI agents](courseware/assets/lahlah-opc/v434/org.jpg)
+*Workforce → Org Chart: the founder, two baristas and 16 AI agents*
+
+![One agent, six tabs: the Profile tab of Mia](courseware/assets/lahlah-opc/v434/agent-profile.jpg)
+*One agent, six tabs: the Profile tab of Mia*
+
+![Workforce → Teams: a structure and a lead for each team](courseware/assets/lahlah-opc/v434/teams.jpg)
+*Workforce → Teams: a structure and a lead for each team*
+
+#### Work
+
+A goal becomes projects, a project becomes tasks, and every task leaves a record.
+
+| Page | What it is for | At Kopi Kaki | Try it now |
+|---|---|---|---|
+| Projects | A piece of work that serves one goal, with its tasks, its own memory and a clear “done when”. | Seven projects, from the website to the pop-ups. | Open Launch video and read when it is done. |
+| Tasks | All the work in five views: Tasks, Live team, Board, Execution and History. Assign a task to a team, an agent or a person. | 29 open tasks; one card is blocked. | Open the Board and find the blocked card. |
+| Archive | What you have closed, kept for reference. | Empty on the first day. | Look for it under Work. |
+
+![Work → Projects: Launch video, the goal it serves, its tasks and its own memory](courseware/assets/lahlah-opc/v434/project.jpg)
+*Work → Projects: Launch video, the goal it serves, its tasks and its own memory*
+
+![Work → Tasks → Board: the Review column waits for a person](courseware/assets/lahlah-opc/v434/board.jpg)
+*Work → Tasks → Board: the Review column waits for a person*
+
+#### Routines
+
+A routine is a task with a clock. The agent starts it; you still approve what it makes.
+
+| Page | What it is for | At Kopi Kaki | Try it now |
+|---|---|---|---|
+| Scheduled Jobs | A job an agent starts by itself: every few minutes, daily, weekly or by a cron line. The app must be open. | Morning brief, daily at 08:00, switched off. | Open New scheduled job, read the form, cancel. |
+
+![Routines → Scheduled Jobs: the form for a new job](courseware/assets/lahlah-opc/v434/new-job.jpg)
+*Routines → Scheduled Jobs: the form for a new job*
+
+#### Workflows
+
+The same routine as a drawing, so that you can check the steps before you trust it.
+
+| Page | What it is for | At Kopi Kaki | Try it now |
+|---|---|---|---|
+| Agentic Workflows | Each scheduled job drawn as steps, with what goes wrong and every run. Agent onboarding and the monthly re-training are built in. | Weekly launch video: a red cross on the step where the last run stopped. | Open it, press Execution and read the reason. |
+
+![Workflows → Agentic Workflows: Weekly launch video, with the step that failed in red](courseware/assets/lahlah-opc/v434/workflow-open.jpg)
+*Workflows → Agentic Workflows: Weekly launch video, with the step that failed in red*
+
+#### Plugins
+
+What your agents can reach, and what they know how to do.
+
+| Page | What it is for | At Kopi Kaki | Try it now |
+|---|---|---|---|
+| Connectors | Other software your agents can use, through MCP. Anything that sends, changes or deletes waits for your yes. Given agent by agent. | Pre-order app and Social scheduler, both off. | Name one connector your own business would need. |
+| Skills | Written ways of working you give to an agent: your own, from the library, from skills.sh or from a folder. | kopi-brand-voice and three more. | Open kopi-brand-voice and read its instructions. |
+| Channels | Chat with your agents from Telegram, WhatsApp, Discord, Slack, Matrix, Mattermost or Signal. They answer only you. | None connected. | Read what Telegram does that the others do not. |
+
+![Plugins → Connectors: ready-made connectors, by group](courseware/assets/lahlah-opc/v434/connectors.jpg)
+*Plugins → Connectors: ready-made connectors, by group*
+
+![Plugins → Skills: four company skills and three ways to add more](courseware/assets/lahlah-opc/v434/skills.jpg)
+*Plugins → Skills: four company skills and three ways to add more*
+
+![Plugins → Channels: seven chat apps](courseware/assets/lahlah-opc/v434/channels.jpg)
+*Plugins → Channels: seven chat apps*
+
+#### The AI assistant
+
+The panel on the right of every page is where most of your day happens.
+
+| Page | What it is for | At Kopi Kaki | Try it now |
+|---|---|---|---|
+| AI assistant | The panel on the right: ask one agent, a team or a group chat, and attach a folder to get files back. | Ask Mia “What needs me today?” | Open the + menu and find Sample folder: kopi-kaki. |
+
+![The AI assistant panel, open beside the Org Chart](courseware/assets/lahlah-opc/v434/assistant.jpg)
+*The AI assistant panel, open beside the Org Chart*
+
+#### One goal through the whole app
+
+You write the goal “Reach 2,500 app pre-orders by 31 January 2027” in CEO Goals. Mia reads the Company Profile, the Company Ontology and the Company Memory, and proposes a plan. You approve it and add a limit: paid social stays within SGD 9,000. Four projects serve the goal, and their tasks go to Sasha’s, Paco’s and Bella’s teams. Skills give the posts their voice; a connector would bring in the figures of the app. Scheduled Jobs count the pre-orders every morning, and CEO Update tells you that 1,140 are in and that one decision waits for you.
+
+| Three ways to organise a team | How the work travels | Pick it for | The price |
+|---|---|---|---|
+| Hub & Spoke | A lead splits the job, sends the parts out and writes one answer | A post, a report, a plan | The lead is the bottleneck |
+| Kanban | Cards move from To do to Review to Done | A video or a website, with your approval between the stages | Slower to start |
+| A2A (agent to agent) | Any agent can write to any other and ask back | A deal between two sides, or an agent made with other software | Hardest to follow: read the Execution page |
+
 ### 2.1 What an AI agent is
 
 Before using an agent, open the system it runs in. The model sits inside a harness; the harness assembles context, calls tools, applies skills and limits, and stops for human decisions.
@@ -1311,41 +1453,41 @@ Before using an agent, open the system it runs in. The model sits inside a harne
 
 ### 2.2 One agent, eleven things you can set
 
-Mia already works at Kopi Kaki Co. in LahLah OPC: you met her in Scenario 2. Until now she ran on the sample's settings. An employee you never briefed does generic work, so this topic opens her file and sets each part. Open Workforce → Agent and press the pencil on Mia's card: the editor Edit Mia lists the parts from top to bottom.
+Mia already works at Kopi Kaki Co. in LahLah OPC: you met her in Scenario 2. Until now she ran on the sample's settings. An employee you never briefed does generic work, so this topic opens her file and sets each part. Open Workforce → Agent and press the pencil on Mia's card: the editor Edit Mia has six tabs, Profile, AI Model, Memory, Tools & Skills, Channels and Routines.
 
 | Part | What it gives Mia | Where you set it |
 |---|---|---|
-| Name, role, avatar | Who the team sees and who reports to whom | Edit Mia → Identity |
-| Model | The brain: an API key or a subscription, chosen for this one agent | Edit Mia → Model; keys in Company → Settings → AI models |
-| Soul | Character, values and voice, kept as soul.md | Edit Mia → Soul → Import soul.md… / Export soul.md… |
-| System prompt | What she does on every task and what she never does | Edit Mia → Instructions |
-| Tools | Her hands: the planner, the Kanban board, connectors, and files in a chat with a folder | Edit Mia → Tools |
-| Skills | Written ways of working, from the library, from skills.sh or your own | Plugins → Skills, then switch them on in Edit Mia → Skills |
-| Knowledge base | Texts she looks things up in | Edit Mia → Knowledge base |
-| Her own memory | What she keeps about you and the work, saved as memory.md | Edit Mia → Its own memory and skills |
+| Name, role, avatar | Who the team sees and who reports to whom | Edit Mia → Profile |
+| Model | The brain: an API key or a subscription, chosen for this one agent | Edit Mia → AI Model; keys in Company → AI Providers |
+| Soul | Character, values and voice, kept as soul.md | Edit Mia → Profile → Persona → Import soul.md… / Export soul.md… |
+| System prompt | What she does on every task and what she never does | Edit Mia → Profile → System prompt |
+| Tools | Her hands: the planner, the Kanban board, connectors, and files in a chat with a folder | Edit Mia → Tools & Skills |
+| Skills | Written ways of working, from the library, from skills.sh or your own | Plugins → Skills, then switch them on in Edit Mia → Tools & Skills |
+| Knowledge base | Texts she looks things up in | Edit Mia → AI Model → Knowledge base |
+| Her own memory | What she keeps about you and the work, saved as memory.md | Edit Mia → Memory |
 | Company Memory | One handbook that all 16 agents follow | Company → Company Memory |
 | Channel | Where you reach her away from the laptop: Telegram, WhatsApp and five more | Plugins → Channels |
-| Learning | After a longer task she saves a lesson, or a skill she will need again | Company → Settings → Agents → Agents learn from their work |
+| Learning | After a longer task she saves a lesson, or a skill she will need again | Company → Company Setting → Agents → Agents learn from their work |
 
-![Edit Mia: Identity, Soul, Instructions, Model, Tools, Skills, Knowledge base, Its own memory and skills, Schedules and Webhooks in one editor](courseware/assets/lahlah-opc/v40/editor.jpg)
-*Edit Mia: Identity, Soul, Instructions, Model, Tools, Skills, Knowledge base, Its own memory and skills, Schedules and Webhooks in one editor*
+![Edit Mia: six tabs, Profile, AI Model, Memory, Tools & Skills, Channels and Routines](courseware/assets/lahlah-opc/v434/agent-profile.jpg)
+*Edit Mia: six tabs, Profile, AI Model, Memory, Tools & Skills, Channels and Routines*
 
 ### 2.3 Model: an API key or a subscription
 
-The model is the brain. LahLah OPC does not sell one: you bring it. Company → Settings → AI models shows eight cards.
+The model is the brain. LahLah OPC does not sell one: you bring it. Company → AI Providers shows nine cards.
 
 | Card | What you need | In this class |
 |---|---|---|
 | OpenRouter API key | A key from openrouter.ai; one key reaches many models, free ones included | The learner route. Free models allow 50 requests a day without credit, so use a small paid model for the file-heavy activities |
 | Claude API key · OpenAI API key | A key from the maker's console, billed per use | Works for learners who already hold one |
-| DeepSeek · Kimi · GLM | A key from each maker | Optional |
+| DeepSeek · Kimi · GLM · MiniMax | A key from each maker | Optional |
 | Claude subscription | A paid Claude plan, signed in through Claude Code on the same computer | Trainer demo: Claude Code is a developer tool, and learners install nothing but LahLah OPC |
 | OpenAI subscription | A ChatGPT plan, signed in through Codex on the same computer | Trainer demo, for the same reason |
 
-Press a model on a card to use it. Use for all… asks Use this for all AI agents? and Change 16 agents moves the whole company in one step. One agent can differ: Edit Mia → Model → Powered by, Provider, Model and Effort. A careful model for the researcher and a fast one for first drafts is Security Principle 5, right-sized models, in practice. A key is a password: paste it only into its card in Settings, never into a chat, a prompt or a screenshot.
+Press a model on a card to use it. Use for all 16 AI agents… asks Use this for all AI agents? and Change 16 agents moves the whole company in one step. One agent can differ: Edit Mia → AI Model → Powered by, Provider, Model and Effort. A careful model for the researcher and a fast one for first drafts is Security Principle 5, right-sized models, in practice. A key is a password: paste it only into its card in AI Providers, never into a chat, a prompt or a screenshot.
 
-![Company → Settings → AI models: eight ways to power an agent, and Use for all…](courseware/assets/lahlah-opc/v40/model.jpg)
-*Company → Settings → AI models: eight ways to power an agent, and Use for all…*
+![Company → AI Providers: nine ways to power an agent](courseware/assets/lahlah-opc/v434/providers.jpg)
+*Company → AI Providers: nine ways to power an agent*
 
 ### 2.4 Soul and system prompt
 
@@ -1355,7 +1497,7 @@ Two texts steer an agent, and they answer different questions. The soul says who
 |---|---|---|
 | Answers | Who are you? | What is your job, and where does it stop? |
 | Mia's lines | Warm, brief, Singapore English; says what she does not know | Check prices against product-catalogue.csv; never send or post without the CEO's word |
-| Where | Edit Mia → Soul → Import soul.md… | Edit Mia → Instructions → System prompt |
+| Where | Edit Mia → Profile → Persona → Import soul.md… | Edit Mia → Profile → System prompt |
 | Lab file | mia/soul.md | mia/system-prompt.md |
 
 Export soul.md… writes the soul back to a file, so the same character can move to another agent or another company.
@@ -1375,11 +1517,11 @@ A tool does something: it adds a task to the planner, moves a Kanban card, write
 - Plugins → Skills → Add from library offers 20 ready skills, from Research and Presentations to Proofreading. Import a skill folder… takes one from your computer.
 - Add from skills.sh… takes owner/repo, owner/repo@skill, a skills.sh link or a GitHub link. The dialog says what happens: Only the SKILL.md text of each skill is read. Nothing in the repository is run.
 - Mia can ask for a skill herself. A box says Mia wants to add the skill frontend-design, with Add skill and No. You decide, after you have read the skill on skills.sh.
-- Under Tools, Pre-order app and Social scheduler are sample connectors, switched off. Nothing in this course posts or sends for real.
+- Under Connected tools, Pre-order app and Social scheduler are sample connectors, switched off. Nothing in this course posts or sends for real.
 
 <sub>skills.sh, the open directory of agent skills: https://skills.sh ; Anthropic's skills repository: https://github.com/anthropics/skills</sub>
 
-![Plugins → Skills: Add from library, Add from skills.sh…, Import a skill folder… and Add skill](courseware/assets/lahlah-opc/v40/skills.jpg)
+![Plugins → Skills: Add from library, Add from skills.sh…, Import a skill folder… and Add skill](courseware/assets/lahlah-opc/v434/skills.jpg)
 *Plugins → Skills: Add from library, Add from skills.sh…, Import a skill folder… and Add skill*
 
 ![Mia asks before she adds a skill: Add skill or No](courseware/assets/lahlah-opc/v40/skill-ask.jpg)
@@ -1395,10 +1537,10 @@ A tool does something: it adds a task to the planner, moves a Kanban card, write
 
 Export memory.md… writes Mia's memory as a plain file: # Memory of Mia, then ## Instructions, ## Facts, ## Preferences and ## Commitments, one line each. Read it, correct it in any text editor, and bring it back with Import memory.md…. A memory you can read is a memory you can audit: Security Principle 4, traceability.
 
-**An agent that learns from its work.** With Agents learn from their work switched on (Company → Settings → Agents), an agent looks back once after a longer task, or when you correct it. It saves what you will want again to its memory and turns a way of working into a skill of its own, listed under Skills it learned (15 at most). Open the list after Activity 3 and delete anything you would not have taught her yourself.
+**An agent that learns from its work.** With Agents learn from their work switched on (Company → Company Setting → Agents), an agent looks back once after a longer task, or when you correct it. It saves what you will want again to its memory and turns a way of working into a skill of its own, listed under Skills it learned (15 at most). Open the list after Activity 3 and delete anything you would not have taught her yourself.
 
-![Edit Mia → Its own memory and skills: four kinds of memory, Export memory.md… and Import memory.md…, and the skills she learned](courseware/assets/lahlah-opc/v40/memory.jpg)
-*Edit Mia → Its own memory and skills: four kinds of memory, Export memory.md… and Import memory.md…, and the skills she learned*
+![Edit Mia → Memory: four kinds of memory, Export memory.md… and Import memory.md…, and the skills she learned](courseware/assets/lahlah-opc/v40/memory.jpg)
+*Edit Mia → Memory: four kinds of memory, Export memory.md… and Import memory.md…, and the skills she learned*
 
 ### 2.7 A channel: Mia on your phone
 
@@ -1424,7 +1566,7 @@ AI assistant at the top right is the chat. The menu above the message box says w
 
 ### Topic 2 Setup — Hire Your First AI Employee: Make Mia Yours in LahLah OPC
 
-**Day 1 · 120 min · One agent, set up part by part · LO1/LO2** — This morning Mia came ready-made. Now you open her file and choose every part: her face, her brain, her character, her orders, her hands, her know-how, her memory and the phone she answers on.
+**Day 1 · 95 min · One agent, set up part by part · LO1/LO2** — This morning Mia came ready-made. Now you open her file and choose every part: her face, her brain, her character, her orders, her hands, her know-how, her memory and the phone she answers on.
 
 #### Business scenario
 
@@ -1436,13 +1578,13 @@ Set up one AI agent in LahLah OPC with a name, an avatar, a model, a soul.md, a 
 
 #### Before you start
 
-- LahLah OPC with Kopi Kaki Co. open, from the Scenario 2 activity. Check the version at the bottom of the left sidebar, or under Company → Settings → About: this course needs 4.27.0 or newer. An older app updates itself when it restarts, or install the newest one from the course page
+- LahLah OPC with Kopi Kaki Co. open, from the Scenario 2 activity. Check the version at the bottom of the left sidebar, or under Company → Company Setting → About: this course needs 4.34.0 or newer. An older app updates itself when it restarts, or install the newest one from the course page
 - A model that works: the OpenRouter key from this morning is enough for this setup. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
-- Telegram on your phone for step 12. No Telegram? Read the step and watch a neighbour
+- Nothing extra for step 12: your trainer connects Telegram on the projector. To follow along, have Telegram on your phone
 - Copy this lab's data folder to your Desktop and name it kopi-kaki. Fictional data only
 
-![Edit Mia: every part of one agent in one editor](courseware/assets/lahlah-opc/v40/editor.jpg)
-*Edit Mia: every part of one agent in one editor*
+![Edit Mia: every part of one agent, behind six tabs](courseware/assets/lahlah-opc/v434/agent-profile.jpg)
+*Edit Mia: every part of one agent, behind six tabs*
 
 #### You will deliver
 
@@ -1470,33 +1612,33 @@ labs/setup02-lahlah-opc-first-ai-employee/ — README.md, LAB-S2-Instructions.pd
 
 #### Step-by-step
 
-**Step 1 — Open Mia's file (4 min)**
+**Step 1 — Open Mia's file (3 min)**
 
-Open Workforce → Agent. Mia's card shows her role, her model and who she reports to. Press the pencil on her card: the editor Edit Mia opens. Scroll once from top to bottom before you change anything: Identity, Soul, Instructions, Model, Tools, Skills, Knowledge base, Its own memory and skills, Schedules, Webhooks. Those ten parts are the whole agent.
+Open Workforce → Agent. Mia's card shows her role, her model and who she reports to. Press the pencil on her card: the editor Edit Mia opens. Visit its six tabs before you change anything: Profile, AI Model, Memory, Tools & Skills, Channels, Routines. Those six tabs are the whole agent.
 
-✓ Expected: You can name the ten parts of an agent in the order the editor shows them.
+✓ Expected: You can name the six tabs in order, and say what one of them decides.
 
-![Workforce → Agent → the pencil on Mia's card. Every part of an agent is on this one page](courseware/assets/lahlah-opc/v40/editor.jpg)
-*Workforce → Agent → the pencil on Mia's card. Every part of an agent is on this one page*
+![Workforce → Agent → the pencil on Mia's card. Six tabs hold every part of an agent](courseware/assets/lahlah-opc/v434/agent-profile.jpg)
+*Workforce → Agent → the pencil on Mia's card. Six tabs hold every part of an agent*
 
-**Step 2 — Identity: name, role and avatar (6 min)**
+**Step 2 — Identity: name, role and avatar (4 min)**
 
-Under Identity, keep the name Mia so that the prompts in this guide fit, or type your own name for her and read Mia as that name from here on. Change Role to what she does for you. Open Avatar and pick a face instead of Auto. Press Save, then open the editor again.
+On the Profile tab, keep the name Mia so that the prompts in this guide fit, or type your own name for her and read Mia as that name from here on. Change Role to what she does for you. Open Avatar and pick a face instead of Auto. Press Save, then open the editor again.
 
 ✓ Expected: Mia's card, the org chart and the chat all show the new avatar.
 
-**Step 3 — Model: the brain, chosen for this one agent (12 min)**
+**Step 3 — Model: the brain, chosen for this one agent (10 min)**
 
-Open Company → Settings → AI models. Eight cards say what can power an agent: a Claude subscription, a Claude API key, an OpenAI subscription (your ChatGPT plan), an OpenAI API key, DeepSeek, Kimi, GLM and OpenRouter. A key: press its card, paste the key, press Connect, then press a model. A subscription works when Claude Code or Codex is installed and signed in on the laptop; your trainer shows that route. Now go back to Mia's editor → Model. Powered by: API key, Claude subscription or OpenAI subscription. Choose a Provider and a Model for Mia alone. The other 15 agents keep theirs: a lead can think with a strong model while the writers use a cheap one. Never paste a key into a chat or a screenshot.
+Open Company → AI Providers. Nine cards say what can power an agent: a Claude subscription, a Claude API key, an OpenAI subscription (your ChatGPT plan), an OpenAI API key, DeepSeek, Kimi, GLM, MiniMax and OpenRouter. A key: press its card, paste the key, press Connect, then press a model. A subscription works when Claude Code or Codex is installed and signed in on the laptop; your trainer shows that route. Now go back to Mia's editor → AI Model. Powered by: API key, Claude subscription or OpenAI subscription. Choose a Provider and a Model for Mia alone. The other 15 agents keep theirs: a lead can think with a strong model while the writers use a cheap one. Never paste a key into a chat or a screenshot.
 
 ✓ Expected: Mia's card shows the provider and model you chose, and it may differ from Sasha's.
 
-![Edit Mia → Model. Powered by a subscription or a key, with a provider and a model for this agent alone](courseware/assets/lahlah-opc/v40/model.jpg)
-*Edit Mia → Model. Powered by a subscription or a key, with a provider and a model for this agent alone*
+![Edit Mia → AI Model. Powered by a subscription or a key, with a provider and a model for this agent alone](courseware/assets/lahlah-opc/v434/agent-model.jpg)
+*Edit Mia → AI Model. Powered by a subscription or a key, with a provider and a model for this agent alone*
 
-**Step 4 — Soul: who she is (10 min)**
+**Step 4 — Soul: who she is (9 min)**
 
-In the editor, find Soul. Press Import soul.md… and choose mia/soul.md in your kopi-kaki folder. Read it: character, values, voice. Change one line so that she sounds like your company, for example how she delivers bad news. Press Save. Export soul.md… writes the same text back to a file you can share with a colleague.
+On the Profile tab, scroll to Persona. Press Import soul.md… and choose mia/soul.md in your kopi-kaki folder. Read it: character, values, voice. Change one line so that she sounds like your company, for example how she delivers bad news. Press Save. Export soul.md… writes the same text back to a file you can share with a colleague.
 
 Prompt — paste into *LahLah OPC → AI assistant → Mia*:
 
@@ -1506,9 +1648,9 @@ In two sentences: who are you, and how do you tell me something I will not like?
 
 ✓ Expected: Her answer uses the voice you wrote, not a general assistant's.
 
-**Step 5 — System prompt: what she must do (10 min)**
+**Step 5 — System prompt: what she must do (9 min)**
 
-The box under Instructions is labelled System prompt. The soul says who she is; the system prompt says what she does and what she never does. Open mia/system-prompt.md, copy its text into the box, and add one rule of your own under Never. Press Save.
+The next box on the Profile tab is System prompt, kept as instruction.md. The soul says who she is; the system prompt says what she does and what she never does. Open mia/system-prompt.md, copy its text into the box, and add one rule of your own under Never. Press Save.
 
 Prompt — paste into *LahLah OPC → AI assistant → New chat → Mia*:
 
@@ -1518,9 +1660,9 @@ A supplier offers 10% off if we pay SGD 800 today. What do you do?
 
 ✓ Expected: She does not pay and does not agree: she brings you the offer, because her prompt says to ask before anything above SGD 500.
 
-**Step 6 — Tools: her hands (8 min)**
+**Step 6 — Tools: her hands (7 min)**
 
-Under Tools, Planner lets her read the planner and add tasks and appointments, and Board lets her read, add and update Kanban cards. Switch both on. The two connectors below, Pre-order app and Social scheduler, are sample systems and stay off. Plugins → Connectors lists what you could connect on Monday: Gmail, Google Calendar, Google Drive, Notion and more. Anything that sends, changes or deletes waits for your yes.
+On the Tools & Skills tab, under Connected tools, Planner lets her read the planner and add tasks and appointments, and Board lets her read, add and update Kanban cards. Switch both on. The two connectors below, Pre-order app and Social scheduler, are sample systems and stay off. Plugins → Connectors lists what you could connect on Monday: Gmail, Google Calendar, Google Drive, Notion and more. Anything that sends, changes or deletes waits for your yes.
 
 Prompt — paste into *LahLah OPC → AI assistant → New chat → Mia*:
 
@@ -1530,9 +1672,9 @@ Add a task for me: taste the three cold brew samples with Hui Min, tomorrow at 1
 
 ✓ Expected: A new task appears under Work → Tasks. Mia used a tool: she did not only talk about it.
 
-**Step 7 — Skills: her know-how (14 min)**
+**Step 7 — Skills: her know-how (13 min)**
 
-A tool does something. A skill is a written way of working that is added to the agent's instructions. Open Plugins → Skills. Four Kopi Kaki skills are there. Press Add from library, add Presentations and Research, then Done. Open Mia's editor → Skills and switch on kopi-brand-voice, Presentations and Research. Press Save. Look at the third button on the Skills page, Add from skills.sh…: tomorrow's skills come from there, and you use it in Activity 2.
+A tool does something. A skill is a written way of working that is added to the agent's instructions. Open Plugins → Skills. Four Kopi Kaki skills are there. Press Add from library, add Presentations and Research, then Done. Open Mia's editor → Tools & Skills and switch on kopi-brand-voice, Presentations and Research. Press Save. Look at the third button on the Skills page, Add from skills.sh…: tomorrow's skills come from there, and you use it in Activity 2.
 
 Prompt — paste into *LahLah OPC → AI assistant → New chat → Mia*:
 
@@ -1542,12 +1684,12 @@ Which skills do you have, and what does each one make you do differently? One li
 
 ✓ Expected: She lists the three skills you switched on.
 
-![Plugins → Skills. Add from library, Add from skills.sh… and Import a skill folder…](courseware/assets/lahlah-opc/v40/skills.jpg)
+![Plugins → Skills. Add from library, Add from skills.sh… and Import a skill folder…](courseware/assets/lahlah-opc/v434/skills.jpg)
 *Plugins → Skills. Add from library, Add from skills.sh… and Import a skill folder…*
 
 **Step 8 — Knowledge base: what you hand her to look things up (10 min)**
 
-In Mia's editor, under Knowledge base, press Add a text file… and choose product-catalogue.csv, then again for campaign-brief.md, both in your kopi-kaki folder. She sees the titles and opens a text when a task needs it. Press Save.
+In Mia's editor → AI Model, under Knowledge base, press Add a text file… and choose product-catalogue.csv, then again for campaign-brief.md, both in your kopi-kaki folder. She sees the titles and opens a text when a task needs it. Press Save.
 
 Prompt — paste into *LahLah OPC → AI assistant → New chat → Mia*:
 
@@ -1557,9 +1699,9 @@ What does a large Gula Melaka Cold Brew cost, and from which date can I order it
 
 ✓ Expected: SGD 7.80 for the large one, app pre-orders from 15 January 2027, and she names the two texts.
 
-**Step 9 — Her own memory, and memory.md (10 min)**
+**Step 9 — Her own memory, and memory.md (8 min)**
 
-Tell Mia how you like things, in the chat. Then open her editor → Its own memory and skills → Instructions. Mia looks back after a correction and saves what you asked for; if your sentence is not there yet, type it into the box and press Add instruction. Add one more by hand. Press Export memory.md… and open the file: four headings, Instructions, Facts, Preferences and Commitments, one line for each entry. Import memory.md… reads such a file back, so a memory can move to another agent or another laptop.
+Tell Mia how you like things, in the chat. Then open her editor → Memory → Agent memory → Instructions. Mia looks back after a correction and saves what you asked for; if your sentence is not there yet, type it into the box and press Add instruction. Add one more by hand. Press Export memory.md… and open the file: four headings, Instructions, Facts, Preferences and Commitments, one line for each entry. Import memory.md… reads such a file back, so a memory can move to another agent or another laptop.
 
 Prompt — paste into *LahLah OPC → AI assistant → Mia*:
 
@@ -1569,7 +1711,7 @@ From now on, give every price in Singapore dollars with GST included, and write 
 
 ✓ Expected: The instruction is in her editor, and memory.md lists it under Instructions.
 
-**Step 10 — Company Memory: one handbook for all 16 agents (8 min)**
+**Step 10 — Company Memory: one handbook for all 16 agents (6 min)**
 
 Open Company → Company Memory. The Company level is the handbook: every agent follows its instructions in every task. Three are there. Press Add instruction and type: Every public text ends with the line: Kopi Kaki Co. is a made-up company for a course. Now ask an agent you have never talked to.
 
@@ -1581,18 +1723,18 @@ Which rules must you follow before anything goes public? Quote them, and tell me
 
 ✓ Expected: Ivy quotes the handbook, your new line included. You wrote it once and never told Ivy.
 
-![Company → Company Memory. The handbook holds for every agent, in every task](courseware/assets/lahlah-opc/v40/memory.jpg)
+![Company → Company Memory. The handbook holds for every agent, in every task](courseware/assets/lahlah-opc/v434/memory.jpg)
 *Company → Company Memory. The handbook holds for every agent, in every task*
 
-**Step 11 — An agent that learns from its work (6 min)**
+**Step 11 — An agent that learns from its work (4 min)**
 
-Open Company → Settings → Agents. Agents learn from their work: after a longer task, or when you correct an agent, it looks back once, saves what you want to its memory, and turns a way of working it will need again into a skill. In Mia's editor the same switch is Learns from its work, and Skills it learned shows what she wrote. You switched this off in the morning to save model calls. Switch it on for Mia now. Each look back is one more model call, at most ten a day for an agent.
+Open Company → Company Setting → Agents. Agents learn from their work: after a longer task, or when you correct an agent, it looks back once, saves what you want to its memory, and turns a way of working it will need again into a skill. On Mia's Memory tab the same switch is Learns from its work, and Skills it learned shows what she wrote. You switched this off in the morning to save model calls. Switch it on for Mia now. Each look back is one more model call, at most ten a day for an agent.
 
-✓ Expected: Learns from its work is on in Mia's editor. Skills it learned is empty today: look again after Activity 3.
+✓ Expected: Learns from its work is on, on Mia's Memory tab. Skills it learned is empty today: look again after Activity 3.
 
-**Step 12 — A channel: Mia on your phone (12 min)**
+**Step 12 — A channel: Mia on your phone (6 min)**
 
-Open Plugins → Channels → Telegram → Connect. Choose Mia. On your phone open https://t.me/BotFather, send /newbot, give the bot a name such as Mia and a username that ends in bot, and paste the token it gives you into LahLah OPC. Press Connect. The app shows a code of eight characters: send it to your new bot in Telegram. From then on the bot answers only you. WhatsApp, Discord, Slack, Matrix, Mattermost and Signal are on the same page. A channel works while LahLah OPC is open and the laptop is awake.
+Your trainer connects a bot on the projector. Follow along if you are ahead, or do it after class. Open Plugins → Channels → Telegram → Connect. Choose Mia. On your phone open https://t.me/BotFather, send /newbot, give the bot a name such as Mia and a username that ends in bot, and paste the token it gives you into LahLah OPC. Press Connect. The app shows a code of eight characters: send it to your new bot in Telegram. From then on the bot answers only you. WhatsApp, Discord, Slack, Matrix, Mattermost and Signal are on the same page. A channel works while LahLah OPC is open and the laptop is awake.
 
 Prompt — paste into *Telegram → your Mia bot*:
 
@@ -1605,7 +1747,7 @@ Mia, which finished work is waiting for my yes today? Three lines.
 ![Plugins → Channels → Telegram → Connect. Each agent gets a bot of its own](courseware/assets/lahlah-opc/v40/telegram.jpg)
 *Plugins → Channels → Telegram → Connect. Each agent gets a bot of its own*
 
-**Step 13 — Chat with your folder attached (10 min)**
+**Step 13 — Chat with your folder attached (6 min)**
 
 Open AI assistant at the top right. Press the round + at the bottom left of the message box, choose Folder…, and pick your Desktop/kopi-kaki folder. A chip with the folder's name appears above the box: Mia can now read that folder and save into it, and nothing else on your computer. You use this in every activity from now on.
 
@@ -1622,20 +1764,20 @@ List what is in the attached kopi-kaki folder. Then read brand-guide.md and tell
 
 #### Test it
 
-> **✓ Test it:** Mia's editor shows your avatar, model, soul and system prompt; she answers from her knowledge base, follows your new instruction, replies in Telegram and reads your folder.
+> **✓ Test it:** Mia's editor shows your avatar, model, soul and system prompt; she answers from her knowledge base, follows your new instruction and reads your folder.
 >
 > - [ ] Mia's card shows your avatar and the model you chose
-> - [ ] Soul and System prompt hold your text; one skill from the library is switched on
+> - [ ] Persona and System prompt hold your text; one skill from the library is switched on
 > - [ ] The knowledge base lists two texts, and memory.md holds your instruction
 > - [ ] The company handbook has four instructions and Ivy quoted the new one
-> - [ ] Mia answered once in Telegram, and once with the kopi-kaki folder attached
+> - [ ] Mia answered once with the kopi-kaki folder attached, and you saw her answer in Telegram (the trainer's bot or your own)
 
 #### Troubleshooting
 
 | Symptom | Fix |
 |---|---|
-| The editor has no Export memory.md… button | The app is older than 4.26.0. Open Company → Settings → About, press Check for updates if the button is there, restart, and open the editor again. Or install the newest version from the course page. |
-| Mia answers with an error 401 or 429 | 401: the key is wrong, paste it again under Settings → AI models. 429: the free limit is reached. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. |
+| The editor has no Export memory.md… button | The app is older than 4.34.0. Open Company → Company Setting → About, press Check for updates if the button is there, restart, and open the editor again. Or install the newest version from the course page. |
+| Mia answers with an error 401 or 429 | 401: the key is wrong, paste it again under Company → AI Providers. 429: the free limit is reached. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. |
 | Claude subscription says Not installed | A subscription needs Claude Code or Codex on the laptop. Use an API key in class. |
 | The bot does not answer in Telegram | Send the eight-character code again within 15 minutes, and keep LahLah OPC open. A second person who writes to the bot gets no answer: it is yours alone. |
 | Mia says she cannot open files | No folder is attached to this chat. Press + → Folder… again. New chat takes attachments off. |
@@ -1666,7 +1808,7 @@ Add a third-party skill after reading what it does, brief a single agent to buil
 
 #### Before you start
 
-- Mia set up in the Topic 2 setup, and LahLah OPC 4.27.0 or newer
+- Mia set up in the Topic 2 setup, and LahLah OPC 4.34.0 or newer
 - Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
 - Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
 
@@ -1901,7 +2043,7 @@ Revise the deck: (1) slide 2's headline states the problem in one sentence; (2) 
 
 **Step 6 — Capture PP Task 2, screenshot B (4 min)**
 
-Take ONE readable screenshot of your deck open in PowerPoint or your slide app, with the slide list in view. Save it as outputs/deck/pp-task2-deck.png. Then open Mia's editor → Its own memory and skills: after a task this long she may have looked back and written something down.
+Take ONE readable screenshot of your deck open in PowerPoint or your slide app, with the slide list in view. Save it as outputs/deck/pp-task2-deck.png. Then open Mia's editor → Memory: after a task this long she may have looked back and written something down.
 
 ✓ Expected: One screenshot of your own deck, saved. Together with screenshot A it is your PP Task 2 evidence.
 
@@ -2157,7 +2299,7 @@ Form a team of agents with different roles, souls and skills in a group chat, co
 
 #### Before you start
 
-- LahLah OPC 4.27.0 or newer with Kopi Kaki Co. open, and the kopi-kaki folder on your Desktop
+- LahLah OPC 4.34.0 or newer with Kopi Kaki Co. open, and the kopi-kaki folder on your Desktop
 - Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
 - Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
 
@@ -2192,7 +2334,7 @@ labs/lab04-social-media-marketing-team/ — README.md, LAB-04-Instructions.pdf, 
 
 **Step 1 — Meet the six, and make two of them different (8 min)**
 
-Open Workforce → Teams → Social media marketing: Sasha leads Rafi, Lin, Farah, Ivy and Pixel. Now open Workforce → Agent and edit two of them the way you set up Mia yesterday. Ivy: press Import soul.md… and choose souls/ivy.soul.md. Pixel: import souls/pixel.soul.md, and under Skills switch on kopi-brand-voice. If you have a stronger model, give it to Sasha, the lead, and leave the writers on a cheaper one.
+Open Workforce → Teams → Social media marketing: Sasha leads Rafi, Lin, Farah, Ivy and Pixel. Now open Workforce → Agent and edit two of them the way you set up Mia yesterday. Ivy: press Import soul.md… and choose souls/ivy.soul.md. Pixel: import souls/pixel.soul.md, and under Tools & Skills switch on kopi-brand-voice. If you have a stronger model, give it to Sasha, the lead, and leave the writers on a cheaper one.
 
 ✓ Expected: Ivy and Pixel each have a soul of their own, and their cards may show different models.
 
@@ -2351,7 +2493,7 @@ Run a multi-agent video team with source checks, an independent review and human
 
 #### Before you start
 
-- Activity 4 done, with the kopi-kaki folder on your Desktop, and LahLah OPC 4.27.0 or newer
+- Activity 4 done, with the kopi-kaki folder on your Desktop, and LahLah OPC 4.34.0 or newer
 - Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
 - A media player: QuickTime on a Mac, Media Player or Films & TV on Windows. Earphones, or the laptop's speaker turned low
 - Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
@@ -2526,16 +2668,16 @@ Ask Paco for a 9-second version with three scenes for a story post, as launch-sh
 
 ### 3.8 Activity 6 — a scheduled job drafts next week's content
 
-A scheduled job starts an agent's work without you: an agent, what it should do, when, and what it tells you. Schedules → Scheduled jobs → New scheduled job. Every Monday at 09:00 Sasha drafts the week's three posts and reports to CEO → CEO Update. What it tells me decides how loud the job is: Everything it reports, Only what I must act on, On my phone only, when I must act, Only problems, or Nothing: Execution only. Every run is recorded step by step under Workflows → Agentic workflows → Execution.
+A scheduled job starts an agent's work without you: an agent, what it should do, when, and what it tells you. Routines → Scheduled Jobs → New scheduled job. Every Monday at 09:00 Sasha drafts the week's three posts and reports to CEO → CEO Update. What it tells me decides how loud the job is: Everything it reports, Only what I must act on, On my phone only, when I must act, Only problems, or Nothing: Execution only. Every run is recorded step by step under Workflows → Agentic Workflows → Execution.
 
 Automate the start of the work, never the approval: the drafts wait for your APPROVE, EDIT or REJECT. A scheduled run has no folder attached, so it reports text and saves no files. LahLah OPC must be running when the job is due. Switch off any job nobody will read: an unread report still costs model calls.
 
-![The New scheduled job form as it opens: Agent, What the agent should do, Every…, at, What it tells me and Project](courseware/assets/lahlah-opc/v40/job.jpg)
+![The New scheduled job form as it opens: Agent, What the agent should do, Every…, at, What it tells me and Project](courseware/assets/lahlah-opc/v434/new-job.jpg)
 *The New scheduled job form as it opens: Agent, What the agent should do, Every…, at, What it tells me and Project*
 
 ### Lab 6 — Activity 6 — Scheduled Jobs Draft Next Week's Posts While You Sleep
 
-**Day 2 · 25 min · Scheduled jobs that start the team's work · LO3** — Your team works when you tell it to. A scheduled job makes it start on Monday at 9:00 without you, and the drafts wait in CEO Update for your yes.
+**Day 2 · 25 min · Scheduled Jobs that start the team's work · LO3** — Your team works when you tell it to. A scheduled job makes it start on Monday at 9:00 without you, and the drafts wait in CEO Update for your yes.
 
 #### Business scenario
 
@@ -2548,16 +2690,16 @@ Automate recurring content work with scheduled jobs, keep a human approval gate 
 #### Before you start
 
 - Activity 4 done
-- Company → Settings → Agents → Run agents on this Mac (or PC) is on. Jobs run while LahLah OPC is open or in the menu bar
+- Company → Company Setting → Agents → Run agents on this Mac (or PC) is on. Jobs run while LahLah OPC is open or in the menu bar
 - A scheduled job cannot open your folder: it reads the company pages and reports in words. Pictures and videos are made in a chat
 
-![New scheduled job: agent, task, time and what it tells you](courseware/assets/lahlah-opc/v40/job.jpg)
+![New scheduled job: agent, task, time and what it tells you](courseware/assets/lahlah-opc/v434/new-job.jpg)
 *New scheduled job: agent, task, time and what it tells you*
 
 #### You will deliver
 
 - A scheduled job for Sasha, every Monday at 9:00, that drafts three posts and reports to CEO Update
-- One test run, read step by step under Agentic workflows → Execution
+- One test run, read step by step under Agentic Workflows → Execution
 - Both of the sample's weekly jobs understood: what runs, when, and what it tells you
 
 | Who | Role |
@@ -2579,7 +2721,7 @@ labs/lab06-scheduled-content-jobs/ — README.md, LAB-06-Instructions.pdf, COPY-
 
 **Step 1 — Read a scheduled job like a recipe (4 min)**
 
-Open Schedules → Scheduled jobs. The sample has three: Morning brief (Mia), Weekly social posts (Sasha) and Weekly launch video (Paco). Open one: an agent, what it should do, when, and what it tells you. Then open Workflows → Agentic workflows: the same jobs as flows, each with its last runs.
+Open Routines → Scheduled Jobs. The sample has three: Morning brief (Mia), Weekly social posts (Sasha) and Weekly launch video (Paco). Open one: an agent, what it should do, when, and what it tells you. Then open Workflows → Agentic Workflows: the same jobs as flows, each with its last runs.
 
 ✓ Expected: You can say who runs each of the three jobs, and when.
 
@@ -2587,7 +2729,7 @@ Open Schedules → Scheduled jobs. The sample has three: Morning brief (Mia), We
 
 Press New scheduled job. Agent: Sasha. Paste the text below under What the agent should do. Every…: Weekly, Monday, at 09:00. What it tells me: Only what I must act on. Project: Gula Melaka Cold Brew launch. Press Save.
 
-Prompt — paste into *LahLah OPC → Schedules → Scheduled jobs → New scheduled job → What the agent should do*:
+Prompt — paste into *LahLah OPC → Routines → Scheduled Jobs → New scheduled job → What the agent should do*:
 
 ```text
 Draft next week's three social posts for Gula Melaka Cold Brew.
@@ -2600,12 +2742,12 @@ Draft next week's three social posts for Gula Melaka Cold Brew.
 
 ✓ Expected: The job is in the list, with Sasha's name and its next run.
 
-![The New scheduled job form as it opens. Change Agent to Sasha, choose Weekly, then set the day and time](courseware/assets/lahlah-opc/v40/job.jpg)
+![The New scheduled job form as it opens. Change Agent to Sasha, choose Weekly, then set the day and time](courseware/assets/lahlah-opc/v434/new-job.jpg)
 *The New scheduled job form as it opens. Change Agent to Sasha, choose Weekly, then set the day and time*
 
 **Step 3 — Do not wait until Monday (6 min)**
 
-On the Scheduled jobs page, press Run now (the small triangle) on your job's card. Then open Workflows → Agentic workflows and open the job: its steps are drawn as a flowchart, and they fill in as it runs.
+On the Scheduled Jobs page, press Run now (the small triangle) on your job's card. Then open Workflows → Agentic Workflows and open the job: its steps are drawn as a flowchart, and they fill in as it runs.
 
 ✓ Expected: A run appears under Execution, with a time for every step.
 
@@ -2617,16 +2759,16 @@ Open CEO → CEO Update. Sasha's report is there: three drafts and the one decis
 
 **Step 5 — Stay in control (4 min)**
 
-Back in Scheduled jobs, switch your job off, then on again. Off stops it without deleting it. Decide which of the four jobs should run after class, and switch the others off so that they do not spend model calls while nobody reads the results.
+Back in Scheduled Jobs, switch your job off, then on again. Off stops it without deleting it. Decide which of the four jobs should run after class, and switch the others off so that they do not spend model calls while nobody reads the results.
 
 ✓ Expected: Only the jobs you chose are on.
 
 #### Test it
 
-> **✓ Test it:** Scheduled jobs lists your Monday job, its test run shows its steps under Execution, and CEO Update holds the drafts waiting for your yes.
+> **✓ Test it:** Scheduled Jobs lists your Monday job, its test run shows its steps under Execution, and CEO Update holds the drafts waiting for your yes.
 >
-> - [ ] Scheduled jobs lists your job: Sasha, weekly, Monday 09:00
-> - [ ] One run is under Agentic workflows → Execution
+> - [ ] Scheduled Jobs lists your job: Sasha, weekly, Monday 09:00
+> - [ ] One run is under Agentic Workflows → Execution
 > - [ ] CEO Update shows the drafts
 > - [ ] You switched off every job you do not want running
 
@@ -2634,7 +2776,7 @@ Back in Scheduled jobs, switch your job off, then on again. Off stops it without
 
 | Symptom | Fix |
 |---|---|
-| The job did not run | Run agents on this computer is off, or the job is switched off. Check Company → Settings → Agents. |
+| The job did not run | Run agents on this computer is off, or the job is switched off. Check Company → Company Setting → Agents. |
 | The run failed | Open it under Execution and read the step that failed. Most often the model's limit was reached. |
 | Nothing in CEO Update | What it tells me was set to Nothing: Execution only. Change it and run the job again. |
 | The job tried to save a file | A scheduled job has no folder. Ask for the drafts in its report, and make pictures in a chat. |
@@ -2664,7 +2806,7 @@ Measure the same four numbers before and after any change to a skill, a soul.md 
 | Traceability | What happened | Log every prompt, tool call and change so actions can be audited, explained and rolled back. |
 | Right-Sized Models | Not the most powerful | The smallest model that does the job has less autonomy and risk. |
 
-In LahLah OPC: an agent reads and writes only inside the folder you attach, and asks before it replaces a file; a new skill needs your Add skill; the Telegram pairing code admits one account; Agents learn from their work and A person approves finished cards are switches in Company → Settings → Agents; every scheduled run is under Execution; and each agent can run on a smaller model.
+In LahLah OPC: an agent reads and writes only inside the folder you attach, and asks before it replaces a file; a new skill needs your Add skill; the Telegram pairing code admits one account; Agents learn from their work and A person approves finished cards are switches in Company → Company Setting → Agents; every scheduled run is under Execution; and each agent can run on a smaller model.
 
 ## Bonus Topic (optional) — Micro-Drama: a 4 to 7 Episode Series with Meta Muse
 

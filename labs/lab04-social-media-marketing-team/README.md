@@ -23,7 +23,7 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 - **You (the human):** Form the team, post the brief, decide on every post. Nothing is posted
 
 ## Before you start
-- LahLah OPC 4.27.0 or newer with Kopi Kaki Co. open, and the kopi-kaki folder on your Desktop
+- LahLah OPC 4.34.0 or newer with Kopi Kaki Co. open, and the kopi-kaki folder on your Desktop
 - Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
 - Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
 
@@ -57,7 +57,7 @@ Copy-ready prompts: [`COPY-PROMPTS.txt`](COPY-PROMPTS.txt) or the course [Lab Pr
 ## Steps
 
 ### 1 · Meet the six, and make two of them different (8 min)
-Open Workforce → Teams → Social media marketing: Sasha leads Rafi, Lin, Farah, Ivy and Pixel. Now open Workforce → Agent and edit two of them the way you set up Mia yesterday. Ivy: press Import soul.md… and choose souls/ivy.soul.md. Pixel: import souls/pixel.soul.md, and under Skills switch on kopi-brand-voice. If you have a stronger model, give it to Sasha, the lead, and leave the writers on a cheaper one.
+Open Workforce → Teams → Social media marketing: Sasha leads Rafi, Lin, Farah, Ivy and Pixel. Now open Workforce → Agent and edit two of them the way you set up Mia yesterday. Ivy: press Import soul.md… and choose souls/ivy.soul.md. Pixel: import souls/pixel.soul.md, and under Tools & Skills switch on kopi-brand-voice. If you have a stronger model, give it to Sasha, the lead, and leave the writers on a cheaper one.
 
 ✓ **Expected:** Ivy and Pixel each have a soul of their own, and their cards may show different models.
 
@@ -161,4 +161,4 @@ Compare this group chat with Mia working alone yesterday: time to the first draf
 ## Stretch challenge
 Make a second group chat with Lin as lead and only Rafi and Ivy in it. Give it the same brief. What changed when the lead changed?
 
-<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2026 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>
+<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2027 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>

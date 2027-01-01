@@ -12,7 +12,7 @@ DARK  = RGBColor(0x11, 0x18, 0x27)
 GREY  = RGBColor(0x55, 0x5B, 0x66)
 
 ORG  = "Tertiary Infotech Academy Pte Ltd"
-COPYRIGHT = "© 2026 Tertiary Infotech Academy Pte Ltd. All rights reserved."
+COPYRIGHT = "© 2027 Tertiary Infotech Academy Pte Ltd. All rights reserved."
 UEN  = "UEN: 201200696W"
 TGS  = "TGS Ref No: TGS-2023035977"
 

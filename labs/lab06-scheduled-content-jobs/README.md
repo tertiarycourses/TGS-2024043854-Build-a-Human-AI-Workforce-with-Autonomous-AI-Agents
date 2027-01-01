@@ -1,6 +1,6 @@
 # Lab 6 — Activity 6 — Scheduled Jobs Draft Next Week's Posts While You Sleep
 
-**Day 2 · Topic 3 · 25 min · Scheduled jobs that start the team's work · LO3**
+**Day 2 · Topic 3 · 25 min · Scheduled Jobs that start the team's work · LO3**
 
 > Your team works when you tell it to. A scheduled job makes it start on Monday at 9:00 without you, and the drafts wait in CEO Update for your yes.
 
@@ -12,7 +12,7 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 
 ## You will deliver
 - A scheduled job for Sasha, every Monday at 9:00, that drafts three posts and reports to CEO Update
-- One test run, read step by step under Agentic workflows → Execution
+- One test run, read step by step under Agentic Workflows → Execution
 - Both of the sample's weekly jobs understood: what runs, when, and what it tells you
 
 ## Who does what
@@ -21,7 +21,7 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 
 ## Before you start
 - Activity 4 done
-- Company → Settings → Agents → Run agents on this Mac (or PC) is on. Jobs run while LahLah OPC is open or in the menu bar
+- Company → Company Setting → Agents → Run agents on this Mac (or PC) is on. Jobs run while LahLah OPC is open or in the menu bar
 - A scheduled job cannot open your folder: it reads the company pages and reports in words. Pictures and videos are made in a chat
 
 ## Concepts in action
@@ -49,14 +49,14 @@ Copy-ready prompts: [`COPY-PROMPTS.txt`](COPY-PROMPTS.txt) or the course [Lab Pr
 ## Steps
 
 ### 1 · Read a scheduled job like a recipe (4 min)
-Open Schedules → Scheduled jobs. The sample has three: Morning brief (Mia), Weekly social posts (Sasha) and Weekly launch video (Paco). Open one: an agent, what it should do, when, and what it tells you. Then open Workflows → Agentic workflows: the same jobs as flows, each with its last runs.
+Open Routines → Scheduled Jobs. The sample has three: Morning brief (Mia), Weekly social posts (Sasha) and Weekly launch video (Paco). Open one: an agent, what it should do, when, and what it tells you. Then open Workflows → Agentic Workflows: the same jobs as flows, each with its last runs.
 
 ✓ **Expected:** You can say who runs each of the three jobs, and when.
 
 ### 2 · Monday 9:00: next week's posts (7 min)
 Press New scheduled job. Agent: Sasha. Paste the text below under What the agent should do. Every…: Weekly, Monday, at 09:00. What it tells me: Only what I must act on. Project: Gula Melaka Cold Brew launch. Press Save.
 
-**Prompt** — paste into *LahLah OPC → Schedules → Scheduled jobs → New scheduled job → What the agent should do*:
+**Prompt** — paste into *LahLah OPC → Routines → Scheduled Jobs → New scheduled job → What the agent should do*:
 
 ```text
 Draft next week's three social posts for Gula Melaka Cold Brew.
@@ -69,11 +69,11 @@ Draft next week's three social posts for Gula Melaka Cold Brew.
 
 ✓ **Expected:** The job is in the list, with Sasha's name and its next run.
 
-![The New scheduled job form as it opens. Change Agent to Sasha, choose Weekly, then set the day and time](images/job.jpg)
+![The New scheduled job form as it opens. Change Agent to Sasha, choose Weekly, then set the day and time](images/new-job.jpg)
 *The New scheduled job form as it opens. Change Agent to Sasha, choose Weekly, then set the day and time*
 
 ### 3 · Do not wait until Monday (6 min)
-On the Scheduled jobs page, press Run now (the small triangle) on your job's card. Then open Workflows → Agentic workflows and open the job: its steps are drawn as a flowchart, and they fill in as it runs.
+On the Scheduled Jobs page, press Run now (the small triangle) on your job's card. Then open Workflows → Agentic Workflows and open the job: its steps are drawn as a flowchart, and they fill in as it runs.
 
 ✓ **Expected:** A run appears under Execution, with a time for every step.
 
@@ -83,23 +83,23 @@ Open CEO → CEO Update. Sasha's report is there: three drafts and the one decis
 ✓ **Expected:** CEO Update shows the drafts, and you approved, edited or rejected each one.
 
 ### 5 · Stay in control (4 min)
-Back in Scheduled jobs, switch your job off, then on again. Off stops it without deleting it. Decide which of the four jobs should run after class, and switch the others off so that they do not spend model calls while nobody reads the results.
+Back in Scheduled Jobs, switch your job off, then on again. Off stops it without deleting it. Decide which of the four jobs should run after class, and switch the others off so that they do not spend model calls while nobody reads the results.
 
 ✓ **Expected:** Only the jobs you chose are on.
 
 ## Verification / checkpoint
-- [ ] Scheduled jobs lists your job: Sasha, weekly, Monday 09:00
-- [ ] One run is under Agentic workflows → Execution
+- [ ] Scheduled Jobs lists your job: Sasha, weekly, Monday 09:00
+- [ ] One run is under Agentic Workflows → Execution
 - [ ] CEO Update shows the drafts
 - [ ] You switched off every job you do not want running
 
-**Checkpoint:** Scheduled jobs lists your Monday job, its test run shows its steps under Execution, and CEO Update holds the drafts waiting for your yes.
+**Checkpoint:** Scheduled Jobs lists your Monday job, its test run shows its steps under Execution, and CEO Update holds the drafts waiting for your yes.
 
 ## Troubleshooting
 
 | Symptom | Fix |
 |---|---|
-| The job did not run | Run agents on this computer is off, or the job is switched off. Check Company → Settings → Agents. |
+| The job did not run | Run agents on this computer is off, or the job is switched off. Check Company → Company Setting → Agents. |
 | The run failed | Open it under Execution and read the step that failed. Most often the model's limit was reached. |
 | Nothing in CEO Update | What it tells me was set to Nothing: Execution only. Change it and run the job again. |
 | The job tried to save a file | A scheduled job has no folder. Ask for the drafts in its report, and make pictures in a chat. |
@@ -107,4 +107,4 @@ Back in Scheduled jobs, switch your job off, then on again. Off stops it without
 ## Stretch challenge
 Write a Friday 10:00 job for Paco: propose next week's video idea in three lines, with the one fact it rests on and its source page. Who should read it first: you, or Remy?
 
-<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2026 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>
+<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2027 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>

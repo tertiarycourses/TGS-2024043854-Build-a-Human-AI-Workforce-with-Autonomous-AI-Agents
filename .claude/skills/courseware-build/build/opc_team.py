@@ -22,11 +22,11 @@ _JOB_AT = {"Morning brief": "08:00", "Weekly social posts": "09:00", "Weekly lau
 JOBS = [(s["name"], m["name"], "Off" if not s["enabled"] else "On") for m in M for s in m["schedules"]]
 assert len(M) == 19 and len(AGENTS) == 16 and all(j[2] == "Off" for j in JOBS) and all(m["model"]["model"] == "openrouter/free" for m in AGENTS)
 SETTINGS = [
-    ("AI models → OpenRouter API key", "Your own free OpenRouter key", "Paste, then Connect. The card changes to Key set. Never write the key on paper or in a prompt"),
-    ("AI models → Choose a model", "openrouter/free", "Type it in the search box and click it"),
-    ("AI models → Use for all 16 AI agents…", "Change 16 agents", "Every agent then shows OpenRouter · openrouter/free"),
-    ("Agents → Run agents", "On", "Reads “on this PC” in Windows and “on this Mac” on a Mac"),
-    ("Agents → A person approves finished cards", "On", "A finished card waits for a person"),
-    ("Agents → Agents learn from their work", "Off", "It can add one more model call after a task; you have 50 free ones a day"),
-    ("Agents → the notice about sending tasks to model providers", "Agree", "Read the notice first. Use made-up data only"),
+    ("AI Providers → OpenRouter API key", "Your own free OpenRouter key", "Paste, then Connect. The card changes to Key set. Never write the key on paper or in a prompt"),
+    ("AI Providers → Choose a model", "openrouter/free", "Type it in the search box and click it"),
+    ("AI Providers → Use for all 16 AI agents…", "Change 16 agents", "Every agent then shows OpenRouter · openrouter/free"),
+    ("Company Setting → Agents → Run agents", "On", "Reads “on this PC” in Windows and “on this Mac” on a Mac"),
+    ("Company Setting → Agents → A person approves finished cards", "On", "A finished card waits for a person"),
+    ("Company Setting → Agents → Agents learn from their work", "Off", "It can add one more model call after a task; you have 50 free ones a day"),
+    ("Company Setting → Agents → the notice about sending tasks to model providers", "Agree", "Read the notice first. Use made-up data only"),
 ]

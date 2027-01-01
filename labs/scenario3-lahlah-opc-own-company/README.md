@@ -37,11 +37,11 @@ Hands off the keyboard. Your trainer walks through Kopi Kaki Co., the sample com
 
 ✓ **Expected:** You can repeat the three parts of the pitch: the business, the jobs, the founder's decisions.
 
-![The demo company, Kopi Kaki Co. Yours will be smaller: one person and about six agents](images/org-19.jpg)
+![The demo company, Kopi Kaki Co. Yours will be smaller: one person and about six agents](images/org.jpg)
 *The demo company, Kopi Kaki Co. Yours will be smaller: one person and about six agents*
 
 ### 2. G · Open your own company (4 min)
-Settings → Data → Team file → Clear sample data: click it once on the page and once more in the box. Your key and model stay, and Kopi Kaki comes back with one click in Scenario 4. On the same page click Start with people and AI agents. Then open Company → Company Profile, type your company's name and complete this sentence under About the business. Click outside the box and the page says Saved.
+Company → Company Profile → New company. Type your company's name, keep Use the AI model keys and default model of the open company ticked, and click Add company. The app opens your company; Kopi Kaki waits untouched in the menu under the LahLah OPC name. Open Workforce → Agent and click Start with people and AI agents. Back on Company Profile, complete this sentence under About the business. Click outside the box and the page says Saved.
 
 **Prompt** — paste into *LahLah OPC → Company Profile → About the business*:
 
@@ -51,8 +51,8 @@ We help [who] in [where] with [what]. Our first product is [product] at SGD [pri
 
 ✓ **Expected:** Company Profile shows your company's name and says Saved.
 
-![Our example, Teh Time Pte Ltd, is made up. Yours must be your own](images/own-profile.jpg)
-*Our example, Teh Time Pte Ltd, is made up. Yours must be your own*
+![Our example, Teh Time, is made up. Yours must be your own](images/own-profile.jpg)
+*Our example, Teh Time, is made up. Yours must be your own*
 
 ### 3. H · Hire, rename and let go (5 min)
 Open Workforce → Agent. You start with Atlas (chief of staff), Oracle (strategy), Nova (market research), Forge (product) and Echo (customer service). Use Add from a template… to hire one more: Finance, Marketing or Sales (the new agent is named Ledger, Muse or Mercury). Then open Org Chart and click a box to change it: give the agent a role your business needs, write its job under Responsibilities, one line each, and Save. Remove an agent you cannot find a job for: on the Agent page, click Terminate and confirm.
@@ -63,7 +63,7 @@ Open Workforce → Agent. You start with Atlas (chief of staff), Oracle (strateg
 *Click a box in the Org Chart to change the role, the responsibilities and who it reports to*
 
 ### 4. I · PP Task 1 evidence: one screenshot, one description (4 min)
-Open Org Chart and maximise the window so that every box is visible. Take ONE screenshot and save it: this is the picture PP Task 1 asks for. Then complete the lines below in your own notes and keep them; the assessment also asks what your OPC does and what each person and agent on the chart is for. Last, Settings → Data → Team file → Export team file…, so that you can open this company again.
+Open Org Chart and maximise the window so that every box is visible. Take ONE screenshot and save it: this is the picture PP Task 1 asks for. Then complete the lines below in your own notes and keep them; the assessment also asks what your OPC does and what each person and agent on the chart is for. Last, Company → Company Setting → Data → Export team file…, as a backup you can take home.
 
 **Prompt** — paste into *your own notes (fill in the brackets yourself)*:
 
@@ -97,13 +97,13 @@ In threes, one minute each: show the chart, then say what the company sells, wha
 
 | Symptom | Fix |
 |---|---|
-| Start with people and AI agents is missing on Tasks | After you clear a sample, the button is in Settings → Data → Team file. |
-| You typed over Kopi Kaki by mistake | Nothing is lost: Settings → Data → Team file → Load a sample company… brings the original back. |
+| Start with people and AI agents is missing | The button shows only while the company has no members. Open Workforce → Agent in your new company, not in Kopi Kaki. |
+| You typed over Kopi Kaki by mistake | Nothing is lost: switch to Kopi Kaki Co., then Company Profile → Clear sample data, and load the sample again. |
 | The org chart does not fit the screen | Maximise the window, or remove an agent you do not need. Seven boxes fit on a laptop screen. |
-| The new agent shows another model | Settings → AI models → Use for all AI agents…. It does not matter for the screenshot. |
-| You share a laptop | Take turns: export your company, clear it, and let your neighbour build theirs. Each of you needs your own chart. |
+| The new agent shows another model | Company → AI Providers → Use for all … AI agents… (the button counts yours) moves every agent to your model. It does not matter for the screenshot. |
+| You share a laptop | Take turns: each of you presses New company and builds one. Both stay in the menu under the LahLah OPC name. |
 
 ## Stretch challenge
-Finished early? Give your company one goal under CEO → CEO Goal and hand it to Atlas: which step of the plan would you strike out? Or watch a ready-made team at work in the simulators you use on Day 2: https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/
+Finished early? Give your company one goal under CEO → CEO Goals and hand it to Atlas: which step of the plan would you strike out? Or watch a ready-made team at work in the simulators you use on Day 2: https://tertiarycourses.github.io/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents/simulators/
 
-<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2026 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>
+<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2027 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>

@@ -14,7 +14,7 @@ Write three opening lines for the launch video, under eight words each. No price
 ------------------------------------------------------------------------
 Write the packing list for our pop-up on Saturday 30 January 2027: cold brew kegs, cups, ice, power and the app sign-up poster. Give each item one owner.
 
-[4] PROMPT — O · Scheduled job → Agentic workflow: a daily countdown (4 min)  (paste into: LahLah OPC → Scheduled jobs → New scheduled job → What the agent should do)
+[4] PROMPT — O · Scheduled job → Agentic workflow: a daily countdown (4 min)  (paste into: LahLah OPC → Scheduled Jobs → New scheduled job → What the agent should do)
 ------------------------------------------------------------------------
 Prepare the pop-up countdown for the CEO.
 

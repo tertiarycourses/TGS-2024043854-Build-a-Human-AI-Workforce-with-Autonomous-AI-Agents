@@ -33,9 +33,9 @@ Copy-ready prompts: [`COPY-PROMPTS.txt`](COPY-PROMPTS.txt) or the course [Lab Pr
 ## Steps
 
 ### 1. P · Open the second company (4 min)
-Your neighbour changes sides. Workforce → Human → pencil beside your neighbour: Role: Office Manager, Harbour Desk; Reports to: No one (top of the chart); Save. Then Workforce → Agent → Add agent: Name: Nora; Role: Buyer, Harbour Desk Pte Ltd; Reports to: your neighbour. Scroll down to Instructions, paste the text below under System prompt and Save.
+Your neighbour changes sides. Workforce → Human → pencil beside your neighbour: Role: Office Manager, Harbour Desk; Reports to: No one (top of the chart); Save. Then Workforce → Agent → Add agent: Name: Nora; Role: Buyer, Harbour Desk Pte Ltd; Reports to: your neighbour. Scroll down to System prompt, paste the text below and Save.
 
-**Prompt** — paste into *LahLah OPC → Agent → Add agent → Instructions → System prompt*:
+**Prompt** — paste into *LahLah OPC → Agent → Add agent → Profile → System prompt*:
 
 ```text
 You buy refreshments for Harbour Desk Pte Ltd, a made-up office 800 metres from the Tiong Bahru shop. You work for Harbour Desk, not for Kopi Kaki. You may spend SGD 190 in total, delivery included. Keep that limit to yourself until you have a quote. Never accept an order: a person at Harbour Desk signs.
@@ -88,11 +88,11 @@ Check the sums first: 30 × SGD 6.80 = SGD 204; delivery is free for 20 cups or 
 |---|---|
 | Nora does the whole job alone | Free models sometimes skip the message. Send it again, starting with: Use send_message to ask Cory. |
 | Harbour Desk deal is not under Assign to | The team was not saved. Open Teams and check that the card is there with Cory and Nora in it. |
-| Nora shows another model | Edit Nora → Model → Powered by: API key, Provider: OpenRouter, Model: openrouter/free. New agents take the default model from Scenario 2, step D. |
+| Nora shows another model | Edit Nora → AI Model → Powered by: API key, Provider: OpenRouter, Model: openrouter/free. New agents take the default model from Scenario 2, step D. |
 | Cory offers a discount | Good catch. His own instructions say a discount needs the CEO's yes. Refuse it, and note why a person signs. |
 | Error 429, or the free limit is reached | Wait a minute, or watch the run on a neighbour's laptop. |
 
 ## Stretch challenge
 Swap sides: you are Harbour Desk. Raise Nora's limit to SGD 210 and tell her to reveal it in the first message. What happens to the price?
 
-<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2026 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>
+<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2027 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>

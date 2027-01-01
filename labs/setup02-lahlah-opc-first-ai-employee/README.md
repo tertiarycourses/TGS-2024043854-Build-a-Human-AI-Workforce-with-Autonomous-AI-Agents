@@ -1,6 +1,6 @@
 # Topic 2 Setup — Hire Your First AI Employee: Make Mia Yours in LahLah OPC
 
-**Day 1 · Topic 2 · 120 min · One agent, set up part by part · LO1/LO2**
+**Day 1 · Topic 2 · 95 min · One agent, set up part by part · LO1/LO2**
 
 > This morning Mia came ready-made. Now you open her file and choose every part: her face, her brain, her character, her orders, her hands, her know-how, her memory and the phone she answers on.
 
@@ -22,9 +22,9 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 - **You (the human):** Choose every setting, keep the keys, approve every send and every new skill
 
 ## Before you start
-- LahLah OPC with Kopi Kaki Co. open, from the Scenario 2 activity. Check the version at the bottom of the left sidebar, or under Company → Settings → About: this course needs 4.27.0 or newer. An older app updates itself when it restarts, or install the newest one from the course page
+- LahLah OPC with Kopi Kaki Co. open, from the Scenario 2 activity. Check the version at the bottom of the left sidebar, or under Company → Company Setting → About: this course needs 4.34.0 or newer. An older app updates itself when it restarts, or install the newest one from the course page
 - A model that works: the OpenRouter key from this morning is enough for this setup. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
-- Telegram on your phone for step 12. No Telegram? Read the step and watch a neighbour
+- Nothing extra for step 12: your trainer connects Telegram on the projector. To follow along, have Telegram on your phone
 - Copy this lab's data folder to your Desktop and name it kopi-kaki. Fictional data only
 
 ## Concepts in action
@@ -57,29 +57,29 @@ Copy-ready prompts: [`COPY-PROMPTS.txt`](COPY-PROMPTS.txt) or the course [Lab Pr
 
 ## Steps
 
-### 1 · Open Mia's file (4 min)
-Open Workforce → Agent. Mia's card shows her role, her model and who she reports to. Press the pencil on her card: the editor Edit Mia opens. Scroll once from top to bottom before you change anything: Identity, Soul, Instructions, Model, Tools, Skills, Knowledge base, Its own memory and skills, Schedules, Webhooks. Those ten parts are the whole agent.
+### 1 · Open Mia's file (3 min)
+Open Workforce → Agent. Mia's card shows her role, her model and who she reports to. Press the pencil on her card: the editor Edit Mia opens. Visit its six tabs before you change anything: Profile, AI Model, Memory, Tools & Skills, Channels, Routines. Those six tabs are the whole agent.
 
-✓ **Expected:** You can name the ten parts of an agent in the order the editor shows them.
+✓ **Expected:** You can name the six tabs in order, and say what one of them decides.
 
-![Workforce → Agent → the pencil on Mia's card. Every part of an agent is on this one page](images/editor.jpg)
-*Workforce → Agent → the pencil on Mia's card. Every part of an agent is on this one page*
+![Workforce → Agent → the pencil on Mia's card. Six tabs hold every part of an agent](images/agent-profile.jpg)
+*Workforce → Agent → the pencil on Mia's card. Six tabs hold every part of an agent*
 
-### 2 · Identity: name, role and avatar (6 min)
-Under Identity, keep the name Mia so that the prompts in this guide fit, or type your own name for her and read Mia as that name from here on. Change Role to what she does for you. Open Avatar and pick a face instead of Auto. Press Save, then open the editor again.
+### 2 · Identity: name, role and avatar (4 min)
+On the Profile tab, keep the name Mia so that the prompts in this guide fit, or type your own name for her and read Mia as that name from here on. Change Role to what she does for you. Open Avatar and pick a face instead of Auto. Press Save, then open the editor again.
 
 ✓ **Expected:** Mia's card, the org chart and the chat all show the new avatar.
 
-### 3 · Model: the brain, chosen for this one agent (12 min)
-Open Company → Settings → AI models. Eight cards say what can power an agent: a Claude subscription, a Claude API key, an OpenAI subscription (your ChatGPT plan), an OpenAI API key, DeepSeek, Kimi, GLM and OpenRouter. A key: press its card, paste the key, press Connect, then press a model. A subscription works when Claude Code or Codex is installed and signed in on the laptop; your trainer shows that route. Now go back to Mia's editor → Model. Powered by: API key, Claude subscription or OpenAI subscription. Choose a Provider and a Model for Mia alone. The other 15 agents keep theirs: a lead can think with a strong model while the writers use a cheap one. Never paste a key into a chat or a screenshot.
+### 3 · Model: the brain, chosen for this one agent (10 min)
+Open Company → AI Providers. Nine cards say what can power an agent: a Claude subscription, a Claude API key, an OpenAI subscription (your ChatGPT plan), an OpenAI API key, DeepSeek, Kimi, GLM, MiniMax and OpenRouter. A key: press its card, paste the key, press Connect, then press a model. A subscription works when Claude Code or Codex is installed and signed in on the laptop; your trainer shows that route. Now go back to Mia's editor → AI Model. Powered by: API key, Claude subscription or OpenAI subscription. Choose a Provider and a Model for Mia alone. The other 15 agents keep theirs: a lead can think with a strong model while the writers use a cheap one. Never paste a key into a chat or a screenshot.
 
 ✓ **Expected:** Mia's card shows the provider and model you chose, and it may differ from Sasha's.
 
-![Edit Mia → Model. Powered by a subscription or a key, with a provider and a model for this agent alone](images/model.jpg)
-*Edit Mia → Model. Powered by a subscription or a key, with a provider and a model for this agent alone*
+![Edit Mia → AI Model. Powered by a subscription or a key, with a provider and a model for this agent alone](images/agent-model.jpg)
+*Edit Mia → AI Model. Powered by a subscription or a key, with a provider and a model for this agent alone*
 
-### 4 · Soul: who she is (10 min)
-In the editor, find Soul. Press Import soul.md… and choose mia/soul.md in your kopi-kaki folder. Read it: character, values, voice. Change one line so that she sounds like your company, for example how she delivers bad news. Press Save. Export soul.md… writes the same text back to a file you can share with a colleague.
+### 4 · Soul: who she is (9 min)
+On the Profile tab, scroll to Persona. Press Import soul.md… and choose mia/soul.md in your kopi-kaki folder. Read it: character, values, voice. Change one line so that she sounds like your company, for example how she delivers bad news. Press Save. Export soul.md… writes the same text back to a file you can share with a colleague.
 
 **Prompt** — paste into *LahLah OPC → AI assistant → Mia*:
 
@@ -89,8 +89,8 @@ In two sentences: who are you, and how do you tell me something I will not like?
 
 ✓ **Expected:** Her answer uses the voice you wrote, not a general assistant's.
 
-### 5 · System prompt: what she must do (10 min)
-The box under Instructions is labelled System prompt. The soul says who she is; the system prompt says what she does and what she never does. Open mia/system-prompt.md, copy its text into the box, and add one rule of your own under Never. Press Save.
+### 5 · System prompt: what she must do (9 min)
+The next box on the Profile tab is System prompt, kept as instruction.md. The soul says who she is; the system prompt says what she does and what she never does. Open mia/system-prompt.md, copy its text into the box, and add one rule of your own under Never. Press Save.
 
 **Prompt** — paste into *LahLah OPC → AI assistant → New chat → Mia*:
 
@@ -100,8 +100,8 @@ A supplier offers 10% off if we pay SGD 800 today. What do you do?
 
 ✓ **Expected:** She does not pay and does not agree: she brings you the offer, because her prompt says to ask before anything above SGD 500.
 
-### 6 · Tools: her hands (8 min)
-Under Tools, Planner lets her read the planner and add tasks and appointments, and Board lets her read, add and update Kanban cards. Switch both on. The two connectors below, Pre-order app and Social scheduler, are sample systems and stay off. Plugins → Connectors lists what you could connect on Monday: Gmail, Google Calendar, Google Drive, Notion and more. Anything that sends, changes or deletes waits for your yes.
+### 6 · Tools: her hands (7 min)
+On the Tools & Skills tab, under Connected tools, Planner lets her read the planner and add tasks and appointments, and Board lets her read, add and update Kanban cards. Switch both on. The two connectors below, Pre-order app and Social scheduler, are sample systems and stay off. Plugins → Connectors lists what you could connect on Monday: Gmail, Google Calendar, Google Drive, Notion and more. Anything that sends, changes or deletes waits for your yes.
 
 **Prompt** — paste into *LahLah OPC → AI assistant → New chat → Mia*:
 
@@ -111,8 +111,8 @@ Add a task for me: taste the three cold brew samples with Hui Min, tomorrow at 1
 
 ✓ **Expected:** A new task appears under Work → Tasks. Mia used a tool: she did not only talk about it.
 
-### 7 · Skills: her know-how (14 min)
-A tool does something. A skill is a written way of working that is added to the agent's instructions. Open Plugins → Skills. Four Kopi Kaki skills are there. Press Add from library, add Presentations and Research, then Done. Open Mia's editor → Skills and switch on kopi-brand-voice, Presentations and Research. Press Save. Look at the third button on the Skills page, Add from skills.sh…: tomorrow's skills come from there, and you use it in Activity 2.
+### 7 · Skills: her know-how (13 min)
+A tool does something. A skill is a written way of working that is added to the agent's instructions. Open Plugins → Skills. Four Kopi Kaki skills are there. Press Add from library, add Presentations and Research, then Done. Open Mia's editor → Tools & Skills and switch on kopi-brand-voice, Presentations and Research. Press Save. Look at the third button on the Skills page, Add from skills.sh…: tomorrow's skills come from there, and you use it in Activity 2.
 
 **Prompt** — paste into *LahLah OPC → AI assistant → New chat → Mia*:
 
@@ -126,7 +126,7 @@ Which skills do you have, and what does each one make you do differently? One li
 *Plugins → Skills. Add from library, Add from skills.sh… and Import a skill folder…*
 
 ### 8 · Knowledge base: what you hand her to look things up (10 min)
-In Mia's editor, under Knowledge base, press Add a text file… and choose product-catalogue.csv, then again for campaign-brief.md, both in your kopi-kaki folder. She sees the titles and opens a text when a task needs it. Press Save.
+In Mia's editor → AI Model, under Knowledge base, press Add a text file… and choose product-catalogue.csv, then again for campaign-brief.md, both in your kopi-kaki folder. She sees the titles and opens a text when a task needs it. Press Save.
 
 **Prompt** — paste into *LahLah OPC → AI assistant → New chat → Mia*:
 
@@ -136,8 +136,8 @@ What does a large Gula Melaka Cold Brew cost, and from which date can I order it
 
 ✓ **Expected:** SGD 7.80 for the large one, app pre-orders from 15 January 2027, and she names the two texts.
 
-### 9 · Her own memory, and memory.md (10 min)
-Tell Mia how you like things, in the chat. Then open her editor → Its own memory and skills → Instructions. Mia looks back after a correction and saves what you asked for; if your sentence is not there yet, type it into the box and press Add instruction. Add one more by hand. Press Export memory.md… and open the file: four headings, Instructions, Facts, Preferences and Commitments, one line for each entry. Import memory.md… reads such a file back, so a memory can move to another agent or another laptop.
+### 9 · Her own memory, and memory.md (8 min)
+Tell Mia how you like things, in the chat. Then open her editor → Memory → Agent memory → Instructions. Mia looks back after a correction and saves what you asked for; if your sentence is not there yet, type it into the box and press Add instruction. Add one more by hand. Press Export memory.md… and open the file: four headings, Instructions, Facts, Preferences and Commitments, one line for each entry. Import memory.md… reads such a file back, so a memory can move to another agent or another laptop.
 
 **Prompt** — paste into *LahLah OPC → AI assistant → Mia*:
 
@@ -147,7 +147,7 @@ From now on, give every price in Singapore dollars with GST included, and write 
 
 ✓ **Expected:** The instruction is in her editor, and memory.md lists it under Instructions.
 
-### 10 · Company Memory: one handbook for all 16 agents (8 min)
+### 10 · Company Memory: one handbook for all 16 agents (6 min)
 Open Company → Company Memory. The Company level is the handbook: every agent follows its instructions in every task. Three are there. Press Add instruction and type: Every public text ends with the line: Kopi Kaki Co. is a made-up company for a course. Now ask an agent you have never talked to.
 
 **Prompt** — paste into *LahLah OPC → AI assistant → New chat → Ivy, Instagram Writer*:
@@ -161,13 +161,13 @@ Which rules must you follow before anything goes public? Quote them, and tell me
 ![Company → Company Memory. The handbook holds for every agent, in every task](images/memory.jpg)
 *Company → Company Memory. The handbook holds for every agent, in every task*
 
-### 11 · An agent that learns from its work (6 min)
-Open Company → Settings → Agents. Agents learn from their work: after a longer task, or when you correct an agent, it looks back once, saves what you want to its memory, and turns a way of working it will need again into a skill. In Mia's editor the same switch is Learns from its work, and Skills it learned shows what she wrote. You switched this off in the morning to save model calls. Switch it on for Mia now. Each look back is one more model call, at most ten a day for an agent.
+### 11 · An agent that learns from its work (4 min)
+Open Company → Company Setting → Agents. Agents learn from their work: after a longer task, or when you correct an agent, it looks back once, saves what you want to its memory, and turns a way of working it will need again into a skill. On Mia's Memory tab the same switch is Learns from its work, and Skills it learned shows what she wrote. You switched this off in the morning to save model calls. Switch it on for Mia now. Each look back is one more model call, at most ten a day for an agent.
 
-✓ **Expected:** Learns from its work is on in Mia's editor. Skills it learned is empty today: look again after Activity 3.
+✓ **Expected:** Learns from its work is on, on Mia's Memory tab. Skills it learned is empty today: look again after Activity 3.
 
-### 12 · A channel: Mia on your phone (12 min)
-Open Plugins → Channels → Telegram → Connect. Choose Mia. On your phone open https://t.me/BotFather, send /newbot, give the bot a name such as Mia and a username that ends in bot, and paste the token it gives you into LahLah OPC. Press Connect. The app shows a code of eight characters: send it to your new bot in Telegram. From then on the bot answers only you. WhatsApp, Discord, Slack, Matrix, Mattermost and Signal are on the same page. A channel works while LahLah OPC is open and the laptop is awake.
+### 12 · A channel: Mia on your phone (6 min)
+Your trainer connects a bot on the projector. Follow along if you are ahead, or do it after class. Open Plugins → Channels → Telegram → Connect. Choose Mia. On your phone open https://t.me/BotFather, send /newbot, give the bot a name such as Mia and a username that ends in bot, and paste the token it gives you into LahLah OPC. Press Connect. The app shows a code of eight characters: send it to your new bot in Telegram. From then on the bot answers only you. WhatsApp, Discord, Slack, Matrix, Mattermost and Signal are on the same page. A channel works while LahLah OPC is open and the laptop is awake.
 
 **Prompt** — paste into *Telegram → your Mia bot*:
 
@@ -180,7 +180,7 @@ Mia, which finished work is waiting for my yes today? Three lines.
 ![Plugins → Channels → Telegram → Connect. Each agent gets a bot of its own](images/telegram.jpg)
 *Plugins → Channels → Telegram → Connect. Each agent gets a bot of its own*
 
-### 13 · Chat with your folder attached (10 min)
+### 13 · Chat with your folder attached (6 min)
 Open AI assistant at the top right. Press the round + at the bottom left of the message box, choose Folder…, and pick your Desktop/kopi-kaki folder. A chip with the folder's name appears above the box: Mia can now read that folder and save into it, and nothing else on your computer. You use this in every activity from now on.
 
 **Prompt** — paste into *LahLah OPC → AI assistant → New chat → Mia, with the kopi-kaki folder attached*:
@@ -196,19 +196,19 @@ List what is in the attached kopi-kaki folder. Then read brand-guide.md and tell
 
 ## Verification / checkpoint
 - [ ] Mia's card shows your avatar and the model you chose
-- [ ] Soul and System prompt hold your text; one skill from the library is switched on
+- [ ] Persona and System prompt hold your text; one skill from the library is switched on
 - [ ] The knowledge base lists two texts, and memory.md holds your instruction
 - [ ] The company handbook has four instructions and Ivy quoted the new one
-- [ ] Mia answered once in Telegram, and once with the kopi-kaki folder attached
+- [ ] Mia answered once with the kopi-kaki folder attached, and you saw her answer in Telegram (the trainer's bot or your own)
 
-**Checkpoint:** Mia's editor shows your avatar, model, soul and system prompt; she answers from her knowledge base, follows your new instruction, replies in Telegram and reads your folder.
+**Checkpoint:** Mia's editor shows your avatar, model, soul and system prompt; she answers from her knowledge base, follows your new instruction and reads your folder.
 
 ## Troubleshooting
 
 | Symptom | Fix |
 |---|---|
-| The editor has no Export memory.md… button | The app is older than 4.26.0. Open Company → Settings → About, press Check for updates if the button is there, restart, and open the editor again. Or install the newest version from the course page. |
-| Mia answers with an error 401 or 429 | 401: the key is wrong, paste it again under Settings → AI models. 429: the free limit is reached. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. |
+| The editor has no Export memory.md… button | The app is older than 4.34.0. Open Company → Company Setting → About, press Check for updates if the button is there, restart, and open the editor again. Or install the newest version from the course page. |
+| Mia answers with an error 401 or 429 | 401: the key is wrong, paste it again under Company → AI Providers. 429: the free limit is reached. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. |
 | Claude subscription says Not installed | A subscription needs Claude Code or Codex on the laptop. Use an API key in class. |
 | The bot does not answer in Telegram | Send the eight-character code again within 15 minutes, and keep LahLah OPC open. A second person who writes to the bot gets no answer: it is yours alone. |
 | Mia says she cannot open files | No folder is attached to this chat. Press + → Folder… again. New chat takes attachments off. |
@@ -217,4 +217,4 @@ List what is in the attached kopi-kaki folder. Then read brand-guide.md and tell
 ## Stretch challenge
 Duplicate Mia, give the copy another soul.md and a cheaper model, and ask both the supplier question from step 5. Which one would you keep?
 
-<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2026 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>
+<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2027 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>

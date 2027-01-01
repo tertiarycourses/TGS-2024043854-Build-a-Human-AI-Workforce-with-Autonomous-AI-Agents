@@ -9,44 +9,50 @@ def _oimg(ns, name, cap, w=5.4):
     if os.path.exists(path): ns["img"](path, cap, w)
     else: MISSING.append(name)
 
+def _new(ns, name, cap, w=5.4):
+    """Screens of LahLah OPC 4.34.0 (2 Jan 2027)."""
+    path = os.path.join(ns["SHOTS"], "lahlah-opc", "v434", name)
+    if os.path.exists(path): ns["img"](path, cap, w)
+    else: MISSING.append(name)
+
 def topic2(ns):
     h2, h3, p, bullets, table, src, code, lab_section, LAB = (ns[k] for k in ("h2", "h3", "p", "bullets", "table", "src", "code", "lab_section", "LAB"))
     oimg = lambda n, c, w=5.4: _oimg(ns, n, c, w)
     h2("2.2 One agent, eleven things you can set")
     p("Mia already works at Kopi Kaki Co. in LahLah OPC: you met her in Scenario 2. Until now she ran on the sample's settings. An employee you never briefed does generic work, so this topic opens her file and sets each part. "
-      "Open Workforce → Agent and press the pencil on Mia's card: the editor Edit Mia lists the parts from top to bottom.")
+      "Open Workforce → Agent and press the pencil on Mia's card: the editor Edit Mia has six tabs, Profile, AI Model, Memory, Tools & Skills, Channels and Routines.")
     table(["Part", "What it gives Mia", "Where you set it"], [
-        ("Name, role, avatar", "Who the team sees and who reports to whom", "Edit Mia → Identity"),
-        ("Model", "The brain: an API key or a subscription, chosen for this one agent", "Edit Mia → Model; keys in Company → Settings → AI models"),
-        ("Soul", "Character, values and voice, kept as soul.md", "Edit Mia → Soul → Import soul.md… / Export soul.md…"),
-        ("System prompt", "What she does on every task and what she never does", "Edit Mia → Instructions"),
-        ("Tools", "Her hands: the planner, the Kanban board, connectors, and files in a chat with a folder", "Edit Mia → Tools"),
-        ("Skills", "Written ways of working, from the library, from skills.sh or your own", "Plugins → Skills, then switch them on in Edit Mia → Skills"),
-        ("Knowledge base", "Texts she looks things up in", "Edit Mia → Knowledge base"),
-        ("Her own memory", "What she keeps about you and the work, saved as memory.md", "Edit Mia → Its own memory and skills"),
+        ("Name, role, avatar", "Who the team sees and who reports to whom", "Edit Mia → Profile"),
+        ("Model", "The brain: an API key or a subscription, chosen for this one agent", "Edit Mia → AI Model; keys in Company → AI Providers"),
+        ("Soul", "Character, values and voice, kept as soul.md", "Edit Mia → Profile → Persona → Import soul.md… / Export soul.md…"),
+        ("System prompt", "What she does on every task and what she never does", "Edit Mia → Profile → System prompt"),
+        ("Tools", "Her hands: the planner, the Kanban board, connectors, and files in a chat with a folder", "Edit Mia → Tools & Skills"),
+        ("Skills", "Written ways of working, from the library, from skills.sh or your own", "Plugins → Skills, then switch them on in Edit Mia → Tools & Skills"),
+        ("Knowledge base", "Texts she looks things up in", "Edit Mia → AI Model → Knowledge base"),
+        ("Her own memory", "What she keeps about you and the work, saved as memory.md", "Edit Mia → Memory"),
         ("Company Memory", "One handbook that all 16 agents follow", "Company → Company Memory"),
         ("Channel", "Where you reach her away from the laptop: Telegram, WhatsApp and five more", "Plugins → Channels"),
-        ("Learning", "After a longer task she saves a lesson, or a skill she will need again", "Company → Settings → Agents → Agents learn from their work")])
-    oimg("editor.jpg", "Edit Mia: Identity, Soul, Instructions, Model, Tools, Skills, Knowledge base, Its own memory and skills, Schedules and Webhooks in one editor")
+        ("Learning", "After a longer task she saves a lesson, or a skill she will need again", "Company → Company Setting → Agents → Agents learn from their work")])
+    _new(ns, "agent-profile.jpg", "Edit Mia: six tabs, Profile, AI Model, Memory, Tools & Skills, Channels and Routines", 3.6)
     h2("2.3 Model: an API key or a subscription")
-    p("The model is the brain. LahLah OPC does not sell one: you bring it. Company → Settings → AI models shows eight cards.")
+    p("The model is the brain. LahLah OPC does not sell one: you bring it. Company → AI Providers shows nine cards.")
     table(["Card", "What you need", "In this class"], [
         ("OpenRouter API key", "A key from openrouter.ai; one key reaches many models, free ones included", "The learner route. Free models allow 50 requests a day without credit, so use a small paid model for the file-heavy activities"),
         ("Claude API key · OpenAI API key", "A key from the maker's console, billed per use", "Works for learners who already hold one"),
-        ("DeepSeek · Kimi · GLM", "A key from each maker", "Optional"),
+        ("DeepSeek · Kimi · GLM · MiniMax", "A key from each maker", "Optional"),
         ("Claude subscription", "A paid Claude plan, signed in through Claude Code on the same computer", "Trainer demo: Claude Code is a developer tool, and learners install nothing but LahLah OPC"),
         ("OpenAI subscription", "A ChatGPT plan, signed in through Codex on the same computer", "Trainer demo, for the same reason")])
-    p("Press a model on a card to use it. Use for all… asks Use this for all AI agents? and Change 16 agents moves the whole company in one step. "
-      "One agent can differ: Edit Mia → Model → Powered by, Provider, Model and Effort. A careful model for the researcher and a fast one for first drafts is Security Principle 5, right-sized models, in practice. "
-      "A key is a password: paste it only into its card in Settings, never into a chat, a prompt or a screenshot.")
-    oimg("model.jpg", "Company → Settings → AI models: eight ways to power an agent, and Use for all…")
+    p("Press a model on a card to use it. Use for all 16 AI agents… asks Use this for all AI agents? and Change 16 agents moves the whole company in one step. "
+      "One agent can differ: Edit Mia → AI Model → Powered by, Provider, Model and Effort. A careful model for the researcher and a fast one for first drafts is Security Principle 5, right-sized models, in practice. "
+      "A key is a password: paste it only into its card in AI Providers, never into a chat, a prompt or a screenshot.")
+    _new(ns, "providers.jpg", "Company → AI Providers: nine ways to power an agent")
     h2("2.4 Soul and system prompt")
     p("Two texts steer an agent, and they answer different questions. The soul says who she is: how she speaks, what she values, how she delivers bad news. The system prompt says what she does on every task and what she never does. "
       "Keep them apart and you can change her voice without touching her rules.")
     table(["", "soul.md", "System prompt"], [
         ("Answers", "Who are you?", "What is your job, and where does it stop?"),
         ("Mia's lines", "Warm, brief, Singapore English; says what she does not know", "Check prices against product-catalogue.csv; never send or post without the CEO's word"),
-        ("Where", "Edit Mia → Soul → Import soul.md…", "Edit Mia → Instructions → System prompt"),
+        ("Where", "Edit Mia → Profile → Persona → Import soul.md…", "Edit Mia → Profile → System prompt"),
         ("Lab file", "mia/soul.md", "mia/system-prompt.md")])
     p("Export soul.md… writes the soul back to a file, so the same character can move to another agent or another company.")
     h2("2.5 Tools and skills")
@@ -61,9 +67,9 @@ def topic2(ns):
              "Plugins → Skills → Add from library offers 20 ready skills, from Research and Presentations to Proofreading. Import a skill folder… takes one from your computer.",
              "Add from skills.sh… takes owner/repo, owner/repo@skill, a skills.sh link or a GitHub link. The dialog says what happens: Only the SKILL.md text of each skill is read. Nothing in the repository is run.",
              "Mia can ask for a skill herself. A box says Mia wants to add the skill frontend-design, with Add skill and No. You decide, after you have read the skill on skills.sh.",
-             "Under Tools, Pre-order app and Social scheduler are sample connectors, switched off. Nothing in this course posts or sends for real."])
+             "Under Connected tools, Pre-order app and Social scheduler are sample connectors, switched off. Nothing in this course posts or sends for real."])
     src("skills.sh, the open directory of agent skills: https://skills.sh ; Anthropic's skills repository: https://github.com/anthropics/skills")
-    oimg("skills.jpg", "Plugins → Skills: Add from library, Add from skills.sh…, Import a skill folder… and Add skill")
+    _new(ns, "skills.jpg", "Plugins → Skills: Add from library, Add from skills.sh…, Import a skill folder… and Add skill")
     oimg("skill-ask.jpg", "Mia asks before she adds a skill: Add skill or No", 4.2)
     h2("2.6 Knowledge base, memory.md and the shared Company Memory")
     table(["Store", "Holds", "Who reads it", "Kopi Kaki example"], [
@@ -72,9 +78,9 @@ def topic2(ns):
         ("Company Memory", "The company handbook, plus a level for each project and each team", "Every agent, on every task", "Every public text ends with the made-up-company line")])
     p("Export memory.md… writes Mia's memory as a plain file: # Memory of Mia, then ## Instructions, ## Facts, ## Preferences and ## Commitments, one line each. Read it, correct it in any text editor, and bring it back with Import memory.md…. "
       "A memory you can read is a memory you can audit: Security Principle 4, traceability.")
-    p("**An agent that learns from its work.** With Agents learn from their work switched on (Company → Settings → Agents), an agent looks back once after a longer task, or when you correct it. It saves what you will want again to its memory and turns a way of working into a skill of its own, listed under Skills it learned (15 at most). "
+    p("**An agent that learns from its work.** With Agents learn from their work switched on (Company → Company Setting → Agents), an agent looks back once after a longer task, or when you correct it. It saves what you will want again to its memory and turns a way of working into a skill of its own, listed under Skills it learned (15 at most). "
       "Open the list after Activity 3 and delete anything you would not have taught her yourself.")
-    oimg("memory.jpg", "Edit Mia → Its own memory and skills: four kinds of memory, Export memory.md… and Import memory.md…, and the skills she learned")
+    oimg("memory.jpg", "Edit Mia → Memory: four kinds of memory, Export memory.md… and Import memory.md…, and the skills she learned")
     h2("2.7 A channel: Mia on your phone")
     p("A channel lets you reach an agent away from the laptop. Plugins → Channels lists Telegram, WhatsApp, Discord, Slack, Matrix, Mattermost and Signal. In class you connect Telegram, with one bot for each agent.")
     bullets(["Plugins → Channels → Telegram → Connect, and choose Mia.",
@@ -142,12 +148,12 @@ def jobs(ns):
     h2, p = ns["h2"], ns["p"]
     oimg = lambda n, c, w=5.4: _oimg(ns, n, c, w)
     h2("3.8 Activity 6 — a scheduled job drafts next week's content")
-    p("A scheduled job starts an agent's work without you: an agent, what it should do, when, and what it tells you. Schedules → Scheduled jobs → New scheduled job. Every Monday at 09:00 Sasha drafts the week's three posts and reports to CEO → CEO Update. "
+    p("A scheduled job starts an agent's work without you: an agent, what it should do, when, and what it tells you. Routines → Scheduled Jobs → New scheduled job. Every Monday at 09:00 Sasha drafts the week's three posts and reports to CEO → CEO Update. "
       "What it tells me decides how loud the job is: Everything it reports, Only what I must act on, On my phone only, when I must act, Only problems, or Nothing: Execution only. "
-      "Every run is recorded step by step under Workflows → Agentic workflows → Execution.")
+      "Every run is recorded step by step under Workflows → Agentic Workflows → Execution.")
     p("Automate the start of the work, never the approval: the drafts wait for your APPROVE, EDIT or REJECT. A scheduled run has no folder attached, so it reports text and saves no files. LahLah OPC must be running when the job is due. "
       "Switch off any job nobody will read: an unread report still costs model calls.")
-    oimg("job.jpg", "The New scheduled job form as it opens: Agent, What the agent should do, Every…, at, What it tells me and Project", 4.6)
+    _new(ns, "new-job.jpg", "The New scheduled job form as it opens: Agent, What the agent should do, Every…, at, What it tells me and Project", 4.6)
 
 SECURITY = ("In LahLah OPC: an agent reads and writes only inside the folder you attach, and asks before it replaces a file; a new skill needs your Add skill; the Telegram pairing code admits one account; "
-            "Agents learn from their work and A person approves finished cards are switches in Company → Settings → Agents; every scheduled run is under Execution; and each agent can run on a smaller model.")
+            "Agents learn from their work and A person approves finished cards are switches in Company → Company Setting → Agents; every scheduled run is under Execution; and each agent can run on a smaller model.")

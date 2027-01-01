@@ -54,6 +54,9 @@ PPT="$(ls -t "$CW"/*.pptx | head -1)"
 LP="$CW/LP-$SHORT.docx"
 LG="$CW/LG-$SHORT.docx"
 
+echo "==> Keep the newest version rows on page 2; the older rows move, unchanged, to the last section"
+python3 "$HERE/split_version_record.py" 3 "$LP" "$LG"
+
 echo "==> Render PDFs (pass 1)"
 "$SOFFICE" --headless --convert-to pdf --outdir "$CW" "$PPT" >/dev/null 2>&1
 "$SOFFICE" --headless --convert-to pdf --outdir "$CW" "$LP"  >/dev/null 2>&1

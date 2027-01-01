@@ -109,4 +109,4 @@ Show me the exact To, Subject, message and attachment or link. Do not send until
 ## Stretch challenge
 Ask Muse for the same short with a voice-over in Mandarin, Malay or Tamil. Have a native speaker in the room check it before you send it.
 
-<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2026 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>
+<sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2027 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>

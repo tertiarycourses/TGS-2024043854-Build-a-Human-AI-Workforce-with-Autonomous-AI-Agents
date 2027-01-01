@@ -92,7 +92,7 @@ def setup_t2():
     return lab(
  num=0, code="S2", label="Topic 2 Setup", day=1, topic=2, slug="setup02-lahlah-opc-first-ai-employee", icon="robot",
  title="Hire Your First AI Employee: Make Mia Yours in LahLah OPC",
- short="Mia, made yours", minutes=120, paradigm="One agent, set up part by part", lo="LO1/LO2",
+ short="Mia, made yours", minutes=95, paradigm="One agent, set up part by part", lo="LO1/LO2",
  hook="This morning Mia came ready-made. Now you open her file and choose every part: her face, her brain, her character, her orders, her hands, her know-how, her memory and the phone she answers on.",
  scenario=STORY + " Your first employee is Mia, the chief of staff in your LahLah OPC app. A new hire is only as good as the briefing you give. "
           "This afternoon you write that briefing part by part, and after each part you ask Mia one question to see what changed.",
@@ -105,96 +105,96 @@ def setup_t2():
                "A chat with your kopi-kaki folder attached, in which Mia reads brand-guide.md"],
  agents="1 agent: Mia, chief of staff", human="Choose every setting, keep the keys, approve every send and every new skill",
  data=["agents", "brand", "brief", "compliance", "catalogue", "competitors", "reviews"],
- prereq=["LahLah OPC with Kopi Kaki Co. open, from the Scenario 2 activity. Check the version at the bottom of the left sidebar, or under Company → Settings → About: this course needs 4.27.0 or newer. An older app updates itself when it restarts, or install the newest one from the course page",
+ prereq=["LahLah OPC with Kopi Kaki Co. open, from the Scenario 2 activity. Check the version at the bottom of the left sidebar, or under Company → Company Setting → About: this course needs 4.34.0 or newer. An older app updates itself when it restarts, or install the newest one from the course page",
          "A model that works: the OpenRouter key from this morning is enough for this setup. " + MODEL_NOTE,
-         "Telegram on your phone for step 12. No Telegram? Read the step and watch a neighbour",
+         "Nothing extra for step 12: your trainer connects Telegram on the projector. To follow along, have Telegram on your phone",
          "Copy this lab's data folder to your Desktop and name it kopi-kaki. Fictional data only"],
  concepts=["Model = the brain; soul.md = the character; system prompt = the orders; tools = the hands; skills = the know-how",
            "A knowledge base is what you hand the agent to look things up in. A memory is what it keeps for itself",
            "The company memory is one handbook that all 16 agents read: write a rule once, and every agent follows it",
            "A channel lets the agent reach you on your phone. It answers only you"],
- flow=[("user", "Identity", "Name, role, avatar.", "human"), ("brain", "Model", "Subscription or key, per agent.", "human"), ("pen", "Soul + prompt", "Who she is, what she must do.", "human"),
+ flow=[("user", "Profile", "Name, role, avatar.", "human"), ("brain", "Model", "Subscription or key, per agent.", "human"), ("pen", "Soul + prompt", "Who she is, what she must do.", "human"),
        ("tool", "Tools + skills", "Hands and know-how.", "human"), ("memory", "Knowledge + memory", "Hers, and the company's.", "human"), ("phone", "Channel + chat", "Telegram, and your folder.", "agent")],
- check="Mia's editor shows your avatar, model, soul and system prompt; she answers from her knowledge base, follows your new instruction, replies in Telegram and reads your folder.",
+ check="Mia's editor shows your avatar, model, soul and system prompt; she answers from her knowledge base, follows your new instruction and reads your folder.",
  steps=[
-  S("1 · Open Mia's file (4 min)",
+  S("1 · Open Mia's file (3 min)",
     "Open Workforce → Agent. Mia's card shows her role, her model and who she reports to. Press the pencil on her card: the editor Edit Mia opens. "
-    "Scroll once from top to bottom before you change anything: Identity, Soul, Instructions, Model, Tools, Skills, Knowledge base, Its own memory and skills, Schedules, Webhooks. "
-    "Those ten parts are the whole agent.",
-    expect="You can name the ten parts of an agent in the order the editor shows them.") | {"img": (IMG + "editor.jpg", "Workforce → Agent → the pencil on Mia's card. Every part of an agent is on this one page")},
-  S("2 · Identity: name, role and avatar (6 min)",
-    "Under Identity, keep the name Mia so that the prompts in this guide fit, or type your own name for her and read Mia as that name from here on. "
+    "Visit its six tabs before you change anything: Profile, AI Model, Memory, Tools & Skills, Channels, Routines. "
+    "Those six tabs are the whole agent.",
+    expect="You can name the six tabs in order, and say what one of them decides.") | {"img": ("lahlah-opc/v434/agent-profile.jpg", "Workforce → Agent → the pencil on Mia's card. Six tabs hold every part of an agent")},
+  S("2 · Identity: name, role and avatar (4 min)",
+    "On the Profile tab, keep the name Mia so that the prompts in this guide fit, or type your own name for her and read Mia as that name from here on. "
     "Change Role to what she does for you. Open Avatar and pick a face instead of Auto. Press Save, then open the editor again.",
     expect="Mia's card, the org chart and the chat all show the new avatar.", decide="Would a customer treat an agent called Mia differently from one called Bot 1?"),
-  S("3 · Model: the brain, chosen for this one agent (12 min)",
-    "Open Company → Settings → AI models. Eight cards say what can power an agent: a Claude subscription, a Claude API key, an OpenAI subscription (your ChatGPT plan), an OpenAI API key, "
-    "DeepSeek, Kimi, GLM and OpenRouter. A key: press its card, paste the key, press Connect, then press a model. A subscription works when Claude Code or Codex is installed and signed in on the laptop; "
-    "your trainer shows that route. Now go back to Mia's editor → Model. Powered by: API key, Claude subscription or OpenAI subscription. Choose a Provider and a Model for Mia alone. "
+  S("3 · Model: the brain, chosen for this one agent (10 min)",
+    "Open Company → AI Providers. Nine cards say what can power an agent: a Claude subscription, a Claude API key, an OpenAI subscription (your ChatGPT plan), an OpenAI API key, "
+    "DeepSeek, Kimi, GLM, MiniMax and OpenRouter. A key: press its card, paste the key, press Connect, then press a model. A subscription works when Claude Code or Codex is installed and signed in on the laptop; "
+    "your trainer shows that route. Now go back to Mia's editor → AI Model. Powered by: API key, Claude subscription or OpenAI subscription. Choose a Provider and a Model for Mia alone. "
     "The other 15 agents keep theirs: a lead can think with a strong model while the writers use a cheap one. Never paste a key into a chat or a screenshot.",
     expect="Mia's card shows the provider and model you chose, and it may differ from Sasha's.",
-    decide="Which of your agents deserves the most expensive model, and which the cheapest?") | {"img": (IMG + "model.jpg", "Edit Mia → Model. Powered by a subscription or a key, with a provider and a model for this agent alone")},
-  S("4 · Soul: who she is (10 min)",
-    "In the editor, find Soul. Press Import soul.md… and choose mia/soul.md in your kopi-kaki folder. Read it: character, values, voice. Change one line so that she sounds like your company, "
+    decide="Which of your agents deserves the most expensive model, and which the cheapest?") | {"img": ("lahlah-opc/v434/agent-model.jpg", "Edit Mia → AI Model. Powered by a subscription or a key, with a provider and a model for this agent alone")},
+  S("4 · Soul: who she is (9 min)",
+    "On the Profile tab, scroll to Persona. Press Import soul.md… and choose mia/soul.md in your kopi-kaki folder. Read it: character, values, voice. Change one line so that she sounds like your company, "
     "for example how she delivers bad news. Press Save. Export soul.md… writes the same text back to a file you can share with a colleague.",
     where=CHAT + "Mia", prompt="In two sentences: who are you, and how do you tell me something I will not like?",
     expect="Her answer uses the voice you wrote, not a general assistant's."),
-  S("5 · System prompt: what she must do (10 min)",
-    "The box under Instructions is labelled System prompt. The soul says who she is; the system prompt says what she does and what she never does. Open mia/system-prompt.md, copy its text into the box, "
+  S("5 · System prompt: what she must do (9 min)",
+    "The next box on the Profile tab is System prompt, kept as instruction.md. The soul says who she is; the system prompt says what she does and what she never does. Open mia/system-prompt.md, copy its text into the box, "
     "and add one rule of your own under Never. Press Save.",
     where=CHAT + "New chat → Mia", prompt="A supplier offers 10% off if we pay SGD 800 today. What do you do?",
     expect="She does not pay and does not agree: she brings you the offer, because her prompt says to ask before anything above SGD 500.",
     decide="Which rule belongs in the soul, and which in the system prompt?"),
-  S("6 · Tools: her hands (8 min)",
-    "Under Tools, Planner lets her read the planner and add tasks and appointments, and Board lets her read, add and update Kanban cards. Switch both on. "
+  S("6 · Tools: her hands (7 min)",
+    "On the Tools & Skills tab, under Connected tools, Planner lets her read the planner and add tasks and appointments, and Board lets her read, add and update Kanban cards. Switch both on. "
     "The two connectors below, Pre-order app and Social scheduler, are sample systems and stay off. Plugins → Connectors lists what you could connect on Monday: Gmail, Google Calendar, Google Drive, Notion and more. "
     "Anything that sends, changes or deletes waits for your yes.",
     where=CHAT + "New chat → Mia", prompt="Add a task for me: taste the three cold brew samples with Hui Min, tomorrow at 10:00. Then tell me what is on my planner tomorrow.",
     expect="A new task appears under Work → Tasks. Mia used a tool: she did not only talk about it."),
-  S("7 · Skills: her know-how (14 min)",
+  S("7 · Skills: her know-how (13 min)",
     "A tool does something. A skill is a written way of working that is added to the agent's instructions. Open Plugins → Skills. Four Kopi Kaki skills are there. "
-    "Press Add from library, add Presentations and Research, then Done. Open Mia's editor → Skills and switch on kopi-brand-voice, Presentations and Research. Press Save. "
+    "Press Add from library, add Presentations and Research, then Done. Open Mia's editor → Tools & Skills and switch on kopi-brand-voice, Presentations and Research. Press Save. "
     "Look at the third button on the Skills page, Add from skills.sh…: tomorrow's skills come from there, and you use it in Activity 2.",
     where=CHAT + "New chat → Mia", prompt="Which skills do you have, and what does each one make you do differently? One line each.",
-    expect="She lists the three skills you switched on.") | {"img": (IMG + "skills.jpg", "Plugins → Skills. Add from library, Add from skills.sh… and Import a skill folder…")},
+    expect="She lists the three skills you switched on.") | {"img": ("lahlah-opc/v434/skills.jpg", "Plugins → Skills. Add from library, Add from skills.sh… and Import a skill folder…")},
   S("8 · Knowledge base: what you hand her to look things up (10 min)",
-    "In Mia's editor, under Knowledge base, press Add a text file… and choose product-catalogue.csv, then again for campaign-brief.md, both in your kopi-kaki folder. "
+    "In Mia's editor → AI Model, under Knowledge base, press Add a text file… and choose product-catalogue.csv, then again for campaign-brief.md, both in your kopi-kaki folder. "
     "She sees the titles and opens a text when a task needs it. Press Save.",
     where=CHAT + "New chat → Mia", prompt=P_KB, expect="SGD 7.80 for the large one, app pre-orders from 15 January 2027, and she names the two texts.",
     decide="Check both facts in the files yourself. Did she quote them or guess?"),
-  S("9 · Her own memory, and memory.md (10 min)",
-    "Tell Mia how you like things, in the chat. Then open her editor → Its own memory and skills → Instructions. Mia looks back after a correction and saves what you asked for; if your sentence is not there yet, type it into the box and press Add instruction. "
+  S("9 · Her own memory, and memory.md (8 min)",
+    "Tell Mia how you like things, in the chat. Then open her editor → Memory → Agent memory → Instructions. Mia looks back after a correction and saves what you asked for; if your sentence is not there yet, type it into the box and press Add instruction. "
     "Add one more by hand. Press Export memory.md… and open the file: four headings, Instructions, Facts, Preferences and Commitments, one line for each entry. "
     "Import memory.md… reads such a file back, so a memory can move to another agent or another laptop.",
     where=CHAT + "Mia", prompt=P_REMEMBER, expect="The instruction is in her editor, and memory.md lists it under Instructions."),
-  S("10 · Company Memory: one handbook for all 16 agents (8 min)",
+  S("10 · Company Memory: one handbook for all 16 agents (6 min)",
     "Open Company → Company Memory. The Company level is the handbook: every agent follows its instructions in every task. Three are there. Press Add instruction and type: "
     "Every public text ends with the line: Kopi Kaki Co. is a made-up company for a course. Now ask an agent you have never talked to.",
     where=CHAT + "New chat → Ivy, Instagram Writer", prompt=P_SHARED,
     expect="Ivy quotes the handbook, your new line included. You wrote it once and never told Ivy.",
-    decide="Which of your own company's rules belongs in a handbook that every agent reads?") | {"img": (IMG + "memory.jpg", "Company → Company Memory. The handbook holds for every agent, in every task")},
-  S("11 · An agent that learns from its work (6 min)",
-    "Open Company → Settings → Agents. Agents learn from their work: after a longer task, or when you correct an agent, it looks back once, saves what you want to its memory, "
-    "and turns a way of working it will need again into a skill. In Mia's editor the same switch is Learns from its work, and Skills it learned shows what she wrote. "
+    decide="Which of your own company's rules belongs in a handbook that every agent reads?") | {"img": ("lahlah-opc/v434/memory.jpg", "Company → Company Memory. The handbook holds for every agent, in every task")},
+  S("11 · An agent that learns from its work (4 min)",
+    "Open Company → Company Setting → Agents. Agents learn from their work: after a longer task, or when you correct an agent, it looks back once, saves what you want to its memory, "
+    "and turns a way of working it will need again into a skill. On Mia's Memory tab the same switch is Learns from its work, and Skills it learned shows what she wrote. "
     "You switched this off in the morning to save model calls. Switch it on for Mia now. Each look back is one more model call, at most ten a day for an agent.",
-    expect="Learns from its work is on in Mia's editor. Skills it learned is empty today: look again after Activity 3.",
+    expect="Learns from its work is on, on Mia's Memory tab. Skills it learned is empty today: look again after Activity 3.",
     decide="Would you let an agent rewrite its own skills without reading them? The lock on each learned skill is your answer."),
-  S("12 · A channel: Mia on your phone (12 min)",
-    f"Open Plugins → Channels → Telegram → Connect. Choose Mia. On your phone open {BOTFATHER}, send /newbot, give the bot a name such as Mia and a username that ends in bot, "
+  S("12 · A channel: Mia on your phone (6 min)",
+    f"Your trainer connects a bot on the projector. Follow along if you are ahead, or do it after class. Open Plugins → Channels → Telegram → Connect. Choose Mia. On your phone open {BOTFATHER}, send /newbot, give the bot a name such as Mia and a username that ends in bot, "
     "and paste the token it gives you into LahLah OPC. Press Connect. The app shows a code of eight characters: send it to your new bot in Telegram. From then on the bot answers only you. "
     "WhatsApp, Discord, Slack, Matrix, Mattermost and Signal are on the same page. A channel works while LahLah OPC is open and the laptop is awake.",
     where="Telegram → your Mia bot", prompt=P_TELEGRAM, expect="Mia answers in Telegram with the same memory and tools as in the app.") | {
       "img": (IMG + "telegram.jpg", "Plugins → Channels → Telegram → Connect. Each agent gets a bot of its own")},
-  S("13 · Chat with your folder attached (10 min)",
+  S("13 · Chat with your folder attached (6 min)",
     ATTACH + " You use this in every activity from now on.",
     where=CHAT + "New chat → Mia, with the kopi-kaki folder attached", prompt=P_HELLO,
     expect="She lists the files in the folder and quotes the brand guide. Without the folder she would ask you to attach it.") | {
       "img": (IMG + "attach.jpg", "The + in the message box attaches files or a folder. The chip above the box shows what the agent can open")},
  ],
- verify=["Mia's card shows your avatar and the model you chose", "Soul and System prompt hold your text; one skill from the library is switched on",
+ verify=["Mia's card shows your avatar and the model you chose", "Persona and System prompt hold your text; one skill from the library is switched on",
          "The knowledge base lists two texts, and memory.md holds your instruction", "The company handbook has four instructions and Ivy quoted the new one",
-         "Mia answered once in Telegram, and once with the kopi-kaki folder attached"],
- trouble=[("The editor has no Export memory.md… button", "The app is older than 4.26.0. Open Company → Settings → About, press Check for updates if the button is there, restart, and open the editor again. Or install the newest version from the course page."),
-          ("Mia answers with an error 401 or 429", "401: the key is wrong, paste it again under Settings → AI models. 429: the free limit is reached. " + MODEL_NOTE + "."),
+         "Mia answered once with the kopi-kaki folder attached, and you saw her answer in Telegram (the trainer's bot or your own)"],
+ trouble=[("The editor has no Export memory.md… button", "The app is older than 4.34.0. Open Company → Company Setting → About, press Check for updates if the button is there, restart, and open the editor again. Or install the newest version from the course page."),
+          ("Mia answers with an error 401 or 429", "401: the key is wrong, paste it again under Company → AI Providers. 429: the free limit is reached. " + MODEL_NOTE + "."),
           ("Claude subscription says Not installed", "A subscription needs Claude Code or Codex on the laptop. Use an API key in class."),
           ("The bot does not answer in Telegram", "Send the eight-character code again within 15 minutes, and keep LahLah OPC open. A second person who writes to the bot gets no answer: it is yours alone."),
           ("Mia says she cannot open files", "No folder is attached to this chat. Press + → Folder… again. New chat takes attachments off."),
@@ -216,7 +216,7 @@ def a2():
                "PP Task 2, screenshot A: your website open in the browser"],
  agents="Mia, alone, with one new skill", human="Read the skill before it is added, check every price and date, ask for one revision",
  data=["agents", "brand", "brief", "compliance", "catalogue"],
- prereq=["Mia set up in the Topic 2 setup, and LahLah OPC 4.27.0 or newer", MODEL_NOTE,
+ prereq=["Mia set up in the Topic 2 setup, and LahLah OPC 4.34.0 or newer", MODEL_NOTE,
          "Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there"],
  concepts=["A skill from skills.sh is a SKILL.md text in a public GitHub repository. LahLah OPC keeps that text and the reference files beside it, and the agent opens them when it needs them. Nothing in the repository is run",
            "The agent asks before it adds a skill: you read where it comes from, then press Add skill",
@@ -305,7 +305,7 @@ def a3():
     where=CHAT + "Mia, same chat", prompt=P_DECK_FIX, expect="The deck opens again with the three changes, and the last slide asks for SGD 50,000."),
   S("6 · Capture PP Task 2, screenshot B (4 min)",
     "Take ONE readable screenshot of your deck open in PowerPoint or your slide app, with the slide list in view. Save it as outputs/deck/pp-task2-deck.png. "
-    "Then open Mia's editor → Its own memory and skills: after a task this long she may have looked back and written something down.",
+    "Then open Mia's editor → Memory: after a task this long she may have looked back and written something down.",
     expect="One screenshot of your own deck, saved. Together with screenshot A it is your PP Task 2 evidence."),
  ],
  verify=["outputs/deck/kopi-kaki-pitch.pptx opens and a headline can be edited", "Three numbers checked against their files",
@@ -334,7 +334,7 @@ def a4():
                "PP Task 3, screenshot A: your social media post, picture and caption"],
  agents="Sasha (lead), Rafi (research), Lin, Farah and Ivy (writers), Pixel (pictures)", human="Form the team, post the brief, decide on every post. Nothing is posted",
  data=["agents", "brand", "brief", "compliance", "catalogue", "competitors", "reviews", "comments"],
- prereq=["LahLah OPC 4.27.0 or newer with Kopi Kaki Co. open, and the kopi-kaki folder on your Desktop", MODEL_NOTE,
+ prereq=["LahLah OPC 4.34.0 or newer with Kopi Kaki Co. open, and the kopi-kaki folder on your Desktop", MODEL_NOTE,
          "Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there"],
  concepts=["A group chat is a team you make from the chat: your message goes to the lead, who hands parts to the others",
            "Every agent that worked answers in a bubble of its own, so you see who said what",
@@ -345,7 +345,7 @@ def a4():
  steps=[
   S("1 · Meet the six, and make two of them different (8 min)",
     "Open Workforce → Teams → Social media marketing: Sasha leads Rafi, Lin, Farah, Ivy and Pixel. Now open Workforce → Agent and edit two of them the way you set up Mia yesterday. "
-    "Ivy: press Import soul.md… and choose souls/ivy.soul.md. Pixel: import souls/pixel.soul.md, and under Skills switch on kopi-brand-voice. "
+    "Ivy: press Import soul.md… and choose souls/ivy.soul.md. Pixel: import souls/pixel.soul.md, and under Tools & Skills switch on kopi-brand-voice. "
     "If you have a stronger model, give it to Sasha, the lead, and leave the writers on a cheaper one.",
     expect="Ivy and Pixel each have a soul of their own, and their cards may show different models.",
     decide="Which agent on this team needs the best model: the lead, the researcher or a writer?"),
@@ -402,7 +402,7 @@ def a5():
                "PP Task 3, screenshot B: your video playing in a media player"],
  agents="Paco (lead and producer), Vik (research), Sam (script), Vera (voice-over), Remy (review)", human="Approve the script, watch the video, approve the exact file",
  data=["agents", "brand", "brief", "compliance", "catalogue", "reviews", "video_qa"],
- prereq=["Activity 4 done, with the kopi-kaki folder on your Desktop, and LahLah OPC 4.27.0 or newer", MODEL_NOTE,
+ prereq=["Activity 4 done, with the kopi-kaki folder on your Desktop, and LahLah OPC 4.34.0 or newer", MODEL_NOTE,
          "A media player: QuickTime on a Mac, Media Player or Films & TV on Windows. Earphones, or the laptop's speaker turned low",
          "Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there"],
  concepts=["Grounding: the researcher may only use a fact it can point to in a source file. That is the idea behind retrieval augmented generation (RAG)",
@@ -467,46 +467,46 @@ def a6():
     return lab(
  num=6, code="06", label="Lab 6", day=2, topic=3, slug="lab06-scheduled-content-jobs", icon="clock", lo="LO3",
  title="Activity 6 — Scheduled Jobs Draft Next Week's Posts While You Sleep",
- short="Scheduled jobs", minutes=25, paradigm="Scheduled jobs that start the team's work",
+ short="Scheduled Jobs", minutes=25, paradigm="Scheduled Jobs that start the team's work",
  hook="Your team works when you tell it to. A scheduled job makes it start on Monday at 9:00 without you, and the drafts wait in CEO Update for your yes.",
  scenario=STORY + " After the launch the posts must keep coming every week. You will be behind the counter, so the team has to start by itself and report to you.",
  objective="Automate recurring content work with scheduled jobs, keep a human approval gate on every output, and test, read and pause the jobs (LO3).",
  deliverables=["A scheduled job for Sasha, every Monday at 9:00, that drafts three posts and reports to CEO Update",
-               "One test run, read step by step under Agentic workflows → Execution",
+               "One test run, read step by step under Agentic Workflows → Execution",
                "Both of the sample's weekly jobs understood: what runs, when, and what it tells you"],
  agents="Sasha and her writers, started by a schedule", human="Write the job, read the first run, approve the drafts, pause the job",
  data=["agents", "brand", "brief", "compliance", "catalogue"],
- prereq=["Activity 4 done", "Company → Settings → Agents → Run agents on this Mac (or PC) is on. Jobs run while LahLah OPC is open or in the menu bar",
+ prereq=["Activity 4 done", "Company → Company Setting → Agents → Run agents on this Mac (or PC) is on. Jobs run while LahLah OPC is open or in the menu bar",
          "A scheduled job cannot open your folder: it reads the company pages and reports in words. Pictures and videos are made in a chat"],
  concepts=["A scheduled job is an agentic workflow: its steps are a flowchart, and every run is kept under Execution",
            "What it tells me decides how loud a job is: everything, only what you must act on, or only problems",
            "Automation you cannot read is automation you cannot trust: open the run, then decide"],
  flow=[("clock", "Schedule", "Monday 9:00, Sasha.", "human"), ("bolt", "Run", "Start it once now.", "agent"), ("eye", "Read", "Every step under Execution.", "human"),
        ("megaphone", "Report", "Drafts wait in CEO Update.", "agent"), ("pause", "Control", "Pause or change the job.", "human")],
- check="Scheduled jobs lists your Monday job, its test run shows its steps under Execution, and CEO Update holds the drafts waiting for your yes.",
+ check="Scheduled Jobs lists your Monday job, its test run shows its steps under Execution, and CEO Update holds the drafts waiting for your yes.",
  steps=[
   S("1 · Read a scheduled job like a recipe (4 min)",
-    "Open Schedules → Scheduled jobs. The sample has three: Morning brief (Mia), Weekly social posts (Sasha) and Weekly launch video (Paco). Open one: an agent, what it should do, when, and what it tells you. "
-    "Then open Workflows → Agentic workflows: the same jobs as flows, each with its last runs.",
+    "Open Routines → Scheduled Jobs. The sample has three: Morning brief (Mia), Weekly social posts (Sasha) and Weekly launch video (Paco). Open one: an agent, what it should do, when, and what it tells you. "
+    "Then open Workflows → Agentic Workflows: the same jobs as flows, each with its last runs.",
     expect="You can say who runs each of the three jobs, and when."),
   S("2 · Monday 9:00: next week's posts (7 min)",
     "Press New scheduled job. Agent: Sasha. Paste the text below under What the agent should do. Every…: Weekly, Monday, at 09:00. What it tells me: Only what I must act on. "
     "Project: Gula Melaka Cold Brew launch. Press Save.",
-    where="LahLah OPC → Schedules → Scheduled jobs → New scheduled job → What the agent should do", prompt=P_JOB,
-    expect="The job is in the list, with Sasha's name and its next run.") | {"img": (IMG + "job.jpg", "The New scheduled job form as it opens. Change Agent to Sasha, choose Weekly, then set the day and time")},
+    where="LahLah OPC → Routines → Scheduled Jobs → New scheduled job → What the agent should do", prompt=P_JOB,
+    expect="The job is in the list, with Sasha's name and its next run.") | {"img": ("lahlah-opc/v434/new-job.jpg", "The New scheduled job form as it opens. Change Agent to Sasha, choose Weekly, then set the day and time")},
   S("3 · Do not wait until Monday (6 min)",
-    "On the Scheduled jobs page, press Run now (the small triangle) on your job's card. Then open Workflows → Agentic workflows and open the job: its steps are drawn as a flowchart, and they fill in as it runs.",
+    "On the Scheduled Jobs page, press Run now (the small triangle) on your job's card. Then open Workflows → Agentic Workflows and open the job: its steps are drawn as a flowchart, and they fill in as it runs.",
     expect="A run appears under Execution, with a time for every step.", decide="Which step took longest, and is that the step you expected?"),
   S("4 · Read what it reports (4 min)",
     "Open CEO → CEO Update. Sasha's report is there: three drafts and the one decision she needs. Nothing was posted. Open a draft and decide as you did in Activity 4.",
     expect="CEO Update shows the drafts, and you approved, edited or rejected each one."),
   S("5 · Stay in control (4 min)",
-    "Back in Scheduled jobs, switch your job off, then on again. Off stops it without deleting it. Decide which of the four jobs should run after class, and switch the others off so that they do not spend model calls while nobody reads the results.",
+    "Back in Scheduled Jobs, switch your job off, then on again. Off stops it without deleting it. Decide which of the four jobs should run after class, and switch the others off so that they do not spend model calls while nobody reads the results.",
     expect="Only the jobs you chose are on.", decide="What must a job tell you, so that you still trust it in three months?"),
  ],
- verify=["Scheduled jobs lists your job: Sasha, weekly, Monday 09:00", "One run is under Agentic workflows → Execution",
+ verify=["Scheduled Jobs lists your job: Sasha, weekly, Monday 09:00", "One run is under Agentic Workflows → Execution",
          "CEO Update shows the drafts", "You switched off every job you do not want running"],
- trouble=[("The job did not run", "Run agents on this computer is off, or the job is switched off. Check Company → Settings → Agents."),
+ trouble=[("The job did not run", "Run agents on this computer is off, or the job is switched off. Check Company → Company Setting → Agents."),
           ("The run failed", "Open it under Execution and read the step that failed. Most often the model's limit was reached."),
           ("Nothing in CEO Update", "What it tells me was set to Nothing: Execution only. Change it and run the job again."),
           ("The job tried to save a file", "A scheduled job has no folder. Ask for the drafts in its report, and make pictures in a chat.")],
