@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Learner Guide v4.0: Topics 2 and 3 on LahLah OPC (owner request, 31 Dec 2026).
-Every label was read off the app (4.25.0 tour, 4.26.0 spec sections 58-60)."""
+"""Learner Guide v5.0: Topics 2 and 3 on LahLah OPC with an OpenAI subscription; social team = Hub & Spoke, video team = Kanban
+(owner request, 2 Jan 2027). Every label was read off the running app, 4.34.0."""
 import os
 MISSING = []
 
@@ -15,6 +15,11 @@ def _new(ns, name, cap, w=5.4):
     if os.path.exists(path): ns["img"](path, cap, w)
     else: MISSING.append(name)
 
+def _v50(ns, name, cap, w=5.4, folder=("lahlah-opc", "v50")):
+    path = os.path.join(ns["SHOTS"], *folder, name)
+    if os.path.exists(path): ns["img"](path, cap, w)
+    else: MISSING.append(name)
+
 def topic2(ns):
     h2, h3, p, bullets, table, src, code, lab_section, LAB = (ns[k] for k in ("h2", "h3", "p", "bullets", "table", "src", "code", "lab_section", "LAB"))
     oimg = lambda n, c, w=5.4: _oimg(ns, n, c, w)
@@ -23,7 +28,7 @@ def topic2(ns):
       "Open Workforce → Agent and press the pencil on Mia's card: the editor Edit Mia has six tabs, Profile, AI Model, Memory, Tools & Skills, Channels and Routines.")
     table(["Part", "What it gives Mia", "Where you set it"], [
         ("Name, role, avatar", "Who the team sees and who reports to whom", "Edit Mia → Profile"),
-        ("Model", "The brain: an API key or a subscription, chosen for this one agent", "Edit Mia → AI Model; keys in Company → AI Providers"),
+        ("Model", "The brain: your OpenAI subscription, or an API key. The whole company can share one model, and one agent can differ", "Edit Mia → AI Model; keys in Company → AI Providers"),
         ("Soul", "Character, values and voice, kept as soul.md", "Edit Mia → Profile → Persona → Import soul.md… / Export soul.md…"),
         ("System prompt", "What she does on every task and what she never does", "Edit Mia → Profile → System prompt"),
         ("Tools", "Her hands: the planner, the Kanban board, connectors, and files in a chat with a folder", "Edit Mia → Tools & Skills"),
@@ -34,18 +39,23 @@ def topic2(ns):
         ("Channel", "Where you reach her away from the laptop: Telegram, WhatsApp and five more", "Plugins → Channels"),
         ("Learning", "After a longer task she saves a lesson, or a skill she will need again", "Company → Company Setting → Agents → Agents learn from their work")])
     _new(ns, "agent-profile.jpg", "Edit Mia: six tabs, Profile, AI Model, Memory, Tools & Skills, Channels and Routines", 3.6)
-    h2("2.3 Model: an API key or a subscription")
-    p("The model is the brain. LahLah OPC does not sell one: you bring it. Company → AI Providers shows nine cards.")
-    table(["Card", "What you need", "In this class"], [
-        ("OpenRouter API key", "A key from openrouter.ai; one key reaches many models, free ones included", "The learner route. Free models allow 50 requests a day without credit, so use a small paid model for the file-heavy activities"),
-        ("Claude API key · OpenAI API key", "A key from the maker's console, billed per use", "Works for learners who already hold one"),
-        ("DeepSeek · Kimi · GLM · MiniMax", "A key from each maker", "Optional"),
-        ("Claude subscription", "A paid Claude plan, signed in through Claude Code on the same computer", "Trainer demo: Claude Code is a developer tool, and learners install nothing but LahLah OPC"),
-        ("OpenAI subscription", "A ChatGPT plan, signed in through Codex on the same computer", "Trainer demo, for the same reason")])
-    p("Press a model on a card to use it. Use for all 16 AI agents… asks Use this for all AI agents? and Change 16 agents moves the whole company in one step. "
-      "One agent can differ: Edit Mia → AI Model → Powered by, Provider, Model and Effort. A careful model for the researcher and a fast one for first drafts is Security Principle 5, right-sized models, in practice. "
-      "A key is a password: paste it only into its card in AI Providers, never into a chat, a prompt or a screenshot.")
-    _new(ns, "providers.jpg", "Company → AI Providers: nine ways to power an agent")
+    h2("2.3 Model: your ChatGPT plan runs all 16 agents")
+    p("The model is the brain, and LahLah OPC does not sell one: you bring it. In Topics 2 and 3 you bring your OpenAI subscription, the paid ChatGPT plan you may already have. There is no key to create and no bill per request: the work counts towards your plan's usage limits.")
+    _v50(ns, "signin.png", "Your ChatGPT plan, OpenAI's program Codex on your computer, and the 16 agents it powers", 5.8, ("future",))
+    p("**What sits in between.** OpenAI's own program, Codex, keeps the sign-in on your computer and runs the model. LahLah OPC hands it the agent's instructions and gets the answer back. The app never reads, stores or shows your sign-in.")
+    bullets(["Your trainer puts Codex on the laptop before the setup lab. You only click.",
+             "Open Company → AI Providers → OpenAI subscription and press Sign in with ChatGPT. A card that says Not installed means the laptop still needs Codex: ask your trainer, or use an API key.",
+             "A box shows a code. Press Copy code, then Open the sign-in page, sign in to ChatGPT, paste the code and agree. The card then says Signed in with ChatGPT.",
+             "Press a model: GPT-6.2 Sol in class. Then Use for all 16 AI agents… and Change 16 agents."])
+    _v50(ns, "openai-sub.jpg", "Company → AI Providers: OpenAI subscription, signed in with ChatGPT, with four models to choose from")
+    table(["Route", "What you need", "When to take it"], [
+        ("OpenAI subscription", "A paid ChatGPT plan such as Plus, Pro, Business or Edu, and Codex on the same computer", "Topics 2 and 3, and every example in this guide"),
+        ("API key: OpenAI, Claude, OpenRouter, DeepSeek, Kimi, GLM or MiniMax", "A key from the maker, usually billed per use", "Plan B: no paid plan, a locked company laptop, or the plan's limit is reached. Free OpenRouter models allow 50 requests a day, which one activity can use up"),
+        ("Claude subscription", "A paid Claude plan, through Claude Code on the same computer", "If Claude is the plan you already pay for")])
+    p("Know the limits. A plan allows a certain amount of work in a window of time, and the amount depends on the plan and the model; when it is used up, the agent stops and says so. One run ends after 30 minutes. On a phone the agents need an API key, because Codex runs on a computer. "
+      "A key and a sign-in code are passwords: paste a key only into its card, a code only into OpenAI's page, and neither into a chat or a screenshot.")
+    p("One agent can differ: Edit Mia → AI Model → Powered by, Provider, Model and Effort. A careful model for the researcher and a fast one for first drafts is Security Principle 5, right-sized models, in practice.")
+    src("Codex, OpenAI's program, and the plans that include it: https://github.com/openai/codex")
     h2("2.4 Soul and system prompt")
     p("Two texts steer an agent, and they answer different questions. The soul says who she is: how she speaks, what she values, how she delivers bad news. The system prompt says what she does on every task and what she never does. "
       "Keep them apart and you can change her voice without touching her rules.")
@@ -100,49 +110,61 @@ def acts2(ns):
     oimg = lambda n, c, w=5.4: _oimg(ns, n, c, w)
     lab_section(LAB["S2"])
     h2("2.9 Activity 2 — one agent builds the Kopi Kaki website")
+    _v50(ns, "solo.png", "One agent, one skill at a time: Mia makes the website, then the pitch deck", 5.8, ("future",))
     p("Mia, a single agent, adds one UX skill from skills.sh and builds a one-page site: hero, story, menu, where to find the bar and a pre-order button, in Kopi Kaki's colours. She saves it as outputs/website/index.html and opens it in your browser. "
       "Check every price and date against the company files. Your screenshot of the site is the first of the TWO that PP Task 2 asks for.")
-    oimg("site-chat.jpg", "Activity 2: the brief, Mia's answer and the index.html chip; the site opens in the browser")
+    _v50(ns, "site-chat.jpg", "Activity 2: the brief, Mia's answer and the index.html chip; the site opens in the browser")
     lab_section(LAB["02"])
     h2("2.10 Activity 3 — one agent builds the pitch deck")
-    p("Problem, product, proof, plan, ask. The kopi-pitch-deck skill gives Mia this order, the brand rules and the checks; the slides tool writes an editable .pptx with speaker notes. The tool draws text and pictures and no charts, so a number that matters goes on a slide as a large figure with its source. "
+    p("Problem, product, proof, plan, ask. The kopi-pitch-deck skill gives Mia this order, the brand rules and the checks; the slides tool writes an editable .pptx with speaker notes. The slides tool has no chart button, so Mia draws the charts, the timeline and the large numbers first with the picture tool and places one on each slide. Each picture is a PNG: to change a chart, ask her for a new one. "
       "Check content errors (a wrong or unsourced number) apart from layout errors (text cut off or overlapping). Your screenshot of the deck is the second of the TWO that PP Task 2 asks for.")
-    oimg("deck-chat.jpg", "Activity 3: the deck brief, the kopi-kaki-pitch.pptx chip, and the deck open in PowerPoint")
+    _v50(ns, "deck-chat.jpg", "Activity 3: the deck brief, the kopi-kaki-pitch.pptx chip, and the deck open in PowerPoint")
     lab_section(LAB["03"])
 
 def groups(ns):
     h2, p, bullets, table = ns["h2"], ns["p"], ns["bullets"], ns["table"]
     oimg = lambda n, c, w=5.4: _oimg(ns, n, c, w)
-    h2("3.5 Group chats: several agents in one conversation")
-    bullets(["A team chat puts one lead and its teammates in the same conversation. Workforce → Teams → Chat opens a team you already have; in AI assistant, the menu that says who answers ends with New group chat….",
-             "New group chat asks for a Name, the Agents (tick at least two) and a Lead, then Start chat. The group is saved as a Hub & Spoke team on the Teams page, so you can open it again tomorrow.",
-             "The lead reads your message, hands each part to a teammate and writes the final answer. Each teammate answers in a bubble of its own, with its avatar and name, and a line under the chat says who is working.",
+    h2("3.5 Hub & Spoke: one lead, five agents, three posts")
+    _v50(ns, "hub.png", "The social team. Sasha is the hub: she hands out the parts and collects the results", 5.8, ("future",))
+    p("In a Hub & Spoke team you write to one agent, the lead. Sasha reads your brief, hands the parts to Rafi, Lin, Farah, Ivy and Pixel, and writes one answer. The writers never talk to each other, so three posts for three networks can be written at the same time and still read as one campaign.")
+    bullets(["Make the team in AI assistant: the menu that says who answers ends with New group chat…. Give it a Name, tick the Agents (two or more), choose the Lead and press Start chat. LahLah OPC saves it as a Hub & Spoke team under Workforce → Teams, so you can open it again tomorrow.",
+             "Watch it work: Work → Tasks → Live team. The lead stands in the centre. A dashed orange line means the agent is working, a green line means its answer is back, and the bubble beside the agent says what it is doing.",
              "Each agent keeps its own soul, system prompt, model, skills and memory. The Company Memory is the one thing they all share, which is why a rule added there reaches all six at once.",
-             "Activity 4 team: Sasha (lead), Rafi (research), Lin (LinkedIn), Farah (Facebook), Ivy (Instagram) and Pixel (pictures). You approve every post; nothing is posted."])
-    table(["Structure", "Who talks to whom", "Use it for"], [
-        ("One agent", "You and Mia", "One job, one voice: the website, the deck"),
-        ("Group chat (Hub & Spoke)", "You brief the lead; the lead hands out parts and answers once", "Parallel work that must read as one campaign: three posts and their pictures"),
-        ("Kanban board", "Cards move from To do to Done; people and agents both hold cards", "Known stages and a person's approval: the video")])
+             "Stay in the same chat. If you choose the team again in the menu, a new chat opens without your folder.",
+             "You approve every post; nothing is posted."])
+    _v50(ns, "hub-done.jpg", "Work → Tasks → Live team: every spoke has answered Sasha")
     oimg("group-new.jpg", "New group chat: Name, Agents, Lead and Start chat", 4.2)
-    oimg("group-chat.jpg", "Kopi Social Team at work: one bubble for each agent, then Sasha's answer and the file chips")
+    table(["Shape", "How work travels", "Use it for"], [
+        ("One agent", "You brief Mia and she does all of it", "One job, one voice: the website, the deck"),
+        ("Hub & Spoke", "You brief the lead; the lead hands out parts and answers once", "Parallel work that must read as one campaign: three posts and their pictures"),
+        ("Kanban", "A card moves through stages and waits for your yes in Review", "Known stages in a fixed order, with a person's approval: the video")])
 
 def video(ns):
     h2, p, bullets, table = ns["h2"], ns["p"], ns["bullets"], ns["table"]
     oimg = lambda n, c, w=5.4: _oimg(ns, n, c, w)
-    h2("3.6 The video team, its tool and its board")
-    table(["Who", "Does what", "Hands over"], [
-        ("Vik, researcher", "Finds every claim in the company files", "research.md: claim | source file | exact quote"),
-        ("Sam, scriptwriter", "Writes four scenes from Vik's claims only", "script.md, which you approve"),
-        ("Paco, lead and producer", "Turns the approved script into scenes and renders them", "launch.mp4"),
-        ("Vera, voice-over", "Writes one line for each scene, ten words or fewer, to be said aloud", "The voice-over lines in script.md"),
-        ("Remy, reviewer", "Did not make the video, so checks it: V1 to V9", "review.md"),
-        ("You", "Approve the script, then the exact file you watched", "approvals.md")])
-    bullets(["The video tool draws each scene as a page on your laptop and joins the pages with a slow zoom and a fade. No video service is called and nothing leaves the laptop.",
+    h2("3.6 Kanban: a video moves across the board, one approval at a time")
+    _v50(ns, "kanban.png", "The video team. Each card waits in Review until a person moves it to Done", 5.8, ("future",))
+    p("Work → Tasks → Kanban shows the board. Assign to says which team, Goes to says Let Paco assign it, and Add card puts your text on the board; its first line becomes the title. Paco sorts the card, the right agent works on it, and it stops in Review. Only a person moves a card from Review to Done.")
+    table(["Column", "What it means", "Who moves the card on"], [
+        ("Triage", "New, and not yet given to anyone", "Paco, the lead"),
+        ("To do", "It has an owner and waits for its turn", "The app starts it, two cards at a time at most"),
+        ("Running", "An agent is working on it now", "The agent"),
+        ("Blocked", "Something is missing, and the card says what", "You, or the agent once it has what it needs"),
+        ("Review", "The work is finished and waits for your judgement", "You"),
+        ("Done", "You approved it", "Nobody: it is the record")])
+    table(["Card", "Who works on it", "What you check before Done"], [
+        ("1 · Claims table", "Vik, researcher", "Two claims, word for word, in Company Ontology"),
+        ("2 · Script", "Sam, scriptwriter", "Every word, the price, the date, no health or halal claim"),
+        ("3 · Voice-over", "Vera, voice-over", "Read aloud, each line fits into five seconds"),
+        ("4 · Review", "Remy, who made none of it", "Do you agree with READY or SEND BACK?"),
+        ("Then: the render", "Paco, in the team's chat with your folder attached", "The exact video, watched to the end")])
+    bullets(["Put the result in a comment on this card. Another agent sees a card's title, its status and its last comment, so the hand-over must stand on the card. That one line in every card keeps the line moving.",
+             "A card holds words; a file needs a folder. Agents read and write files only in a chat with a folder attached, so Paco renders in the team's chat after the four cards are done.",
+             "The video tool draws each scene as a page on your laptop and joins the pages with a slow zoom and a fade. No video service is called.",
              "What it makes: an MP4 (H.264, 30 frames a second), 1080 by 1920 by default, 1 to 20 scenes of 1 to 15 seconds, 90 seconds at most. Each scene can carry a voice-over line, said by your computer's own voice, and the music is calm, upbeat or none. A line must fit its scene, at about 2.3 words a second: ten words or fewer for a five-second scene.",
-             "A scene is a page of text, shapes and pictures from your folder. Pictures from the web are refused, so every image in the video is one you own.",
-             "Run the work in the team's chat, with the folder attached: that is where agents can read and write files. Work → Tasks → Board holds the plan and the record: one card for each stage, moved to Done by you.",
-             "Group chat or board? A chat talks its way to a result; a board makes the order and the approvals visible. Use the board when the steps are known and the stakes are high."])
-    oimg("video-chat.jpg", "Team: Video production. Vik, Sam, Paco and Remy each answer in a bubble; launch.mp4 is a chip you can open")
+             "A scene is a page of text, shapes and pictures from your folder. Pictures from the web are refused, so every image in the video is one you own."])
+    _v50(ns, "board-live.jpg", "The Board with the video team's cards")
+    _v50(ns, "video-chat.jpg", "The render in the team's chat: launch.mp4 is a chip you can open")
 
 def jobs(ns):
     h2, p = ns["h2"], ns["p"]
@@ -153,7 +175,7 @@ def jobs(ns):
       "Every run is recorded step by step under Workflows → Agentic Workflows → Execution.")
     p("Automate the start of the work, never the approval: the drafts wait for your APPROVE, EDIT or REJECT. A scheduled run has no folder attached, so it reports text and saves no files. LahLah OPC must be running when the job is due. "
       "Switch off any job nobody will read: an unread report still costs model calls.")
-    _new(ns, "new-job.jpg", "The New scheduled job form as it opens: Agent, What the agent should do, Every…, at, What it tells me and Project", 4.6)
+    _v50(ns, "job-form.jpg", "New scheduled job, filled in for Monday posts. Weekly opens with Monday to Friday pressed: leave only Mon", 4.6)
 
 SECURITY = ("In LahLah OPC: an agent reads and writes only inside the folder you attach, and asks before it replaces a file; a new skill needs your Add skill; the Telegram pairing code admits one account; "
             "Agents learn from their work and A person approves finished cards are switches in Company → Company Setting → Agents; every scheduled run is under Execution; and each agent can run on a smaller model.")

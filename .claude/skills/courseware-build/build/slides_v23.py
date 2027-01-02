@@ -267,16 +267,16 @@ def topic1(D,C,mark,acts=None):
  ('LLM','2017 onward','Transformers learn language at scale: GPT-3 in 2020, ChatGPT in November 2022.')],sub='Four generations, one trend: people specify less, and the machine works out more.',foot='Give an LLM tools and a goal and it starts to act: that is an agent. The older methods still run beside it.');tag(D,'MODEL','MYCIN, Stanford 1970s; AlexNet 2012; Attention Is All You Need 2017; GPT-3 2020; ChatGPT, 30 Nov 2022')
  timeline(D,'Topic 1 · Brief history','2023 → 2026: Four Engineering Lenses',[
  ('Prompt Engineering','2023','Specify goal, audience and output.'),('Context Engineering','2024','Provide relevant facts and instructions.'),('Harness Engineering','2025','Connect tools, state and checks.'),('AI Agents','2026','Delegate outcomes and inspect results.')],foot='Course framing: overlapping priorities, not invention dates or exclusive eras.');tag(D,'MODEL','Trainer-requested teaching sequence; agent and context engineering literature')
- timeline(D,'Topic 1 · Deployment evolution','OpenClaw → Hermes → Hosted Personal Agents',[
- ('OpenClaw','Configurable harness','Local/server tools and channels.'),('Hermes Agent','Desktop + skills','Local workflow, memory and reusable procedures.'),('Hosted agents','Managed cloud','Muse, Dots, Duet, Gemini Spark, Grok Bot and Cue.'),('Your choice','Work + control','Access, oversight, cost and data boundaries.')],foot='A teaching progression in deployment choices, not corporate lineage or a claim one product replaced another.');tag(D,'ARCH','Official OpenClaw, Hermes, Meta, Google, Anthropic, SpaceXSI and OpenAI docs')
+ timeline(D,'Topic 1 · Deployment evolution','OpenClaw → LahLah OPC → Hosted Personal Agents',[
+ ('OpenClaw','Configurable harness','Local/server tools and channels.'),('LahLah OPC','A company on your desktop','People and agents on one org chart, with skills, memory and a board.'),('Hosted agents','Managed cloud','Muse, Dots, Duet, Gemini Spark, Grok Bot and Cue.'),('Your choice','Work + control','Access, oversight, cost and data boundaries.')],foot='A teaching progression in deployment choices, not corporate lineage or a claim one product replaced another.');tag(D,'ARCH','Official OpenClaw, Meta, Google, Anthropic, SpaceXSI and OpenAI docs; LahLah OPC 4.34.0')
  agentsea(D)
  compare(D,'Topic 1 · Agents and agentic AI','Agentic AI Is the System. An Agent Does the Work.',
  ('Agentic AI','network',['Goal-directed planning, action and feedback.','May contain one agent or a coordinated team.','The harness controls access, state and execution.']),
- ('Always-on agent · course focus','clock',['A persistent, 24/7-capable agentic system.','Can act between messages while runtime is available.','Examples: OpenClaw, Hermes, Muse and Dots.']),tipt='Always-on describes the deployment we study; it is not a universal definition of every AI agent or an uptime promise.');tag(D,'ARCH','Anthropic building effective agents; vendor agent documentation')
+ ('Always-on agent · course focus','clock',['A persistent, 24/7-capable agentic system.','Can act between messages while runtime is available.','Examples: OpenClaw, LahLah OPC, Muse and Dots.']),tipt='Always-on describes the deployment we study; it is not a universal definition of every AI agent or an uptime promise.');tag(D,'ARCH','Anthropic building effective agents; vendor agent documentation')
  # Under the hood (before Lab 1): analogy -> the loop. The agent components and tools vs skills moved to Topic 2 (v3.6, trainer order).
  analogy(D)
  loop(D,'Topic 1 · Under the hood','The Agentic Loop: Observe, Act, Verify',[
- ('target','Goal','Bounded outcome'),('search','Observe','Read permitted evidence'),('brain','Select','Choose next action'),('tool','Act','Execute tool'),('eyecheck','Verify','Inspect real result'),('hand','Decide','Repeat, ask or stop')],foot='Tool errors are observations. Never replace an unavailable result with an invented success.');tag(D,'ARCH','ReAct; Hermes documentation')
+ ('target','Goal','Bounded outcome'),('search','Observe','Read permitted evidence'),('brain','Select','Choose next action'),('tool','Act','Execute tool'),('eyecheck','Verify','Inspect real result'),('hand','Decide','Repeat, ask or stop')],foot='Tool errors are observations. Never replace an unavailable result with an invented success.');tag(D,'ARCH','ReAct, arXiv:2210.03629')
  # Where people stay in charge.
  compare(D,'Topic 1 · Human–AI work','AI Agents Do the Work. Humans Decide.',
  ('AI agent','robot',['Reads the permitted source records.','Uses tools to calculate, draft and produce.','Checks the result and reports exceptions.']),
@@ -307,10 +307,10 @@ def topic1(D,C,mark,acts=None):
  mark('sc3')
  scenario(D,3,'One Human, Multiple AI Agents','One founder, a whole AI staff',
   'You are the only human on the payroll. Specialist agents do the jobs a startup would hire for, in parallel, while you approve the hand-offs. In a moment you open a company like this yourself.',
-  [('users','A launch team in one group chat','Six LahLah OPC agents research and write the LinkedIn, Facebook and Instagram posts: Kopi Kaki in Activity 4.'),
-   ('kanban','A video studio in one team chat','Five LahLah OPC agents take your Day 2 video from research to script, render and review.'),
-   ('film','A YouTube channel with no staff','Six Hermes profiles run a channel from research to upload, shown on the right.')],
-  'pattern3.jpg','p3-hermes-profiles.png','Real example · Hermes profiles',use='One-person company',
+  [('users','A launch team with one lead','Six LahLah OPC agents research, write and draw the LinkedIn, Facebook and Instagram posts: Hub & Spoke, in Activity 4.'),
+   ('kanban','A video studio on a board','Five LahLah OPC agents move your Day 2 video from claims to script, voice, review and render: Kanban, in Activity 5.'),
+   ('org','A tea stall with one human','The made-up Teh Time has one human and six agents; one branch of its chart is on the right. Next, you open your own.')],
+  'pattern3.jpg','../lahlah-opc/v50/own-chart-crop.jpg','LahLah OPC · Teh Time, a made-up company',use='One-person company',
   tipt='One-person does not mean no oversight: you are the Board, and every spend and every post waits for your yes.')
  acts['SC3']();mark('sc4')
  scenario(D,4,'Multiple Humans, Multiple AI Agents','When a whole organisation runs on agents',

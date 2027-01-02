@@ -4,12 +4,13 @@ Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
 
 [1] PROMPT — 2 · Brief the deck (16 min)  (paste into: LahLah OPC → AI assistant → New chat → Mia, with the kopi-kaki folder attached)
 ------------------------------------------------------------------------
-Use your kopi-pitch-deck skill and the slides tool. Make the Kopi Kaki Co. pitch deck for Friday's meeting with a bank relationship manager. Read campaign-brief.md, brand-guide.md, product-catalogue.csv, competitors.csv and customer-reviews.csv in the attached folder first.
+Use your kopi-pitch-deck skill and the slides tool. Make the Kopi Kaki Co. pitch deck for Friday's meeting with a bank relationship manager. Read campaign-brief.md, brand-guide.md, product-catalogue.csv, competitors.csv and customer-reviews.csv in the attached folder first. Work alone: do not hand any part to another agent.
 - 8 to 10 slides: the problem · Gula Melaka Cold Brew (SGD 6.80, from 1 February 2027) · what 60 tasters said (average rating and the top three themes, with review IDs) · six competitors and our gap · the launch plan, 15 January to 14 February 2027 · targets (2,500 app pre-orders, 8% engagement, 40,000 video views) · the SGD 15,000 budget · the ask.
 - A headline that states the point on every slide, at most five short bullets, and the source file in the speaker notes of every slide that has a number.
-- Put assets/cold-brew-product-card.png on the product slide. Do not invent a figure, an award, a partner or a loan amount.
+- Every slide after the cover has a picture. Put assets/cold-brew-product-card.png on the product slide. Draw the others first with the picture tool, 1200 x 1000 pixels, in the brand colours, and save them in outputs/deck/pictures: a bar chart, a timeline, a comparison or one large number, with words you can read from the back of a room. Every number in a picture comes from the files.
+- Do not invent a figure, an award, a partner or a loan amount.
 Save it as outputs/deck/kopi-kaki-pitch.pptx, then open it for me. List every number in the deck with the file it came from.
 
 [2] PROMPT — 5 · One revision, then approve (10 min)  (paste into: LahLah OPC → AI assistant → Mia, same chat)
 ------------------------------------------------------------------------
-Revise the deck: (1) slide 2's headline states the problem in one sentence; (2) the tasters slide leads with the average rating and the number of reviews; (3) the last slide asks for SGD 50,000 of working capital for the Tiong Bahru flagship: I, the founder, give you that figure. Check every number against its source again, save it under the same name and open it.
+Revise the deck: (1) slide 2's headline states the problem in one sentence; (2) the tasters slide leads with the average rating and the number of reviews; (3) the last slide asks for SGD 50,000 of working capital for the Tiong Bahru flagship: I, the founder, give you that figure. Under it, three short lines: the launch date, the pre-order target and the campaign budget. Draw a new picture for each slide you change, and keep the others. Check every number against its source again, save it under the same name and open it.

@@ -1,5 +1,17 @@
 # Courseware change history
 
+## v5.0 — 2 January 2027
+
+- **LahLah OPC everywhere** (owner request): the last slides and guide lines that used Hermes Agent as an example now use LahLah OPC.
+- **Topic 2, the tour in two chains**: Company → CEO → Human and Agent → LLM Models → Teams, then Projects → Tasks → Connectors and Skills → Scheduled Jobs → Agentic Workflows. Each chain opens with an animated slide, and every stop shows the real screen with an explanation.
+- **Topics 2 and 3 run on your OpenAI subscription.** You sign in with ChatGPT under AI Providers and give all 16 agents GPT-6.2 Sol. This needs OpenAI's Codex on the same laptop, which the trainer installs before the lab, so you only click. An API key is plan B. The Topic 1 activities still use a free OpenRouter key.
+- **Topic 2, one agent**: Mia works alone. She builds the website (Activity 2) and the pitch deck (Activity 3), and now draws a picture for every slide after the cover.
+- **Topic 3, two team shapes**: the social media team works as **Hub & Spoke** (Activity 4) and the video team as **Kanban** (Activity 5). In Activity 5 four cards (claims table, script, voice-over, review) cross the board, you move each one from Review to Done, and then Paco renders the video.
+- **Activity 6**: the scheduled job now opens its report with a line for the CEO, so the drafts appear in CEO Update.
+- **New animated slides**: the two chains, the ChatGPT sign-in, one agent at work, Hub & Spoke, Kanban, and recordings of our own two team runs.
+- **Sample outputs** in `labs/lab02…` to `labs/lab05…` are replaced by new runs on LahLah OPC 4.34.0.
+- FG/AP v28. WA answer key v13: slide numbers and one slide title. Questions, suggested answers, papers, timetable and LU hours unchanged. 227 slides.
+
 ## v4.3 — 2 January 2027
 
 - **The Meta Muse invite code is no longer printed.** The trainer reads it out in class.

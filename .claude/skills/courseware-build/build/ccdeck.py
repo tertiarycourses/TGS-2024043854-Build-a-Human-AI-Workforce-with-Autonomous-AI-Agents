@@ -459,7 +459,7 @@ def prompt(D, kicker, title, prompt_text, sub=None, side=None, label="PROMPT  ·
         circle(s, 0.82 + k * 0.24, top + 0.18, 0.13, c)
     lb = text(s, 1.6, top + 0.1, pw - 1.2, 0.3, label, 10, "7FB8B6" if url else DIM, autofit=False)
     if url: lb.click_action.hyperlink.address = url   # whole label is clickable; text keeps its colour (run links turn theme-blue)
-    text(s, 0.85, top + 0.5, pw - 0.5, bot - top - 0.62, prompt_text, 13, "F1EDE4", font=MONO, minpt=8, cw=0.66, lh=1.1)
+    text(s, 0.85, top + 0.5, pw - 0.5, bot - top - 0.62, prompt_text, 13 if len(prompt_text) < 1150 else 10.5, "F1EDE4", font=MONO, minpt=8, cw=0.66, lh=1.1)
     if side:
         n = len(side); rh = (bot - top) / n
         for i, (ic, t, d) in enumerate(side):

@@ -30,8 +30,8 @@ Each folder contains `README.md`, `LAB-<code>-Instructions.pdf` (printable, ever
 | Lab | Title | How agents work | Time | Instructions |
 |---|---|---|---|---|
 | Group Activity | [Multi-Agent Simulators: Three Teams, Three Groups](group-activity-multi-agent-simulators/README.md) | A coordinator and named specialists; you approve | 30 min | [PDF](group-activity-multi-agent-simulators/LAB-GA-Instructions.pdf) |
-| Lab 4 | [Activity 4 — Your Social Media Team: Six Agents in One Group Chat](lab04-social-media-marketing-team/README.md) | Several agents in one group chat, one lead | 50 min | [PDF](lab04-social-media-marketing-team/LAB-04-Instructions.pdf) |
-| Lab 5 | [Activity 5 — Your Video Team Makes the Launch Video](lab05-video-production-team/README.md) | Agent team with source checks, an independent review and human gates | 110 min | [PDF](lab05-video-production-team/LAB-05-Instructions.pdf) |
+| Lab 4 | [Activity 4 — Your Social Media Team: a Hub & Spoke of Six Agents](lab04-social-media-marketing-team/README.md) | Hub & Spoke: one lead, five agents | 50 min | [PDF](lab04-social-media-marketing-team/LAB-04-Instructions.pdf) |
+| Lab 5 | [Activity 5 — Your Video Team on a Kanban Board](lab05-video-production-team/README.md) | Kanban: cards, stages and your approval after each | 110 min | [PDF](lab05-video-production-team/LAB-05-Instructions.pdf) |
 | Lab 6 | [Activity 6 — Scheduled Jobs Draft Next Week's Posts While You Sleep](lab06-scheduled-content-jobs/README.md) | Scheduled Jobs that start the team's work | 25 min | [PDF](lab06-scheduled-content-jobs/LAB-06-Instructions.pdf) |
 
 ## Bonus topic (optional) · Micro-drama with Meta Muse: an old man's biggest dream

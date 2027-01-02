@@ -80,7 +80,7 @@ cards(D, "Housekeeping", "Ground Rules", [
 s = D.new(); header(D, s, "Roadmap", "Course Outline", "You are the founder of Kopi Kaki Co. Three topics of agents help you start it; a bonus topic tells the launch as a micro-drama.")
 OUTLINE = [["How an agent works: model, harness, tools, loop", "Five team-ups tried on the spot: Muse, then LahLah OPC", "Your own one-person company (PP Task 1)", "The Big Six always-on agents", "Activity 1 · Your CEO assistant"],
            ["LahLah OPC, every menu explained", "One agent: model, soul, tools, skills, memory", "Activity 2 · Kopi Kaki website (PP Task 2)", "Activity 3 · Pitch deck (PP Task 2)"],
-           ["Hub-and-spoke teams and four ways they fail", "Group activity · Simulators", "Activity 4 · Social team group chat (PP Task 3)", "Activity 5 · Video team (PP Task 3)", "Activity 6 · Scheduled content jobs", "AI security, RAG, evaluation"],
+           ["Hub-and-spoke teams and four ways they fail", "Group activity · Simulators", "Activity 4 · Social team, Hub & Spoke (PP Task 3)", "Activity 5 · Video team, Kanban (PP Task 3)", "Activity 6 · Scheduled content jobs", "AI security, RAG, evaluation"],
            ["Hook, build-up, twist in every episode", "One storyboard, one character set", "Demo: Uncle Tan's Biggest Dream", "The class votes on story and video"]]   # short on purpose: the full items sit on the section slides
 for i, tp in enumerate(C.TOPICS + [C.BONUS]):
     x = 0.6 + i * 3.08; bonus = tp is C.BONUS

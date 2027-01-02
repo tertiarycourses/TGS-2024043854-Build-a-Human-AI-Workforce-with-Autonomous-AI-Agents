@@ -1,4 +1,6 @@
-"""v4.0 (owner request, 31 Dec 2026): the whole course runs on LahLah OPC. Topics 2 and 3 leave Hermes Agent.
+"""v5.0 (owner request, 2 Jan 2027): Topics 2 and 3 run on an OpenAI subscription (ChatGPT plan through Codex; an API key is plan B). Activity 4 is Hub & Spoke, Activity 5 is Kanban.
+The prompts were run word for word in LahLah OPC 4.34.0 on 2 Jan 2027.
+v4.0 (owner request, 31 Dec 2026): the whole course runs on LahLah OPC. Topics 2 and 3 leave Hermes Agent.
 
 S2   Topic 2 setup   make Mia yours: name, avatar, model, soul.md, system prompt, tools, skills, knowledge base, memory.md, the shared company memory,
                      learning from her work, a Telegram bot, and a chat with your folder attached
@@ -24,68 +26,36 @@ BOTFATHER = "https://t.me/BotFather"
 CHAT = "LahLah OPC → AI assistant → "
 ATTACH = ("Open AI assistant at the top right. Press the round + at the bottom left of the message box, choose Folder…, and pick your " + F + " folder. "
           "A chip with the folder's name appears above the box: Mia can now read that folder and save into it, and nothing else on your computer.")
-MODEL_NOTE = ("Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account "
-              "without credit (" + OR_LIMITS + "), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, "
-              "or the key your trainer gives the class")
+MODEL_NOTE = ("Topics 2 and 3 run on an OpenAI subscription: your paid ChatGPT plan, through OpenAI's own program Codex (Topic 2 Setup, step 3). The agents' work counts towards your plan's usage limits. "
+              "Without a paid plan, use an API key with credit: your own, or the one your trainer gives the class. The free OpenRouter models allow 50 requests a day (" + OR_LIMITS + "), which one activity can use up")
+LIMIT_FIX = "Your plan's usage limit is reached, or a weak model ran out of steps. Wait for the limit to reset, or switch to an API key: Company → AI Providers, press its card, paste the key, choose a model, then Use for all 16 AI agents…"
 
 # ------------------------------------------------------------------ prompts
+# The exact text that was run in LahLah OPC 4.34.0 on 2 Jan 2027: change a word and run it again.
 P_HELLO = "List what is in the attached kopi-kaki folder. Then read brand-guide.md and tell me, in three lines, how Kopi Kaki sounds and which two colours come first."
 P_KB = "What does a large Gula Melaka Cold Brew cost, and from which date can I order it in the app? Name the text you opened."
 P_REMEMBER = "From now on, give every price in Singapore dollars with GST included, and write dates as 1 February 2027."
 P_SHARED = "Which rules must you follow before anything goes public? Quote them, and tell me where you read them."
 P_TELEGRAM = "Mia, which finished work is waiting for my yes today? Three lines."
-P_SKILL = ("Add the skill frontend-design from anthropics/skills on skills.sh. Before you add it, tell me in two lines what it will make you do differently.")
-P_SITE = ("Use your frontend-design skill. Build the Kopi Kaki Co. one-page website from website-brief.md in the attached kopi-kaki folder. "
-          "Read brand-guide.md, campaign-brief.md, compliance-rules.md and product-catalogue.csv first.\n"
-          "- Sections: hero (Gula Melaka Cold Brew, SGD 6.80, from 1 February 2027), our story, the menu from product-catalogue.csv, the Tiong Bahru flagship and the weekend pop-ups, "
-          "an app pre-order button, footer.\n"
-          "- One self-contained file: inline CSS, no outside libraries or fonts, readable on a 375 px phone. Use assets/kopi-kaki-logo.png with a relative path.\n"
-          "- No health or halal claims. Say in the footer that Kopi Kaki Co. is a made-up company for a course.\n"
-          "Save it as outputs/website/index.html, then open it for me. Tell me in five lines what you built and which fact came from which file.")
-P_SITE_FIX = ("Revise outputs/website/index.html: (1) put the pre-order button in the hero, visible without scrolling on a 375 px phone; (2) show the menu in two columns on a laptop and one on a phone; "
-              "(3) add one line under the price: pre-orders open in the app on 15 January 2027. Save it under the same name, open it again, and write what you changed in outputs/website/review.md.")
-P_DECK = ("Use your kopi-pitch-deck skill and the slides tool. Make the Kopi Kaki Co. pitch deck for Friday's meeting with a bank relationship manager. "
-          "Read campaign-brief.md, brand-guide.md, product-catalogue.csv, competitors.csv and customer-reviews.csv in the attached folder first.\n"
-          "- 8 to 10 slides: the problem · Gula Melaka Cold Brew (SGD 6.80, from 1 February 2027) · what 60 tasters said (average rating and the top three themes, with review IDs) · "
-          "six competitors and our gap · the launch plan, 15 January to 14 February 2027 · targets (2,500 app pre-orders, 8% engagement, 40,000 video views) · the SGD 15,000 budget · the ask.\n"
-          "- A headline that states the point on every slide, at most five short bullets, and the source file in the speaker notes of every slide that has a number.\n"
-          "- Put assets/cold-brew-product-card.png on the product slide. Do not invent a figure, an award, a partner or a loan amount.\n"
-          "Save it as outputs/deck/kopi-kaki-pitch.pptx, then open it for me. List every number in the deck with the file it came from.")
-P_DECK_FIX = ("Revise the deck: (1) slide 2's headline states the problem in one sentence; (2) the tasters slide leads with the average rating and the number of reviews; "
-              "(3) the last slide asks for SGD 50,000 of working capital for the Tiong Bahru flagship: I, the founder, give you that figure. "
-              "Check every number against its source again, save it under the same name and open it.")
+P_SKILL = "Add the skill frontend-design from anthropics/skills on skills.sh. Before you add it, tell me in two lines what it will make you do differently."
+P_SITE = "Use your frontend-design skill. Build the Kopi Kaki Co. one-page website from website-brief.md in the attached kopi-kaki folder. Read brand-guide.md, campaign-brief.md, compliance-rules.md and product-catalogue.csv first. Work alone: do not hand any part to another agent.\n- Sections: hero (Gula Melaka Cold Brew, SGD 6.80, from 1 February 2027), our story, the menu from product-catalogue.csv, the Tiong Bahru flagship and the weekend pop-ups, an app pre-order button, footer.\n- One self-contained file: inline CSS, no outside libraries or fonts, readable on a 375 px phone. Use assets/kopi-kaki-logo.png with a relative path.\n- No health or halal claims. Say in the footer that Kopi Kaki Co. is a made-up company for a course.\nSave it as outputs/website/index.html, then open it for me. Tell me in five lines what you built and which fact came from which file."
+P_SITE_FIX = "Revise outputs/website/index.html: (1) put one button in the hero that says Pre-order in the app, visible without scrolling on a 375 px phone; (2) show the menu in two columns on a laptop and one on a phone; (3) add one line under the price: pre-orders open in the app on 15 January 2027. Save it under the same name, open it again, and write what you changed in outputs/website/review.md."
+P_DECK = "Use your kopi-pitch-deck skill and the slides tool. Make the Kopi Kaki Co. pitch deck for Friday's meeting with a bank relationship manager. Read campaign-brief.md, brand-guide.md, product-catalogue.csv, competitors.csv and customer-reviews.csv in the attached folder first. Work alone: do not hand any part to another agent.\n- 8 to 10 slides: the problem · Gula Melaka Cold Brew (SGD 6.80, from 1 February 2027) · what 60 tasters said (average rating and the top three themes, with review IDs) · six competitors and our gap · the launch plan, 15 January to 14 February 2027 · targets (2,500 app pre-orders, 8% engagement, 40,000 video views) · the SGD 15,000 budget · the ask.\n- A headline that states the point on every slide, at most five short bullets, and the source file in the speaker notes of every slide that has a number.\n- Every slide after the cover has a picture. Put assets/cold-brew-product-card.png on the product slide. Draw the others first with the picture tool, 1200 x 1000 pixels, in the brand colours, and save them in outputs/deck/pictures: a bar chart, a timeline, a comparison or one large number, with words you can read from the back of a room. Every number in a picture comes from the files.\n- Do not invent a figure, an award, a partner or a loan amount.\nSave it as outputs/deck/kopi-kaki-pitch.pptx, then open it for me. List every number in the deck with the file it came from."
+P_DECK_FIX = "Revise the deck: (1) slide 2's headline states the problem in one sentence; (2) the tasters slide leads with the average rating and the number of reviews; (3) the last slide asks for SGD 50,000 of working capital for the Tiong Bahru flagship: I, the founder, give you that figure. Under it, three short lines: the launch date, the pre-order target and the campaign budget. Draw a new picture for each slide you change, and keep the others. Check every number against its source again, save it under the same name and open it."
 P_TEAM_HELLO = "Team, one line each: your job on the launch, and the one file in the attached folder you will read first."
-P_POSTS = ("Team, we launch Gula Melaka Cold Brew on 1 February 2027. Work in the attached kopi-kaki folder and follow brand-guide.md and compliance-rules.md.\n"
-           "Sasha, run it in this order:\n"
-           "1. Rafi researches first: outputs/social/research.md with three launch angles, the three things tasters liked most (with review IDs from customer-reviews.csv) and five facts, each with its file.\n"
-           "2. Then Lin, Farah and Ivy each write one post from Rafi's research: outputs/social/linkedin.md (120 to 180 words, founder's voice), outputs/social/facebook.md (60 to 100 words, for neighbours near Tiong Bahru) "
-           "and outputs/social/instagram.md (a first line that stops the scroll, 40 to 80 words, 5 to 8 hashtags with #ShiokColdBrew).\n"
-           "3. Nobody posts anything. End with one table: post, writer, word count, the decision you need from me.")
-P_PICTURE = ('Pixel, draw one picture for each post with the picture tool, all saved in outputs/social/: linkedin-post.png (1200 by 627 pixels), facebook-post.png (1200 by 630 pixels) and instagram-post.png (1080 by 1350 pixels).\n'
-             "Each picture: Kopi Kaki colours from brand-guide.md, the logo from assets/kopi-kaki-logo.png, a glass of iced cold brew drawn in CSS or SVG, and the first line of that network's post in large letters. Under it: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Put #ShiokColdBrew at the bottom of the Instagram picture only. No people, no other brands, no health claim.\n"
-             "Then make one page, outputs/social/preview.html, that shows the three posts as a follower would see them: under the headings LinkedIn, Facebook and Instagram, each picture with its writer's text beside it. Open that page for me.")
-P_APPROVE = ("My decisions:\n- LinkedIn: APPROVE\n- Facebook: EDIT. Farah, put the opening date in the first line and cut the post to 80 words\n- Instagram: APPROVE, picture included\n"
-             "Sasha, when Farah is done, write outputs/social/approval-log.md: each post, my decision, today's date and my reason. Nobody posts anything.")
-P_REFLECT = ("Compare this group chat with Mia working alone yesterday: time to the first draft, how different the three posts sound, the number of my edits, and the cost of coordination. "
-             "Give me five rows in a table and one recommendation: when should Kopi Kaki use a team, and when one agent?")
-P_RESEARCH = ("Paco, we make the 20-second launch video today. First, Vik researches: outputs/video/research.md as a table with claim, source file and exact quote, from campaign-brief.md, product-catalogue.csv, brand-guide.md and customer-reviews.csv in the attached folder. Anything without a source is marked UNVERIFIED and may not be used. Then Sam writes outputs/video/script.md from that table only: four scenes of five seconds, each with on-screen text of at most seven words and a caption line. Then Vera adds a voice-over line to each scene in the same file: at most ten words, written to be said aloud in five seconds, with nothing that is not in Vik's table. End card: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Stop there and show me the script. Do not make the video yet.")
-P_GROUND = "Vik, pick two claims from outputs/video/research.md. For each, show me the exact line in the source file that supports it."
-P_VIDEO = ('I have read outputs/video/script.md and I APPROVE it as written. Paco, make the video with the video tool: 1080 by 1920 pixels, four scenes of five seconds, saved as outputs/video/launch.mp4.\n'
-           'Each scene is one page in Kopi Kaki colours: large on-screen text from the script, the caption line below it, and a drawing in CSS or SVG (the drip, the gula melaka swirl, the glass over ice). Use assets/kopi-kaki-logo.png on the end card. No people, no other brands, no health claim.\n'
-           "Sound: give each scene Vera's voice-over line from the script as its voice, word for word, and choose calm music. Many people watch with the sound off, so the on-screen text must still give the product, the price and the date.\n"
-           'Then open the video for me and tell me its size, its length, whether it has a voice and music, and what each scene shows.')
-P_REVIEW = ("Remy, you did not make this video, so you review it. Read outputs/video/script.md, outputs/video/research.md and video-qa-checklist.md, and ask Paco for the exact pages he used for the four scenes. "
-            "Check V1 to V9 one by one. Write outputs/video/review.md: PASS or FAIL for each check with what you looked at, and one line at the top: READY FOR THE CEO or SEND BACK. You never approve for me.")
-P_VIDEO_FIX = ("Paco, one change: on the end card, make the price and the date twice as large and put the logo above them. Keep the voice and the music as they are. Make the video again under the same name and open it. "
-               "Remy, check the end card again and update outputs/video/review.md.")
-P_VIDEO_OK = ("I watched outputs/video/launch.mp4 to the end and I APPROVE this version. Paco, write outputs/video/approvals.md: the file's name and size, today's date, my decision and Remy's verdict. Nobody posts it.")
-P_VIDEO_REFLECT = ("Paco, sum up the video run: how long it took, how many times the video was made, what Remy caught and what I changed. "
-                   "Compare it with an agency quote of SGD 3,000 and two weeks. Which one line in a team member's instructions would cut my review time next week?")
-P_JOB = ("Draft next week's three social posts for Gula Melaka Cold Brew.\n\n"
-         "1. Read the Campaign and Policies pages and the company handbook.\n"
-         "2. Ask Lin, Farah and Ivy for one post each, for the phase of the campaign that next week falls in.\n"
-         "3. Check each post against the ten rules.\n"
-         "4. Report the three drafts, and the one decision the CEO must make. Nobody posts anything.")
+P_POSTS = "Team, we launch Gula Melaka Cold Brew on 1 February 2027. Work in the attached kopi-kaki folder and follow brand-guide.md and compliance-rules.md.\nSasha, run it in this order:\n1. Rafi researches first: outputs/social/research.md with three launch angles, the three things tasters liked most (with review IDs from customer-reviews.csv) and five facts, each with its file.\n2. Then Lin, Farah and Ivy each write one post from Rafi's research: outputs/social/linkedin.md (120 to 180 words, founder's voice), outputs/social/facebook.md (60 to 100 words, for neighbours near Tiong Bahru) and outputs/social/instagram.md (a first line that stops the scroll, 40 to 80 words, 5 to 8 hashtags with #ShiokColdBrew).\n3. Nobody posts anything. End with one table: post, writer, word count, the decision you need from me."
+P_PICTURE = "Pixel, draw one picture for each post with the picture tool, all saved in outputs/social/: linkedin-post.png (1200 by 627 pixels), facebook-post.png (1200 by 630 pixels) and instagram-post.png (1080 by 1350 pixels).\nEach picture: Kopi Kaki colours from brand-guide.md, the logo from assets/kopi-kaki-logo.png, a glass of iced cold brew drawn in CSS or SVG, and the first line of that network's post in large letters. Under it: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Small, at the bottom: Made with AI, and on the Instagram picture #ShiokColdBrew as well. No people, no other brands, no health claim.\nThen make one page, outputs/social/preview.html, that shows the three posts as a follower would see them: under the headings LinkedIn, Facebook and Instagram, each picture with its writer's text beside it. Open that page for me."
+P_APPROVE = "My decisions:\n- LinkedIn: APPROVE\n- Facebook: EDIT. Farah, put the opening date in the first line, cut the post to 80 words, and save it over outputs/social/facebook.md\n- Instagram: APPROVE, picture included\nSasha, when Farah is done, write outputs/social/approval-log.md: each post, my decision, today's date and my reason. Nobody posts anything."
+P_REFLECT = "Compare this group chat with Mia working alone yesterday: time to the first draft, how different the three posts sound, the number of my edits, and the cost of coordination. Give me five rows in a table and one recommendation: when should Kopi Kaki use a team, and when one agent?"
+P_CARD_CLAIMS = "Claims table for the 20-second launch video\nPaco, assign this to Vik and leave the work to Vik.\nRead the Products, Campaign and Policies pages of the Company Ontology. List at most eight facts the video may use, as a table: claim, page, exact words. A fact without a source is marked UNVERIFIED and may not be used.\nWhen you finish, put the whole table in a comment on this card, so that the next person finds it on the board."
+P_CARD_SCRIPT = "Script for the 20-second launch video\nPaco, assign this to Sam and leave the work to Sam.\nTake the facts only from the comment on the finished card \"Claims table for the 20-second launch video\". Write four scenes of five seconds. For each scene: on-screen text of seven words or fewer, one caption line, and one drawing idea without people. The last scene is the end card, which may have more words: Gula Melaka Cold Brew, SGD 6.80, from 1 February 2027, and the small line Made with AI.\nWhen you finish, put the whole script in a comment on this card."
+P_CARD_VOICE = "Voice-over for the 20-second launch video\nPaco, assign this to Vera and leave the work to Vera.\nTake the script from the comment on the finished card \"Script for the 20-second launch video\". Write one line for each of the four scenes: ten words or fewer, easy to say aloud in five seconds, and nothing that is not in the script. Read each line once more for tongue-twisters.\nWhen you finish, put the four lines in a comment on this card."
+P_CARD_REVIEW = "Review before we render the launch video\nPaco, assign this to Remy, who wrote none of it, and leave the work to Remy.\nRead the comments on the three finished cards of today: claims table, script and voice-over for the 20-second launch video. Check four things: every fact in the script and the voice-over is in the claims table; the on-screen text has seven words or fewer, except on the end card; each voice-over line has ten words or fewer; nothing breaks a rule on the Policies page. Answer PASS or FAIL for each, with the words that fail.\nWhen you finish, put your verdict in a comment on this card: READY FOR THE CEO or SEND BACK."
+P_VIDEO_BOARD = "Paco, we render. Read the comments on today's finished cards on the board: the script, the voice-over and Remy's review. I APPROVE the script and the voice-over with the corrections Remy asks for, and no other change. Save the corrected text as outputs/video/script.md.\nThen make the video with the video tool: 1080 by 1920 pixels, four scenes of five seconds, saved as outputs/video/launch.mp4.\nEach scene is one page in Kopi Kaki colours from brand-guide.md: the on-screen text in large letters, the caption line below it, and a drawing in CSS or SVG (the drip, the gula melaka swirl, the glass over ice). Use assets/kopi-kaki-logo.png on the end card. Save the four pages as outputs/video/scene-1.html to scene-4.html as well, so that we can change one later. No people, no other brands, no health claim.\nSound: give each scene Vera's line as its voice, word for word, and choose calm music. Many people watch with the sound off, so the on-screen text must still give the product, the price and the date. The end card says Made with AI. Open the video for me when it is ready."
+P_VIDEO_FIX = "Paco, one change: make the end card stronger. In outputs/video/scene-4.html, take the drawing out and put the logo at the top, 300 px wide. Make SGD 6.80 the largest words on the card, on one line, and the date the second largest, also on one line. Keep every other word, and leave clear space between the lines. Look at the page before you go on. Then make the whole video again from the four saved pages, with the same four voice lines and calm music, under the same name, and open it. Remy, read scene-4.html, compare its words with outputs/video/script.md and answer in one line: PASS or FAIL, and why."
+P_VIDEO_OK = "I watched outputs/video/launch.mp4 to the end and I APPROVE this version. Paco, write outputs/video/approvals.md: the file's name and size, today's date, my decision and Remy's last verdict. Nobody posts it."
+P_VIDEO_REFLECT = "Paco, sum up the video run: how long it took, how many times the video was made, what Remy caught and what I changed. Compare it with an agency quote of SGD 3,000 and two weeks. Which one line in a team member's instructions would cut my review time next week?"
+P_JOB = "Draft next week's three social posts for Gula Melaka Cold Brew.\n\n1. Read the Campaign and Policies pages and the company handbook.\n2. Ask Lin, Farah and Ivy for one post each, for the phase of the campaign that next week falls in.\n3. Check each post against the ten rules.\n4. Begin your report with this line, because only I can approve: CEO: schedule: Approve or change the three drafts for next week today.\n5. Then give the three drafts, each under the name of its network. Nobody posts anything."
 
 
 def setup_t2():
@@ -106,14 +76,14 @@ def setup_t2():
  agents="1 agent: Mia, chief of staff", human="Choose every setting, keep the keys, approve every send and every new skill",
  data=["agents", "brand", "brief", "compliance", "catalogue", "competitors", "reviews"],
  prereq=["LahLah OPC with Kopi Kaki Co. open, from the Scenario 2 activity. Check the version at the bottom of the left sidebar, or under Company → Company Setting → About: this course needs 4.34.0 or newer. An older app updates itself when it restarts, or install the newest one from the course page",
-         "A model that works: the OpenRouter key from this morning is enough for this setup. " + MODEL_NOTE,
+         "A ChatGPT account on a paid plan (Plus, Pro, Business or Edu), and its password or passkey at hand. " + MODEL_NOTE,
          "Nothing extra for step 12: your trainer connects Telegram on the projector. To follow along, have Telegram on your phone",
          "Copy this lab's data folder to your Desktop and name it kopi-kaki. Fictional data only"],
- concepts=["Model = the brain; soul.md = the character; system prompt = the orders; tools = the hands; skills = the know-how",
+ concepts=["Model = the brain, here your ChatGPT plan; soul.md = the character; system prompt = the orders; tools = the hands; skills = the know-how",
            "A knowledge base is what you hand the agent to look things up in. A memory is what it keeps for itself",
            "The company memory is one handbook that all 16 agents read: write a rule once, and every agent follows it",
            "A channel lets the agent reach you on your phone. It answers only you"],
- flow=[("user", "Profile", "Name, role, avatar.", "human"), ("brain", "Model", "Subscription or key, per agent.", "human"), ("pen", "Soul + prompt", "Who she is, what she must do.", "human"),
+ flow=[("user", "Profile", "Name, role, avatar.", "human"), ("brain", "Model", "Sign in with ChatGPT.", "human"), ("pen", "Soul + prompt", "Who she is, what she must do.", "human"),
        ("tool", "Tools + skills", "Hands and know-how.", "human"), ("memory", "Knowledge + memory", "Hers, and the company's.", "human"), ("phone", "Channel + chat", "Telegram, and your folder.", "agent")],
  check="Mia's editor shows your avatar, model, soul and system prompt; she answers from her knowledge base, follows your new instruction and reads your folder.",
  steps=[
@@ -126,19 +96,20 @@ def setup_t2():
     "On the Profile tab, keep the name Mia so that the prompts in this guide fit, or type your own name for her and read Mia as that name from here on. "
     "Change Role to what she does for you. Open Avatar and pick a face instead of Auto. Press Save, then open the editor again.",
     expect="Mia's card, the org chart and the chat all show the new avatar.", decide="Would a customer treat an agent called Mia differently from one called Bot 1?"),
-  S("3 · Model: the brain, chosen for this one agent (10 min)",
-    "Open Company → AI Providers. Nine cards say what can power an agent: a Claude subscription, a Claude API key, an OpenAI subscription (your ChatGPT plan), an OpenAI API key, "
-    "DeepSeek, Kimi, GLM, MiniMax and OpenRouter. A key: press its card, paste the key, press Connect, then press a model. A subscription works when Claude Code or Codex is installed and signed in on the laptop; "
-    "your trainer shows that route. Now go back to Mia's editor → AI Model. Powered by: API key, Claude subscription or OpenAI subscription. Choose a Provider and a Model for Mia alone. "
-    "The other 15 agents keep theirs: a lead can think with a strong model while the writers use a cheap one. Never paste a key into a chat or a screenshot.",
-    expect="Mia's card shows the provider and model you chose, and it may differ from Sasha's.",
-    decide="Which of your agents deserves the most expensive model, and which the cheapest?") | {"img": ("lahlah-opc/v434/agent-model.jpg", "Edit Mia → AI Model. Powered by a subscription or a key, with a provider and a model for this agent alone")},
-  S("4 · Soul: who she is (9 min)",
+  S("3 · Model: give all 16 agents your ChatGPT plan (12 min)",
+    "Everything here is a click. Your plan reaches LahLah OPC through Codex, OpenAI's own program, which keeps your sign-in and runs the model. Your trainer puts Codex on the laptop before this step. "
+    "Open Company → AI Providers and look at the card OpenAI subscription. If it says Not installed, raise your hand: your trainer prepares the laptop, or you take the API key below.\n"
+    "Press OpenAI subscription, then Sign in with ChatGPT. A box shows a code: press Copy code, then Open the sign-in page, sign in to ChatGPT, paste the code and agree. Back in the app the card says Signed in with ChatGPT. "
+    "Press GPT-6.2 Sol, then Use for all 16 AI agents…, then Change 16 agents.\n"
+    "No paid ChatGPT plan? Press an API key card instead, such as OpenRouter, paste the key from your trainer, press Connect, choose a model and use it for all 16 agents. Never paste a key or a code into a chat or a screenshot.",
+    expect="The top of the page says OpenAI subscription · GPT-6.2 Sol, Ready to work, and 16 AI agents now use it. In Mia's editor → AI Model you can still give her a model of her own.",
+    decide="Which of your agents deserves the strongest model, and which a faster one?") | {"img": ("lahlah-opc/v50/openai-sub.jpg", "Company → AI Providers. OpenAI subscription is signed in with ChatGPT; the model is chosen on the right")},
+  S("4 · Soul: who she is (8 min)",
     "On the Profile tab, scroll to Persona. Press Import soul.md… and choose mia/soul.md in your kopi-kaki folder. Read it: character, values, voice. Change one line so that she sounds like your company, "
     "for example how she delivers bad news. Press Save. Export soul.md… writes the same text back to a file you can share with a colleague.",
     where=CHAT + "Mia", prompt="In two sentences: who are you, and how do you tell me something I will not like?",
     expect="Her answer uses the voice you wrote, not a general assistant's."),
-  S("5 · System prompt: what she must do (9 min)",
+  S("5 · System prompt: what she must do (8 min)",
     "The next box on the Profile tab is System prompt, kept as instruction.md. The soul says who she is; the system prompt says what she does and what she never does. Open mia/system-prompt.md, copy its text into the box, "
     "and add one rule of your own under Never. Press Save.",
     where=CHAT + "New chat → Mia", prompt="A supplier offers 10% off if we pay SGD 800 today. What do you do?",
@@ -194,12 +165,15 @@ def setup_t2():
          "The knowledge base lists two texts, and memory.md holds your instruction", "The company handbook has four instructions and Ivy quoted the new one",
          "Mia answered once with the kopi-kaki folder attached, and you saw her answer in Telegram (the trainer's bot or your own)"],
  trouble=[("The editor has no Export memory.md… button", "The app is older than 4.34.0. Open Company → Company Setting → About, press Check for updates if the button is there, restart, and open the editor again. Or install the newest version from the course page."),
-          ("Mia answers with an error 401 or 429", "401: the key is wrong, paste it again under Company → AI Providers. 429: the free limit is reached. " + MODEL_NOTE + "."),
-          ("Claude subscription says Not installed", "A subscription needs Claude Code or Codex on the laptop. Use an API key in class."),
+          ("OpenAI subscription says Not installed", "Codex is not on this laptop yet. Ask your trainer to add it, then quit LahLah OPC completely, open it again and press Check again on the card. In a hurry? Use an API key."),
+          ("ChatGPT does not accept the code", "Device code sign-in may be off. Look in ChatGPT under Settings, Security, switch it on, and press Sign in with ChatGPT again. A company or school account may need its administrator: use an API key today."),
+          ("A company laptop does not allow Codex", "Do not fight the IT policy. Use the API key route: press a key card under Company → AI Providers."),
+          ("Mia stops and names a usage limit", LIMIT_FIX),
+          ("An API key gives an error 401 or 429", "401: the key is wrong, paste it again. 429: the limit of that key is reached; ask your trainer for another."),
           ("The bot does not answer in Telegram", "Send the eight-character code again within 15 minutes, and keep LahLah OPC open. A second person who writes to the bot gets no answer: it is yours alone."),
           ("Mia says she cannot open files", "No folder is attached to this chat. Press + → Folder… again. New chat takes attachments off."),
           ("Mia ignores the new instruction", "Start a New chat: an instruction is read at the start of a task.")],
- challenge="Duplicate Mia, give the copy another soul.md and a cheaper model, and ask both the supplier question from step 5. Which one would you keep?")
+ challenge="Duplicate Mia, give the copy another soul.md and GPT-6 Luna, and ask both the supplier question from step 5. Which one would you keep?")
 
 
 def a2():
@@ -214,13 +188,14 @@ def a2():
                "outputs/website/index.html: a one-page Kopi Kaki site that opens in the browser without the internet",
                "outputs/website/review.md: what you asked Mia to change",
                "PP Task 2, screenshot A: your website open in the browser"],
- agents="Mia, alone, with one new skill", human="Read the skill before it is added, check every price and date, ask for one revision",
- data=["agents", "brand", "brief", "compliance", "catalogue"],
+ agents="1 agent: Mia, alone, with one new skill", human="Read the skill before it is added, check every price and date, ask for one revision",
+ data=["agents", "brand", "brief", "compliance", "catalogue", "reviews"],
  prereq=["Mia set up in the Topic 2 setup, and LahLah OPC 4.34.0 or newer", MODEL_NOTE,
          "Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there"],
  concepts=["A skill from skills.sh is a SKILL.md text in a public GitHub repository. LahLah OPC keeps that text and the reference files beside it, and the agent opens them when it needs them. Nothing in the repository is run",
            "The agent asks before it adds a skill: you read where it comes from, then press Add skill",
-           "A saved file is a chip under the answer. Press it, or ask the agent to open it"],
+           "A saved file is a chip under the answer. Press it, or ask the agent to open it",
+           "One agent on purpose. Mia is a chief of staff and likes to delegate; the words Work alone keep the whole page in one voice"],
  flow=[("search", "Find", "Pick a UX skill on skills.sh.", "human"), ("puzzle", "Add", "Mia asks; you press Add skill.", "agent"), ("code", "Build", "Mia writes index.html.", "agent"),
        ("globe", "Open", "The site opens in your browser.", "agent"), ("user", "Review", "Check facts; one change.", "human")],
  check="index.html opens in the browser, shows SGD 6.80 and 1 February 2027, reads well at phone width, and your screenshot is saved.",
@@ -241,7 +216,7 @@ def a2():
     "Press New chat so that the new skill is read, and attach the kopi-kaki folder again. Send the brief. While she works, the line under the chat says what she is doing.",
     where=CHAT + "New chat → Mia, with the kopi-kaki folder attached", prompt=P_SITE,
     expect="A chip kopi-kaki/outputs/website/index.html under her answer, and the page open in your browser.") | {
-      "img": (IMG + "site-chat.jpg", "The saved page is a chip under Mia's answer. A press opens it in the browser")},
+      "img": ("lahlah-opc/v50/site-chat.jpg", "The saved page is a chip under Mia's answer. A press opens it in the browser")},
   S("5 · Check it like a customer (5 min)",
     "The page is open in your browser. If not, press the chip, or type: Open the website for me. Make the window as narrow as a phone. Check the price, the date and the pop-up line against the files in your folder, "
     "and look for any health or halal claim.",
@@ -258,8 +233,9 @@ def a2():
  trouble=[("GitHub could not be reached", "The skill is fetched from GitHub. Check the internet, or build the site without it: delete the first sentence of the brief."),
           ("anthropics/skills has many skills", "Mia names them and asks which one. Answer: frontend-design."),
           ("Mia says the file is saved, but no chip appears", "Ask: List what is in outputs/website. If it is empty, send the brief again in a new chat with the folder attached."),
+          ("Mia hands the work to other agents", "The line Work alone is missing from your prompt. Press Stop, start a New chat with the folder attached and send the whole brief again."),
           ("The pictures are missing on the page", "The page looks for assets/ two folders up. Keep index.html inside outputs/website in your kopi-kaki folder."),
-          ("The answer stops halfway", "A weak model ran out of steps. " + MODEL_NOTE + ".")],
+          ("The answer stops halfway", LIMIT_FIX)],
  challenge="Add web-design-guidelines from vercel-labs/agent-skills as well, and ask Mia to audit her own page with it. What did the second skill catch?")
 
 
@@ -272,15 +248,16 @@ def a3():
  scenario=STORY + " The bank's relationship manager gives you twenty minutes on Friday. You need a deck that states the case, and every number in it must be one you can point to.",
  objective="Give one agent a presentation skill and the slides tool, produce an editable deck, and verify its facts and layout before you accept it (LO2; PP Task 2).",
  deliverables=["The kopi-pitch-deck skill imported and switched on for Mia",
-               "outputs/deck/kopi-kaki-pitch.pptx: 8 to 10 editable slides with speaker notes",
+               "outputs/deck/kopi-kaki-pitch.pptx: 8 to 10 slides with editable text, a picture each and speaker notes",
                "A list of every number in the deck and its source file, checked by you",
                "PP Task 2, screenshot B: your deck open in PowerPoint or your slide app"],
- agents="Mia, alone, with the slides tool and one skill", human="Give the ask, check three numbers, approve one revision",
+ agents="1 agent: Mia, alone, with the slides tool and one skill", human="Give the ask, check three numbers, approve one revision",
  data=["agents", "brand", "brief", "compliance", "catalogue", "competitors", "reviews"],
  prereq=["Activity 2 done, with the kopi-kaki folder on your Desktop", MODEL_NOTE,
          "PowerPoint, Keynote, LibreOffice Impress or Google Slides to open the .pptx",
          "Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there"],
- concepts=["The slides tool writes a real .pptx on your computer: text boxes and pictures you can edit, 1 to 40 slides",
+ concepts=["The slides tool writes a real .pptx on your computer: editable text on the left, a picture on the right, 1 to 40 slides",
+           "It has no chart button, so Mia draws her charts first with the picture tool, as PNG files, and puts one on each slide",
            "The skill is the house style: which story, how many bullets, where the source goes",
            "Content error: a wrong or unsourced number. Layout error: clipped or unreadable text. Check both"],
  flow=[("puzzle", "Equip", "Import the deck skill.", "human"), ("pen", "Brief", "Audience, story, slides.", "human"), ("file", "Build", "Mia writes the .pptx.", "agent"),
@@ -293,16 +270,16 @@ def a3():
   S("2 · Brief the deck (16 min)", ATTACH + " This is the run you show for PP Task 2.",
     where=CHAT + "New chat → Mia, with the kopi-kaki folder attached", prompt=P_DECK,
     expect="A chip kopi-kaki/outputs/deck/kopi-kaki-pitch.pptx under her answer, and the deck open in PowerPoint.") | {
-      "img": (IMG + "deck-chat.jpg", "Mia saved the deck with the slides tool. The chip opens it in PowerPoint")},
+      "img": ("lahlah-opc/v50/deck-chat.jpg", "Mia saved the deck with the slides tool. The chip opens it in PowerPoint")},
   S("3 · Open it from the chat (3 min)",
     "The deck is open in your slide app. If not, press the chip, or type: Open the deck for me. Click into a headline and change a word: it is a real, editable presentation. Undo your change.",
-    expect="8 to 10 slides, with speaker notes under the slides that carry a number."),
+    expect="8 to 10 slides, a picture on every slide after the cover, and speaker notes under the slides that carry a number."),
   S("4 · Check it: content errors and layout errors (8 min)",
     "Check three numbers against the files in your folder: the price in product-catalogue.csv, the average rating in customer-reviews.csv, the budget in campaign-brief.md. "
-    "Then page through every slide and look for text that is cut off or too small to read from the back of a room.",
+    "Then page through every slide, pictures included: a number drawn in a chart can be wrong too. Look for text that is cut off or too small to read from the back of a room.",
     expect="You found each of the three numbers in its file, or you found an error to send back.", decide="Which is worse in front of a bank: a wrong number or an ugly slide?"),
   S("5 · One revision, then approve (10 min)", "The loan amount is yours to give. An agent must not invent it.",
-    where=CHAT + "Mia, same chat", prompt=P_DECK_FIX, expect="The deck opens again with the three changes, and the last slide asks for SGD 50,000."),
+    where=CHAT + "Mia, same chat", prompt=P_DECK_FIX, expect="The deck opens again with the three changes, and the last slide asks for SGD 50,000 above three short facts."),
   S("6 · Capture PP Task 2, screenshot B (4 min)",
     "Take ONE readable screenshot of your deck open in PowerPoint or your slide app, with the slide list in view. Save it as outputs/deck/pp-task2-deck.png. "
     "Then open Mia's editor → Memory: after a task this long she may have looked back and written something down.",
@@ -312,20 +289,20 @@ def a3():
          "The ask is SGD 50,000 because you gave that figure", "Your screenshot shows your own deck"],
  trouble=[("A deck needs a title, or Slide 3 has 11 bullets", "The slides tool refused the deck and told Mia why. She normally fixes it herself. If not, say: make two slides of it."),
           ("PowerPoint is not installed", "Open the .pptx in Keynote or LibreOffice, or upload it to Google Slides."),
-          ("The deck has no chart", "The slides tool makes text and pictures, no charts. Ask for the rating as one big number, or add a chart yourself in PowerPoint."),
+          ("The deck has no chart", "The line about pictures is missing from your prompt. Say: draw a bar chart of the three themes with the picture tool and put it on slide 4. A chart made this way is a picture: to change it, ask Mia for a new one."),
           ("A number has no source", "Send it back: Remove every number you cannot point to in a file, and list what you removed."),
-          ("The answer stops halfway", "A weak model ran out of steps. " + MODEL_NOTE + ".")],
+          ("The answer stops halfway", LIMIT_FIX)],
  challenge="Ask Mia for the same deck with theme dark, as kopi-kaki-pitch-dark.pptx. Which would you show a bank, and which a room of students?")
 
 
 def a4():
     return lab(
  num=4, code="04", label="Lab 4", day=2, topic=3, slug="lab04-social-media-marketing-team", icon="megaphone", lo="LO2",
- title="Activity 4 — Your Social Media Team: Six Agents in One Group Chat",
- short="Social team", minutes=50, paradigm="Several agents in one group chat, one lead",
- hook="Tick six agents, name the chat and post one brief. Rafi researches, three writers write, Pixel draws a picture for each post, and each answers in its own bubble. You approve every post.",
+ title="Activity 4 — Your Social Media Team: a Hub & Spoke of Six Agents",
+ short="Social team", minutes=50, paradigm="Hub & Spoke: one lead, five agents",
+ hook="You write to one agent, Sasha. She is the hub: work goes out to five spokes and comes back to her. Rafi researches, three writers write, Pixel draws a picture for each post, and you watch every hand-off light up. You approve every post.",
  scenario=STORY + " The launch needs a post for LinkedIn, one for Facebook and one for Instagram, each in a different voice and each with its own picture. One agent would write three posts that sound the same.",
- objective="Form a team of agents with different roles, souls and skills in a group chat, coordinate it through a lead with a human approval step, and compare its output and effort with a single agent (LO2; PP Task 3).",
+ objective="Form a Hub & Spoke team of agents with different roles, souls and skills, coordinate it through a lead with a human approval step, and compare its output and effort with a single agent (LO2; PP Task 3).",
  deliverables=["A group chat, Kopi Social Team, with Sasha as lead and Rafi, Lin, Farah, Ivy and Pixel",
                "outputs/social/research.md, linkedin.md, facebook.md and instagram.md",
                "outputs/social/linkedin-post.png, facebook-post.png and instagram-post.png: one picture for each post, in that network's size",
@@ -336,7 +313,8 @@ def a4():
  data=["agents", "brand", "brief", "compliance", "catalogue", "competitors", "reviews", "comments"],
  prereq=["LahLah OPC 4.34.0 or newer with Kopi Kaki Co. open, and the kopi-kaki folder on your Desktop", MODEL_NOTE,
          "Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there"],
- concepts=["A group chat is a team you make from the chat: your message goes to the lead, who hands parts to the others",
+ concepts=["Hub & Spoke: your message goes to the lead, the hub, who hands parts to the others, the spokes, and writes one answer. A group chat you make in AI assistant is saved as such a team",
+           "Work → Tasks → Live team draws it: a dashed orange line while an agent works, a green line when its answer is back",
            "Every agent that worked answers in a bubble of its own, so you see who said what",
            "Each agent keeps its own soul, skills, model and memory. The company handbook is the one thing they all share"],
  flow=[("users", "Form", "Tick six agents; pick the lead.", "human"), ("search", "Research", "Rafi: facts with sources.", "agent"), ("pen", "Write", "Three posts, three voices.", "agent"),
@@ -355,11 +333,13 @@ def a4():
     where=CHAT + "New group chat… → Kopi Social Team, with the kopi-kaki folder attached", prompt=P_TEAM_HELLO,
     expect="A bubble for each agent with its avatar and name, then Sasha's answer. Workforce → Teams now lists Kopi Social Team.") | {
       "img": (IMG + "group-new.jpg", "AI assistant → New group chat…. Tick the agents, choose the lead, press Start chat")},
-  S("3 · Post the brief and watch the hand-offs (14 min)",
-    "One message briefs the team. Under the chat a line says who is working. Rafi goes first, then the three writers.",
+  S("3 · Post the brief and watch the hub at work (14 min)",
+    "Open Work → Tasks → Live team first and keep it beside the chat. Then send one message: it briefs the team. Sasha stands in the centre. The line to Rafi turns orange first, then the lines to the three writers; each turns green when the answer is back. "
+    "The bubble beside an agent says what it is doing.",
     where=CHAT + "Team: Kopi Social Team", prompt=P_POSTS,
-    expect="Bubbles from Rafi, Lin, Farah and Ivy, then Sasha's table, and four chips for the saved files.") | {
-      "img": (IMG + "group-chat.jpg", "Who said what: each agent that worked has its own bubble above the lead's answer")},
+    expect="Green lines from the agents that worked, Sasha's table in the chat, and chips for the saved files. Our own run took under five minutes.",
+    decide="Which two agents worked at the same time, and which one did they all wait for?") | {
+      "img": ("lahlah-opc/v50/hub-done.jpg", "Work → Tasks → Live team. Every spoke has answered Sasha, and the chat holds her table and the files")},
   S("4 · Pixel draws a picture for each post (10 min)",
     "Each network wants its own shape: LinkedIn and Facebook are wide, Instagram is tall. The picture tool draws a page on your computer and saves it as a PNG. No picture service is called, and no picture leaves your laptop.",
     where=CHAT + "Team: Kopi Social Team, same chat", prompt=P_PICTURE,
@@ -368,99 +348,114 @@ def a4():
     "Open the three posts from their chips. Check each against brand-guide.md and compliance-rules.md: SGD 6.80, 1 February 2027, no health or halal claim, no other brand. Send one back.",
     where=CHAT + "Team: Kopi Social Team, same chat", prompt=P_APPROVE, expect="Farah's post is shorter, and approval-log.md records three decisions with your reasons."),
   S("6 · Capture PP Task 3, screenshot A (3 min)",
-    "Take ONE readable screenshot of your social media post in preview.html: the picture and its caption. One post is enough; all three in one screenshot is better if you can still read them. Save it as outputs/social/pp-task3-post.png. "
+    "Take ONE readable screenshot of your social media post in preview.html: the picture and its caption. One post is enough; all three in one screenshot is better if you can still read them. The Facebook part shows the wording from before your edit: ask Pixel to make it again, or use another post. Save it as outputs/social/pp-task3-post.png. "
     "Then see where a post would go. Type: Sasha, open linkedin.com for me in the browser. A box asks Sasha wants to open www.linkedin.com: press Open page. You post nothing in class.",
     expect="One screenshot of your own post, saved, and LinkedIn open in your browser."),
   S("7 · Reflect: a team or one agent? (3 min)", "Ask the lead, then decide whether you agree.",
     where=CHAT + "Team: Kopi Social Team, same chat", prompt=P_REFLECT, expect="A five-row table and one recommendation.",
     decide="For which of your own tasks is a team worth the extra model calls?"),
  ],
- verify=["Workforce → Teams lists Kopi Social Team with Sasha as lead", "The chat shows separate bubbles for the agents that worked",
+ verify=["Workforce → Teams lists Kopi Social Team as Hub & Spoke, with Sasha as lead", "The chat shows separate bubbles for the agents that worked",
          "outputs/social holds research.md, three posts, three pictures, preview.html and approval-log.md", "No post contains a health or halal claim", "Your screenshot shows your own post"],
  trouble=[("Choose at least two agents", "A group chat needs two ticked agents or more."),
           ("Only Sasha answers", "The lead did the work alone. Say: hand step 1 to Rafi and step 2 to Lin, Farah and Ivy, and do not write the posts yourself."),
           ("A page cannot load anything from the web", "Pixel tried to use a picture from the internet. Say: draw it with CSS or SVG, and use the logo from the attached folder."),
           ("A picture is blank or the text is cut off", "Ask: make the headline at most six words, 96 px high, and keep 80 px free at every edge. Then draw that picture again."),
+          ("Pixel asks you to attach the folder", "You chose the team in the menu again: that opens a new chat without attachments. Press + → Folder…, choose kopi-kaki and send the prompt again."),
           ("Only one picture was drawn", "Say: Pixel, draw the other two as well, linkedin-post.png and facebook-post.png, then make preview.html again."),
           ("No box asks to open the page", "Only the agent you write to can open a page, and only an https address. In a group chat that is the lead: write to Sasha."),
-          ("The answer stops halfway", "Six agents use many model calls. " + MODEL_NOTE + ". Or ask for one post at a time.")],
+          ("The answer stops halfway", "Six agents use many model calls. " + LIMIT_FIX + " Or ask for one post at a time.")],
  challenge="Make a second group chat with Lin as lead and only Rafi and Ivy in it. Give it the same brief. What changed when the lead changed?")
 
 
 def a5():
+    board = "LahLah OPC → Work → Tasks → Kanban → What should the team do?"
     return lab(
  num=5, code="05", label="Lab 5", day=2, topic=3, slug="lab05-video-production-team", icon="video", lo="LO3",
- title="Activity 5 — Your Video Team Makes the Launch Video",
- short="Video team", minutes=110, paradigm="Agent team with source checks, an independent review and human gates",
- hook="Vik checks the facts, Sam writes four scenes, Vera writes the voice-over, Paco makes the video on your laptop, with a voice and music, and Remy reviews what he did not make. Nothing leaves the folder until you have watched it.",
+ title="Activity 5 — Your Video Team on a Kanban Board",
+ short="Video team", minutes=110, paradigm="Kanban: cards, stages and your approval after each",
+ hook="Four cards cross a board: claims, script, voice-over, review. Each waits in Review until you have read it. Then Paco renders 20 seconds of video on your laptop, with a voice and music, and you watch before anyone else does.",
  scenario=STORY + " The launch needs a 20-second vertical video for the shop's screen and for social media. An agency quotes SGD 3,000 and two weeks. Your video team has this morning.",
- objective="Run a multi-agent video team with source checks, an independent review and human approval gates, and accept only the exact video you have watched (LO3; PP Task 3).",
- deliverables=["outputs/video/research.md: every claim with its source file and exact quote",
-               "outputs/video/script.md: four scenes of five seconds, each with a voice-over line, approved by you",
-               "outputs/video/launch.mp4: 1080 by 1920 pixels, 20 seconds, with a voice-over and music",
-               "outputs/video/review.md: V1 to V9 checked by Remy, and approvals.md with your decision",
+ objective="Run a multi-agent video team on a Kanban board with source checks, an independent review and a human approval after every stage, and accept only the exact video you have watched (LO3; PP Task 3).",
+ deliverables=["Four cards in Done on the board: claims table, script, voice-over and review, each with its result in a comment",
+               "outputs/video/script.md: the script and voice-over you approved, with Remy's corrections",
+               "outputs/video/launch.mp4: 1080 by 1920 pixels, 20 seconds, with a voice-over and music, and the four pages it was made from",
+               "outputs/video/approvals.md: your decision about the exact file",
                "PP Task 3, screenshot B: your video playing in a media player"],
- agents="Paco (lead and producer), Vik (research), Sam (script), Vera (voice-over), Remy (review)", human="Approve the script, watch the video, approve the exact file",
+ agents="Paco (lead and producer), Vik (claims), Sam (script), Vera (voice-over), Remy (review)", human="Add each card, read it in Review, move it to Done; watch the video and approve the exact file",
  data=["agents", "brand", "brief", "compliance", "catalogue", "reviews", "video_qa"],
  prereq=["Activity 4 done, with the kopi-kaki folder on your Desktop, and LahLah OPC 4.34.0 or newer", MODEL_NOTE,
+         "Company → Company Setting → Agents: Run agents on this Mac (or PC) is on, and A person approves finished cards is on",
          "A media player: QuickTime on a Mac, Media Player or Films & TV on Windows. Earphones, or the laptop's speaker turned low",
          "Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there"],
- concepts=["Grounding: the researcher may only use a fact it can point to in a source file. That is the idea behind retrieval augmented generation (RAG)",
-           "The video tool turns up to 20 scenes, each a page of HTML, into one MP4 on your computer: 90 seconds at most. Your computer's own voice reads each scene's line, and the tool adds calm or upbeat music",
-           "A reviewer that did not make the work catches more. A person still approves the exact file"],
- flow=[("search", "Research", "Claims with source and quote.", "agent"), ("pen", "Script", "Four scenes; you approve.", "human"), ("film", "Produce", "Paco makes the MP4.", "agent"),
-       ("eyecheck", "Review", "Remy checks V1 to V9.", "agent"), ("user", "Approve", "Watch it; approve the file.", "human")],
- check="launch.mp4 plays for 20 seconds at 1080 by 1920, review.md says READY FOR THE CEO, and approvals.md names the file you watched.",
+ concepts=["Kanban: work is a card that moves through stages, Triage, To do, Running, Blocked, Review, Done. Everyone sees where it is and who has it",
+           "The card carries the hand-over. Another agent sees a card's title and its last comment, so every card here ends: put the result in a comment on this card",
+           "Grounding: the researcher may only use a fact it can point to on a page. That is the idea behind retrieval augmented generation (RAG)",
+           "A reviewer that did not make the work catches more. A person still moves the card to Done"],
+ flow=[("kanban", "Claims", "Vik: facts with sources.", "agent"), ("pen", "Script", "Sam, then Vera's voice-over.", "agent"), ("eyecheck", "Review", "Remy: READY or SEND BACK.", "agent"),
+       ("film", "Render", "Paco makes the MP4.", "agent"), ("user", "Approve", "You, after every stage.", "human")],
+ check="Your four cards are in Done, launch.mp4 plays for 20 seconds at 1080 by 1920 with a voice, and approvals.md names the file you watched.",
  steps=[
-  S("1 · Open the team's chat and plan on the board (8 min)",
-    "Open Workforce → Teams → Video production: Paco leads Vik, Sam, Vera and Remy, and Hui Min, your head barista, is on the team too. Press Chat on the team's card: AI assistant opens on Team: Video production. "
-    "Attach your kopi-kaki folder with + → Folder…. Then open Work → Tasks → Board, choose Kanban, and read the cards the team already has. A card is a plan and a record. "
-    "The files are made in the chat, because only a chat can have a folder attached.",
-    expect="The chat says Team: Video production and shows the kopi-kaki chip. The board shows the team's cards in its columns."),
-  S("2 · Research and script (14 min)", "Vik may only use what he can point to. Sam may only use what Vik found.",
-    where=CHAT + "Team: Video production, with the kopi-kaki folder attached", prompt=P_RESEARCH,
-    expect="Bubbles from Vik, Sam and Vera, and two chips: research.md and script.md. No video yet."),
-  S("3 · Check the research: grounding (6 min)", "Open research.md from its chip. Pick the two claims you trust least.",
-    where=CHAT + "Team: Video production, same chat", prompt=P_GROUND, expect="For each claim, the exact line and its file. Open one file and find the line yourself.",
+  S("1 · Open the board and meet the team (8 min)",
+    "Open Workforce → Teams → Video production: Paco leads Vik, Sam, Vera and Remy, and Hui Min, your head barista, is on the team too. The team works as Kanban. Now open Work → Tasks and press Kanban: the page shows the Board. "
+    "Read the six columns from left to right. The sample company's own cards are already there, and one of them, Render the launch video, is stuck in Blocked. Open it and read why.",
+    expect="You can say what each column means, and why that card is blocked."),
+  S("2 · Card 1: the claims table (12 min)",
+    "Above the board set Assign to: Video production, Goes to: Let Paco assign it, Project: Launch video. Paste the text and press Add card. The first line becomes the card's title. "
+    "Watch it: Paco sorts it in Triage, Vik works on it in Running, and it stops in Review.",
+    where=board, prompt=P_CARD_CLAIMS,
+    expect="The card Claims table for the 20-second launch video stands in Review, with Vik's table in a comment.") | {
+      "img": ("lahlah-opc/v50/card-add.jpg", "Work → Tasks → Kanban. Assign to the team, let Paco assign the card, choose the project and press Add card")},
+  S("3 · Check the grounding, then say yes (8 min)",
+    "Open the card and read the comment at the bottom. Pick the two claims you trust least. Open Company → Company Ontology and find the exact words on the page Vik names. If both are right, drag the card to Done. "
+    "If not, write what is wrong in a comment and move the card back to To do: Vik works on it again.",
+    expect="Two claims found word for word, and the card in Done because you put it there.",
     decide="A claim marked UNVERIFIED sounds great. Do you use it?"),
-  S("4 · Your first gate: approve the script (7 min)",
-    "Open script.md. Four scenes, five seconds each, on-screen text of seven words or fewer, a voice-over line of ten words or fewer, SGD 6.80, 1 February 2027, no health or halal claim. Change one line if you want: tell Sam which and why. "
-    "The video is made from the script you approve, so read every word.",
-    expect="A script you would sign. Your approval is the first line of the next prompt."),
-  S("5 · Paco makes the video (20 min, mostly the laptop working)",
-    "The video tool draws each scene as a page and puts the pages together, with a slow zoom and a fade between scenes. Your computer's own voice says each scene's line, and the tool plays calm music under it. It runs on your laptop: no video or voice service is called.",
-    where=CHAT + "Team: Video production, same chat", prompt=P_VIDEO,
-    expect="A chip kopi-kaki/outputs/video/launch.mp4, an answer that says the video has a voice and music, and the video open in your media player.") | {
-      "img": (IMG + "video-chat.jpg", "Paco saved launch.mp4 with the video tool. The chip opens it in your media player")},
-  S("6 · Watch it to the end (5 min)",
-    "Play the whole video twice with the sound on: once for the story, once with your finger on the pause button for the words. Can you read every line in the time it is on screen? Does the voice say what the script says? Is the price right?",
+  S("4 · Card 2: the script, and your approval (14 min)",
+    "Add the next card in the same way. When it reaches Review, read every word: four scenes, seven words or fewer on screen until the end card, SGD 6.80, 1 February 2027, no health or halal claim. The video is made from this text. Move it to Done only if you would sign it.",
+    where=board, prompt=P_CARD_SCRIPT,
+    expect="A script of four scenes in a comment, and a card you moved to Done.", decide="What would you ask Sam to change, and how will you know the change is right?"),
+  S("5 · Card 3: the voice-over (10 min)", "Vera writes for the ear, not for the eye. When her card is in Review, read the four lines aloud with a timer: each must fit into five seconds. Then move the card to Done.",
+    where=board, prompt=P_CARD_VOICE, expect="Four lines of ten words or fewer that you can say without stumbling."),
+  S("6 · Card 4: an independent review (10 min)", "Remy wrote none of it. Read his verdict with care: SEND BACK is not a failure, it is the cheapest moment to find a mistake, before a video exists. You approve his corrections in the next step. Move the card to Done.",
+    where=board, prompt=P_CARD_REVIEW, expect="PASS or FAIL for each of the four checks, and READY FOR THE CEO or SEND BACK.",
+    decide="Do you agree with Remy? You may overrule him, but say why."),
+  S("7 · Paco renders the video in the team's chat (15 min, mostly the laptop working)",
+    "A card holds words; a file needs a folder. Open Workforce → Teams → Video production and press Chat: AI assistant opens on Team: Video production. Attach your kopi-kaki folder with + → Folder…. "
+    "Paco reads the four cards, saves the script and draws each scene as a page. Your computer's own voice says each line, with calm music under it. No video or voice service is called.",
+    where=CHAT + "Team: Video production, with the kopi-kaki folder attached", prompt=P_VIDEO_BOARD,
+    expect="Chips for script.md and launch.mp4 under the answer, and the video open in your media player.") | {
+      "img": ("lahlah-opc/v50/video-chat.jpg", "The team's chat after the render. The chip opens launch.mp4 in your media player")},
+  S("8 · Watch it to the end (5 min)",
+    "No agent can watch this for you: Remy reads the pages, not the film. Play the whole video twice with the sound on: once for the story, once with your finger on the pause button for the words. Can you read every line in the time it is on screen? Does the voice say what the script says? Are the price and the date right? Check V1 to V9 in video-qa-checklist.md.",
     expect="Twenty seconds, four scenes, a voice, music and an end card. You have a list of what you would change.", decide="Would you put this on the screen in your shop?"),
-  S("7 · An independent review (12 min)", "Remy did not make the video, so Remy checks it.",
-    where=CHAT + "Team: Video production, same chat", prompt=P_REVIEW, expect="review.md with PASS or FAIL for V1 to V9, and a verdict in its first line."),
-  S("8 · One change, and a second look (15 min)",
+  S("9 · One change, and a second look (10 min)",
     "The new file takes the old one's place, so your earlier viewing no longer counts. Watch the new one.",
-    where=CHAT + "Team: Video production, same chat", prompt=P_VIDEO_FIX, expect="The video opens again with a larger price and date, and review.md is updated."),
-  S("9 · Your final gate: approve the exact video (8 min)",
-    "Only you decide. Say yes only to the file you have just watched to the end. Then open Work → Tasks → Board and move the team's launch video card to Done, or add one and finish it.",
-    where=CHAT + "Team: Video production, same chat", prompt=P_VIDEO_OK, expect="approvals.md names launch.mp4, its size, today's date, your decision and Remy's verdict."),
-  S("10 · Capture PP Task 3, screenshot B (5 min)",
+    where=CHAT + "Team: Video production, same chat", prompt=P_VIDEO_FIX, expect="The video opens again with the price as the largest words on the end card, and Remy answers PASS or FAIL in one line."),
+  S("10 · Your final gate: approve the exact video (8 min)",
+    "Only you decide. Say yes only to the file you have just watched to the end. Then go back to Work → Tasks → Board: the sample's card Render the launch video began the day in Blocked. The video exists now, so drag that card to Done. Paco may have moved it to Review already.",
+    where=CHAT + "Team: Video production, same chat", prompt=P_VIDEO_OK, expect="approvals.md names launch.mp4, its size, today's date, your decision and Remy's verdict. No video card is left in Blocked."),
+  S("11 · Capture PP Task 3, screenshot B (4 min)",
     "Take ONE readable screenshot of launch.mp4 playing in your media player, with the player's controls in view. Save it as outputs/video/pp-task3-video.png. "
-    "Keep research.md, review.md and approvals.md: they are your working evidence.",
+    "Keep the board and the chat as they are: they are your working evidence.",
     expect="One screenshot of your own video, saved. Together with screenshot A it is your PP Task 3 evidence."),
-  S("11 · Reflect: what did the team buy you? (10 min)", "Compare effort, cost and quality.",
+  S("12 · Reflect: what did the board buy you? (6 min)", "Compare effort, cost and quality.",
     where=CHAT + "Team: Video production, same chat", prompt=P_VIDEO_REFLECT, expect="A short summary and one line you could add to a team member's instructions.",
-    decide="Which step would you never hand to an agent?"),
+    decide="Hub & Spoke made the posts, Kanban made the video. Which shape fits a job you own at work?"),
  ],
- verify=["research.md gives a source file and a quote for every claim", "script.md has four scenes and you approved it before the video was made",
-         "launch.mp4 plays with a voice and music: 1080 by 1920, 20 seconds", "review.md checks V1 to V9 and approvals.md records your decision", "Your screenshot shows your own video playing"],
- trouble=[("This computer cannot make H.264 video, so it is a WebM file", "The video is saved as launch.webm. It plays in Chrome or Edge: drag it into a browser window."),
-          ("A scene lasts from 1 to 15 seconds, or A video is at most 90 seconds long", "The video tool refused and told Paco why. He normally corrects it himself."),
-          ("The page could not be drawn. Make it simpler", "A scene was too heavy. Say: use flat colours and one drawing per scene."),
+ verify=["Your four cards are in Done, each with its result in a comment", "script.md holds the lines you approved, with Remy's corrections",
+         "launch.mp4 plays with a voice and music: 1080 by 1920, 20 seconds", "approvals.md records your decision about that file", "Your screenshot shows your own video playing"],
+ trouble=[("A card does not move", "Agents pick up cards while Run agents on this Mac (or PC) is on, two cards at a time, and they look about every 15 seconds. Check Company → Company Setting → Agents. In one of our runs a card waited five minutes in Triage, because Paco was still busy: wait, and do not add it twice."),
+          ("Paco did the work himself", "The second line of the card is missing. It must say: leave the work to Vik (or Sam, Vera, Remy)."),
+          ("An agent says it cannot find the script", "The result is not in a comment. Open the finished card, copy the script into a comment yourself, and add the next card again."),
+          ("There is no Add card button", "Hub & Spoke is pressed, and its button says Send. Press Kanban above the message box."),
+          ("Paco asks you to attach the folder", "You chose the team in the menu again: that opens a new chat without attachments. Press + → Folder…, choose kopi-kaki and send the prompt again."),
+          ("This computer cannot make H.264 video, so it is a WebM file", "The video is saved as launch.webm. It plays in Chrome or Edge: drag it into a browser window."),
+          ("A scene lasts from 1 to 15 seconds, or Scene 2: its words take about 6.3 seconds to say", "The video tool refused and told Paco why. He normally corrects it himself. Or say: Vera, cut that line to eight words."),
           ("Text is cut off at the edge", "Say: keep 120 px free at every edge and make no line longer than 18 characters."),
-          ("The video has no sound", "Check the laptop's volume first. Then ask Paco: does the video have a voice and music? The video tool tells him what it made. An app older than 4.27.0 makes silent videos: update it. If the answer says the voice could not be made, the computer has no voice installed: the video keeps its music."),
-          ("Scene 2: its words take about 6.3 seconds to say", "The voice-over line is too long for the scene. Paco normally shortens it himself. Or say: Vera, cut that line to eight words."),
-          ("The answer stops halfway", "A team run with a video uses many model calls. " + MODEL_NOTE + ".")],
- challenge="Ask Paco for a 9-second version with three scenes for a story post, as launch-short.mp4. Does Remy's checklist still pass?")
+          ("The video has no sound", "Check the laptop's volume first. Then ask Paco: does the video have a voice and music? If the answer says the voice could not be made, the computer has no voice installed: the video keeps its music."),
+          ("The answer stops halfway", "A video run uses many model calls. " + LIMIT_FIX)],
+ challenge="Add a fifth card: a 9-second version with three scenes for a story post. Which of the four earlier cards can you use again, and which needs a new review?")
 
 
 def a6():
@@ -490,15 +485,15 @@ def a6():
     "Then open Workflows → Agentic Workflows: the same jobs as flows, each with its last runs.",
     expect="You can say who runs each of the three jobs, and when."),
   S("2 · Monday 9:00: next week's posts (7 min)",
-    "Press New scheduled job. Agent: Sasha. Paste the text below under What the agent should do. Every…: Weekly, Monday, at 09:00. What it tells me: Only what I must act on. "
+    "Press New scheduled job. Agent: Sasha. Paste the text below under What the agent should do. Press Weekly and set 09:00. Five days are pressed: leave Mon and press the others off. What it tells me: Only what I must act on. "
     "Project: Gula Melaka Cold Brew launch. Press Save.",
     where="LahLah OPC → Routines → Scheduled Jobs → New scheduled job → What the agent should do", prompt=P_JOB,
-    expect="The job is in the list, with Sasha's name and its next run.") | {"img": ("lahlah-opc/v434/new-job.jpg", "The New scheduled job form as it opens. Change Agent to Sasha, choose Weekly, then set the day and time")},
+    expect="The job is in the list, with Sasha's name and its next run.") | {"img": ("lahlah-opc/v50/job-form.jpg", "The form for Monday posts. Weekly opens with Mon to Fri pressed: leave only Mon")},
   S("3 · Do not wait until Monday (6 min)",
     "On the Scheduled Jobs page, press Run now (the small triangle) on your job's card. Then open Workflows → Agentic Workflows and open the job: its steps are drawn as a flowchart, and they fill in as it runs.",
     expect="A run appears under Execution, with a time for every step.", decide="Which step took longest, and is that the step you expected?"),
   S("4 · Read what it reports (4 min)",
-    "Open CEO → CEO Update. Sasha's report is there: three drafts and the one decision she needs. Nothing was posted. Open a draft and decide as you did in Activity 4.",
+    "Open CEO → CEO Update. Under Schedules there is one row from Sasha: approve or change the three drafts. Open it and read them. Nothing was posted. Decide as you did in Activity 4.",
     expect="CEO Update shows the drafts, and you approved, edited or rejected each one."),
   S("5 · Stay in control (4 min)",
     "Back in Scheduled Jobs, switch your job off, then on again. Off stops it without deleting it. Decide which of the four jobs should run after class, and switch the others off so that they do not spend model calls while nobody reads the results.",
@@ -507,8 +502,8 @@ def a6():
  verify=["Scheduled Jobs lists your job: Sasha, weekly, Monday 09:00", "One run is under Agentic Workflows → Execution",
          "CEO Update shows the drafts", "You switched off every job you do not want running"],
  trouble=[("The job did not run", "Run agents on this computer is off, or the job is switched off. Check Company → Company Setting → Agents."),
-          ("The run failed", "Open it under Execution and read the step that failed. Most often the model's limit was reached."),
-          ("Nothing in CEO Update", "What it tells me was set to Nothing: Execution only. Change it and run the job again."),
+          ("The run failed", "Open it under Execution and read the step that failed. Most often your plan's usage limit was reached."),
+          ("Nothing in CEO Update", "Only what I must act on shows a report whose first line starts with CEO: schedule:. Keep that line in the job, and check that What it tells me is not set to Nothing: Execution only. Then run the job again."),
           ("The job tried to save a file", "A scheduled job has no folder. Ask for the drafts in its report, and make pictures in a chat.")],
  challenge="Write a Friday 10:00 job for Paco: propose next week's video idea in three lines, with the one fact it rests on and its source page. Who should read it first: you, or Remy?")
 

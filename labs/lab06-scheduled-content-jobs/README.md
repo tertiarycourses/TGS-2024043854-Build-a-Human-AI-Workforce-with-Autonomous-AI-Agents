@@ -54,7 +54,7 @@ Open Routines → Scheduled Jobs. The sample has three: Morning brief (Mia), Wee
 ✓ **Expected:** You can say who runs each of the three jobs, and when.
 
 ### 2 · Monday 9:00: next week's posts (7 min)
-Press New scheduled job. Agent: Sasha. Paste the text below under What the agent should do. Every…: Weekly, Monday, at 09:00. What it tells me: Only what I must act on. Project: Gula Melaka Cold Brew launch. Press Save.
+Press New scheduled job. Agent: Sasha. Paste the text below under What the agent should do. Press Weekly and set 09:00. Five days are pressed: leave Mon and press the others off. What it tells me: Only what I must act on. Project: Gula Melaka Cold Brew launch. Press Save.
 
 **Prompt** — paste into *LahLah OPC → Routines → Scheduled Jobs → New scheduled job → What the agent should do*:
 
@@ -64,13 +64,14 @@ Draft next week's three social posts for Gula Melaka Cold Brew.
 1. Read the Campaign and Policies pages and the company handbook.
 2. Ask Lin, Farah and Ivy for one post each, for the phase of the campaign that next week falls in.
 3. Check each post against the ten rules.
-4. Report the three drafts, and the one decision the CEO must make. Nobody posts anything.
+4. Begin your report with this line, because only I can approve: CEO: schedule: Approve or change the three drafts for next week today.
+5. Then give the three drafts, each under the name of its network. Nobody posts anything.
 ```
 
 ✓ **Expected:** The job is in the list, with Sasha's name and its next run.
 
-![The New scheduled job form as it opens. Change Agent to Sasha, choose Weekly, then set the day and time](images/new-job.jpg)
-*The New scheduled job form as it opens. Change Agent to Sasha, choose Weekly, then set the day and time*
+![The form for Monday posts. Weekly opens with Mon to Fri pressed: leave only Mon](images/job-form.jpg)
+*The form for Monday posts. Weekly opens with Mon to Fri pressed: leave only Mon*
 
 ### 3 · Do not wait until Monday (6 min)
 On the Scheduled Jobs page, press Run now (the small triangle) on your job's card. Then open Workflows → Agentic Workflows and open the job: its steps are drawn as a flowchart, and they fill in as it runs.
@@ -78,7 +79,7 @@ On the Scheduled Jobs page, press Run now (the small triangle) on your job's car
 ✓ **Expected:** A run appears under Execution, with a time for every step.
 
 ### 4 · Read what it reports (4 min)
-Open CEO → CEO Update. Sasha's report is there: three drafts and the one decision she needs. Nothing was posted. Open a draft and decide as you did in Activity 4.
+Open CEO → CEO Update. Under Schedules there is one row from Sasha: approve or change the three drafts. Open it and read them. Nothing was posted. Decide as you did in Activity 4.
 
 ✓ **Expected:** CEO Update shows the drafts, and you approved, edited or rejected each one.
 
@@ -100,8 +101,8 @@ Back in Scheduled Jobs, switch your job off, then on again. Off stops it without
 | Symptom | Fix |
 |---|---|
 | The job did not run | Run agents on this computer is off, or the job is switched off. Check Company → Company Setting → Agents. |
-| The run failed | Open it under Execution and read the step that failed. Most often the model's limit was reached. |
-| Nothing in CEO Update | What it tells me was set to Nothing: Execution only. Change it and run the job again. |
+| The run failed | Open it under Execution and read the step that failed. Most often your plan's usage limit was reached. |
+| Nothing in CEO Update | Only what I must act on shows a report whose first line starts with CEO: schedule:. Keep that line in the job, and check that What it tells me is not set to Nothing: Execution only. Then run the job again. |
 | The job tried to save a file | A scheduled job has no folder. Ask for the drafts in its report, and make pictures in a chat. |
 
 ## Stretch challenge

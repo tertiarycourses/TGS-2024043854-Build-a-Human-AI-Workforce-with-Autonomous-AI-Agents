@@ -12,7 +12,7 @@ Add the skill frontend-design from anthropics/skills on skills.sh. Before you ad
 
 [3] PROMPT — 4 · Brief Mia like a design agency (16 min)  (paste into: LahLah OPC → AI assistant → New chat → Mia, with the kopi-kaki folder attached)
 ------------------------------------------------------------------------
-Use your frontend-design skill. Build the Kopi Kaki Co. one-page website from website-brief.md in the attached kopi-kaki folder. Read brand-guide.md, campaign-brief.md, compliance-rules.md and product-catalogue.csv first.
+Use your frontend-design skill. Build the Kopi Kaki Co. one-page website from website-brief.md in the attached kopi-kaki folder. Read brand-guide.md, campaign-brief.md, compliance-rules.md and product-catalogue.csv first. Work alone: do not hand any part to another agent.
 - Sections: hero (Gula Melaka Cold Brew, SGD 6.80, from 1 February 2027), our story, the menu from product-catalogue.csv, the Tiong Bahru flagship and the weekend pop-ups, an app pre-order button, footer.
 - One self-contained file: inline CSS, no outside libraries or fonts, readable on a 375 px phone. Use assets/kopi-kaki-logo.png with a relative path.
 - No health or halal claims. Say in the footer that Kopi Kaki Co. is a made-up company for a course.
@@ -20,4 +20,4 @@ Save it as outputs/website/index.html, then open it for me. Tell me in five line
 
 [4] PROMPT — 6 · Ask for one change an agent can test (6 min)  (paste into: LahLah OPC → AI assistant → Mia, same chat)
 ------------------------------------------------------------------------
-Revise outputs/website/index.html: (1) put the pre-order button in the hero, visible without scrolling on a 375 px phone; (2) show the menu in two columns on a laptop and one on a phone; (3) add one line under the price: pre-orders open in the app on 15 January 2027. Save it under the same name, open it again, and write what you changed in outputs/website/review.md.
+Revise outputs/website/index.html: (1) put one button in the hero that says Pre-order in the app, visible without scrolling on a 375 px phone; (2) show the menu in two columns on a laptop and one on a phone; (3) add one line under the price: pre-orders open in the app on 15 January 2027. Save it under the same name, open it again, and write what you changed in outputs/website/review.md.

@@ -1,6 +1,6 @@
 # Learner Guide — Build a Human-AI Workforce with Autonomous AI Agents
 
-**TGS-2024043854 · Version 4.3 · 2 January 2027 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
+**TGS-2024043854 · Version 5.0 · 2 January 2027 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
 
 > Markdown mirror of `courseware/LG-Human-AI Workforce with Autonomous AI Agents.docx` — generated from the same source.
 
@@ -10,7 +10,7 @@
 - [Before You Begin — Official SWDA AI Subscription](#before-you-begin--official-swda-ai-subscription)
 - [Topic 1 — Human–AI Collaboration & Always-On AI Agents](#topic-1--humanai-collaboration--always-on-ai-agents)
 - [Topic 2 — LahLah OPC Agent — Your First AI Employee: Model, Soul, Tools, Skills, Memory & Channels](#topic-2--lahlah-opc-agent--your-first-ai-employee-model-soul-tools-skills-memory--channels)
-- [Topic 3 — LahLah OPC Teams — Group Chats, Kanban & Scheduled Jobs for Marketing and Video](#topic-3--lahlah-opc-teams--group-chats-kanban--scheduled-jobs-for-marketing-and-video)
+- [Topic 3 — LahLah OPC Teams — Hub & Spoke for Social Media, Kanban for Video, and Scheduled Jobs](#topic-3--lahlah-opc-teams--hub--spoke-for-social-media-kanban-for-video-and-scheduled-jobs)
 - [Bonus Topic (optional) — Micro-Drama: a 4 to 7 Episode Series with Meta Muse](#bonus-topic-optional--micro-drama-a-4-to-7-episode-series-with-meta-muse)
 - [Assessment Preparation](#assessment-preparation)
 - [Glossary](#glossary)
@@ -27,7 +27,7 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 | Provider | Tertiary Infotech Academy Pte Ltd (UEN: 201200696W) |
 | Course scenario | Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Feb 2027 (#ShiokColdBrew) — all company data is fictional |
 | Course repository | https://github.com/tertiarycourses/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents |
-| Trainer deck | Human-AI Workforce with Autonomous AI Agents-v4.3.pptx (221 slides). Slide numbers refer to this deck. |
+| Trainer deck | Human-AI Workforce with Autonomous AI Agents-v5.0.pptx (227 slides). Slide numbers refer to this deck. |
 
 ### Learning Outcomes
 
@@ -35,13 +35,19 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 - LO2: Establish the relationship between AI algorithm/agent design and chatbot/agent efficiency.
 - LO3: Evaluate and improve the effectiveness of AI (RAG and agent) applications in product development.
 
+| Learning unit | Hours | Knowledge and abilities (ICT-TEM-4034-1.1) |
+|---|---|---|
+| LU1 · Foundations of autonomous AI agents and single-agent LLM applications | 5 h | K1, K6, A1, A3 |
+| LU2 · Agent and multi-agent design for efficiency, with humans in the loop | 5 h | K4, K5, A2, A6 |
+| LU3 · Evaluate and improve the effectiveness of an AI-agent workforce in product development | 4 h | K2, K3, A4, A5 |
+
 ### Course Structure
 
 | Topic | Day | What you do |
 |---|---|---|
 | 1 · Human–AI Collaboration & Always-On AI Agents | Day 1 AM | Brief AI history and what agentic AI is; Under the hood: the model in a harness, tools, skills and the agentic loop; humans decide; Five collaboration scenarios, each tried on the spot: a Kopi Kaki New Year 2027 short made by Muse, then LahLah OPC with one shared agent, your own one-person company (PP Task 1), Kopi Kaki's teams of people and agents, and an A2A deal between two companies; Inside Scenario 1, the Big Six always-on agents: Meta Muse, OpenAI Dots, Claude Duet, Gemini Spark, Grok Bot and Manus Cue; Where this is heading, animated: agents take the routine, one person runs a company of agents, agents carry staff passes, policies become code; Business use cases and AI for Science; Activity 1 · Meta Muse checks your schedule and drafts your email |
 | 2 · LahLah OPC Agent — Your First AI Employee: Model, Soul, Tools, Skills, Memory & Channels | Day 1 PM | A tour of every LahLah OPC menu; Topic 2 setup (name and avatar, model, soul.md, system prompt, tools, skills, knowledge base, memory.md, Company Memory, Telegram) + Activity 2 website + Activity 3 pitch deck, each by a single agent (PP Task 2) |
-| 3 · LahLah OPC Teams — Group Chats, Kanban & Scheduled Jobs for Marketing and Video | Day 2 | Four ways an AI team fails; group activity on three multi-agent simulators and a live poll; Activity 4 a group chat of agents writes the posts + Activity 5 the video team makes the video (PP Task 3) + Activity 6 a scheduled content job, AI security; bonus: micro-drama with Meta Muse |
+| 3 · LahLah OPC Teams — Hub & Spoke for Social Media, Kanban for Video, and Scheduled Jobs | Day 2 | Four ways an AI team fails; group activity on three multi-agent simulators and a live poll; Activity 4 a Hub & Spoke team writes the posts + Activity 5 a Kanban team makes the video (PP Task 3) + Activity 6 a scheduled content job, AI security; bonus: micro-drama with Meta Muse |
 
 ### How to Use the Lab Materials
 
@@ -69,7 +75,7 @@ Check the official MySkillsFuture 'Free AI sub' label and your own eligibility. 
 
 <sub>Official guide: https://www.myskillsfuture.gov.sg/content/portal/en/career-resources/career-resources/education-career-personal-development/redeem-ai-subscription.html — checked 2 January 2027.</sub>
 
-> **Note:** Redemption follows eligible attendance. It is not a Day 1 prerequisite. Consumer subscription, agent access and API credits are separate entitlements; use trainer-provisioned lab access.
+> **Note:** Redemption follows eligible attendance. It is not a Day 1 prerequisite. Consumer subscription, agent access and API credits are separate entitlements; Topics 2 and 3 run on a paid ChatGPT plan you already have; without one, use the API key your trainer provides.
 
 9:30 am–6:30 pm both days. 16 scheduled course hours excluding lunch include 13 hours instruction/practice, 1 hour tea breaks and 2 hours assessment. Tea is included in the scheduled LU allocations; this is not a claim of 14 net instructional hours.
 
@@ -117,7 +123,7 @@ In late May 2026 Synapxe, Singapore's national healthtech agency, launched Agent
 
 #### From OpenClaw to hosted agents
 
-Always-on agents reached people in three forms. **OpenClaw** is a harness you configure on your own computer or server. **Hermes Agent** puts the same idea in a desktop app with memory and reusable skills. **Hosted agents** (Muse, Dots, Duet, Gemini Spark, Grok Bot and Cue) run in the maker's cloud. This is a teaching order, not corporate lineage. A local agent stops when its computer stops; a hosted agent can keep working while your device is off, within its current limits.
+Always-on agents reached people in three forms. **OpenClaw** is a harness you configure on your own computer or server. **LahLah OPC** puts a whole company on your desktop: people and agents on one org chart, with memory, skills and a board. **Hosted agents** (Muse, Dots, Duet, Gemini Spark, Grok Bot and Cue) run in the maker's cloud. This is a teaching order, not corporate lineage. A local agent stops when its computer stops; a hosted agent can keep working while your device is off, within its current limits.
 
 ### 1.2 Agentic AI and always-on AI agents
 
@@ -176,11 +182,11 @@ People and agents team up in five scenarios. Each step down the list adds more p
 |---|---|---|
 | 1 · One human, one AI agent | Use case: personal assistant. Your own chief of staff that never clocks off. It works through your inbox and calendar overnight and has a brief, a clash and a draft ready by morning. Let it read and draft; you keep the Send button. | Meta Muse filming the Kopi Kaki New Year 2027 short and emailing it from your Gmail (Scenario 1 activity); the Big Six always-on agents: Meta Muse, OpenAI Dots, Claude Duet, Gemini Spark, Grok Bot and Manus Cue (section 1.6); Mia, your chief of staff in LahLah OPC, answering you on Telegram (Topic 2 setup lab); an assistant that flags a calendar clash before you accept. |
 | 2 · Multiple humans, one AI agent | Use case: chatbot and customer service. One agent on the front line answers every customer at once, clears the routine questions and hands the tricky ones to a person. | Kopi Kaki Co. in LahLah OPC, where the CEO, the head barista and the pop-up barista share Mia, the chief of staff (Scenario 2 activity); Tertiary Infotech Academy's WhatsApp account for learners, and the agents that serve its trainers, finance and admin teams; Klarna's AI assistant, 2.3 million chats in its first month, two-thirds of its customer service chats (Klarna, 27 Feb 2024); a helpdesk bot in a staff group chat. |
-| 3 · One human, multiple AI agents | Use case: one-person company. You are the only human on the payroll; specialist agents do the jobs a startup would hire for and work in parallel while you approve the hand-offs. | Your own company in LahLah OPC, with you as its only human (Scenario 3 activity, PP Task 1); the three multi-agent simulators in Topic 3 (a social media team, a support desk and an animation studio, each run by a coordinator); five LahLah OPC agents making the Day 2 video (Activity 5); six Hermes profiles running a YouTube channel. |
+| 3 · One human, multiple AI agents | Use case: one-person company. You are the only human on the payroll; specialist agents do the jobs a startup would hire for and work in parallel while you approve the hand-offs. | Your own company in LahLah OPC, with you as its only human (Scenario 3 activity, PP Task 1); the three multi-agent simulators in Topic 3 (a social media team, a support desk and an animation studio, each run by a coordinator); five LahLah OPC agents making the Day 2 video (Activity 5). |
 | 4 · Multiple humans, multiple AI agents | A whole organisation runs on agents: many people build and run their own, all aimed at shared goals. | Singapore public healthcare: 80,000+ staff built 12,000+ AgentSea agents; Stanford's virtual biotech of 37,000 AI scientist agents; Kopi Kaki Co. in LahLah OPC, where you hire a fourth person and put 16 agents to work in teams (Scenario 4 activity). |
 | 5 · Inter-company collaboration | Your agent negotiates with their agent. Requests, quotes and data cross the company wall, and people on both sides sign off. | Harbour Desk’s buyer agent asking Kopi Kaki’s agent for a price, message by message, in LahLah OPC (Scenario 5 activity, a rehearsal inside one app); Grok Bots with their own @mail.grokbot.com inbox, where an outside company's email can start a routine; Meta Muse working with Singapore partners such as Grab and Singapore Airlines; Manus Cue agents with their own email, phone and wallet dealing with outside businesses. |
 
-Real examples shown in class: an assistant flagging a weekend schedule clash (scenario 1), an OpenClaw agent in a trainers' group chat reassigning a course run and reporting a blocker (scenario 2), and six Hermes profiles running a YouTube channel (scenario 3). Third-party names in these screenshots are blurred. As scenarios scale, govern them with named owners, permissions for each role and an audit trail, and treat anything from another company's agent as untrusted until a person verifies it.
+Real examples shown in class: an assistant flagging a weekend schedule clash (scenario 1) and an OpenClaw agent in a trainers' group chat reassigning a course run and reporting a blocker (scenario 2). Third-party names in these screenshots are blurred. As scenarios scale, govern them with named owners, permissions for each role and an audit trail, and treat anything from another company's agent as untrusted until a person verifies it.
 
 Every scenario has an activity, and you do it as soon as the scenario has been introduced. Scenario 1 starts with the six agents you can hire today (1.6); the five activities follow. Scenarios 2 to 5 all run in LahLah OPC, so what you learn in one carries into the next.
 
@@ -1176,7 +1182,7 @@ Inspect one always-on agent’s real access, actions, strengths and limitations;
 
 #### Lab files
 
-labs/lab01-always-on-personal-assistants/ — README.md, LAB-01-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.
+labs/lab01-always-on-personal-assistants/ — README.md, LAB-01-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). Every step is a click in an app or a prompt an agent carries out.
 
 #### Step-by-step
 
@@ -1292,7 +1298,13 @@ Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gu
 
 ### 2.0 LahLah OPC from top to bottom: every menu explained
 
-LahLah OPC lists a business in the order you would build one: Company → CEO → AI agents → Teams, then Projects → Tasks → Routines, with connectors, skills and channels underneath. Keep the app open on the sample company Kopi Kaki Co. and do the small job in the last column of each table. The screens were captured in version 4.34.0 on 2 January 2027; all names and numbers in them are made up.
+Two lines explain the whole app. You build the company: Company → CEO → Human and Agent → LLM Models → Teams. Then the work flows: Projects → Tasks → Connectors and Skills → Scheduled Jobs → Agentic Workflows. Keep the app open on the sample company Kopi Kaki Co. and do the small job in the last column of each table. The screens were captured in version 4.34.0 on 2 January 2027; all names and numbers in them are made up.
+
+![Part 1, build the company: company, CEO, human and agent, LLM models, teams](courseware/assets/future/chain1.png)
+*Part 1, build the company: company, CEO, human and agent, LLM models, teams*
+
+![Part 2, let the work flow: projects, tasks, connectors and skills, scheduled jobs, agentic workflows](courseware/assets/future/chain2.png)
+*Part 2, let the work flow: projects, tasks, connectors and skills, scheduled jobs, agentic workflows*
 
 #### Company
 
@@ -1304,7 +1316,6 @@ Start here. These pages say who the company is; an agent that has not read them 
 | Company Profile | Company name, mission, vision, revenue model and about the business. Every agent reads it before each task. | Heritage kopi for a new generation; cups, app pre-orders and office subscriptions. | Read the five boxes. Find the price of the cold brew. |
 | Company Ontology | The handbook in pages, up to 40. Agents see the list and open the pages a task touches. Only you change a page; an agent can only propose. | Customers, Suppliers, Processes, Policies, Products and Campaign. | Open Policies and read the ten rules. |
 | Company Memory | How everyone behaves: instructions, facts, preferences and commitments, for the company, each project, each team and each agent. Keep protects an entry. | “Nothing goes public without the CEO’s yes.” | Find the three instructions every agent follows. |
-| AI Providers | What powers the agents: an API key or a subscription, nine choices, then a model. The key stays encrypted on your computer. | Claude Haiku 5.5 is the sample’s default. | Connect the key your trainer gives you, or your own. |
 | Company Setting | How free the agents are: run on this computer, shell access, learning, coordinator, a person approves finished cards, webhooks, A2A. Also the theme, the team file and updates. | A person approves finished cards: on. Shell access: off. | Check that both are set that way. |
 
 ![Company → Company Profile: the five boxes every agent reads first](courseware/assets/lahlah-opc/v434/profile.jpg)
@@ -1343,13 +1354,31 @@ People and AI agents stand on one chart. Hire, brief, pause and let go from here
 | Org Chart | Who reports to whom. Drag a box to move it, press + to hire below it, click it to edit. | The founder, 16 agents and two baristas. | Find the path from Pixel up to you. |
 | Human | The people. Agents know a name and a role, not the contact details. | You, Hui Min and Faizal. | Open Faizal’s card and read the responsibilities. |
 | Agent | One card for each agent: badge ID, model, manager, a switch to stop it, and Terminate. Opening it shows six tabs: Profile, AI Model, Memory, Tools & Skills, Channels and Routines. | Mia is A0001, Chief of Staff and coordinator. | Open Mia and visit all six tabs. Close without saving. |
-| Teams | Groups that work on one task together, as Hub & Spoke, Kanban or A2A, with a lead. | Sasha’s hub, Paco’s board, Bella’s A2A team. | Say which structure each team uses, and why. |
 
 ![Workforce → Org Chart: the founder, two baristas and 16 AI agents](courseware/assets/lahlah-opc/v434/org.jpg)
 *Workforce → Org Chart: the founder, two baristas and 16 AI agents*
 
 ![One agent, six tabs: the Profile tab of Mia](courseware/assets/lahlah-opc/v434/agent-profile.jpg)
 *One agent, six tabs: the Profile tab of Mia*
+
+#### LLM Models
+
+An agent without a model is a job description. Here you give all sixteen a brain, in one step.
+
+| Page | What it is for | At Kopi Kaki | Try it now |
+|---|---|---|---|
+| AI Providers | What powers the agents: a subscription or an API key, nine cards, then a model. Use for all 16 AI agents… moves the whole company to your choice. | In Topics 2 and 3: OpenAI subscription, GPT-6.2 Sol. The sample arrives on Claude Haiku 5.5. | Press the OpenAI subscription card and read what it says: Not installed, Not signed in or Signed in with ChatGPT. |
+
+![Company → AI Providers: OpenAI subscription, signed in with ChatGPT; then choose a model](courseware/assets/lahlah-opc/v50/openai-sub.jpg)
+*Company → AI Providers: OpenAI subscription, signed in with ChatGPT; then choose a model*
+
+#### Teams
+
+One agent does one job. A team needs a shape: who leads, who talks to whom, and where you approve.
+
+| Page | What it is for | At Kopi Kaki | Try it now |
+|---|---|---|---|
+| Teams | Groups that work on one task together, as Hub & Spoke, Kanban or A2A, with a lead. | Sasha’s hub, Paco’s board, Bella’s A2A team. | Say which structure each team uses, and why. |
 
 ![Workforce → Teams: a structure and a lead for each team](courseware/assets/lahlah-opc/v434/teams.jpg)
 *Workforce → Teams: a structure and a lead for each team*
@@ -1370,7 +1399,22 @@ A goal becomes projects, a project becomes tasks, and every task leaves a record
 ![Work → Tasks → Board: the Review column waits for a person](courseware/assets/lahlah-opc/v434/board.jpg)
 *Work → Tasks → Board: the Review column waits for a person*
 
-#### Routines
+#### Connectors and Skills
+
+A connector gives an agent a hand. A skill teaches the hand what to do.
+
+| Page | What it is for | At Kopi Kaki | Try it now |
+|---|---|---|---|
+| Connectors | Other software your agents can use, through MCP. Anything that sends, changes or deletes waits for your yes. Given agent by agent. | Pre-order app and Social scheduler, both off. | Name one connector your own business would need. |
+| Skills | Written ways of working you give to an agent: your own, from the library, from skills.sh or from a folder. | kopi-brand-voice and three more. | Open kopi-brand-voice and read its instructions. |
+
+![Plugins → Connectors: ready-made connectors, by group](courseware/assets/lahlah-opc/v434/connectors.jpg)
+*Plugins → Connectors: ready-made connectors, by group*
+
+![Plugins → Skills: four company skills and three ways to add more](courseware/assets/lahlah-opc/v434/skills.jpg)
+*Plugins → Skills: four company skills and three ways to add more*
+
+#### Scheduled Jobs
 
 A routine is a task with a clock. The agent starts it; you still approve what it makes.
 
@@ -1381,7 +1425,7 @@ A routine is a task with a clock. The agent starts it; you still approve what it
 ![Routines → Scheduled Jobs: the form for a new job](courseware/assets/lahlah-opc/v434/new-job.jpg)
 *Routines → Scheduled Jobs: the form for a new job*
 
-#### Workflows
+#### Agentic Workflows
 
 The same routine as a drawing, so that you can check the steps before you trust it.
 
@@ -1392,21 +1436,13 @@ The same routine as a drawing, so that you can check the steps before you trust 
 ![Workflows → Agentic Workflows: Weekly launch video, with the step that failed in red](courseware/assets/lahlah-opc/v434/workflow-open.jpg)
 *Workflows → Agentic Workflows: Weekly launch video, with the step that failed in red*
 
-#### Plugins
+#### Channels
 
-What your agents can reach, and what they know how to do.
+The same agents, from your phone.
 
 | Page | What it is for | At Kopi Kaki | Try it now |
 |---|---|---|---|
-| Connectors | Other software your agents can use, through MCP. Anything that sends, changes or deletes waits for your yes. Given agent by agent. | Pre-order app and Social scheduler, both off. | Name one connector your own business would need. |
-| Skills | Written ways of working you give to an agent: your own, from the library, from skills.sh or from a folder. | kopi-brand-voice and three more. | Open kopi-brand-voice and read its instructions. |
 | Channels | Chat with your agents from Telegram, WhatsApp, Discord, Slack, Matrix, Mattermost or Signal. They answer only you. | None connected. | Read what Telegram does that the others do not. |
-
-![Plugins → Connectors: ready-made connectors, by group](courseware/assets/lahlah-opc/v434/connectors.jpg)
-*Plugins → Connectors: ready-made connectors, by group*
-
-![Plugins → Skills: four company skills and three ways to add more](courseware/assets/lahlah-opc/v434/skills.jpg)
-*Plugins → Skills: four company skills and three ways to add more*
 
 ![Plugins → Channels: seven chat apps](courseware/assets/lahlah-opc/v434/channels.jpg)
 *Plugins → Channels: seven chat apps*
@@ -1455,7 +1491,7 @@ Mia already works at Kopi Kaki Co. in LahLah OPC: you met her in Scenario 2. Unt
 | Part | What it gives Mia | Where you set it |
 |---|---|---|
 | Name, role, avatar | Who the team sees and who reports to whom | Edit Mia → Profile |
-| Model | The brain: an API key or a subscription, chosen for this one agent | Edit Mia → AI Model; keys in Company → AI Providers |
+| Model | The brain: your OpenAI subscription, or an API key. The whole company can share one model, and one agent can differ | Edit Mia → AI Model; keys in Company → AI Providers |
 | Soul | Character, values and voice, kept as soul.md | Edit Mia → Profile → Persona → Import soul.md… / Export soul.md… |
 | System prompt | What she does on every task and what she never does | Edit Mia → Profile → System prompt |
 | Tools | Her hands: the planner, the Kanban board, connectors, and files in a chat with a folder | Edit Mia → Tools & Skills |
@@ -1469,22 +1505,34 @@ Mia already works at Kopi Kaki Co. in LahLah OPC: you met her in Scenario 2. Unt
 ![Edit Mia: six tabs, Profile, AI Model, Memory, Tools & Skills, Channels and Routines](courseware/assets/lahlah-opc/v434/agent-profile.jpg)
 *Edit Mia: six tabs, Profile, AI Model, Memory, Tools & Skills, Channels and Routines*
 
-### 2.3 Model: an API key or a subscription
+### 2.3 Model: your ChatGPT plan runs all 16 agents
 
-The model is the brain. LahLah OPC does not sell one: you bring it. Company → AI Providers shows nine cards.
+The model is the brain, and LahLah OPC does not sell one: you bring it. In Topics 2 and 3 you bring your OpenAI subscription, the paid ChatGPT plan you may already have. There is no key to create and no bill per request: the work counts towards your plan's usage limits.
 
-| Card | What you need | In this class |
+![Your ChatGPT plan, OpenAI's program Codex on your computer, and the 16 agents it powers](courseware/assets/future/signin.png)
+*Your ChatGPT plan, OpenAI's program Codex on your computer, and the 16 agents it powers*
+
+**What sits in between.** OpenAI's own program, Codex, keeps the sign-in on your computer and runs the model. LahLah OPC hands it the agent's instructions and gets the answer back. The app never reads, stores or shows your sign-in.
+
+- Your trainer puts Codex on the laptop before the setup lab. You only click.
+- Open Company → AI Providers → OpenAI subscription and press Sign in with ChatGPT. A card that says Not installed means the laptop still needs Codex: ask your trainer, or use an API key.
+- A box shows a code. Press Copy code, then Open the sign-in page, sign in to ChatGPT, paste the code and agree. The card then says Signed in with ChatGPT.
+- Press a model: GPT-6.2 Sol in class. Then Use for all 16 AI agents… and Change 16 agents.
+
+![Company → AI Providers: OpenAI subscription, signed in with ChatGPT, with four models to choose from](courseware/assets/lahlah-opc/v50/openai-sub.jpg)
+*Company → AI Providers: OpenAI subscription, signed in with ChatGPT, with four models to choose from*
+
+| Route | What you need | When to take it |
 |---|---|---|
-| OpenRouter API key | A key from openrouter.ai; one key reaches many models, free ones included | The learner route. Free models allow 50 requests a day without credit, so use a small paid model for the file-heavy activities |
-| Claude API key · OpenAI API key | A key from the maker's console, billed per use | Works for learners who already hold one |
-| DeepSeek · Kimi · GLM · MiniMax | A key from each maker | Optional |
-| Claude subscription | A paid Claude plan, signed in through Claude Code on the same computer | Trainer demo: Claude Code is a developer tool, and learners install nothing but LahLah OPC |
-| OpenAI subscription | A ChatGPT plan, signed in through Codex on the same computer | Trainer demo, for the same reason |
+| OpenAI subscription | A paid ChatGPT plan such as Plus, Pro, Business or Edu, and Codex on the same computer | Topics 2 and 3, and every example in this guide |
+| API key: OpenAI, Claude, OpenRouter, DeepSeek, Kimi, GLM or MiniMax | A key from the maker, usually billed per use | Plan B: no paid plan, a locked company laptop, or the plan's limit is reached. Free OpenRouter models allow 50 requests a day, which one activity can use up |
+| Claude subscription | A paid Claude plan, through Claude Code on the same computer | If Claude is the plan you already pay for |
 
-Press a model on a card to use it. Use for all 16 AI agents… asks Use this for all AI agents? and Change 16 agents moves the whole company in one step. One agent can differ: Edit Mia → AI Model → Powered by, Provider, Model and Effort. A careful model for the researcher and a fast one for first drafts is Security Principle 5, right-sized models, in practice. A key is a password: paste it only into its card in AI Providers, never into a chat, a prompt or a screenshot.
+Know the limits. A plan allows a certain amount of work in a window of time, and the amount depends on the plan and the model; when it is used up, the agent stops and says so. One run ends after 30 minutes. On a phone the agents need an API key, because Codex runs on a computer. A key and a sign-in code are passwords: paste a key only into its card, a code only into OpenAI's page, and neither into a chat or a screenshot.
 
-![Company → AI Providers: nine ways to power an agent](courseware/assets/lahlah-opc/v434/providers.jpg)
-*Company → AI Providers: nine ways to power an agent*
+One agent can differ: Edit Mia → AI Model → Powered by, Provider, Model and Effort. A careful model for the researcher and a fast one for first drafts is Security Principle 5, right-sized models, in practice.
+
+<sub>Codex, OpenAI's program, and the plans that include it: https://github.com/openai/codex</sub>
 
 ### 2.4 Soul and system prompt
 
@@ -1576,7 +1624,7 @@ Set up one AI agent in LahLah OPC with a name, an avatar, a model, a soul.md, a 
 #### Before you start
 
 - LahLah OPC with Kopi Kaki Co. open, from the Scenario 2 activity. Check the version at the bottom of the left sidebar, or under Company → Company Setting → About: this course needs 4.34.0 or newer. An older app updates itself when it restarts, or install the newest one from the course page
-- A model that works: the OpenRouter key from this morning is enough for this setup. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
+- A ChatGPT account on a paid plan (Plus, Pro, Business or Edu), and its password or passkey at hand. Topics 2 and 3 run on an OpenAI subscription: your paid ChatGPT plan, through OpenAI's own program Codex (Topic 2 Setup, step 3). The agents' work counts towards your plan's usage limits. Without a paid plan, use an API key with credit: your own, or the one your trainer gives the class. The free OpenRouter models allow 50 requests a day (https://openrouter.ai/docs/api/reference/limits), which one activity can use up
 - Nothing extra for step 12: your trainer connects Telegram on the projector. To follow along, have Telegram on your phone
 - Copy this lab's data folder to your Desktop and name it kopi-kaki. Fictional data only
 
@@ -1598,14 +1646,14 @@ Set up one AI agent in LahLah OPC with a name, an avatar, a model, a soul.md, a 
 
 #### Concepts in action
 
-- Model = the brain; soul.md = the character; system prompt = the orders; tools = the hands; skills = the know-how
+- Model = the brain, here your ChatGPT plan; soul.md = the character; system prompt = the orders; tools = the hands; skills = the know-how
 - A knowledge base is what you hand the agent to look things up in. A memory is what it keeps for itself
 - The company memory is one handbook that all 16 agents read: write a rule once, and every agent follows it
 - A channel lets the agent reach you on your phone. It answers only you
 
 #### Lab files
 
-labs/setup02-lahlah-opc-first-ai-employee/ — README.md, LAB-S2-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.
+labs/setup02-lahlah-opc-first-ai-employee/ — README.md, LAB-S2-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). Every step is a click in an app or a prompt an agent carries out.
 
 #### Step-by-step
 
@@ -1624,16 +1672,18 @@ On the Profile tab, keep the name Mia so that the prompts in this guide fit, or 
 
 ✓ Expected: Mia's card, the org chart and the chat all show the new avatar.
 
-**Step 3 — Model: the brain, chosen for this one agent (10 min)**
+**Step 3 — Model: give all 16 agents your ChatGPT plan (12 min)**
 
-Open Company → AI Providers. Nine cards say what can power an agent: a Claude subscription, a Claude API key, an OpenAI subscription (your ChatGPT plan), an OpenAI API key, DeepSeek, Kimi, GLM, MiniMax and OpenRouter. A key: press its card, paste the key, press Connect, then press a model. A subscription works when Claude Code or Codex is installed and signed in on the laptop; your trainer shows that route. Now go back to Mia's editor → AI Model. Powered by: API key, Claude subscription or OpenAI subscription. Choose a Provider and a Model for Mia alone. The other 15 agents keep theirs: a lead can think with a strong model while the writers use a cheap one. Never paste a key into a chat or a screenshot.
+Everything here is a click. Your plan reaches LahLah OPC through Codex, OpenAI's own program, which keeps your sign-in and runs the model. Your trainer puts Codex on the laptop before this step. Open Company → AI Providers and look at the card OpenAI subscription. If it says Not installed, raise your hand: your trainer prepares the laptop, or you take the API key below.
+Press OpenAI subscription, then Sign in with ChatGPT. A box shows a code: press Copy code, then Open the sign-in page, sign in to ChatGPT, paste the code and agree. Back in the app the card says Signed in with ChatGPT. Press GPT-6.2 Sol, then Use for all 16 AI agents…, then Change 16 agents.
+No paid ChatGPT plan? Press an API key card instead, such as OpenRouter, paste the key from your trainer, press Connect, choose a model and use it for all 16 agents. Never paste a key or a code into a chat or a screenshot.
 
-✓ Expected: Mia's card shows the provider and model you chose, and it may differ from Sasha's.
+✓ Expected: The top of the page says OpenAI subscription · GPT-6.2 Sol, Ready to work, and 16 AI agents now use it. In Mia's editor → AI Model you can still give her a model of her own.
 
-![Edit Mia → AI Model. Powered by a subscription or a key, with a provider and a model for this agent alone](courseware/assets/lahlah-opc/v434/agent-model.jpg)
-*Edit Mia → AI Model. Powered by a subscription or a key, with a provider and a model for this agent alone*
+![Company → AI Providers. OpenAI subscription is signed in with ChatGPT; the model is chosen on the right](courseware/assets/lahlah-opc/v50/openai-sub.jpg)
+*Company → AI Providers. OpenAI subscription is signed in with ChatGPT; the model is chosen on the right*
 
-**Step 4 — Soul: who she is (9 min)**
+**Step 4 — Soul: who she is (8 min)**
 
 On the Profile tab, scroll to Persona. Press Import soul.md… and choose mia/soul.md in your kopi-kaki folder. Read it: character, values, voice. Change one line so that she sounds like your company, for example how she delivers bad news. Press Save. Export soul.md… writes the same text back to a file you can share with a colleague.
 
@@ -1645,7 +1695,7 @@ In two sentences: who are you, and how do you tell me something I will not like?
 
 ✓ Expected: Her answer uses the voice you wrote, not a general assistant's.
 
-**Step 5 — System prompt: what she must do (9 min)**
+**Step 5 — System prompt: what she must do (8 min)**
 
 The next box on the Profile tab is System prompt, kept as instruction.md. The soul says who she is; the system prompt says what she does and what she never does. Open mia/system-prompt.md, copy its text into the box, and add one rule of your own under Never. Press Save.
 
@@ -1774,21 +1824,27 @@ List what is in the attached kopi-kaki folder. Then read brand-guide.md and tell
 | Symptom | Fix |
 |---|---|
 | The editor has no Export memory.md… button | The app is older than 4.34.0. Open Company → Company Setting → About, press Check for updates if the button is there, restart, and open the editor again. Or install the newest version from the course page. |
-| Mia answers with an error 401 or 429 | 401: the key is wrong, paste it again under Company → AI Providers. 429: the free limit is reached. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. |
-| Claude subscription says Not installed | A subscription needs Claude Code or Codex on the laptop. Use an API key in class. |
+| OpenAI subscription says Not installed | Codex is not on this laptop yet. Ask your trainer to add it, then quit LahLah OPC completely, open it again and press Check again on the card. In a hurry? Use an API key. |
+| ChatGPT does not accept the code | Device code sign-in may be off. Look in ChatGPT under Settings, Security, switch it on, and press Sign in with ChatGPT again. A company or school account may need its administrator: use an API key today. |
+| A company laptop does not allow Codex | Do not fight the IT policy. Use the API key route: press a key card under Company → AI Providers. |
+| Mia stops and names a usage limit | Your plan's usage limit is reached, or a weak model ran out of steps. Wait for the limit to reset, or switch to an API key: Company → AI Providers, press its card, paste the key, choose a model, then Use for all 16 AI agents… |
+| An API key gives an error 401 or 429 | 401: the key is wrong, paste it again. 429: the limit of that key is reached; ask your trainer for another. |
 | The bot does not answer in Telegram | Send the eight-character code again within 15 minutes, and keep LahLah OPC open. A second person who writes to the bot gets no answer: it is yours alone. |
 | Mia says she cannot open files | No folder is attached to this chat. Press + → Folder… again. New chat takes attachments off. |
 | Mia ignores the new instruction | Start a New chat: an instruction is read at the start of a task. |
 
 #### Stretch challenge
 
-Duplicate Mia, give the copy another soul.md and a cheaper model, and ask both the supplier question from step 5. Which one would you keep?
+Duplicate Mia, give the copy another soul.md and GPT-6 Luna, and ask both the supplier question from step 5. Which one would you keep?
 
 ### 2.9 Activity 2 — one agent builds the Kopi Kaki website
 
+![One agent, one skill at a time: Mia makes the website, then the pitch deck](courseware/assets/future/solo.png)
+*One agent, one skill at a time: Mia makes the website, then the pitch deck*
+
 Mia, a single agent, adds one UX skill from skills.sh and builds a one-page site: hero, story, menu, where to find the bar and a pre-order button, in Kopi Kaki's colours. She saves it as outputs/website/index.html and opens it in your browser. Check every price and date against the company files. Your screenshot of the site is the first of the TWO that PP Task 2 asks for.
 
-![Activity 2: the brief, Mia's answer and the index.html chip; the site opens in the browser](courseware/assets/lahlah-opc/v40/site-chat.jpg)
+![Activity 2: the brief, Mia's answer and the index.html chip; the site opens in the browser](courseware/assets/lahlah-opc/v50/site-chat.jpg)
 *Activity 2: the brief, Mia's answer and the index.html chip; the site opens in the browser*
 
 ### Lab 2 — Activity 2 — One Agent Adds a UX Skill and Builds the Kopi Kaki Website
@@ -1806,10 +1862,10 @@ Add a third-party skill after reading what it does, brief a single agent to buil
 #### Before you start
 
 - Mia set up in the Topic 2 setup, and LahLah OPC 4.34.0 or newer
-- Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
+- Topics 2 and 3 run on an OpenAI subscription: your paid ChatGPT plan, through OpenAI's own program Codex (Topic 2 Setup, step 3). The agents' work counts towards your plan's usage limits. Without a paid plan, use an API key with credit: your own, or the one your trainer gives the class. The free OpenRouter models allow 50 requests a day (https://openrouter.ai/docs/api/reference/limits), which one activity can use up
 - Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
 
-![The trainer's Activity 2 result: one agent, one UX skill, one brief. Your version will differ](courseware/assets/lahlah-opc/v40/site-chat.jpg)
+![The trainer's Activity 2 result: one agent, one UX skill, one brief. Your version will differ](courseware/assets/lahlah-opc/v50/site-chat.jpg)
 *The trainer's Activity 2 result: one agent, one UX skill, one brief. Your version will differ*
 
 #### You will deliver
@@ -1821,7 +1877,7 @@ Add a third-party skill after reading what it does, brief a single agent to buil
 
 | Who | Role |
 |---|---|
-| Agents | Mia, alone, with one new skill |
+| Agents | 1 agent: Mia, alone, with one new skill |
 | You (human) | Read the skill before it is added, check every price and date, ask for one revision |
 
 #### Concepts in action
@@ -1829,10 +1885,11 @@ Add a third-party skill after reading what it does, brief a single agent to buil
 - A skill from skills.sh is a SKILL.md text in a public GitHub repository. LahLah OPC keeps that text and the reference files beside it, and the agent opens them when it needs them. Nothing in the repository is run
 - The agent asks before it adds a skill: you read where it comes from, then press Add skill
 - A saved file is a chip under the answer. Press it, or ask the agent to open it
+- One agent on purpose. Mia is a chief of staff and likes to delegate; the words Work alone keep the whole page in one voice
 
 #### Lab files
 
-labs/lab02-kopi-kaki-website/ — README.md, LAB-02-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.
+labs/lab02-kopi-kaki-website/ — README.md, LAB-02-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). Every step is a click in an app or a prompt an agent carries out.
 
 #### Step-by-step
 
@@ -1876,7 +1933,7 @@ Press New chat so that the new skill is read, and attach the kopi-kaki folder ag
 Prompt — paste into *LahLah OPC → AI assistant → New chat → Mia, with the kopi-kaki folder attached*:
 
 ```text
-Use your frontend-design skill. Build the Kopi Kaki Co. one-page website from website-brief.md in the attached kopi-kaki folder. Read brand-guide.md, campaign-brief.md, compliance-rules.md and product-catalogue.csv first.
+Use your frontend-design skill. Build the Kopi Kaki Co. one-page website from website-brief.md in the attached kopi-kaki folder. Read brand-guide.md, campaign-brief.md, compliance-rules.md and product-catalogue.csv first. Work alone: do not hand any part to another agent.
 - Sections: hero (Gula Melaka Cold Brew, SGD 6.80, from 1 February 2027), our story, the menu from product-catalogue.csv, the Tiong Bahru flagship and the weekend pop-ups, an app pre-order button, footer.
 - One self-contained file: inline CSS, no outside libraries or fonts, readable on a 375 px phone. Use assets/kopi-kaki-logo.png with a relative path.
 - No health or halal claims. Say in the footer that Kopi Kaki Co. is a made-up company for a course.
@@ -1885,7 +1942,7 @@ Save it as outputs/website/index.html, then open it for me. Tell me in five line
 
 ✓ Expected: A chip kopi-kaki/outputs/website/index.html under her answer, and the page open in your browser.
 
-![The saved page is a chip under Mia's answer. A press opens it in the browser](courseware/assets/lahlah-opc/v40/site-chat.jpg)
+![The saved page is a chip under Mia's answer. A press opens it in the browser](courseware/assets/lahlah-opc/v50/site-chat.jpg)
 *The saved page is a chip under Mia's answer. A press opens it in the browser*
 
 **Step 5 — Check it like a customer (5 min)**
@@ -1901,7 +1958,7 @@ Not 'make it nicer'. Say what must be true when she is done.
 Prompt — paste into *LahLah OPC → AI assistant → Mia, same chat*:
 
 ```text
-Revise outputs/website/index.html: (1) put the pre-order button in the hero, visible without scrolling on a 375 px phone; (2) show the menu in two columns on a laptop and one on a phone; (3) add one line under the price: pre-orders open in the app on 15 January 2027. Save it under the same name, open it again, and write what you changed in outputs/website/review.md.
+Revise outputs/website/index.html: (1) put one button in the hero that says Pre-order in the app, visible without scrolling on a 375 px phone; (2) show the menu in two columns on a laptop and one on a phone; (3) add one line under the price: pre-orders open in the app on 15 January 2027. Save it under the same name, open it again, and write what you changed in outputs/website/review.md.
 ```
 
 ✓ Expected: The page opens again with the button in the hero, and review.md lists the three changes.
@@ -1929,8 +1986,9 @@ Take ONE readable screenshot of your website open in the browser, with the hero 
 | GitHub could not be reached | The skill is fetched from GitHub. Check the internet, or build the site without it: delete the first sentence of the brief. |
 | anthropics/skills has many skills | Mia names them and asks which one. Answer: frontend-design. |
 | Mia says the file is saved, but no chip appears | Ask: List what is in outputs/website. If it is empty, send the brief again in a new chat with the folder attached. |
+| Mia hands the work to other agents | The line Work alone is missing from your prompt. Press Stop, start a New chat with the folder attached and send the whole brief again. |
 | The pictures are missing on the page | The page looks for assets/ two folders up. Keep index.html inside outputs/website in your kopi-kaki folder. |
-| The answer stops halfway | A weak model ran out of steps. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. |
+| The answer stops halfway | Your plan's usage limit is reached, or a weak model ran out of steps. Wait for the limit to reset, or switch to an API key: Company → AI Providers, press its card, paste the key, choose a model, then Use for all 16 AI agents… |
 
 #### Stretch challenge
 
@@ -1938,9 +1996,9 @@ Add web-design-guidelines from vercel-labs/agent-skills as well, and ask Mia to 
 
 ### 2.10 Activity 3 — one agent builds the pitch deck
 
-Problem, product, proof, plan, ask. The kopi-pitch-deck skill gives Mia this order, the brand rules and the checks; the slides tool writes an editable .pptx with speaker notes. The tool draws text and pictures and no charts, so a number that matters goes on a slide as a large figure with its source. Check content errors (a wrong or unsourced number) apart from layout errors (text cut off or overlapping). Your screenshot of the deck is the second of the TWO that PP Task 2 asks for.
+Problem, product, proof, plan, ask. The kopi-pitch-deck skill gives Mia this order, the brand rules and the checks; the slides tool writes an editable .pptx with speaker notes. The slides tool has no chart button, so Mia draws the charts, the timeline and the large numbers first with the picture tool and places one on each slide. Each picture is a PNG: to change a chart, ask her for a new one. Check content errors (a wrong or unsourced number) apart from layout errors (text cut off or overlapping). Your screenshot of the deck is the second of the TWO that PP Task 2 asks for.
 
-![Activity 3: the deck brief, the kopi-kaki-pitch.pptx chip, and the deck open in PowerPoint](courseware/assets/lahlah-opc/v40/deck-chat.jpg)
+![Activity 3: the deck brief, the kopi-kaki-pitch.pptx chip, and the deck open in PowerPoint](courseware/assets/lahlah-opc/v50/deck-chat.jpg)
 *Activity 3: the deck brief, the kopi-kaki-pitch.pptx chip, and the deck open in PowerPoint*
 
 ### Lab 3 — Activity 3 — One Agent Builds the Kopi Kaki Pitch Deck with the Slides Tool and a Skill
@@ -1958,34 +2016,35 @@ Give one agent a presentation skill and the slides tool, produce an editable dec
 #### Before you start
 
 - Activity 2 done, with the kopi-kaki folder on your Desktop
-- Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
+- Topics 2 and 3 run on an OpenAI subscription: your paid ChatGPT plan, through OpenAI's own program Codex (Topic 2 Setup, step 3). The agents' work counts towards your plan's usage limits. Without a paid plan, use an API key with credit: your own, or the one your trainer gives the class. The free OpenRouter models allow 50 requests a day (https://openrouter.ai/docs/api/reference/limits), which one activity can use up
 - PowerPoint, Keynote, LibreOffice Impress or Google Slides to open the .pptx
 - Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
 
-![The trainer's Activity 3 result: the deck Mia wrote with the slides tool](courseware/assets/lahlah-opc/v40/deck-chat.jpg)
+![The trainer's Activity 3 result: the deck Mia wrote with the slides tool](courseware/assets/lahlah-opc/v50/deck-chat.jpg)
 *The trainer's Activity 3 result: the deck Mia wrote with the slides tool*
 
 #### You will deliver
 
 - The kopi-pitch-deck skill imported and switched on for Mia
-- outputs/deck/kopi-kaki-pitch.pptx: 8 to 10 editable slides with speaker notes
+- outputs/deck/kopi-kaki-pitch.pptx: 8 to 10 slides with editable text, a picture each and speaker notes
 - A list of every number in the deck and its source file, checked by you
 - PP Task 2, screenshot B: your deck open in PowerPoint or your slide app
 
 | Who | Role |
 |---|---|
-| Agents | Mia, alone, with the slides tool and one skill |
+| Agents | 1 agent: Mia, alone, with the slides tool and one skill |
 | You (human) | Give the ask, check three numbers, approve one revision |
 
 #### Concepts in action
 
-- The slides tool writes a real .pptx on your computer: text boxes and pictures you can edit, 1 to 40 slides
+- The slides tool writes a real .pptx on your computer: editable text on the left, a picture on the right, 1 to 40 slides
+- It has no chart button, so Mia draws her charts first with the picture tool, as PNG files, and puts one on each slide
 - The skill is the house style: which story, how many bullets, where the source goes
 - Content error: a wrong or unsourced number. Layout error: clipped or unreadable text. Check both
 
 #### Lab files
 
-labs/lab03-kopi-kaki-pitch-deck/ — README.md, LAB-03-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.
+labs/lab03-kopi-kaki-pitch-deck/ — README.md, LAB-03-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). Every step is a click in an app or a prompt an agent carries out.
 
 #### Step-by-step
 
@@ -2002,27 +2061,28 @@ Open AI assistant at the top right. Press the round + at the bottom left of the 
 Prompt — paste into *LahLah OPC → AI assistant → New chat → Mia, with the kopi-kaki folder attached*:
 
 ```text
-Use your kopi-pitch-deck skill and the slides tool. Make the Kopi Kaki Co. pitch deck for Friday's meeting with a bank relationship manager. Read campaign-brief.md, brand-guide.md, product-catalogue.csv, competitors.csv and customer-reviews.csv in the attached folder first.
+Use your kopi-pitch-deck skill and the slides tool. Make the Kopi Kaki Co. pitch deck for Friday's meeting with a bank relationship manager. Read campaign-brief.md, brand-guide.md, product-catalogue.csv, competitors.csv and customer-reviews.csv in the attached folder first. Work alone: do not hand any part to another agent.
 - 8 to 10 slides: the problem · Gula Melaka Cold Brew (SGD 6.80, from 1 February 2027) · what 60 tasters said (average rating and the top three themes, with review IDs) · six competitors and our gap · the launch plan, 15 January to 14 February 2027 · targets (2,500 app pre-orders, 8% engagement, 40,000 video views) · the SGD 15,000 budget · the ask.
 - A headline that states the point on every slide, at most five short bullets, and the source file in the speaker notes of every slide that has a number.
-- Put assets/cold-brew-product-card.png on the product slide. Do not invent a figure, an award, a partner or a loan amount.
+- Every slide after the cover has a picture. Put assets/cold-brew-product-card.png on the product slide. Draw the others first with the picture tool, 1200 x 1000 pixels, in the brand colours, and save them in outputs/deck/pictures: a bar chart, a timeline, a comparison or one large number, with words you can read from the back of a room. Every number in a picture comes from the files.
+- Do not invent a figure, an award, a partner or a loan amount.
 Save it as outputs/deck/kopi-kaki-pitch.pptx, then open it for me. List every number in the deck with the file it came from.
 ```
 
 ✓ Expected: A chip kopi-kaki/outputs/deck/kopi-kaki-pitch.pptx under her answer, and the deck open in PowerPoint.
 
-![Mia saved the deck with the slides tool. The chip opens it in PowerPoint](courseware/assets/lahlah-opc/v40/deck-chat.jpg)
+![Mia saved the deck with the slides tool. The chip opens it in PowerPoint](courseware/assets/lahlah-opc/v50/deck-chat.jpg)
 *Mia saved the deck with the slides tool. The chip opens it in PowerPoint*
 
 **Step 3 — Open it from the chat (3 min)**
 
 The deck is open in your slide app. If not, press the chip, or type: Open the deck for me. Click into a headline and change a word: it is a real, editable presentation. Undo your change.
 
-✓ Expected: 8 to 10 slides, with speaker notes under the slides that carry a number.
+✓ Expected: 8 to 10 slides, a picture on every slide after the cover, and speaker notes under the slides that carry a number.
 
 **Step 4 — Check it: content errors and layout errors (8 min)**
 
-Check three numbers against the files in your folder: the price in product-catalogue.csv, the average rating in customer-reviews.csv, the budget in campaign-brief.md. Then page through every slide and look for text that is cut off or too small to read from the back of a room.
+Check three numbers against the files in your folder: the price in product-catalogue.csv, the average rating in customer-reviews.csv, the budget in campaign-brief.md. Then page through every slide, pictures included: a number drawn in a chart can be wrong too. Look for text that is cut off or too small to read from the back of a room.
 
 ✓ Expected: You found each of the three numbers in its file, or you found an error to send back.
 
@@ -2033,10 +2093,10 @@ The loan amount is yours to give. An agent must not invent it.
 Prompt — paste into *LahLah OPC → AI assistant → Mia, same chat*:
 
 ```text
-Revise the deck: (1) slide 2's headline states the problem in one sentence; (2) the tasters slide leads with the average rating and the number of reviews; (3) the last slide asks for SGD 50,000 of working capital for the Tiong Bahru flagship: I, the founder, give you that figure. Check every number against its source again, save it under the same name and open it.
+Revise the deck: (1) slide 2's headline states the problem in one sentence; (2) the tasters slide leads with the average rating and the number of reviews; (3) the last slide asks for SGD 50,000 of working capital for the Tiong Bahru flagship: I, the founder, give you that figure. Under it, three short lines: the launch date, the pre-order target and the campaign budget. Draw a new picture for each slide you change, and keep the others. Check every number against its source again, save it under the same name and open it.
 ```
 
-✓ Expected: The deck opens again with the three changes, and the last slide asks for SGD 50,000.
+✓ Expected: The deck opens again with the three changes, and the last slide asks for SGD 50,000 above three short facts.
 
 **Step 6 — Capture PP Task 2, screenshot B (4 min)**
 
@@ -2059,15 +2119,15 @@ Take ONE readable screenshot of your deck open in PowerPoint or your slide app, 
 |---|---|
 | A deck needs a title, or Slide 3 has 11 bullets | The slides tool refused the deck and told Mia why. She normally fixes it herself. If not, say: make two slides of it. |
 | PowerPoint is not installed | Open the .pptx in Keynote or LibreOffice, or upload it to Google Slides. |
-| The deck has no chart | The slides tool makes text and pictures, no charts. Ask for the rating as one big number, or add a chart yourself in PowerPoint. |
+| The deck has no chart | The line about pictures is missing from your prompt. Say: draw a bar chart of the three themes with the picture tool and put it on slide 4. A chart made this way is a picture: to change it, ask Mia for a new one. |
 | A number has no source | Send it back: Remove every number you cannot point to in a file, and list what you removed. |
-| The answer stops halfway | A weak model ran out of steps. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. |
+| The answer stops halfway | Your plan's usage limit is reached, or a weak model ran out of steps. Wait for the limit to reset, or switch to an API key: Company → AI Providers, press its card, paste the key, choose a model, then Use for all 16 AI agents… |
 
 #### Stretch challenge
 
 Ask Mia for the same deck with theme dark, as kopi-kaki-pitch-dark.pptx. Which would you show a bank, and which a room of students?
 
-## Topic 3 — LahLah OPC Teams — Group Chats, Kanban & Scheduled Jobs for Marketing and Video
+## Topic 3 — LahLah OPC Teams — Hub & Spoke for Social Media, Kanban for Video, and Scheduled Jobs
 
 ### 3.1 From one employee to a team of agents
 
@@ -2083,12 +2143,12 @@ A multi-agent system splits one big goal into specialist jobs that hand work to 
 
 ### 3.2 How agents work together: hub-and-spoke, hand-offs and subagents
 
-**Hub-and-spoke.** Rather than giving every responsibility to one agent, a multi-agent system divides the work among specialist agents that work toward one goal. A coordinator (the hub) hands out the pieces and collects the results; the specialists (the spokes) each do one piece. In Activity 4 Sasha is the hub of the Kopi Social Team group chat: she hands parts to Rafi, Lin, Farah, Ivy and Pixel. In Activity 5 Paco is the hub of the video team.
+**Hub-and-spoke.** Rather than giving every responsibility to one agent, a multi-agent system divides the work among specialist agents that work toward one goal. A coordinator (the hub) hands out the pieces and collects the results; the specialists (the spokes) each do one piece. In Activity 4 Sasha is the hub of the Kopi Social Team: she hands parts to Rafi, Lin, Farah, Ivy and Pixel. The video team in Activity 5 works differently, on a Kanban board (3.6).
 
 ![The hub-and-spoke model: one coordinator (hub) hands work to specialists (spokes) and combines what comes back](courseware/assets/workflows/hub-and-spoke.png)
 *The hub-and-spoke model: one coordinator (hub) hands work to specialists (spokes) and combines what comes back*
 
-**How a request travels.** (1) Your request enters the coordinator; (2) the coordinator splits it into tasks; (3) the tasks move out to the subagents; (4) the results return to the coordinator; (5) one final response comes back to you. In Activity 5: you ask the video team for a 20-second launch video; Paco hands research to Vik and the script to Sam; you approve the script; Paco renders the video and Remy reviews it; their files (research.md, script.md, launch.mp4, review.md) come back as chips; and Paco reports to you. Nothing ships until you approve the exact video.
+**How a request travels.** (1) Your request enters the coordinator; (2) the coordinator splits it into tasks; (3) the tasks move out to the subagents; (4) the results return to the coordinator; (5) one final response comes back to you. In Activity 4: you ask Sasha for three launch posts; she sends the facts to Rafi, then the writing to Lin, Farah and Ivy and the pictures to Pixel; their work comes back to her; and she gives you one table and the files. Nothing ships until you approve each post.
 
 **Hand-offs in practice.** “My order arrived damaged. I need a replacement.” A support agent understands the complaint and opens a case; a logistics agent reserves a replacement; a shipping agent books the courier and returns a tracking number; a customer agent confirms the fix. Each hands a structured message to the next. At Kopi Kaki the same four hand-offs handle “My cold brew pre-order arrived spilled”, with refunds above SGD 20 waiting for you.
 
@@ -2099,8 +2159,8 @@ A multi-agent system splits one big goal into specialist jobs that hand work to 
 | 1 · Understand the primary objective | What is the user actually asking for? | A 20-second cold brew launch video you can post on 1 Feb |
 | 2 · Identify independent subtasks | Which parts can be separated cleanly? | Research, script, on-screen words, render and review |
 | 3 · Assign specialisation | Which subagent is best suited for each task? | Vik (research), Sam (script), Vera (voice-over), Paco (producer), Remy (review) |
-| 4 · Define expected outputs | What should each subagent return? | research.md, script.md, launch.mp4, review.md |
-| 5 · Plan aggregation | How will the coordinator combine the results? | Paco collects the parts; your two approvals close each stage |
+| 4 · Define expected outputs | What should each subagent return? | A claims table, a script, four voice-over lines, a verdict and launch.mp4 |
+| 5 · Plan aggregation | How will the coordinator combine the results? | Each card waits in Review; you move it to Done, and Paco renders from the finished cards |
 
 **Subagents.** A coordinator hands a part of the job to another agent, which works in a conversation of its own: it knows only the goal and the context the coordinator writes, and its result comes back to the coordinator. In a LahLah OPC group chat you can watch this happen: each agent that is handed a part answers in its own bubble before the lead writes the final answer. The named agents (Rafi, Paco and the others) stay on the org chart with their own soul, memory and skills; a helper started for one job does not.
 
@@ -2171,7 +2231,7 @@ Observe how a coordinator agent decomposes a request, routes work to specialist 
 
 #### Lab files
 
-labs/group-activity-multi-agent-simulators/ — README.md, LAB-GA-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.
+labs/group-activity-multi-agent-simulators/ — README.md, LAB-GA-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). Every step is a click in an app or a prompt an agent carries out.
 
 #### Step-by-step
 
@@ -2262,29 +2322,34 @@ Scan the QR code on the poll slide with your phone: will humans and AI agents wo
 
 Design a fourth permanent team for your own department: name the coordinator and three specialists, what each one owns, and the one decision that always comes back to you.
 
-### 3.5 Group chats: several agents in one conversation
+### 3.5 Hub & Spoke: one lead, five agents, three posts
 
-- A team chat puts one lead and its teammates in the same conversation. Workforce → Teams → Chat opens a team you already have; in AI assistant, the menu that says who answers ends with New group chat….
-- New group chat asks for a Name, the Agents (tick at least two) and a Lead, then Start chat. The group is saved as a Hub & Spoke team on the Teams page, so you can open it again tomorrow.
-- The lead reads your message, hands each part to a teammate and writes the final answer. Each teammate answers in a bubble of its own, with its avatar and name, and a line under the chat says who is working.
+![The social team. Sasha is the hub: she hands out the parts and collects the results](courseware/assets/future/hub.png)
+*The social team. Sasha is the hub: she hands out the parts and collects the results*
+
+In a Hub & Spoke team you write to one agent, the lead. Sasha reads your brief, hands the parts to Rafi, Lin, Farah, Ivy and Pixel, and writes one answer. The writers never talk to each other, so three posts for three networks can be written at the same time and still read as one campaign.
+
+- Make the team in AI assistant: the menu that says who answers ends with New group chat…. Give it a Name, tick the Agents (two or more), choose the Lead and press Start chat. LahLah OPC saves it as a Hub & Spoke team under Workforce → Teams, so you can open it again tomorrow.
+- Watch it work: Work → Tasks → Live team. The lead stands in the centre. A dashed orange line means the agent is working, a green line means its answer is back, and the bubble beside the agent says what it is doing.
 - Each agent keeps its own soul, system prompt, model, skills and memory. The Company Memory is the one thing they all share, which is why a rule added there reaches all six at once.
-- Activity 4 team: Sasha (lead), Rafi (research), Lin (LinkedIn), Farah (Facebook), Ivy (Instagram) and Pixel (pictures). You approve every post; nothing is posted.
+- Stay in the same chat. If you choose the team again in the menu, a new chat opens without your folder.
+- You approve every post; nothing is posted.
 
-| Structure | Who talks to whom | Use it for |
-|---|---|---|
-| One agent | You and Mia | One job, one voice: the website, the deck |
-| Group chat (Hub & Spoke) | You brief the lead; the lead hands out parts and answers once | Parallel work that must read as one campaign: three posts and their pictures |
-| Kanban board | Cards move from To do to Done; people and agents both hold cards | Known stages and a person's approval: the video |
+![Work → Tasks → Live team: every spoke has answered Sasha](courseware/assets/lahlah-opc/v50/hub-done.jpg)
+*Work → Tasks → Live team: every spoke has answered Sasha*
 
 ![New group chat: Name, Agents, Lead and Start chat](courseware/assets/lahlah-opc/v40/group-new.jpg)
 *New group chat: Name, Agents, Lead and Start chat*
 
-![Kopi Social Team at work: one bubble for each agent, then Sasha's answer and the file chips](courseware/assets/lahlah-opc/v40/group-chat.jpg)
-*Kopi Social Team at work: one bubble for each agent, then Sasha's answer and the file chips*
+| Shape | How work travels | Use it for |
+|---|---|---|
+| One agent | You brief Mia and she does all of it | One job, one voice: the website, the deck |
+| Hub & Spoke | You brief the lead; the lead hands out parts and answers once | Parallel work that must read as one campaign: three posts and their pictures |
+| Kanban | A card moves through stages and waits for your yes in Review | Known stages in a fixed order, with a person's approval: the video |
 
-### Lab 4 — Activity 4 — Your Social Media Team: Six Agents in One Group Chat
+### Lab 4 — Activity 4 — Your Social Media Team: a Hub & Spoke of Six Agents
 
-**Day 2 · 50 min · Several agents in one group chat, one lead · LO2** — Tick six agents, name the chat and post one brief. Rafi researches, three writers write, Pixel draws a picture for each post, and each answers in its own bubble. You approve every post.
+**Day 2 · 50 min · Hub & Spoke: one lead, five agents · LO2** — You write to one agent, Sasha. She is the hub: work goes out to five spokes and comes back to her. Rafi researches, three writers write, Pixel draws a picture for each post, and you watch every hand-off light up. You approve every post.
 
 #### Business scenario
 
@@ -2292,16 +2357,16 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 
 #### Goal
 
-Form a team of agents with different roles, souls and skills in a group chat, coordinate it through a lead with a human approval step, and compare its output and effort with a single agent (LO2; PP Task 3).
+Form a Hub & Spoke team of agents with different roles, souls and skills, coordinate it through a lead with a human approval step, and compare its output and effort with a single agent (LO2; PP Task 3).
 
 #### Before you start
 
 - LahLah OPC 4.34.0 or newer with Kopi Kaki Co. open, and the kopi-kaki folder on your Desktop
-- Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
+- Topics 2 and 3 run on an OpenAI subscription: your paid ChatGPT plan, through OpenAI's own program Codex (Topic 2 Setup, step 3). The agents' work counts towards your plan's usage limits. Without a paid plan, use an API key with credit: your own, or the one your trainer gives the class. The free OpenRouter models allow 50 requests a day (https://openrouter.ai/docs/api/reference/limits), which one activity can use up
 - Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
 
-![Kopi Social Team: one bubble for each agent, then the lead's answer](courseware/assets/lahlah-opc/v40/group-chat.jpg)
-*Kopi Social Team: one bubble for each agent, then the lead's answer*
+![Kopi Social Team, Hub & Spoke: every agent has answered Sasha, the lead](courseware/assets/lahlah-opc/v50/hub-done.jpg)
+*Kopi Social Team, Hub & Spoke: every agent has answered Sasha, the lead*
 
 #### You will deliver
 
@@ -2319,13 +2384,14 @@ Form a team of agents with different roles, souls and skills in a group chat, co
 
 #### Concepts in action
 
-- A group chat is a team you make from the chat: your message goes to the lead, who hands parts to the others
+- Hub & Spoke: your message goes to the lead, the hub, who hands parts to the others, the spokes, and writes one answer. A group chat you make in AI assistant is saved as such a team
+- Work → Tasks → Live team draws it: a dashed orange line while an agent works, a green line when its answer is back
 - Every agent that worked answers in a bubble of its own, so you see who said what
 - Each agent keeps its own soul, skills, model and memory. The company handbook is the one thing they all share
 
 #### Lab files
 
-labs/lab04-social-media-marketing-team/ — README.md, LAB-04-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.
+labs/lab04-social-media-marketing-team/ — README.md, LAB-04-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). Every step is a click in an app or a prompt an agent carries out.
 
 #### Step-by-step
 
@@ -2350,9 +2416,9 @@ Team, one line each: your job on the launch, and the one file in the attached fo
 ![AI assistant → New group chat…. Tick the agents, choose the lead, press Start chat](courseware/assets/lahlah-opc/v40/group-new.jpg)
 *AI assistant → New group chat…. Tick the agents, choose the lead, press Start chat*
 
-**Step 3 — Post the brief and watch the hand-offs (14 min)**
+**Step 3 — Post the brief and watch the hub at work (14 min)**
 
-One message briefs the team. Under the chat a line says who is working. Rafi goes first, then the three writers.
+Open Work → Tasks → Live team first and keep it beside the chat. Then send one message: it briefs the team. Sasha stands in the centre. The line to Rafi turns orange first, then the lines to the three writers; each turns green when the answer is back. The bubble beside an agent says what it is doing.
 
 Prompt — paste into *LahLah OPC → AI assistant → Team: Kopi Social Team*:
 
@@ -2364,10 +2430,10 @@ Sasha, run it in this order:
 3. Nobody posts anything. End with one table: post, writer, word count, the decision you need from me.
 ```
 
-✓ Expected: Bubbles from Rafi, Lin, Farah and Ivy, then Sasha's table, and four chips for the saved files.
+✓ Expected: Green lines from the agents that worked, Sasha's table in the chat, and chips for the saved files. Our own run took under five minutes.
 
-![Who said what: each agent that worked has its own bubble above the lead's answer](courseware/assets/lahlah-opc/v40/group-chat.jpg)
-*Who said what: each agent that worked has its own bubble above the lead's answer*
+![Work → Tasks → Live team. Every spoke has answered Sasha, and the chat holds her table and the files](courseware/assets/lahlah-opc/v50/hub-done.jpg)
+*Work → Tasks → Live team. Every spoke has answered Sasha, and the chat holds her table and the files*
 
 **Step 4 — Pixel draws a picture for each post (10 min)**
 
@@ -2377,7 +2443,7 @@ Prompt — paste into *LahLah OPC → AI assistant → Team: Kopi Social Team, s
 
 ```text
 Pixel, draw one picture for each post with the picture tool, all saved in outputs/social/: linkedin-post.png (1200 by 627 pixels), facebook-post.png (1200 by 630 pixels) and instagram-post.png (1080 by 1350 pixels).
-Each picture: Kopi Kaki colours from brand-guide.md, the logo from assets/kopi-kaki-logo.png, a glass of iced cold brew drawn in CSS or SVG, and the first line of that network's post in large letters. Under it: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Put #ShiokColdBrew at the bottom of the Instagram picture only. No people, no other brands, no health claim.
+Each picture: Kopi Kaki colours from brand-guide.md, the logo from assets/kopi-kaki-logo.png, a glass of iced cold brew drawn in CSS or SVG, and the first line of that network's post in large letters. Under it: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Small, at the bottom: Made with AI, and on the Instagram picture #ShiokColdBrew as well. No people, no other brands, no health claim.
 Then make one page, outputs/social/preview.html, that shows the three posts as a follower would see them: under the headings LinkedIn, Facebook and Instagram, each picture with its writer's text beside it. Open that page for me.
 ```
 
@@ -2392,7 +2458,7 @@ Prompt — paste into *LahLah OPC → AI assistant → Team: Kopi Social Team, s
 ```text
 My decisions:
 - LinkedIn: APPROVE
-- Facebook: EDIT. Farah, put the opening date in the first line and cut the post to 80 words
+- Facebook: EDIT. Farah, put the opening date in the first line, cut the post to 80 words, and save it over outputs/social/facebook.md
 - Instagram: APPROVE, picture included
 Sasha, when Farah is done, write outputs/social/approval-log.md: each post, my decision, today's date and my reason. Nobody posts anything.
 ```
@@ -2401,7 +2467,7 @@ Sasha, when Farah is done, write outputs/social/approval-log.md: each post, my d
 
 **Step 6 — Capture PP Task 3, screenshot A (3 min)**
 
-Take ONE readable screenshot of your social media post in preview.html: the picture and its caption. One post is enough; all three in one screenshot is better if you can still read them. Save it as outputs/social/pp-task3-post.png. Then see where a post would go. Type: Sasha, open linkedin.com for me in the browser. A box asks Sasha wants to open www.linkedin.com: press Open page. You post nothing in class.
+Take ONE readable screenshot of your social media post in preview.html: the picture and its caption. One post is enough; all three in one screenshot is better if you can still read them. The Facebook part shows the wording from before your edit: ask Pixel to make it again, or use another post. Save it as outputs/social/pp-task3-post.png. Then see where a post would go. Type: Sasha, open linkedin.com for me in the browser. A box asks Sasha wants to open www.linkedin.com: press Open page. You post nothing in class.
 
 ✓ Expected: One screenshot of your own post, saved, and LinkedIn open in your browser.
 
@@ -2421,7 +2487,7 @@ Compare this group chat with Mia working alone yesterday: time to the first draf
 
 > **✓ Test it:** The group chat shows a bubble for each agent that worked, four files, three pictures and preview.html are in outputs/social, and approval-log.md holds your three decisions.
 >
-> - [ ] Workforce → Teams lists Kopi Social Team with Sasha as lead
+> - [ ] Workforce → Teams lists Kopi Social Team as Hub & Spoke, with Sasha as lead
 > - [ ] The chat shows separate bubbles for the agents that worked
 > - [ ] outputs/social holds research.md, three posts, three pictures, preview.html and approval-log.md
 > - [ ] No post contains a health or halal claim
@@ -2435,37 +2501,54 @@ Compare this group chat with Mia working alone yesterday: time to the first draf
 | Only Sasha answers | The lead did the work alone. Say: hand step 1 to Rafi and step 2 to Lin, Farah and Ivy, and do not write the posts yourself. |
 | A page cannot load anything from the web | Pixel tried to use a picture from the internet. Say: draw it with CSS or SVG, and use the logo from the attached folder. |
 | A picture is blank or the text is cut off | Ask: make the headline at most six words, 96 px high, and keep 80 px free at every edge. Then draw that picture again. |
+| Pixel asks you to attach the folder | You chose the team in the menu again: that opens a new chat without attachments. Press + → Folder…, choose kopi-kaki and send the prompt again. |
 | Only one picture was drawn | Say: Pixel, draw the other two as well, linkedin-post.png and facebook-post.png, then make preview.html again. |
 | No box asks to open the page | Only the agent you write to can open a page, and only an https address. In a group chat that is the lead: write to Sasha. |
-| The answer stops halfway | Six agents use many model calls. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. Or ask for one post at a time. |
+| The answer stops halfway | Six agents use many model calls. Your plan's usage limit is reached, or a weak model ran out of steps. Wait for the limit to reset, or switch to an API key: Company → AI Providers, press its card, paste the key, choose a model, then Use for all 16 AI agents… Or ask for one post at a time. |
 
 #### Stretch challenge
 
 Make a second group chat with Lin as lead and only Rafi and Ivy in it. Give it the same brief. What changed when the lead changed?
 
-### 3.6 The video team, its tool and its board
+### 3.6 Kanban: a video moves across the board, one approval at a time
 
-| Who | Does what | Hands over |
+![The video team. Each card waits in Review until a person moves it to Done](courseware/assets/future/kanban.png)
+*The video team. Each card waits in Review until a person moves it to Done*
+
+Work → Tasks → Kanban shows the board. Assign to says which team, Goes to says Let Paco assign it, and Add card puts your text on the board; its first line becomes the title. Paco sorts the card, the right agent works on it, and it stops in Review. Only a person moves a card from Review to Done.
+
+| Column | What it means | Who moves the card on |
 |---|---|---|
-| Vik, researcher | Finds every claim in the company files | research.md: claim \| source file \| exact quote |
-| Sam, scriptwriter | Writes four scenes from Vik's claims only | script.md, which you approve |
-| Paco, lead and producer | Turns the approved script into scenes and renders them | launch.mp4 |
-| Vera, voice-over | Writes one line for each scene, ten words or fewer, to be said aloud | The voice-over lines in script.md |
-| Remy, reviewer | Did not make the video, so checks it: V1 to V9 | review.md |
-| You | Approve the script, then the exact file you watched | approvals.md |
+| Triage | New, and not yet given to anyone | Paco, the lead |
+| To do | It has an owner and waits for its turn | The app starts it, two cards at a time at most |
+| Running | An agent is working on it now | The agent |
+| Blocked | Something is missing, and the card says what | You, or the agent once it has what it needs |
+| Review | The work is finished and waits for your judgement | You |
+| Done | You approved it | Nobody: it is the record |
 
-- The video tool draws each scene as a page on your laptop and joins the pages with a slow zoom and a fade. No video service is called and nothing leaves the laptop.
+| Card | Who works on it | What you check before Done |
+|---|---|---|
+| 1 · Claims table | Vik, researcher | Two claims, word for word, in Company Ontology |
+| 2 · Script | Sam, scriptwriter | Every word, the price, the date, no health or halal claim |
+| 3 · Voice-over | Vera, voice-over | Read aloud, each line fits into five seconds |
+| 4 · Review | Remy, who made none of it | Do you agree with READY or SEND BACK? |
+| Then: the render | Paco, in the team's chat with your folder attached | The exact video, watched to the end |
+
+- Put the result in a comment on this card. Another agent sees a card's title, its status and its last comment, so the hand-over must stand on the card. That one line in every card keeps the line moving.
+- A card holds words; a file needs a folder. Agents read and write files only in a chat with a folder attached, so Paco renders in the team's chat after the four cards are done.
+- The video tool draws each scene as a page on your laptop and joins the pages with a slow zoom and a fade. No video service is called.
 - What it makes: an MP4 (H.264, 30 frames a second), 1080 by 1920 by default, 1 to 20 scenes of 1 to 15 seconds, 90 seconds at most. Each scene can carry a voice-over line, said by your computer's own voice, and the music is calm, upbeat or none. A line must fit its scene, at about 2.3 words a second: ten words or fewer for a five-second scene.
 - A scene is a page of text, shapes and pictures from your folder. Pictures from the web are refused, so every image in the video is one you own.
-- Run the work in the team's chat, with the folder attached: that is where agents can read and write files. Work → Tasks → Board holds the plan and the record: one card for each stage, moved to Done by you.
-- Group chat or board? A chat talks its way to a result; a board makes the order and the approvals visible. Use the board when the steps are known and the stakes are high.
 
-![Team: Video production. Vik, Sam, Paco and Remy each answer in a bubble; launch.mp4 is a chip you can open](courseware/assets/lahlah-opc/v40/video-chat.jpg)
-*Team: Video production. Vik, Sam, Paco and Remy each answer in a bubble; launch.mp4 is a chip you can open*
+![The Board with the video team's cards](courseware/assets/lahlah-opc/v50/board-live.jpg)
+*The Board with the video team's cards*
+
+![The render in the team's chat: launch.mp4 is a chip you can open](courseware/assets/lahlah-opc/v50/video-chat.jpg)
+*The render in the team's chat: launch.mp4 is a chip you can open*
 
 ### 3.7 Grounding: RAG versus a standard LLM
 
-A standard LLM answers from what it learned: fluent and cheap, but it does not know your price, dates or latest policy and can state a wrong fact confidently. A retrieval-augmented (RAG) system answers from passages it retrieved, quotes the approved source and its version, and says INSUFFICIENT EVIDENCE when nothing supports a claim — but it needs source owners, indexing, access control and refresh. In Activity 5 the researcher writes claim | source file | exact quote: that table is your RAG audit trail.
+A standard LLM answers from what it learned: fluent and cheap, but it does not know your price, dates or latest policy and can state a wrong fact confidently. A retrieval-augmented (RAG) system answers from passages it retrieved, quotes the approved source and its version, and says INSUFFICIENT EVIDENCE when nothing supports a claim — but it needs source owners, indexing, access control and refresh. In Activity 5 Vik writes claim | source page | exact words: that table is your RAG audit trail.
 
 | Test | Example question | Correct behaviour |
 |---|---|---|
@@ -2476,9 +2559,9 @@ A standard LLM answers from what it learned: fluent and cheap, but it does not k
 
 Maintenance is part of feasibility: when a source changes, refresh the index, retire the obsolete version, re-run the four tests and re-review everything that quoted it. Evaluate retrieval by relevance, support, latency and cost — not fluency. A regulated business (bank, insurer, clinic) adds a named source owner, per-document access control and an audit log of every refresh.
 
-### Lab 5 — Activity 5 — Your Video Team Makes the Launch Video
+### Lab 5 — Activity 5 — Your Video Team on a Kanban Board
 
-**Day 2 · 110 min · Agent team with source checks, an independent review and human gates · LO3** — Vik checks the facts, Sam writes four scenes, Vera writes the voice-over, Paco makes the video on your laptop, with a voice and music, and Remy reviews what he did not make. Nothing leaves the folder until you have watched it.
+**Day 2 · 110 min · Kanban: cards, stages and your approval after each · LO3** — Four cards cross a board: claims, script, voice-over, review. Each waits in Review until you have read it. Then Paco renders 20 seconds of video on your laptop, with a voice and music, and you watch before anyone else does.
 
 #### Business scenario
 
@@ -2486,146 +2569,175 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 
 #### Goal
 
-Run a multi-agent video team with source checks, an independent review and human approval gates, and accept only the exact video you have watched (LO3; PP Task 3).
+Run a multi-agent video team on a Kanban board with source checks, an independent review and a human approval after every stage, and accept only the exact video you have watched (LO3; PP Task 3).
 
 #### Before you start
 
 - Activity 4 done, with the kopi-kaki folder on your Desktop, and LahLah OPC 4.34.0 or newer
-- Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
+- Topics 2 and 3 run on an OpenAI subscription: your paid ChatGPT plan, through OpenAI's own program Codex (Topic 2 Setup, step 3). The agents' work counts towards your plan's usage limits. Without a paid plan, use an API key with credit: your own, or the one your trainer gives the class. The free OpenRouter models allow 50 requests a day (https://openrouter.ai/docs/api/reference/limits), which one activity can use up
+- Company → Company Setting → Agents: Run agents on this Mac (or PC) is on, and A person approves finished cards is on
 - A media player: QuickTime on a Mac, Media Player or Films & TV on Windows. Earphones, or the laptop's speaker turned low
 - Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
 
-![The trainer's Activity 5 run in Team: Video production. PP Task 3 uses your own post and video](courseware/assets/lahlah-opc/v40/video-chat.jpg)
-*The trainer's Activity 5 run in Team: Video production. PP Task 3 uses your own post and video*
+![The trainer's Activity 5 run on the Board. PP Task 3 uses your own post and video](courseware/assets/lahlah-opc/v50/board-live.jpg)
+*The trainer's Activity 5 run on the Board. PP Task 3 uses your own post and video*
 
 #### You will deliver
 
-- outputs/video/research.md: every claim with its source file and exact quote
-- outputs/video/script.md: four scenes of five seconds, each with a voice-over line, approved by you
-- outputs/video/launch.mp4: 1080 by 1920 pixels, 20 seconds, with a voice-over and music
-- outputs/video/review.md: V1 to V9 checked by Remy, and approvals.md with your decision
+- Four cards in Done on the board: claims table, script, voice-over and review, each with its result in a comment
+- outputs/video/script.md: the script and voice-over you approved, with Remy's corrections
+- outputs/video/launch.mp4: 1080 by 1920 pixels, 20 seconds, with a voice-over and music, and the four pages it was made from
+- outputs/video/approvals.md: your decision about the exact file
 - PP Task 3, screenshot B: your video playing in a media player
 
 | Who | Role |
 |---|---|
-| Agents | Paco (lead and producer), Vik (research), Sam (script), Vera (voice-over), Remy (review) |
-| You (human) | Approve the script, watch the video, approve the exact file |
+| Agents | Paco (lead and producer), Vik (claims), Sam (script), Vera (voice-over), Remy (review) |
+| You (human) | Add each card, read it in Review, move it to Done; watch the video and approve the exact file |
 
 #### Concepts in action
 
-- Grounding: the researcher may only use a fact it can point to in a source file. That is the idea behind retrieval augmented generation (RAG)
-- The video tool turns up to 20 scenes, each a page of HTML, into one MP4 on your computer: 90 seconds at most. Your computer's own voice reads each scene's line, and the tool adds calm or upbeat music
-- A reviewer that did not make the work catches more. A person still approves the exact file
+- Kanban: work is a card that moves through stages, Triage, To do, Running, Blocked, Review, Done. Everyone sees where it is and who has it
+- The card carries the hand-over. Another agent sees a card's title and its last comment, so every card here ends: put the result in a comment on this card
+- Grounding: the researcher may only use a fact it can point to on a page. That is the idea behind retrieval augmented generation (RAG)
+- A reviewer that did not make the work catches more. A person still moves the card to Done
 
 #### Lab files
 
-labs/lab05-video-production-team/ — README.md, LAB-05-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.
+labs/lab05-video-production-team/ — README.md, LAB-05-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). Every step is a click in an app or a prompt an agent carries out.
 
 #### Step-by-step
 
-**Step 1 — Open the team's chat and plan on the board (8 min)**
+**Step 1 — Open the board and meet the team (8 min)**
 
-Open Workforce → Teams → Video production: Paco leads Vik, Sam, Vera and Remy, and Hui Min, your head barista, is on the team too. Press Chat on the team's card: AI assistant opens on Team: Video production. Attach your kopi-kaki folder with + → Folder…. Then open Work → Tasks → Board, choose Kanban, and read the cards the team already has. A card is a plan and a record. The files are made in the chat, because only a chat can have a folder attached.
+Open Workforce → Teams → Video production: Paco leads Vik, Sam, Vera and Remy, and Hui Min, your head barista, is on the team too. The team works as Kanban. Now open Work → Tasks and press Kanban: the page shows the Board. Read the six columns from left to right. The sample company's own cards are already there, and one of them, Render the launch video, is stuck in Blocked. Open it and read why.
 
-✓ Expected: The chat says Team: Video production and shows the kopi-kaki chip. The board shows the team's cards in its columns.
+✓ Expected: You can say what each column means, and why that card is blocked.
 
-**Step 2 — Research and script (14 min)**
+**Step 2 — Card 1: the claims table (12 min)**
 
-Vik may only use what he can point to. Sam may only use what Vik found.
+Above the board set Assign to: Video production, Goes to: Let Paco assign it, Project: Launch video. Paste the text and press Add card. The first line becomes the card's title. Watch it: Paco sorts it in Triage, Vik works on it in Running, and it stops in Review.
+
+Prompt — paste into *LahLah OPC → Work → Tasks → Kanban → What should the team do?*:
+
+```text
+Claims table for the 20-second launch video
+Paco, assign this to Vik and leave the work to Vik.
+Read the Products, Campaign and Policies pages of the Company Ontology. List at most eight facts the video may use, as a table: claim, page, exact words. A fact without a source is marked UNVERIFIED and may not be used.
+When you finish, put the whole table in a comment on this card, so that the next person finds it on the board.
+```
+
+✓ Expected: The card Claims table for the 20-second launch video stands in Review, with Vik's table in a comment.
+
+![Work → Tasks → Kanban. Assign to the team, let Paco assign the card, choose the project and press Add card](courseware/assets/lahlah-opc/v50/card-add.jpg)
+*Work → Tasks → Kanban. Assign to the team, let Paco assign the card, choose the project and press Add card*
+
+**Step 3 — Check the grounding, then say yes (8 min)**
+
+Open the card and read the comment at the bottom. Pick the two claims you trust least. Open Company → Company Ontology and find the exact words on the page Vik names. If both are right, drag the card to Done. If not, write what is wrong in a comment and move the card back to To do: Vik works on it again.
+
+✓ Expected: Two claims found word for word, and the card in Done because you put it there.
+
+**Step 4 — Card 2: the script, and your approval (14 min)**
+
+Add the next card in the same way. When it reaches Review, read every word: four scenes, seven words or fewer on screen until the end card, SGD 6.80, 1 February 2027, no health or halal claim. The video is made from this text. Move it to Done only if you would sign it.
+
+Prompt — paste into *LahLah OPC → Work → Tasks → Kanban → What should the team do?*:
+
+```text
+Script for the 20-second launch video
+Paco, assign this to Sam and leave the work to Sam.
+Take the facts only from the comment on the finished card "Claims table for the 20-second launch video". Write four scenes of five seconds. For each scene: on-screen text of seven words or fewer, one caption line, and one drawing idea without people. The last scene is the end card, which may have more words: Gula Melaka Cold Brew, SGD 6.80, from 1 February 2027, and the small line Made with AI.
+When you finish, put the whole script in a comment on this card.
+```
+
+✓ Expected: A script of four scenes in a comment, and a card you moved to Done.
+
+**Step 5 — Card 3: the voice-over (10 min)**
+
+Vera writes for the ear, not for the eye. When her card is in Review, read the four lines aloud with a timer: each must fit into five seconds. Then move the card to Done.
+
+Prompt — paste into *LahLah OPC → Work → Tasks → Kanban → What should the team do?*:
+
+```text
+Voice-over for the 20-second launch video
+Paco, assign this to Vera and leave the work to Vera.
+Take the script from the comment on the finished card "Script for the 20-second launch video". Write one line for each of the four scenes: ten words or fewer, easy to say aloud in five seconds, and nothing that is not in the script. Read each line once more for tongue-twisters.
+When you finish, put the four lines in a comment on this card.
+```
+
+✓ Expected: Four lines of ten words or fewer that you can say without stumbling.
+
+**Step 6 — Card 4: an independent review (10 min)**
+
+Remy wrote none of it. Read his verdict with care: SEND BACK is not a failure, it is the cheapest moment to find a mistake, before a video exists. You approve his corrections in the next step. Move the card to Done.
+
+Prompt — paste into *LahLah OPC → Work → Tasks → Kanban → What should the team do?*:
+
+```text
+Review before we render the launch video
+Paco, assign this to Remy, who wrote none of it, and leave the work to Remy.
+Read the comments on the three finished cards of today: claims table, script and voice-over for the 20-second launch video. Check four things: every fact in the script and the voice-over is in the claims table; the on-screen text has seven words or fewer, except on the end card; each voice-over line has ten words or fewer; nothing breaks a rule on the Policies page. Answer PASS or FAIL for each, with the words that fail.
+When you finish, put your verdict in a comment on this card: READY FOR THE CEO or SEND BACK.
+```
+
+✓ Expected: PASS or FAIL for each of the four checks, and READY FOR THE CEO or SEND BACK.
+
+**Step 7 — Paco renders the video in the team's chat (15 min, mostly the laptop working)**
+
+A card holds words; a file needs a folder. Open Workforce → Teams → Video production and press Chat: AI assistant opens on Team: Video production. Attach your kopi-kaki folder with + → Folder…. Paco reads the four cards, saves the script and draws each scene as a page. Your computer's own voice says each line, with calm music under it. No video or voice service is called.
 
 Prompt — paste into *LahLah OPC → AI assistant → Team: Video production, with the kopi-kaki folder attached*:
 
 ```text
-Paco, we make the 20-second launch video today. First, Vik researches: outputs/video/research.md as a table with claim, source file and exact quote, from campaign-brief.md, product-catalogue.csv, brand-guide.md and customer-reviews.csv in the attached folder. Anything without a source is marked UNVERIFIED and may not be used. Then Sam writes outputs/video/script.md from that table only: four scenes of five seconds, each with on-screen text of at most seven words and a caption line. Then Vera adds a voice-over line to each scene in the same file: at most ten words, written to be said aloud in five seconds, with nothing that is not in Vik's table. End card: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Stop there and show me the script. Do not make the video yet.
+Paco, we render. Read the comments on today's finished cards on the board: the script, the voice-over and Remy's review. I APPROVE the script and the voice-over with the corrections Remy asks for, and no other change. Save the corrected text as outputs/video/script.md.
+Then make the video with the video tool: 1080 by 1920 pixels, four scenes of five seconds, saved as outputs/video/launch.mp4.
+Each scene is one page in Kopi Kaki colours from brand-guide.md: the on-screen text in large letters, the caption line below it, and a drawing in CSS or SVG (the drip, the gula melaka swirl, the glass over ice). Use assets/kopi-kaki-logo.png on the end card. Save the four pages as outputs/video/scene-1.html to scene-4.html as well, so that we can change one later. No people, no other brands, no health claim.
+Sound: give each scene Vera's line as its voice, word for word, and choose calm music. Many people watch with the sound off, so the on-screen text must still give the product, the price and the date. The end card says Made with AI. Open the video for me when it is ready.
 ```
 
-✓ Expected: Bubbles from Vik, Sam and Vera, and two chips: research.md and script.md. No video yet.
+✓ Expected: Chips for script.md and launch.mp4 under the answer, and the video open in your media player.
 
-**Step 3 — Check the research: grounding (6 min)**
+![The team's chat after the render. The chip opens launch.mp4 in your media player](courseware/assets/lahlah-opc/v50/video-chat.jpg)
+*The team's chat after the render. The chip opens launch.mp4 in your media player*
 
-Open research.md from its chip. Pick the two claims you trust least.
+**Step 8 — Watch it to the end (5 min)**
 
-Prompt — paste into *LahLah OPC → AI assistant → Team: Video production, same chat*:
-
-```text
-Vik, pick two claims from outputs/video/research.md. For each, show me the exact line in the source file that supports it.
-```
-
-✓ Expected: For each claim, the exact line and its file. Open one file and find the line yourself.
-
-**Step 4 — Your first gate: approve the script (7 min)**
-
-Open script.md. Four scenes, five seconds each, on-screen text of seven words or fewer, a voice-over line of ten words or fewer, SGD 6.80, 1 February 2027, no health or halal claim. Change one line if you want: tell Sam which and why. The video is made from the script you approve, so read every word.
-
-✓ Expected: A script you would sign. Your approval is the first line of the next prompt.
-
-**Step 5 — Paco makes the video (20 min, mostly the laptop working)**
-
-The video tool draws each scene as a page and puts the pages together, with a slow zoom and a fade between scenes. Your computer's own voice says each scene's line, and the tool plays calm music under it. It runs on your laptop: no video or voice service is called.
-
-Prompt — paste into *LahLah OPC → AI assistant → Team: Video production, same chat*:
-
-```text
-I have read outputs/video/script.md and I APPROVE it as written. Paco, make the video with the video tool: 1080 by 1920 pixels, four scenes of five seconds, saved as outputs/video/launch.mp4.
-Each scene is one page in Kopi Kaki colours: large on-screen text from the script, the caption line below it, and a drawing in CSS or SVG (the drip, the gula melaka swirl, the glass over ice). Use assets/kopi-kaki-logo.png on the end card. No people, no other brands, no health claim.
-Sound: give each scene Vera's voice-over line from the script as its voice, word for word, and choose calm music. Many people watch with the sound off, so the on-screen text must still give the product, the price and the date.
-Then open the video for me and tell me its size, its length, whether it has a voice and music, and what each scene shows.
-```
-
-✓ Expected: A chip kopi-kaki/outputs/video/launch.mp4, an answer that says the video has a voice and music, and the video open in your media player.
-
-![Paco saved launch.mp4 with the video tool. The chip opens it in your media player](courseware/assets/lahlah-opc/v40/video-chat.jpg)
-*Paco saved launch.mp4 with the video tool. The chip opens it in your media player*
-
-**Step 6 — Watch it to the end (5 min)**
-
-Play the whole video twice with the sound on: once for the story, once with your finger on the pause button for the words. Can you read every line in the time it is on screen? Does the voice say what the script says? Is the price right?
+No agent can watch this for you: Remy reads the pages, not the film. Play the whole video twice with the sound on: once for the story, once with your finger on the pause button for the words. Can you read every line in the time it is on screen? Does the voice say what the script says? Are the price and the date right? Check V1 to V9 in video-qa-checklist.md.
 
 ✓ Expected: Twenty seconds, four scenes, a voice, music and an end card. You have a list of what you would change.
 
-**Step 7 — An independent review (12 min)**
-
-Remy did not make the video, so Remy checks it.
-
-Prompt — paste into *LahLah OPC → AI assistant → Team: Video production, same chat*:
-
-```text
-Remy, you did not make this video, so you review it. Read outputs/video/script.md, outputs/video/research.md and video-qa-checklist.md, and ask Paco for the exact pages he used for the four scenes. Check V1 to V9 one by one. Write outputs/video/review.md: PASS or FAIL for each check with what you looked at, and one line at the top: READY FOR THE CEO or SEND BACK. You never approve for me.
-```
-
-✓ Expected: review.md with PASS or FAIL for V1 to V9, and a verdict in its first line.
-
-**Step 8 — One change, and a second look (15 min)**
+**Step 9 — One change, and a second look (10 min)**
 
 The new file takes the old one's place, so your earlier viewing no longer counts. Watch the new one.
 
 Prompt — paste into *LahLah OPC → AI assistant → Team: Video production, same chat*:
 
 ```text
-Paco, one change: on the end card, make the price and the date twice as large and put the logo above them. Keep the voice and the music as they are. Make the video again under the same name and open it. Remy, check the end card again and update outputs/video/review.md.
+Paco, one change: make the end card stronger. In outputs/video/scene-4.html, take the drawing out and put the logo at the top, 300 px wide. Make SGD 6.80 the largest words on the card, on one line, and the date the second largest, also on one line. Keep every other word, and leave clear space between the lines. Look at the page before you go on. Then make the whole video again from the four saved pages, with the same four voice lines and calm music, under the same name, and open it. Remy, read scene-4.html, compare its words with outputs/video/script.md and answer in one line: PASS or FAIL, and why.
 ```
 
-✓ Expected: The video opens again with a larger price and date, and review.md is updated.
+✓ Expected: The video opens again with the price as the largest words on the end card, and Remy answers PASS or FAIL in one line.
 
-**Step 9 — Your final gate: approve the exact video (8 min)**
+**Step 10 — Your final gate: approve the exact video (8 min)**
 
-Only you decide. Say yes only to the file you have just watched to the end. Then open Work → Tasks → Board and move the team's launch video card to Done, or add one and finish it.
+Only you decide. Say yes only to the file you have just watched to the end. Then go back to Work → Tasks → Board: the sample's card Render the launch video began the day in Blocked. The video exists now, so drag that card to Done. Paco may have moved it to Review already.
 
 Prompt — paste into *LahLah OPC → AI assistant → Team: Video production, same chat*:
 
 ```text
-I watched outputs/video/launch.mp4 to the end and I APPROVE this version. Paco, write outputs/video/approvals.md: the file's name and size, today's date, my decision and Remy's verdict. Nobody posts it.
+I watched outputs/video/launch.mp4 to the end and I APPROVE this version. Paco, write outputs/video/approvals.md: the file's name and size, today's date, my decision and Remy's last verdict. Nobody posts it.
 ```
 
-✓ Expected: approvals.md names launch.mp4, its size, today's date, your decision and Remy's verdict.
+✓ Expected: approvals.md names launch.mp4, its size, today's date, your decision and Remy's verdict. No video card is left in Blocked.
 
-**Step 10 — Capture PP Task 3, screenshot B (5 min)**
+**Step 11 — Capture PP Task 3, screenshot B (4 min)**
 
-Take ONE readable screenshot of launch.mp4 playing in your media player, with the player's controls in view. Save it as outputs/video/pp-task3-video.png. Keep research.md, review.md and approvals.md: they are your working evidence.
+Take ONE readable screenshot of launch.mp4 playing in your media player, with the player's controls in view. Save it as outputs/video/pp-task3-video.png. Keep the board and the chat as they are: they are your working evidence.
 
 ✓ Expected: One screenshot of your own video, saved. Together with screenshot A it is your PP Task 3 evidence.
 
-**Step 11 — Reflect: what did the team buy you? (10 min)**
+**Step 12 — Reflect: what did the board buy you? (6 min)**
 
 Compare effort, cost and quality.
 
@@ -2639,29 +2751,32 @@ Paco, sum up the video run: how long it took, how many times the video was made,
 
 #### Test it
 
-> **✓ Test it:** launch.mp4 plays for 20 seconds at 1080 by 1920, review.md says READY FOR THE CEO, and approvals.md names the file you watched.
+> **✓ Test it:** Your four cards are in Done, launch.mp4 plays for 20 seconds at 1080 by 1920 with a voice, and approvals.md names the file you watched.
 >
-> - [ ] research.md gives a source file and a quote for every claim
-> - [ ] script.md has four scenes and you approved it before the video was made
+> - [ ] Your four cards are in Done, each with its result in a comment
+> - [ ] script.md holds the lines you approved, with Remy's corrections
 > - [ ] launch.mp4 plays with a voice and music: 1080 by 1920, 20 seconds
-> - [ ] review.md checks V1 to V9 and approvals.md records your decision
+> - [ ] approvals.md records your decision about that file
 > - [ ] Your screenshot shows your own video playing
 
 #### Troubleshooting
 
 | Symptom | Fix |
 |---|---|
+| A card does not move | Agents pick up cards while Run agents on this Mac (or PC) is on, two cards at a time, and they look about every 15 seconds. Check Company → Company Setting → Agents. In one of our runs a card waited five minutes in Triage, because Paco was still busy: wait, and do not add it twice. |
+| Paco did the work himself | The second line of the card is missing. It must say: leave the work to Vik (or Sam, Vera, Remy). |
+| An agent says it cannot find the script | The result is not in a comment. Open the finished card, copy the script into a comment yourself, and add the next card again. |
+| There is no Add card button | Hub & Spoke is pressed, and its button says Send. Press Kanban above the message box. |
+| Paco asks you to attach the folder | You chose the team in the menu again: that opens a new chat without attachments. Press + → Folder…, choose kopi-kaki and send the prompt again. |
 | This computer cannot make H.264 video, so it is a WebM file | The video is saved as launch.webm. It plays in Chrome or Edge: drag it into a browser window. |
-| A scene lasts from 1 to 15 seconds, or A video is at most 90 seconds long | The video tool refused and told Paco why. He normally corrects it himself. |
-| The page could not be drawn. Make it simpler | A scene was too heavy. Say: use flat colours and one drawing per scene. |
+| A scene lasts from 1 to 15 seconds, or Scene 2: its words take about 6.3 seconds to say | The video tool refused and told Paco why. He normally corrects it himself. Or say: Vera, cut that line to eight words. |
 | Text is cut off at the edge | Say: keep 120 px free at every edge and make no line longer than 18 characters. |
-| The video has no sound | Check the laptop's volume first. Then ask Paco: does the video have a voice and music? The video tool tells him what it made. An app older than 4.27.0 makes silent videos: update it. If the answer says the voice could not be made, the computer has no voice installed: the video keeps its music. |
-| Scene 2: its words take about 6.3 seconds to say | The voice-over line is too long for the scene. Paco normally shortens it himself. Or say: Vera, cut that line to eight words. |
-| The answer stops halfway | A team run with a video uses many model calls. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. |
+| The video has no sound | Check the laptop's volume first. Then ask Paco: does the video have a voice and music? If the answer says the voice could not be made, the computer has no voice installed: the video keeps its music. |
+| The answer stops halfway | A video run uses many model calls. Your plan's usage limit is reached, or a weak model ran out of steps. Wait for the limit to reset, or switch to an API key: Company → AI Providers, press its card, paste the key, choose a model, then Use for all 16 AI agents… |
 
 #### Stretch challenge
 
-Ask Paco for a 9-second version with three scenes for a story post, as launch-short.mp4. Does Remy's checklist still pass?
+Add a fifth card: a 9-second version with three scenes for a story post. Which of the four earlier cards can you use again, and which needs a new review?
 
 ### 3.8 Activity 6 — a scheduled job drafts next week's content
 
@@ -2669,8 +2784,8 @@ A scheduled job starts an agent's work without you: an agent, what it should do,
 
 Automate the start of the work, never the approval: the drafts wait for your APPROVE, EDIT or REJECT. A scheduled run has no folder attached, so it reports text and saves no files. LahLah OPC must be running when the job is due. Switch off any job nobody will read: an unread report still costs model calls.
 
-![The New scheduled job form as it opens: Agent, What the agent should do, Every…, at, What it tells me and Project](courseware/assets/lahlah-opc/v434/new-job.jpg)
-*The New scheduled job form as it opens: Agent, What the agent should do, Every…, at, What it tells me and Project*
+![New scheduled job, filled in for Monday posts. Weekly opens with Monday to Friday pressed: leave only Mon](courseware/assets/lahlah-opc/v50/job-form.jpg)
+*New scheduled job, filled in for Monday posts. Weekly opens with Monday to Friday pressed: leave only Mon*
 
 ### Lab 6 — Activity 6 — Scheduled Jobs Draft Next Week's Posts While You Sleep
 
@@ -2690,8 +2805,8 @@ Automate recurring content work with scheduled jobs, keep a human approval gate 
 - Company → Company Setting → Agents → Run agents on this Mac (or PC) is on. Jobs run while LahLah OPC is open or in the menu bar
 - A scheduled job cannot open your folder: it reads the company pages and reports in words. Pictures and videos are made in a chat
 
-![New scheduled job: agent, task, time and what it tells you](courseware/assets/lahlah-opc/v434/new-job.jpg)
-*New scheduled job: agent, task, time and what it tells you*
+![CEO Update: the report of our own Monday posts run, with one decision for the CEO](courseware/assets/lahlah-opc/v50/ceo-update.jpg)
+*CEO Update: the report of our own Monday posts run, with one decision for the CEO*
 
 #### You will deliver
 
@@ -2712,7 +2827,7 @@ Automate recurring content work with scheduled jobs, keep a human approval gate 
 
 #### Lab files
 
-labs/lab06-scheduled-content-jobs/ — README.md, LAB-06-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.
+labs/lab06-scheduled-content-jobs/ — README.md, LAB-06-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). Every step is a click in an app or a prompt an agent carries out.
 
 #### Step-by-step
 
@@ -2724,7 +2839,7 @@ Open Routines → Scheduled Jobs. The sample has three: Morning brief (Mia), Wee
 
 **Step 2 — Monday 9:00: next week's posts (7 min)**
 
-Press New scheduled job. Agent: Sasha. Paste the text below under What the agent should do. Every…: Weekly, Monday, at 09:00. What it tells me: Only what I must act on. Project: Gula Melaka Cold Brew launch. Press Save.
+Press New scheduled job. Agent: Sasha. Paste the text below under What the agent should do. Press Weekly and set 09:00. Five days are pressed: leave Mon and press the others off. What it tells me: Only what I must act on. Project: Gula Melaka Cold Brew launch. Press Save.
 
 Prompt — paste into *LahLah OPC → Routines → Scheduled Jobs → New scheduled job → What the agent should do*:
 
@@ -2734,13 +2849,14 @@ Draft next week's three social posts for Gula Melaka Cold Brew.
 1. Read the Campaign and Policies pages and the company handbook.
 2. Ask Lin, Farah and Ivy for one post each, for the phase of the campaign that next week falls in.
 3. Check each post against the ten rules.
-4. Report the three drafts, and the one decision the CEO must make. Nobody posts anything.
+4. Begin your report with this line, because only I can approve: CEO: schedule: Approve or change the three drafts for next week today.
+5. Then give the three drafts, each under the name of its network. Nobody posts anything.
 ```
 
 ✓ Expected: The job is in the list, with Sasha's name and its next run.
 
-![The New scheduled job form as it opens. Change Agent to Sasha, choose Weekly, then set the day and time](courseware/assets/lahlah-opc/v434/new-job.jpg)
-*The New scheduled job form as it opens. Change Agent to Sasha, choose Weekly, then set the day and time*
+![The form for Monday posts. Weekly opens with Mon to Fri pressed: leave only Mon](courseware/assets/lahlah-opc/v50/job-form.jpg)
+*The form for Monday posts. Weekly opens with Mon to Fri pressed: leave only Mon*
 
 **Step 3 — Do not wait until Monday (6 min)**
 
@@ -2750,7 +2866,7 @@ On the Scheduled Jobs page, press Run now (the small triangle) on your job's car
 
 **Step 4 — Read what it reports (4 min)**
 
-Open CEO → CEO Update. Sasha's report is there: three drafts and the one decision she needs. Nothing was posted. Open a draft and decide as you did in Activity 4.
+Open CEO → CEO Update. Under Schedules there is one row from Sasha: approve or change the three drafts. Open it and read them. Nothing was posted. Decide as you did in Activity 4.
 
 ✓ Expected: CEO Update shows the drafts, and you approved, edited or rejected each one.
 
@@ -2774,8 +2890,8 @@ Back in Scheduled Jobs, switch your job off, then on again. Off stops it without
 | Symptom | Fix |
 |---|---|
 | The job did not run | Run agents on this computer is off, or the job is switched off. Check Company → Company Setting → Agents. |
-| The run failed | Open it under Execution and read the step that failed. Most often the model's limit was reached. |
-| Nothing in CEO Update | What it tells me was set to Nothing: Execution only. Change it and run the job again. |
+| The run failed | Open it under Execution and read the step that failed. Most often your plan's usage limit was reached. |
+| Nothing in CEO Update | Only what I must act on shows a report whose first line starts with CEO: schedule:. Keep that line in the job, and check that What it tells me is not set to Nothing: Execution only. Then run the job again. |
 | The job tried to save a file | A scheduled job has no folder. Ask for the drafts in its report, and make pictures in a chat. |
 
 #### Stretch challenge
@@ -2890,7 +3006,7 @@ Use an AI assistant (Meta Muse) to plan and produce a consistent multi-episode v
 
 #### Lab files
 
-labs/bonus-micro-drama-meta-muse/ — README.md, LAB-B-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.
+labs/bonus-micro-drama-meta-muse/ — README.md, LAB-B-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). Every step is a click in an app or a prompt an agent carries out.
 
 #### Step-by-step
 
@@ -3046,12 +3162,13 @@ Write episode 6: a stranger in the queue asks Uncle Tan what his dream was. Make
 | Knowledge base | Texts added to one agent, opened when a task needs them |
 | Channel | A messaging app, such as Telegram or WhatsApp, through which you reach an agent |
 | Group chat | A chat with several agents: a lead hands out the parts and each agent answers in its own bubble |
-| Kanban board | Cards that move from To do to Done; people and agents both hold cards |
+| Hub & Spoke | A team whose lead hands out the parts, collects the results and answers once |
+| Kanban board | Cards that move through stages to Done; people and agents both hold cards, and a person approves in Review |
+| OpenAI subscription | Your paid ChatGPT plan, used as the model of your LahLah OPC agents through OpenAI's program Codex |
 | Scheduled job | A schedule that starts an agent's work without a human prompt |
 | Human-in-the-loop | A person approves before an action happens |
 | Human-on-the-loop | A person monitors and can intervene while the agent acts |
 | OpenAI dot | A persistent assistant whose actual access, actions and controls must be inspected |
-| Hub and spoke | One coordinator agent splits a request, briefs the specialists and returns one answer |
 | Agent to agent (A2A) | One agent messages another directly and uses the reply in its own work |
 | LahLah OPC | A free desktop app that puts people and AI agents on one org chart and one Kanban board (Scenarios 2 to 5, Topics 2 and 3) |
 | RAG | Retrieval Augmented Generation — retrieve from a curated corpus, then generate |

@@ -1,38 +1,35 @@
-# Gula Melaka Cold Brew: research for the three posts (31 Dec 2026)
+# Gula Melaka Cold Brew launch research
 
-**Lead with the key message: "A taste of the kopitiam, slow-brewed cold."** (`campaign-brief.md`)
-**No review is about Gula Melaka Cold Brew.** All 60 are dated Aug–Oct 2026; it launches 1 Feb 2027. Never write that tasters or customers liked, loved or tried it.
+Lead with the 12-hour Nanyang steep on Instagram, the Tiong Bahru opening on Facebook, and the founder’s heritage-and-craft story on LinkedIn. Generic cold brew earned the most positive mentions. Hero-specific reactions and launch demand are unconfirmed.
 
-## Three launch angles
-1. **Heritage kopi, modern craft** (Lin, founder's voice): Nanyang-roast coffee, steeped 12 hours. Don't invent founder memories.
-2. **Your new kopi kaki in Tiong Bahru** (Farah): the flagship opens and the drink launches on 1 Feb.
-3. **Gula melaka, coconut cream, cold brew** (Ivy): what's in the cup, served over ice; pre-order from 15 Jan.
+**Assumption:** Rank themes across all 60 review rows, counting each review ID once per theme. Count explicit praise in mixed reviews.
 
-## Three things reviewers liked most (other items, NOT the new drink)
-| Liked | Reviews | IDs |
-|---|---|---|
-| An earlier cold brew (not named) | 9 | R1015, R1020, R1023, R1012, R1030, R1050, R1033, R1017, R1016 |
-| Kaya toast set for breakfast | 6 | R1021, R1004, R1007, R1034, R1036, R1051 |
-| Aroma and cosy outlet | 5 | R1024, R1035, R1041, R1045, R1028 |
+## Three channel angles
 
-Source: `customer-reviews.csv`. Weak evidence: many lines repeat word for word. Don't quote them, and don't carry "not too sweet" (R1017, R1016) over to the new drink.
+| Channel | Angle for the writer |
+|---|---|
+| LinkedIn | Tell the founder’s story of bringing kopitiam heritage into a modern coffee craft, using the flagship opening as the milestone. Keep it a people story and omit the promo code. |
+| Facebook | Give Tiong Bahru neighbours a warm opening-day invitation. Lead with the flagship and the app pre-order and collection dates. |
+| Instagram | Open with the 12-hour steep, then show the pour over ice with gula melaka syrup and coconut cream. Use five hashtags, including #ShiokColdBrew, to meet both the brief and brand-guide limits. |
 
-## Five facts
-1. Nanyang-roast coffee steeped 12 hours, with gula melaka syrup and coconut cream, served over ice; oat-milk option. (`campaign-brief.md`)
-2. SGD 6.80 regular, SGD 7.80 large. (`product-catalogue.csv`)
-3. Available from 1 Feb 2027 at the Tiong Bahru flagship, pop-ups and the Kopi Kaki app. (`campaign-brief.md`)
-4. App pre-orders from 15 Jan; collect from 1 Feb. (`campaign-brief.md`)
-5. SHIOK20: 20% off the first Gula Melaka Cold Brew ordered in the app, valid 1–14 Feb 2027, one per customer. (`campaign-brief.md`)
+Sources: `campaign-brief.md`, `product-catalogue.csv`, `brand-guide.md`, and `compliance-rules.md`. Use the brief or catalogue for public claims and route drafts for human approval.
 
-The flagship **opening** on 1 Feb comes from the CEO's request, not the brief or catalogue.
+## Three most frequent positive review themes
 
-## Writers: keep to these
-- **Lengths that satisfy both the request and `brand-guide.md`:** LinkedIn 120–150 words, no promo code. Facebook 60–80. Instagram 40–80 with exactly 5 hashtags, including #ShiokColdBrew.
-- A code always carries its terms. No health, halal, allergen, "best" or competitor claims. At most 1 Singlish word and 2 emojis; no ALL CAPS words. Disclose AI visuals. (`compliance-rules.md`)
-- Don't promise short waits or low prices: reviews mention 20-minute app waits (R1022, R1048, R1018) and "slightly pricey" (R1049, R1011, R1019, R1013).
+Source: `customer-reviews.csv`. High confidence in the row counts. Representativeness is unknown.
 
-## For the CEO (not for posts)
-- **Needs a person now** (`social-comments.csv`): C16 allergic reaction after a coconut drink; C06 plastic piece in a drink; C18 legal threat; C11 journalist. The file doesn't show whether any was answered.
-- **To confirm before 15 Jan:** can SHIOK20 be used on a pre-order placed before 1 Feb? The brief doesn't say.
+| Theme | Count | Review IDs |
+|---|---:|---|
+| Generic cold brew praise. Seven liked it while asking for a large, and two praised the sweetness balance. | 9 | R1012, R1015, R1016, R1017, R1020, R1023, R1030, R1033, R1050 |
+| Kaya toast set praised as a breakfast choice | 6 | R1004, R1007, R1021, R1034, R1036, R1051 |
+| Great aroma and a cosy outlet | 5 | R1024, R1028, R1035, R1041, R1045 |
 
-**What it means for Kopi Kaki:** sell the launch on what is in the cup and where to get it. Taste praise for this drink has to wait for real tasters.
+No review identifies the hero drink. R1029 reported a watery generic cold brew. Use the review themes as internal audience cues and the verified recipe for hero copy.
+
+## Five verified launch facts
+
+1. The hero drink launches on 1 February 2027 at the Tiong Bahru flagship, at Kopi Kaki pop-ups and through the app. — `campaign-brief.md`
+2. It is Nanyang-roast coffee steeped for 12 hours and finished with gula melaka syrup and coconut cream. — `campaign-brief.md`
+3. Regular is SGD 6.80 (KK-09) and large is SGD 7.80 (KK-09L). — `product-catalogue.csv`
+4. App pre-orders open 15 January 2027, with collection from 1 February. — `campaign-brief.md`
+5. SHIOK20 gives 20% off the first Gula Melaka Cold Brew ordered in the app, valid 1–14 February 2027, once per customer. — `campaign-brief.md`

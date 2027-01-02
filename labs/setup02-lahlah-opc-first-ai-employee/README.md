@@ -23,12 +23,12 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 
 ## Before you start
 - LahLah OPC with Kopi Kaki Co. open, from the Scenario 2 activity. Check the version at the bottom of the left sidebar, or under Company → Company Setting → About: this course needs 4.34.0 or newer. An older app updates itself when it restarts, or install the newest one from the course page
-- A model that works: the OpenRouter key from this morning is enough for this setup. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
+- A ChatGPT account on a paid plan (Plus, Pro, Business or Edu), and its password or passkey at hand. Topics 2 and 3 run on an OpenAI subscription: your paid ChatGPT plan, through OpenAI's own program Codex (Topic 2 Setup, step 3). The agents' work counts towards your plan's usage limits. Without a paid plan, use an API key with credit: your own, or the one your trainer gives the class. The free OpenRouter models allow 50 requests a day (https://openrouter.ai/docs/api/reference/limits), which one activity can use up
 - Nothing extra for step 12: your trainer connects Telegram on the projector. To follow along, have Telegram on your phone
 - Copy this lab's data folder to your Desktop and name it kopi-kaki. Fictional data only
 
 ## Concepts in action
-- Model = the brain; soul.md = the character; system prompt = the orders; tools = the hands; skills = the know-how
+- Model = the brain, here your ChatGPT plan; soul.md = the character; system prompt = the orders; tools = the hands; skills = the know-how
 - A knowledge base is what you hand the agent to look things up in. A memory is what it keeps for itself
 - The company memory is one handbook that all 16 agents read: write a rule once, and every agent follows it
 - A channel lets the agent reach you on your phone. It answers only you
@@ -70,15 +70,17 @@ On the Profile tab, keep the name Mia so that the prompts in this guide fit, or 
 
 ✓ **Expected:** Mia's card, the org chart and the chat all show the new avatar.
 
-### 3 · Model: the brain, chosen for this one agent (10 min)
-Open Company → AI Providers. Nine cards say what can power an agent: a Claude subscription, a Claude API key, an OpenAI subscription (your ChatGPT plan), an OpenAI API key, DeepSeek, Kimi, GLM, MiniMax and OpenRouter. A key: press its card, paste the key, press Connect, then press a model. A subscription works when Claude Code or Codex is installed and signed in on the laptop; your trainer shows that route. Now go back to Mia's editor → AI Model. Powered by: API key, Claude subscription or OpenAI subscription. Choose a Provider and a Model for Mia alone. The other 15 agents keep theirs: a lead can think with a strong model while the writers use a cheap one. Never paste a key into a chat or a screenshot.
+### 3 · Model: give all 16 agents your ChatGPT plan (12 min)
+Everything here is a click. Your plan reaches LahLah OPC through Codex, OpenAI's own program, which keeps your sign-in and runs the model. Your trainer puts Codex on the laptop before this step. Open Company → AI Providers and look at the card OpenAI subscription. If it says Not installed, raise your hand: your trainer prepares the laptop, or you take the API key below.
+Press OpenAI subscription, then Sign in with ChatGPT. A box shows a code: press Copy code, then Open the sign-in page, sign in to ChatGPT, paste the code and agree. Back in the app the card says Signed in with ChatGPT. Press GPT-6.2 Sol, then Use for all 16 AI agents…, then Change 16 agents.
+No paid ChatGPT plan? Press an API key card instead, such as OpenRouter, paste the key from your trainer, press Connect, choose a model and use it for all 16 agents. Never paste a key or a code into a chat or a screenshot.
 
-✓ **Expected:** Mia's card shows the provider and model you chose, and it may differ from Sasha's.
+✓ **Expected:** The top of the page says OpenAI subscription · GPT-6.2 Sol, Ready to work, and 16 AI agents now use it. In Mia's editor → AI Model you can still give her a model of her own.
 
-![Edit Mia → AI Model. Powered by a subscription or a key, with a provider and a model for this agent alone](images/agent-model.jpg)
-*Edit Mia → AI Model. Powered by a subscription or a key, with a provider and a model for this agent alone*
+![Company → AI Providers. OpenAI subscription is signed in with ChatGPT; the model is chosen on the right](images/openai-sub.jpg)
+*Company → AI Providers. OpenAI subscription is signed in with ChatGPT; the model is chosen on the right*
 
-### 4 · Soul: who she is (9 min)
+### 4 · Soul: who she is (8 min)
 On the Profile tab, scroll to Persona. Press Import soul.md… and choose mia/soul.md in your kopi-kaki folder. Read it: character, values, voice. Change one line so that she sounds like your company, for example how she delivers bad news. Press Save. Export soul.md… writes the same text back to a file you can share with a colleague.
 
 **Prompt** — paste into *LahLah OPC → AI assistant → Mia*:
@@ -89,7 +91,7 @@ In two sentences: who are you, and how do you tell me something I will not like?
 
 ✓ **Expected:** Her answer uses the voice you wrote, not a general assistant's.
 
-### 5 · System prompt: what she must do (9 min)
+### 5 · System prompt: what she must do (8 min)
 The next box on the Profile tab is System prompt, kept as instruction.md. The soul says who she is; the system prompt says what she does and what she never does. Open mia/system-prompt.md, copy its text into the box, and add one rule of your own under Never. Press Save.
 
 **Prompt** — paste into *LahLah OPC → AI assistant → New chat → Mia*:
@@ -208,13 +210,16 @@ List what is in the attached kopi-kaki folder. Then read brand-guide.md and tell
 | Symptom | Fix |
 |---|---|
 | The editor has no Export memory.md… button | The app is older than 4.34.0. Open Company → Company Setting → About, press Check for updates if the button is there, restart, and open the editor again. Or install the newest version from the course page. |
-| Mia answers with an error 401 or 429 | 401: the key is wrong, paste it again under Company → AI Providers. 429: the free limit is reached. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. |
-| Claude subscription says Not installed | A subscription needs Claude Code or Codex on the laptop. Use an API key in class. |
+| OpenAI subscription says Not installed | Codex is not on this laptop yet. Ask your trainer to add it, then quit LahLah OPC completely, open it again and press Check again on the card. In a hurry? Use an API key. |
+| ChatGPT does not accept the code | Device code sign-in may be off. Look in ChatGPT under Settings, Security, switch it on, and press Sign in with ChatGPT again. A company or school account may need its administrator: use an API key today. |
+| A company laptop does not allow Codex | Do not fight the IT policy. Use the API key route: press a key card under Company → AI Providers. |
+| Mia stops and names a usage limit | Your plan's usage limit is reached, or a weak model ran out of steps. Wait for the limit to reset, or switch to an API key: Company → AI Providers, press its card, paste the key, choose a model, then Use for all 16 AI agents… |
+| An API key gives an error 401 or 429 | 401: the key is wrong, paste it again. 429: the limit of that key is reached; ask your trainer for another. |
 | The bot does not answer in Telegram | Send the eight-character code again within 15 minutes, and keep LahLah OPC open. A second person who writes to the bot gets no answer: it is yours alone. |
 | Mia says she cannot open files | No folder is attached to this chat. Press + → Folder… again. New chat takes attachments off. |
 | Mia ignores the new instruction | Start a New chat: an instruction is read at the start of a task. |
 
 ## Stretch challenge
-Duplicate Mia, give the copy another soul.md and a cheaper model, and ask both the supplier question from step 5. Which one would you keep?
+Duplicate Mia, give the copy another soul.md and GPT-6 Luna, and ask both the supplier question from step 5. Which one would you keep?
 
 <sub>Part of the WSQ course **Build a Human-AI Workforce with Autonomous AI Agents** (TGS-2024043854) · © 2027 Tertiary Infotech Academy Pte Ltd · www.tertiarycourses.com.sg</sub>

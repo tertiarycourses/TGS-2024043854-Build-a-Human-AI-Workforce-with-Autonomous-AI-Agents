@@ -1,34 +1,50 @@
-LAB 5 — Activity 5 — Your Video Team Makes the Launch Video
+LAB 5 — Activity 5 — Your Video Team on a Kanban Board
 Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
 ========================================================================
 
-[1] PROMPT — 2 · Research and script (14 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, with the kopi-kaki folder attached)
+[1] PROMPT — 2 · Card 1: the claims table (12 min)  (paste into: LahLah OPC → Work → Tasks → Kanban → What should the team do?)
 ------------------------------------------------------------------------
-Paco, we make the 20-second launch video today. First, Vik researches: outputs/video/research.md as a table with claim, source file and exact quote, from campaign-brief.md, product-catalogue.csv, brand-guide.md and customer-reviews.csv in the attached folder. Anything without a source is marked UNVERIFIED and may not be used. Then Sam writes outputs/video/script.md from that table only: four scenes of five seconds, each with on-screen text of at most seven words and a caption line. Then Vera adds a voice-over line to each scene in the same file: at most ten words, written to be said aloud in five seconds, with nothing that is not in Vik's table. End card: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Stop there and show me the script. Do not make the video yet.
+Claims table for the 20-second launch video
+Paco, assign this to Vik and leave the work to Vik.
+Read the Products, Campaign and Policies pages of the Company Ontology. List at most eight facts the video may use, as a table: claim, page, exact words. A fact without a source is marked UNVERIFIED and may not be used.
+When you finish, put the whole table in a comment on this card, so that the next person finds it on the board.
 
-[2] PROMPT — 3 · Check the research: grounding (6 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
+[2] PROMPT — 4 · Card 2: the script, and your approval (14 min)  (paste into: LahLah OPC → Work → Tasks → Kanban → What should the team do?)
 ------------------------------------------------------------------------
-Vik, pick two claims from outputs/video/research.md. For each, show me the exact line in the source file that supports it.
+Script for the 20-second launch video
+Paco, assign this to Sam and leave the work to Sam.
+Take the facts only from the comment on the finished card "Claims table for the 20-second launch video". Write four scenes of five seconds. For each scene: on-screen text of seven words or fewer, one caption line, and one drawing idea without people. The last scene is the end card, which may have more words: Gula Melaka Cold Brew, SGD 6.80, from 1 February 2027, and the small line Made with AI.
+When you finish, put the whole script in a comment on this card.
 
-[3] PROMPT — 5 · Paco makes the video (20 min, mostly the laptop working)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
+[3] PROMPT — 5 · Card 3: the voice-over (10 min)  (paste into: LahLah OPC → Work → Tasks → Kanban → What should the team do?)
 ------------------------------------------------------------------------
-I have read outputs/video/script.md and I APPROVE it as written. Paco, make the video with the video tool: 1080 by 1920 pixels, four scenes of five seconds, saved as outputs/video/launch.mp4.
-Each scene is one page in Kopi Kaki colours: large on-screen text from the script, the caption line below it, and a drawing in CSS or SVG (the drip, the gula melaka swirl, the glass over ice). Use assets/kopi-kaki-logo.png on the end card. No people, no other brands, no health claim.
-Sound: give each scene Vera's voice-over line from the script as its voice, word for word, and choose calm music. Many people watch with the sound off, so the on-screen text must still give the product, the price and the date.
-Then open the video for me and tell me its size, its length, whether it has a voice and music, and what each scene shows.
+Voice-over for the 20-second launch video
+Paco, assign this to Vera and leave the work to Vera.
+Take the script from the comment on the finished card "Script for the 20-second launch video". Write one line for each of the four scenes: ten words or fewer, easy to say aloud in five seconds, and nothing that is not in the script. Read each line once more for tongue-twisters.
+When you finish, put the four lines in a comment on this card.
 
-[4] PROMPT — 7 · An independent review (12 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
+[4] PROMPT — 6 · Card 4: an independent review (10 min)  (paste into: LahLah OPC → Work → Tasks → Kanban → What should the team do?)
 ------------------------------------------------------------------------
-Remy, you did not make this video, so you review it. Read outputs/video/script.md, outputs/video/research.md and video-qa-checklist.md, and ask Paco for the exact pages he used for the four scenes. Check V1 to V9 one by one. Write outputs/video/review.md: PASS or FAIL for each check with what you looked at, and one line at the top: READY FOR THE CEO or SEND BACK. You never approve for me.
+Review before we render the launch video
+Paco, assign this to Remy, who wrote none of it, and leave the work to Remy.
+Read the comments on the three finished cards of today: claims table, script and voice-over for the 20-second launch video. Check four things: every fact in the script and the voice-over is in the claims table; the on-screen text has seven words or fewer, except on the end card; each voice-over line has ten words or fewer; nothing breaks a rule on the Policies page. Answer PASS or FAIL for each, with the words that fail.
+When you finish, put your verdict in a comment on this card: READY FOR THE CEO or SEND BACK.
 
-[5] PROMPT — 8 · One change, and a second look (15 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
+[5] PROMPT — 7 · Paco renders the video in the team's chat (15 min, mostly the laptop working)  (paste into: LahLah OPC → AI assistant → Team: Video production, with the kopi-kaki folder attached)
 ------------------------------------------------------------------------
-Paco, one change: on the end card, make the price and the date twice as large and put the logo above them. Keep the voice and the music as they are. Make the video again under the same name and open it. Remy, check the end card again and update outputs/video/review.md.
+Paco, we render. Read the comments on today's finished cards on the board: the script, the voice-over and Remy's review. I APPROVE the script and the voice-over with the corrections Remy asks for, and no other change. Save the corrected text as outputs/video/script.md.
+Then make the video with the video tool: 1080 by 1920 pixels, four scenes of five seconds, saved as outputs/video/launch.mp4.
+Each scene is one page in Kopi Kaki colours from brand-guide.md: the on-screen text in large letters, the caption line below it, and a drawing in CSS or SVG (the drip, the gula melaka swirl, the glass over ice). Use assets/kopi-kaki-logo.png on the end card. Save the four pages as outputs/video/scene-1.html to scene-4.html as well, so that we can change one later. No people, no other brands, no health claim.
+Sound: give each scene Vera's line as its voice, word for word, and choose calm music. Many people watch with the sound off, so the on-screen text must still give the product, the price and the date. The end card says Made with AI. Open the video for me when it is ready.
 
-[6] PROMPT — 9 · Your final gate: approve the exact video (8 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
+[6] PROMPT — 9 · One change, and a second look (10 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
 ------------------------------------------------------------------------
-I watched outputs/video/launch.mp4 to the end and I APPROVE this version. Paco, write outputs/video/approvals.md: the file's name and size, today's date, my decision and Remy's verdict. Nobody posts it.
+Paco, one change: make the end card stronger. In outputs/video/scene-4.html, take the drawing out and put the logo at the top, 300 px wide. Make SGD 6.80 the largest words on the card, on one line, and the date the second largest, also on one line. Keep every other word, and leave clear space between the lines. Look at the page before you go on. Then make the whole video again from the four saved pages, with the same four voice lines and calm music, under the same name, and open it. Remy, read scene-4.html, compare its words with outputs/video/script.md and answer in one line: PASS or FAIL, and why.
 
-[7] PROMPT — 11 · Reflect: what did the team buy you? (10 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
+[7] PROMPT — 10 · Your final gate: approve the exact video (8 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
+------------------------------------------------------------------------
+I watched outputs/video/launch.mp4 to the end and I APPROVE this version. Paco, write outputs/video/approvals.md: the file's name and size, today's date, my decision and Remy's last verdict. Nobody posts it.
+
+[8] PROMPT — 12 · Reflect: what did the board buy you? (6 min)  (paste into: LahLah OPC → AI assistant → Team: Video production, same chat)
 ------------------------------------------------------------------------
 Paco, sum up the video run: how long it took, how many times the video was made, what Remy caught and what I changed. Compare it with an agency quote of SGD 3,000 and two weeks. Which one line in a team member's instructions would cut my review time next week?

@@ -1,9 +1,7 @@
-On 1 February 2027, our Tiong Bahru flagship opens, neighbours! ☕
+Our Kopi Kaki Co. flagship opens in Tiong Bahru on 1 February 2027. We’d love to see you on opening day, neighbours!
 
-Gula Melaka Cold Brew launches the same day: Nanyang-roast coffee steeped for 12 hours, with gula melaka syrup and coconut cream.
+That’s also when our new Gula Melaka Cold Brew launches. We steep Nanyang-roast coffee cold for 12 hours, then finish it with gula melaka syrup and coconut cream. Regular SGD 6.80, large SGD 7.80.
 
-SGD 6.80 regular, SGD 7.80 large.
+Order ahead in the Kopi Kaki app from 15 January for pickup at the Tiong Bahru flagship from opening day.
 
-Pre-order in the Kopi Kaki app from 15 January and collect from 1 February. Come by with the family and say hello to your new kopi kaki.
-
-Picture made with AI.
+Illustration made with AI.

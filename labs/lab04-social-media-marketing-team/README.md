@@ -1,11 +1,11 @@
-# Lab 4 — Activity 4 — Your Social Media Team: Six Agents in One Group Chat
+# Lab 4 — Activity 4 — Your Social Media Team: a Hub & Spoke of Six Agents
 
-**Day 2 · Topic 3 · 50 min · Several agents in one group chat, one lead · LO2**
+**Day 2 · Topic 3 · 50 min · Hub & Spoke: one lead, five agents · LO2**
 
-> Tick six agents, name the chat and post one brief. Rafi researches, three writers write, Pixel draws a picture for each post, and each answers in its own bubble. You approve every post.
+> You write to one agent, Sasha. She is the hub: work goes out to five spokes and comes back to her. Rafi researches, three writers write, Pixel draws a picture for each post, and you watch every hand-off light up. You approve every post.
 
 ## Goal
-Form a team of agents with different roles, souls and skills in a group chat, coordinate it through a lead with a human approval step, and compare its output and effort with a single agent (LO2; PP Task 3).
+Form a Hub & Spoke team of agents with different roles, souls and skills, coordinate it through a lead with a human approval step, and compare its output and effort with a single agent (LO2; PP Task 3).
 
 ## The business scenario
 You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. The Tiong Bahru flagship opens on 1 Feb 2027 with the Gula Melaka Cold Brew (SGD 6.80, #ShiokColdBrew); until then you sell at weekend pop-ups and take app pre-orders. Your team is two baristas — and the AI agents you set up in this course. The launch needs a post for LinkedIn, one for Facebook and one for Instagram, each in a different voice and each with its own picture. One agent would write three posts that sound the same.
@@ -24,11 +24,12 @@ You are the founder-CEO of Kopi Kaki Co., a fictional Singapore kopi startup. Th
 
 ## Before you start
 - LahLah OPC 4.34.0 or newer with Kopi Kaki Co. open, and the kopi-kaki folder on your Desktop
-- Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class
+- Topics 2 and 3 run on an OpenAI subscription: your paid ChatGPT plan, through OpenAI's own program Codex (Topic 2 Setup, step 3). The agents' work counts towards your plan's usage limits. Without a paid plan, use an API key with credit: your own, or the one your trainer gives the class. The free OpenRouter models allow 50 requests a day (https://openrouter.ai/docs/api/reference/limits), which one activity can use up
 - Copy this lab's data folder into your Desktop/kopi-kaki folder. Keep the files that are already there
 
 ## Concepts in action
-- A group chat is a team you make from the chat: your message goes to the lead, who hands parts to the others
+- Hub & Spoke: your message goes to the lead, the hub, who hands parts to the others, the spokes, and writes one answer. A group chat you make in AI assistant is saved as such a team
+- Work → Tasks → Live team draws it: a dashed orange line while an agent works, a green line when its answer is back
 - Every agent that worked answers in a bubble of its own, so you see who said what
 - Each agent keeps its own soul, skills, model and memory. The company handbook is the one thing they all share
 
@@ -75,8 +76,8 @@ Team, one line each: your job on the launch, and the one file in the attached fo
 ![AI assistant → New group chat…. Tick the agents, choose the lead, press Start chat](images/group-new.jpg)
 *AI assistant → New group chat…. Tick the agents, choose the lead, press Start chat*
 
-### 3 · Post the brief and watch the hand-offs (14 min)
-One message briefs the team. Under the chat a line says who is working. Rafi goes first, then the three writers.
+### 3 · Post the brief and watch the hub at work (14 min)
+Open Work → Tasks → Live team first and keep it beside the chat. Then send one message: it briefs the team. Sasha stands in the centre. The line to Rafi turns orange first, then the lines to the three writers; each turns green when the answer is back. The bubble beside an agent says what it is doing.
 
 **Prompt** — paste into *LahLah OPC → AI assistant → Team: Kopi Social Team*:
 
@@ -88,10 +89,10 @@ Sasha, run it in this order:
 3. Nobody posts anything. End with one table: post, writer, word count, the decision you need from me.
 ```
 
-✓ **Expected:** Bubbles from Rafi, Lin, Farah and Ivy, then Sasha's table, and four chips for the saved files.
+✓ **Expected:** Green lines from the agents that worked, Sasha's table in the chat, and chips for the saved files. Our own run took under five minutes.
 
-![Who said what: each agent that worked has its own bubble above the lead's answer](images/group-chat.jpg)
-*Who said what: each agent that worked has its own bubble above the lead's answer*
+![Work → Tasks → Live team. Every spoke has answered Sasha, and the chat holds her table and the files](images/hub-done.jpg)
+*Work → Tasks → Live team. Every spoke has answered Sasha, and the chat holds her table and the files*
 
 ### 4 · Pixel draws a picture for each post (10 min)
 Each network wants its own shape: LinkedIn and Facebook are wide, Instagram is tall. The picture tool draws a page on your computer and saves it as a PNG. No picture service is called, and no picture leaves your laptop.
@@ -100,7 +101,7 @@ Each network wants its own shape: LinkedIn and Facebook are wide, Instagram is t
 
 ```text
 Pixel, draw one picture for each post with the picture tool, all saved in outputs/social/: linkedin-post.png (1200 by 627 pixels), facebook-post.png (1200 by 630 pixels) and instagram-post.png (1080 by 1350 pixels).
-Each picture: Kopi Kaki colours from brand-guide.md, the logo from assets/kopi-kaki-logo.png, a glass of iced cold brew drawn in CSS or SVG, and the first line of that network's post in large letters. Under it: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Put #ShiokColdBrew at the bottom of the Instagram picture only. No people, no other brands, no health claim.
+Each picture: Kopi Kaki colours from brand-guide.md, the logo from assets/kopi-kaki-logo.png, a glass of iced cold brew drawn in CSS or SVG, and the first line of that network's post in large letters. Under it: Gula Melaka Cold Brew · SGD 6.80 · from 1 February 2027 · Tiong Bahru. Small, at the bottom: Made with AI, and on the Instagram picture #ShiokColdBrew as well. No people, no other brands, no health claim.
 Then make one page, outputs/social/preview.html, that shows the three posts as a follower would see them: under the headings LinkedIn, Facebook and Instagram, each picture with its writer's text beside it. Open that page for me.
 ```
 
@@ -114,7 +115,7 @@ Open the three posts from their chips. Check each against brand-guide.md and com
 ```text
 My decisions:
 - LinkedIn: APPROVE
-- Facebook: EDIT. Farah, put the opening date in the first line and cut the post to 80 words
+- Facebook: EDIT. Farah, put the opening date in the first line, cut the post to 80 words, and save it over outputs/social/facebook.md
 - Instagram: APPROVE, picture included
 Sasha, when Farah is done, write outputs/social/approval-log.md: each post, my decision, today's date and my reason. Nobody posts anything.
 ```
@@ -122,7 +123,7 @@ Sasha, when Farah is done, write outputs/social/approval-log.md: each post, my d
 ✓ **Expected:** Farah's post is shorter, and approval-log.md records three decisions with your reasons.
 
 ### 6 · Capture PP Task 3, screenshot A (3 min)
-Take ONE readable screenshot of your social media post in preview.html: the picture and its caption. One post is enough; all three in one screenshot is better if you can still read them. Save it as outputs/social/pp-task3-post.png. Then see where a post would go. Type: Sasha, open linkedin.com for me in the browser. A box asks Sasha wants to open www.linkedin.com: press Open page. You post nothing in class.
+Take ONE readable screenshot of your social media post in preview.html: the picture and its caption. One post is enough; all three in one screenshot is better if you can still read them. The Facebook part shows the wording from before your edit: ask Pixel to make it again, or use another post. Save it as outputs/social/pp-task3-post.png. Then see where a post would go. Type: Sasha, open linkedin.com for me in the browser. A box asks Sasha wants to open www.linkedin.com: press Open page. You post nothing in class.
 
 ✓ **Expected:** One screenshot of your own post, saved, and LinkedIn open in your browser.
 
@@ -138,7 +139,7 @@ Compare this group chat with Mia working alone yesterday: time to the first draf
 ✓ **Expected:** A five-row table and one recommendation.
 
 ## Verification / checkpoint
-- [ ] Workforce → Teams lists Kopi Social Team with Sasha as lead
+- [ ] Workforce → Teams lists Kopi Social Team as Hub & Spoke, with Sasha as lead
 - [ ] The chat shows separate bubbles for the agents that worked
 - [ ] outputs/social holds research.md, three posts, three pictures, preview.html and approval-log.md
 - [ ] No post contains a health or halal claim
@@ -154,9 +155,10 @@ Compare this group chat with Mia working alone yesterday: time to the first draf
 | Only Sasha answers | The lead did the work alone. Say: hand step 1 to Rafi and step 2 to Lin, Farah and Ivy, and do not write the posts yourself. |
 | A page cannot load anything from the web | Pixel tried to use a picture from the internet. Say: draw it with CSS or SVG, and use the logo from the attached folder. |
 | A picture is blank or the text is cut off | Ask: make the headline at most six words, 96 px high, and keep 80 px free at every edge. Then draw that picture again. |
+| Pixel asks you to attach the folder | You chose the team in the menu again: that opens a new chat without attachments. Press + → Folder…, choose kopi-kaki and send the prompt again. |
 | Only one picture was drawn | Say: Pixel, draw the other two as well, linkedin-post.png and facebook-post.png, then make preview.html again. |
 | No box asks to open the page | Only the agent you write to can open a page, and only an https address. In a group chat that is the lead: write to Sasha. |
-| The answer stops halfway | Six agents use many model calls. Making a website, a deck or a video takes up to 30 model calls in one answer. The free OpenRouter models allow 50 requests a day for an account without credit (https://openrouter.ai/docs/api/reference/limits), so use a paid model for Activities 2 to 5: your own Claude or OpenAI key, an OpenRouter account with credit, or the key your trainer gives the class. Or ask for one post at a time. |
+| The answer stops halfway | Six agents use many model calls. Your plan's usage limit is reached, or a weak model ran out of steps. Wait for the limit to reset, or switch to an API key: Company → AI Providers, press its card, paste the key, choose a model, then Use for all 16 AI agents… Or ask for one post at a time. |
 
 ## Stretch challenge
 Make a second group chat with Lin as lead and only Rafi and Ivy in it. Give it the same brief. What changed when the lead changed?

@@ -70,5 +70,9 @@ echo "==> Render PDFs (pass 2 — with built TOC)"
 "$SOFFICE" --headless --convert-to pdf --outdir "$CW" "$LP" >/dev/null 2>&1
 "$SOFFICE" --headless --convert-to pdf --outdir "$CW" "$LG" >/dev/null 2>&1
 
+echo "==> Learners only click: no install command in labs, prompts page or Learner Guide"
+R="$(cd "$CW/.." && pwd)"
+if grep -rlE "install\.(ps1|sh)|npm (install|i) |brew install|line to paste" "$R/labs" "$R/prompts" "$R"/LG*.md --include='*.md' --include='*.txt' --include='*.html'; then echo "STOP: move it to the trainer's preparation (FG)"; exit 1; fi
+
 echo "==> Done. Artifacts in courseware/:"
 ls -1 "$CW"/*.pptx "$CW"/*.docx "$CW"/*.pdf

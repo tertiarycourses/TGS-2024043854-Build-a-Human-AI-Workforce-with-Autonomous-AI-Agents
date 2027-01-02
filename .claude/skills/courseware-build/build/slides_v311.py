@@ -438,9 +438,9 @@ def premiere_vote(D, C):
 def topic3_summary(D):
     """v3.12 (QA, 10 Dec 2026): Topic 3 closes on a recap, as Topics 1 and 2 close on their labs."""
     K.cards(D, "Topic 3 · Summary", "Your AI Department Now Runs on a Clock, Under Your Approval", [
-        ("Split the work", "Mia is the hub: she breaks one goal into jobs and hands each to the agent with the right tools, model and context.", "users"),
+        ("Split the work", "The lead is the hub: it breaks one goal into jobs and hands each to the agent with the right tools, model and context.", "users"),
         ("Name the failure", "Wrong split, misread intent, wrong assignment, wrong context: your group traced each one in a simulated team.", "alert"),
-        ("Brief a lead", "Sasha ran six agents in one group chat; Paco ran the video team from research to render.", "robot"),
+        ("Brief a lead", "Hub & Spoke: Sasha briefed five agents and answered once. Kanban: Paco's four cards each waited for your yes.", "robot"),
         ("Put it on a clock", "A scheduled job drafts the posts every Monday. Nothing goes out until you approve it.", "clock"),
         ("Guard and ground", "Five security controls limit what agents see and do; RAG answers from Kopi Kaki's own files.", "shield"),
         ("Measure, then change", "Cycle time, first-pass acceptance, cost per accepted item and defect rate, before and after every change.", "check")],

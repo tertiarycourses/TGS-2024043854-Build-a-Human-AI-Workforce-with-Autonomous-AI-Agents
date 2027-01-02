@@ -1,11 +1,9 @@
-Heritage kopi, slow-brewed cold. That is what I am launching on 1 February.
+What I want to bring to the workday is the warmth of a kopitiam.
 
-On that day, our Tiong Bahru flagship opens, and our Gula Melaka Cold Brew makes its debut. We start with Nanyang-roast coffee and steep it for 12 hours. Then come gula melaka syrup and coconut cream, served over ice. There is an oat-milk option too.
+Today, 1 February, we open our Tiong Bahru flagship. For me, it’s a chance to share what I value about Singapore’s coffee heritage: the simple pleasure of sitting down with someone over a cup.
 
-For me, that is heritage kopi with modern craft. I want to bring the warmth of the kopitiam into a cup you can enjoy at your desk. A regular is SGD 6.80 and a large is SGD 7.80.
+We’re marking the opening with our Gula Melaka Cold Brew. We steep Nanyang-roast coffee for 12 hours, then finish it with gula melaka syrup and coconut cream. It’s how I wanted to bring a familiar flavour into a cold brew.
 
-If you order the coffee for your office, here is an idea for your next team round. Pre-order in the Kopi Kaki app from 15 January and collect from 1 February.
+When I think about that first cup leaving the counter, I picture two colleagues taking a moment to catch up. I’d love for the coffee we make in Tiong Bahru to be part of more moments like that.
 
-Picture made with AI.
-
-#KopiKaki #GulaMelakaColdBrew #TiongBahru
+If you’re organising coffee for your team, send us a message here.

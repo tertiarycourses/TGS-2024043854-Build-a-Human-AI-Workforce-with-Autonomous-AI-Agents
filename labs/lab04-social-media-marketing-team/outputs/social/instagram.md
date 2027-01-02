@@ -1,13 +1,7 @@
-Gula melaka, meet coconut cream. 🥥
+Twelve hours in the making.
 
-It's our 12-hour cold brew of Nanyang-roast coffee, served over ice.
+Meet Gula Melaka Cold Brew. We steep Nanyang-roast coffee for 12 hours, finish it with gula melaka syrup and coconut cream, and pour it over ice.
 
-From 1 February 2027 at our Tiong Bahru flagship. Pre-order in the app from 15 January, collect from 1 February.
+Come by our Tiong Bahru flagship on opening day, 1 February, or order ahead in the app. Regular SGD 6.80, large SGD 7.80.
 
-Regular SGD 6.80, large SGD 7.80.
-
-Which size is yours?
-
-Picture made with AI.
-
-#ShiokColdBrew #GulaMelakaColdBrew #ColdBrewSG #TiongBahru #SGCafe
+#ShiokColdBrew #GulaMelakaColdBrew #TiongBahru #NanyangCoffee #SingaporeCoffee

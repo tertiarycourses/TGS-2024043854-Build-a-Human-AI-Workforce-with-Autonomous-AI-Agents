@@ -20,7 +20,7 @@ import workflow_visuals
 workflow_visuals.build()
 import prodoc
 import labs_v34_steps as _ST
-from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316, V40, V41, V42, V43
+from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316, V40, V41, V42, V43, V50
 
 def _find_repo(start):
     env = os.environ.get("COURSE_REPO")
@@ -59,11 +59,12 @@ table(["Item", "Details"], [("Course", C.TITLE), ("Course code", C.COURSE_CODE),
                             ("Trainer deck", f"{C.SHORT_TITLE}-{C.VERSION}.pptx ({_DECK_N} slides). Slide numbers refer to this deck.")])
 h2("Learning Outcomes")
 bullets(C.LEARNING_OUTCOMES)
+table(["Learning unit", "Hours", "Knowledge and abilities (ICT-TEM-4034-1.1)"], [(f"{u['lu']} · {u['title']}", f"{u['hours']} h", ", ".join(u["codes"])) for u in C.LUS])
 h2("Course Structure")
 table(["Topic", "Day", "What you do"], [
     ("1 · " + C.TOPICS[0]["title"], "Day 1 AM", "; ".join(C.TOPICS[0]["items"])),
     ("2 · " + C.TOPICS[1]["title"], "Day 1 PM", "A tour of every LahLah OPC menu; Topic 2 setup (name and avatar, model, soul.md, system prompt, tools, skills, knowledge base, memory.md, Company Memory, Telegram) + Activity 2 website + Activity 3 pitch deck, each by a single agent (PP Task 2)"),
-    ("3 · " + C.TOPICS[2]["title"], "Day 2", "Four ways an AI team fails; group activity on three multi-agent simulators and a live poll; Activity 4 a group chat of agents writes the posts + Activity 5 the video team makes the video (PP Task 3) + Activity 6 a scheduled content job, AI security; bonus: micro-drama with Meta Muse")])
+    ("3 · " + C.TOPICS[2]["title"], "Day 2", "Four ways an AI team fails; group activity on three multi-agent simulators and a live poll; Activity 4 a Hub & Spoke team writes the posts + Activity 5 a Kanban team makes the video (PP Task 3) + Activity 6 a scheduled content job, AI security; bonus: micro-drama with Meta Muse")])
 h2("How to Use the Lab Materials")
 numbered(["Download the course repository (Code → Download ZIP) and unzip it.",
           "Open prompts/index.html in your browser. Pick a lab, click Copy and paste the prompt into the LahLah OPC chat (or the app the page names). It works offline.",
@@ -85,11 +86,11 @@ SC_SRC = {"SC1": [f"Muse Video 2 (Meta, 16 Dec 2026): {_SC.MUSE_VIDEO_NEWS} ; co
           "SC5": ["LahLah OPC 4.14.0, tested 30 December 2026. The message chart is our own test run; a stand-in model wrote its words, so yours will differ. Harbour Desk Pte Ltd is a made-up company"]}
 LAB_SHOTS = {"01": ("workflows/activity-01.png", "Activity 1 workflow model — design diagram, not executed learner evidence"),
              "S2": ("lahlah-opc/v434/agent-profile.jpg", "Edit Mia: every part of one agent, behind six tabs"),
-             "02": ("lahlah-opc/v40/site-chat.jpg", "The trainer's Activity 2 result: one agent, one UX skill, one brief. Your version will differ"),
-             "03": ("lahlah-opc/v40/deck-chat.jpg", "The trainer's Activity 3 result: the deck Mia wrote with the slides tool"),
-             "04": ("lahlah-opc/v40/group-chat.jpg", "Kopi Social Team: one bubble for each agent, then the lead's answer"),
-             "06": ("lahlah-opc/v434/new-job.jpg", "New scheduled job: agent, task, time and what it tells you"),
-             "05": ("lahlah-opc/v40/video-chat.jpg", "The trainer's Activity 5 run in Team: Video production. PP Task 3 uses your own post and video"),
+             "02": ("lahlah-opc/v50/site-chat.jpg", "The trainer's Activity 2 result: one agent, one UX skill, one brief. Your version will differ"),
+             "03": ("lahlah-opc/v50/deck-chat.jpg", "The trainer's Activity 3 result: the deck Mia wrote with the slides tool"),
+             "04": ("lahlah-opc/v50/hub-done.jpg", "Kopi Social Team, Hub & Spoke: every agent has answered Sasha, the lead"),
+             "06": ("lahlah-opc/v50/ceo-update.jpg", "CEO Update: the report of our own Monday posts run, with one decision for the CEO"),
+             "05": ("lahlah-opc/v50/board-live.jpg", "The trainer's Activity 5 run on the Board. PP Task 3 uses your own post and video"),
              "GA": ("simulators/social-working.png", "The social media simulator mid-run: Mia (coordinator) has handed the topic to the team; robots show Working, Done or Waiting for you"),
              "B": ("microdrama/hr-manager-sheet.jpg", "A character set: body without the head, the back, a close-up of the face (from our programmer series)")}
 
@@ -110,7 +111,7 @@ def lab_section(L):
         p(f"Copy every prompt from {PAGES}prompts/#lab-{L['code']}. The printable version is labs/{L['slug']}/LAB-{L['code']}-Instructions.pdf." + (f" All four LahLah OPC activities are also on one page: {PAGES}prompts/lahlah-opc.html." if L["code"] in _SC.OPC_CODES else "") + (f" The settings sheet is labs/{L['slug']}/{_SC.SHEET}." if L["code"] in ("SC2", "SC4") else ""))
     else:
         h3("Lab files")
-        p(f"labs/{L['slug']}/ — README.md, LAB-{L['code']}-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). No step needs a terminal: everything is a click in LahLah OPC or a prompt an agent carries out.")
+        p(f"labs/{L['slug']}/ — README.md, LAB-{L['code']}-Instructions.pdf, COPY-PROMPTS.txt and data/. Every prompt below is also on the Lab Prompts page with a Copy button. Use the training account for Activity 1; from the Topic 2 setup on, drag each lab's data/ into your Desktop/kopi-kaki folder (Finder or File Explorer). Every step is a click in an app or a prompt an agent carries out.")
     h3("Step-by-step")
     for i, st in enumerate(L["steps"], 1):
         _t = re.sub(r"^\s*%d\s*·\s*" % i, "", st['title'])   # a title that carries its own number is not numbered twice
@@ -153,7 +154,7 @@ h1("Before You Begin — Official SWDA AI Subscription")
 p("Check the official MySkillsFuture 'Free AI sub' label and your own eligibility. Singapore Citizens aged 18+ who attend an eligible course ending on 16 September 2026 or later may redeem one free six-month subscription. The WSQ code alone does not prove this course carries the label.")
 numbered(["Find the eligible-course label on MySkillsFuture and check your own eligibility.","Attend the eligible course.","Receive the official notification email with redemption details.","Within 60 days of that notification, submit the linked request form and select your preferred subscription. Selection cannot be changed after submission.","Follow the outcome email and provider activation instructions. Check any provider-specific renewal terms before activating."])
 src("Official guide: https://www.myskillsfuture.gov.sg/content/portal/en/career-resources/career-resources/education-career-personal-development/redeem-ai-subscription.html — checked 2 January 2027.")
-note("Redemption follows eligible attendance. It is not a Day 1 prerequisite. Consumer subscription, agent access and API credits are separate entitlements; use trainer-provisioned lab access.")
+note("Redemption follows eligible attendance. It is not a Day 1 prerequisite. Consumer subscription, agent access and API credits are separate entitlements; Topics 2 and 3 run on a paid ChatGPT plan you already have; without one, use the API key your trainer provides.")
 p(C.CONTACT_TIME_NOTE)
 h1("Topic 1 — " + C.TOPICS[0]["title"])
 h2("1.1 Brief history of AI")
@@ -173,7 +174,7 @@ src("The Straits Times, 24 Aug 2026: https://www.straitstimes.com/tech/new-platf
 h3("2023 → 2026: four engineering lenses")
 table(["Course lens","Focus","Observable mechanism"],[("2023 Prompt Engineering","Goal, audience and output","Specific instruction"),("2024 Context Engineering","Relevant facts and constraints","Selected source records"),("2025 Harness Engineering","Tools, state, checks and limits","Real tool results and approval controls"),("2026 AI Agents","Delegate work and inspect results","Verified artifacts and human decisions")])
 h3("From OpenClaw to hosted agents")
-p("Always-on agents reached people in three forms. **OpenClaw** is a harness you configure on your own computer or server. **Hermes Agent** puts the same idea in a desktop app with memory and reusable skills. **Hosted agents** (Muse, Dots, Duet, Gemini Spark, Grok Bot and Cue) run in the maker's cloud. This is a teaching order, not corporate lineage. A local agent stops when its computer stops; a hosted agent can keep working while your device is off, within its current limits.")
+p("Always-on agents reached people in three forms. **OpenClaw** is a harness you configure on your own computer or server. **LahLah OPC** puts a whole company on your desktop: people and agents on one org chart, with memory, skills and a board. **Hosted agents** (Muse, Dots, Duet, Gemini Spark, Grok Bot and Cue) run in the maker's cloud. This is a teaching order, not corporate lineage. A local agent stops when its computer stops; a hosted agent can keep working while your device is off, within its current limits.")
 h2("1.2 Agentic AI and always-on AI agents")
 p("Agentic AI describes goal-directed systems that plan, act and use feedback; a system may contain one agent or a coordinated team. In this course we focus on an always-on AI agent as a persistent, 24/7-capable agentic system that can work between messages. This is the deployment focus of the course, not a universal definition of all AI agents or an uptime promise. A running host, access, budget and service availability are still required.")
 h2("1.3 Under the hood: how agents work")
@@ -198,10 +199,10 @@ img(os.path.join(SHOTS, "topic1", "patterns-strip.jpg"), "The five collaboration
 table(["Scenario","How it works","Where you see it today"],[
  ("1 · One human, one AI agent","Use case: personal assistant. Your own chief of staff that never clocks off. It works through your inbox and calendar overnight and has a brief, a clash and a draft ready by morning. Let it read and draft; you keep the Send button.","Meta Muse filming the Kopi Kaki New Year 2027 short and emailing it from your Gmail (Scenario 1 activity); the Big Six always-on agents: Meta Muse, OpenAI Dots, Claude Duet, Gemini Spark, Grok Bot and Manus Cue (section 1.6); Mia, your chief of staff in LahLah OPC, answering you on Telegram (Topic 2 setup lab); an assistant that flags a calendar clash before you accept."),
  ("2 · Multiple humans, one AI agent","Use case: chatbot and customer service. One agent on the front line answers every customer at once, clears the routine questions and hands the tricky ones to a person.","Kopi Kaki Co. in LahLah OPC, where the CEO, the head barista and the pop-up barista share Mia, the chief of staff (Scenario 2 activity); Tertiary Infotech Academy's WhatsApp account for learners, and the agents that serve its trainers, finance and admin teams; Klarna's AI assistant, 2.3 million chats in its first month, two-thirds of its customer service chats (Klarna, 27 Feb 2024); a helpdesk bot in a staff group chat."),
- ("3 · One human, multiple AI agents","Use case: one-person company. You are the only human on the payroll; specialist agents do the jobs a startup would hire for and work in parallel while you approve the hand-offs.","Your own company in LahLah OPC, with you as its only human (Scenario 3 activity, PP Task 1); the three multi-agent simulators in Topic 3 (a social media team, a support desk and an animation studio, each run by a coordinator); five LahLah OPC agents making the Day 2 video (Activity 5); six Hermes profiles running a YouTube channel."),
+ ("3 · One human, multiple AI agents","Use case: one-person company. You are the only human on the payroll; specialist agents do the jobs a startup would hire for and work in parallel while you approve the hand-offs.","Your own company in LahLah OPC, with you as its only human (Scenario 3 activity, PP Task 1); the three multi-agent simulators in Topic 3 (a social media team, a support desk and an animation studio, each run by a coordinator); five LahLah OPC agents making the Day 2 video (Activity 5)."),
  ("4 · Multiple humans, multiple AI agents","A whole organisation runs on agents: many people build and run their own, all aimed at shared goals.","Singapore public healthcare: 80,000+ staff built 12,000+ AgentSea agents; Stanford's virtual biotech of 37,000 AI scientist agents; Kopi Kaki Co. in LahLah OPC, where you hire a fourth person and put 16 agents to work in teams (Scenario 4 activity)."),
  ("5 · Inter-company collaboration","Your agent negotiates with their agent. Requests, quotes and data cross the company wall, and people on both sides sign off.","Harbour Desk’s buyer agent asking Kopi Kaki’s agent for a price, message by message, in LahLah OPC (Scenario 5 activity, a rehearsal inside one app); Grok Bots with their own @mail.grokbot.com inbox, where an outside company's email can start a routine; Meta Muse working with Singapore partners such as Grab and Singapore Airlines; Manus Cue agents with their own email, phone and wallet dealing with outside businesses.")])
-p("Real examples shown in class: an assistant flagging a weekend schedule clash (scenario 1), an OpenClaw agent in a trainers' group chat reassigning a course run and reporting a blocker (scenario 2), and six Hermes profiles running a YouTube channel (scenario 3). Third-party names in these screenshots are blurred. As scenarios scale, govern them with named owners, permissions for each role and an audit trail, and treat anything from another company's agent as untrusted until a person verifies it.")
+p("Real examples shown in class: an assistant flagging a weekend schedule clash (scenario 1) and an OpenClaw agent in a trainers' group chat reassigning a course run and reporting a blocker (scenario 2). Third-party names in these screenshots are blurred. As scenarios scale, govern them with named owners, permissions for each role and an audit trail, and treat anything from another company's agent as untrusted until a person verifies it.")
 p("Every scenario has an activity, and you do it as soon as the scenario has been introduced. Scenario 1 starts with the six agents you can hire today (1.6); the five activities follow. Scenarios 2 to 5 all run in LahLah OPC, so what you learn in one carries into the next.")
 h2("1.6 Scenario 1 up close: the Big Six always-on agents")
 p("Six makers will rent you a personal agent that keeps working between messages. Choose by the job you want done, then check three things: who controls it, who can get it, and what it costs. This is a task-selection view, not a performance ranking.")
@@ -339,9 +340,9 @@ table(["Every agent has its own…", "What it means", "Kopi Kaki example"], [
     ("Instructions", "Who it is and its rules (soul.md + system prompt)", "the reviewer never approves on your behalf"),
     ("Context window", "What it is holding in mind — its own memory and session", "each agent keeps its own memory; the team shares the Company Memory")])
 h2("3.2 How agents work together: hub-and-spoke, hand-offs and subagents")
-p("**Hub-and-spoke.** Rather than giving every responsibility to one agent, a multi-agent system divides the work among specialist agents that work toward one goal. A coordinator (the hub) hands out the pieces and collects the results; the specialists (the spokes) each do one piece. In Activity 4 Sasha is the hub of the Kopi Social Team group chat: she hands parts to Rafi, Lin, Farah, Ivy and Pixel. In Activity 5 Paco is the hub of the video team.")
+p("**Hub-and-spoke.** Rather than giving every responsibility to one agent, a multi-agent system divides the work among specialist agents that work toward one goal. A coordinator (the hub) hands out the pieces and collects the results; the specialists (the spokes) each do one piece. In Activity 4 Sasha is the hub of the Kopi Social Team: she hands parts to Rafi, Lin, Farah, Ivy and Pixel. The video team in Activity 5 works differently, on a Kanban board (3.6).")
 img(os.path.join(SHOTS, "workflows", "hub-and-spoke.png"), "The hub-and-spoke model: one coordinator (hub) hands work to specialists (spokes) and combines what comes back", 6.0)
-p("**How a request travels.** (1) Your request enters the coordinator; (2) the coordinator splits it into tasks; (3) the tasks move out to the subagents; (4) the results return to the coordinator; (5) one final response comes back to you. In Activity 5: you ask the video team for a 20-second launch video; Paco hands research to Vik and the script to Sam; you approve the script; Paco renders the video and Remy reviews it; their files (research.md, script.md, launch.mp4, review.md) come back as chips; and Paco reports to you. Nothing ships until you approve the exact video.")
+p("**How a request travels.** (1) Your request enters the coordinator; (2) the coordinator splits it into tasks; (3) the tasks move out to the subagents; (4) the results return to the coordinator; (5) one final response comes back to you. In Activity 4: you ask Sasha for three launch posts; she sends the facts to Rafi, then the writing to Lin, Farah and Ivy and the pictures to Pixel; their work comes back to her; and she gives you one table and the files. Nothing ships until you approve each post.")
 p("**Hand-offs in practice.** “My order arrived damaged. I need a replacement.” A support agent understands the complaint and opens a case; a logistics agent reserves a replacement; a shipping agent books the courier and returns a tracking number; "
   "a customer agent confirms the fix. Each hands a structured message to the next. At Kopi Kaki the same four hand-offs handle “My cold brew pre-order arrived spilled”, with refunds above SGD 20 waiting for you.")
 p("**Task decomposition** turns one large objective into smaller, specialised tasks that subagents can do on their own: understand the request, identify logical subtasks, assign responsibilities, and make sure the outputs can be combined later. Ask five questions in order:")
@@ -349,8 +350,8 @@ table(["Step", "Question", "Answered for Kopi Kaki (Activity 5)"], [
     ("1 · Understand the primary objective", "What is the user actually asking for?", "A 20-second cold brew launch video you can post on 1 Feb"),
     ("2 · Identify independent subtasks", "Which parts can be separated cleanly?", "Research, script, on-screen words, render and review"),
     ("3 · Assign specialisation", "Which subagent is best suited for each task?", "Vik (research), Sam (script), Vera (voice-over), Paco (producer), Remy (review)"),
-    ("4 · Define expected outputs", "What should each subagent return?", "research.md, script.md, launch.mp4, review.md"),
-    ("5 · Plan aggregation", "How will the coordinator combine the results?", "Paco collects the parts; your two approvals close each stage")])
+    ("4 · Define expected outputs", "What should each subagent return?", "A claims table, a script, four voice-over lines, a verdict and launch.mp4"),
+    ("5 · Plan aggregation", "How will the coordinator combine the results?", "Each card waits in Review; you move it to Done, and Paco renders from the finished cards")])
 p("**Subagents.** A coordinator hands a part of the job to another agent, which works in a conversation of its own: it knows only the goal and the context the coordinator writes, and its result comes back to the coordinator. In a LahLah OPC group chat you can watch this happen: each agent that is handed a part answers in its own bubble before the lead writes the final answer. The named agents (Rafi, Paco and the others) stay on the org chart with their own soul, memory and skills; a helper started for one job does not.")
 h2("3.3 Four ways an AI team fails")
 p("A team of agents is not automatically better than one. UC Berkeley researchers traced more than 1,600 runs of 7 multi-agent frameworks and found 14 distinct failure modes, grouped as system-design problems, misalignment between agents and weak verification. Four of them bite first, and all four start at the coordinator:")
@@ -374,7 +375,7 @@ lg_v40.video(globals())
 h2("3.7 Grounding: RAG versus a standard LLM")
 p("A standard LLM answers from what it learned: fluent and cheap, but it does not know your price, dates or latest policy and can state a wrong fact confidently. A retrieval-augmented (RAG) system answers from passages it retrieved, "
   "quotes the approved source and its version, and says INSUFFICIENT EVIDENCE when nothing supports a claim — but it needs source owners, indexing, access control and refresh. "
-  "In Activity 5 the researcher writes claim | source file | exact quote: that table is your RAG audit trail.")
+  "In Activity 5 Vik writes claim | source page | exact words: that table is your RAG audit trail.")
 table(["Test", "Example question", "Correct behaviour"], [
     ("Supported", "What does the cold brew cost?", "Quote the catalogue line: SGD 6.80"),
     ("Partial", "What is the SHIOK20 offer?", "Give the discount AND its terms, or mark incomplete"),
@@ -443,12 +444,13 @@ table(["Term", "Meaning"], [
     ("Knowledge base", "Texts added to one agent, opened when a task needs them"),
     ("Channel", "A messaging app, such as Telegram or WhatsApp, through which you reach an agent"),
     ("Group chat", "A chat with several agents: a lead hands out the parts and each agent answers in its own bubble"),
-    ("Kanban board", "Cards that move from To do to Done; people and agents both hold cards"),
+    ("Hub & Spoke", "A team whose lead hands out the parts, collects the results and answers once"),
+    ("Kanban board", "Cards that move through stages to Done; people and agents both hold cards, and a person approves in Review"),
+    ("OpenAI subscription", "Your paid ChatGPT plan, used as the model of your LahLah OPC agents through OpenAI's program Codex"),
     ("Scheduled job", "A schedule that starts an agent's work without a human prompt"),
     ("Human-in-the-loop", "A person approves before an action happens"),
     ("Human-on-the-loop", "A person monitors and can intervene while the agent acts"),
     ("OpenAI dot", "A persistent assistant whose actual access, actions and controls must be inspected"),
-    ("Hub and spoke", "One coordinator agent splits a request, briefs the specialists and returns one answer"),
     ("Agent to agent (A2A)", "One agent messages another directly and uses the reply in its own work"),
     ("LahLah OPC", "A free desktop app that puts people and AI agents on one org chart and one Kanban board (Scenarios 2 to 5, Topics 2 and 3)"),
     ("RAG", "Retrieval Augmented Generation — retrieve from a curated corpus, then generate"),
@@ -489,7 +491,7 @@ normal = doc.styles["Normal"]; normal.font.name = "Arial"; normal.font.size = Pt
 prodoc.style_headings(doc)
 prodoc.add_cover_page(doc, "Learner Guide", C.TITLE, C.VERSION.lstrip("v"),
                       org_logo=os.path.join(ASSETS, "tertiary-infotech-logo.png"), course_logo=None, course_code=C.COURSE_CODE)
-prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316, V40, V41, V42, V43])
+prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316, V40, V41, V42, V43, V50])
 prodoc.add_toc(doc)
 
 def add_md_runs(par, text, size=None, color=None):

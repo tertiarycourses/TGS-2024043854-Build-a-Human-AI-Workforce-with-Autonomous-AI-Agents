@@ -61,9 +61,9 @@ def topic3_open(D, C):
     section(D, 'Day 2 · Topic 3', C.TOPICS[2]['title'], C.TOPICS[2]['items'],
             sub='Recap: a CEO assistant, then your first AI employee. Today: AI teams that run on a schedule.')
     big_number(D, 'Topic 3 · Two weeks to launch', '6 + 5',
-               'Six agents in one group chat. Five more on a video.',
-               'Yesterday Mia worked alone. Today you run teams in LahLah OPC: six agents write the launch posts and draw a picture for each in one group chat, '
-               'the video team researches, scripts and renders the launch video, and a scheduled job drafts next week’s posts. You approve everything.')
+               'Six agents around one lead. Five more on a board.',
+               'Yesterday Mia worked alone. Today you run teams in LahLah OPC: a Hub & Spoke team of six writes the launch posts and draws a picture for each, '
+               'a Kanban team of five moves the launch video from claims to render, and a scheduled job drafts next week’s posts. You approve everything.')
 
 def video_tools(D):
     s = D.new(); header(D, s, 'Topic 3 · Video skills and tools', 'Three Ways Your Agents Make Video with Code',
@@ -240,7 +240,7 @@ def grounding(D):
                  'Your researcher agent is a small RAG system: it may only say what a source file supports.',
                  ('Standard LLM', 'Answers from what it learned', ['Fluent, fast, cheap to set up.', 'Does not know your price, dates or latest policy.', 'Can state a wrong fact confidently.']),
                  ('Retrieval-augmented (RAG)', 'Answers from passages it retrieved', ['Quotes the approved source and its version.', 'Says INSUFFICIENT EVIDENCE when nothing supports a claim.', 'Needs owners, indexing, access control and refresh.']),
-                 tipt='In Activity 5 the researcher writes claim | source file | exact quote. That table is your RAG audit trail.')
+                 tipt='In Activity 5 Vik writes claim | source page | exact words. That table is your RAG audit trail.')
     tag(D, 'CONCEPT', 'Lewis et al. 2020, Retrieval-Augmented Generation; course design')
     cards(D, 'Topic 3 · Grounding', 'Four Small Tests Reveal Different Failure Modes', [
         ('Supported', '“What does the cold brew cost?” → the catalogue line: SGD 6.80.', 'check'),
@@ -251,7 +251,7 @@ def grounding(D):
     tag(D, 'EVIDENCE', 'Course test design; Kopi Kaki source files')
     s = D.new(); header(D, s, 'Topic 3 · Grounding', 'Refresh Sources Without Reusing Obsolete Advice',
                         'A RAG system is only as current as its last refresh. Maintenance is part of feasibility, not an afterthought.')
-    for i, (n, t, d) in enumerate([('1', 'Change', 'The owner approves price list v2 (SGD 6.80 → 7.20).'), ('2', 'Refresh', 'Re-index the changed passages; retire v1 so it cannot be retrieved.'),
+    for i, (n, t, d) in enumerate([('1', 'Change', 'Say the owner raises a price: list v2, SGD 6.80 → 7.20 (an example).'), ('2', 'Refresh', 'Re-index the changed passages; retire v1 so it cannot be retrieved.'),
                                    ('3', 'Retest', 'Re-run the four tests: supported, partial, unsupported, conflicting.'), ('4', 'Re-review', 'Every post and video that quoted v1 goes back to review.')]):
         x = .6 + i * 3.08
         text(s, x, 2.5, 2.9, 1.2, n, 72, ACC, bold=True, font=SERIF, autofit=False)
@@ -260,9 +260,9 @@ def grounding(D):
     tip(D, s, 'For a regulated business (bank, insurer, clinic) add a named source owner, access control per document and an audit log of every refresh.', y=6.2)
     tag(D, 'CONCEPT', 'Course design')
     table(D, 'Topic 3 · Grounding', 'A Retrieval Evaluation Must Measure More Than Fluency', ['Measure', 'Question it answers', 'How to check it in Activity 5'],
-          [('Relevance', 'Did search return the passage needed?', 'Each claim in research.md points to the right file'),
+          [('Relevance', 'Did search return the passage needed?', 'Each claim on Vik’s card names the right page'),
            ('Support', 'Does the passage actually justify the answer?', 'Read the quoted line yourself for two claims'),
-           ('Latency', 'How long from question to reviewed answer?', 'Card start → reviewer PASS, from run history'),
+           ('Latency', 'How long from question to reviewed answer?', 'Card added → Remy’s verdict, from the times on the cards'),
            ('Cost', 'Ingestion + queries + human review', 'Model spend plus your review minutes')], colw=[2.2, 4.6, 5.3], size=13)
     tag(D, 'EVIDENCE', 'Course evaluation design')
 
@@ -447,17 +447,17 @@ def hub_spoke(D):
     icon(s, 'user', hx, hy, hd)
     text(s, hx - .45, hy + hd + .1, hd + .9, .3, 'Coordinator (hub)', 13, WHITE, bold=True, font=SERIF, align='c', autofit=False)
     text(s, hx - .45, hy + hd + .42, hd + .9, .3, 'Activity 4: Sasha', 11, ACC, bold=True, align='c', autofit=False)
-    tip(D, s, 'Activity 5 has the same shape: Paco leads and makes the video; Vik researches, Sam scripts, Vera writes the voice-over and Remy reviews. In the simulator, Mia plays the hub.', y=6.5, label='SAME SHAPE')
+    tip(D, s, 'Activity 5 swaps the hub for a Kanban board: Paco assigns each card, and only you move it from Review to Done. In the simulator, Mia plays the hub.', y=6.5, label='NEXT SHAPE')
     tag(D, 'CONCEPT', 'Redrawn from trainer-supplied screenshots (v3.5)')
 
 def comm_flow(D):
     s = D.new(dark=True); header(D, s, 'Topic 3 · How agents work together', 'Out to the Spokes, Back to the Hub',
-                                 'Every request makes the same five-step round trip. Here it is with your Activity 5 video team.')
-    steps = [('chat', 'Request in', 'Your request reaches the coordinator.', '“Make a 20-second launch video for the Gula Melaka Cold Brew.”'),
-             ('layers', 'Split', 'The coordinator breaks it into tasks.', 'Paco puts the cards on the video team’s Kanban board.'),
-             ('send', 'Fan out', 'Each task goes to a specialist.', 'Vik researches, Sam scripts, Vera writes the voice-over, Remy reviews.'),
-             ('file', 'Results back', 'Each specialist returns its output.', 'research.md, script.md, launch.mp4, review.md.'),
-             ('check', 'One answer', 'The coordinator answers you once.', 'Paco reports; nothing ships until you approve the exact video.')]
+                                 'Every request makes the same five-step round trip. Here it is with your Activity 4 social team.')
+    steps = [('chat', 'Request in', 'Your request reaches the coordinator.', '“Team, we launch Gula Melaka Cold Brew on 1 February 2027.”'),
+             ('layers', 'Split', 'The coordinator breaks it into tasks.', 'Sasha plans the run: facts first, then posts, then pictures.'),
+             ('send', 'Fan out', 'Each task goes to a specialist.', 'Rafi researches; Lin, Farah and Ivy write; Pixel draws.'),
+             ('file', 'Results back', 'Each specialist returns its output.', 'research.md, three posts, three pictures, preview.html.'),
+             ('check', 'One answer', 'The coordinator answers you once.', 'Sasha checks the ten rules and asks for your APPROVE.')]
     w, gap = 2.3, .15
     for lab, i0, i1, col in [('OUT TO THE SPOKES  →', 0, 2, ACC), ('←  BACK TO THE HUB', 3, 4, TEAL)]:
         x0 = .6 + i0 * (w + gap); x1 = .6 + i1 * (w + gap) + w
@@ -470,7 +470,7 @@ def comm_flow(D):
         text(s, x, 3.9, w, .38, f'0{i + 1} · {t}', 15, WHITE, bold=True, font=SERIF, align='c', autofit=False)
         text(s, x + .05, 4.3, w - .1, .6, g, 12, SOFT, align='c', minpt=9.5)
         card(s, x, 5.0, w, 1.45, fill=K.PANEL, shadow=False)
-        text(s, x + .15, 5.1, w - .3, .25, 'ACTIVITY 5', 9.5, ACC if i < 3 else TEAL, bold=True, autofit=False)
+        text(s, x + .15, 5.1, w - .3, .25, 'ACTIVITY 4', 9.5, ACC if i < 3 else TEAL, bold=True, autofit=False)
         text(s, x + .15, 5.36, w - .3, 1.0, ex, 11.5, LIGHT, minpt=9)
     tag(D, 'CONCEPT', 'Redrawn from trainer-supplied screenshot (v3.5)')
 
@@ -480,9 +480,9 @@ def decomposition(D):
     card(s, .6, 2.85, 3.5, 2.75, fill=ACC_D, shadow=False)
     text(s, .85, 3.05, 3.0, .28, 'ONE LARGE OBJECTIVE', 11, LIGHT, bold=True, autofit=False)
     text(s, .85, 3.4, 3.0, 2.0, 'A 20-second launch video for the Gula Melaka Cold Brew', 21, WHITE, bold=True, font=SERIF, minpt=14, lh=1.12)
-    subs = [('search', 'Gather the launch facts', 'video-researcher'), ('pen', 'Write a 4-scene script', 'scriptwriter'),
-            ('megaphone', 'Record the narration', 'voice-over'), ('film', 'Render the 1080×1920 MP4', 'video-producer'),
-            ('eyecheck', 'Check it against the QA list', 'video-reviewer')]
+    subs = [('search', 'Gather the launch facts', 'Vik'), ('pen', 'Write a 4-scene script', 'Sam'),
+            ('megaphone', 'Write the voice-over lines', 'Vera'), ('film', 'Render the 1080×1920 MP4', 'Paco'),
+            ('eyecheck', 'Check the words and the facts', 'Remy')]
     for i, (ic, t, who) in enumerate(subs):
         y = 2.4 + i * .8
         line(s, 4.1, 4.22, 4.85, y + .31, SOFT, 1.5)
@@ -508,8 +508,8 @@ def framework(D):
     steps = [(ACC, 'user', 'Understand the primary objective', 'What is the user actually asking for?', 'A 20-second cold brew launch video you can post on 1 Feb.'),
              (TEAL, 'search', 'Identify independent subtasks', 'Which parts can be separated cleanly?', 'Research, script, voice-over, render and review.'),
              (PLUM, 'users', 'Assign specialisation', 'Which subagent suits each task best?', 'Vik researches, Sam scripts, Vera writes the voice-over, Remy reviews.'),
-             (OLIVE, 'file', 'Define expected outputs', 'What should each subagent return?', 'research.md · script.md · narration · MP4 · review notes.'),
-             (ACC_D, 'clipboard', 'Plan aggregation', 'How will the coordinator combine the results?', 'Paco collects the parts; your two approvals close each stage.')]
+             (OLIVE, 'file', 'Define expected outputs', 'What should each subagent return?', 'Claims table · script · voice-over lines · MP4 · verdict.'),
+             (ACC_D, 'clipboard', 'Plan aggregation', 'How will the coordinator combine the results?', 'Every result sits on its card; you drag the card to Done.')]
     w = 2.36
     for i, (col, ic, t, q, kk) in enumerate(steps):
         x = .6 + i * (w + .07)

@@ -2,11 +2,11 @@ TOPIC 2 SETUP — Hire Your First AI Employee: Make Mia Yours in LahLah OPC
 Build a Human-AI Workforce with Autonomous AI Agents (TGS-2024043854)
 ========================================================================
 
-[1] PROMPT — 4 · Soul: who she is (9 min)  (paste into: LahLah OPC → AI assistant → Mia)
+[1] PROMPT — 4 · Soul: who she is (8 min)  (paste into: LahLah OPC → AI assistant → Mia)
 ------------------------------------------------------------------------
 In two sentences: who are you, and how do you tell me something I will not like?
 
-[2] PROMPT — 5 · System prompt: what she must do (9 min)  (paste into: LahLah OPC → AI assistant → New chat → Mia)
+[2] PROMPT — 5 · System prompt: what she must do (8 min)  (paste into: LahLah OPC → AI assistant → New chat → Mia)
 ------------------------------------------------------------------------
 A supplier offers 10% off if we pay SGD 800 today. What do you do?
 
