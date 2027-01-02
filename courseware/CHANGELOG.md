@@ -11,6 +11,7 @@
 - **New animated slides**: the two chains, the ChatGPT sign-in, one agent at work, Hub & Spoke, Kanban, and recordings of our own two team runs.
 - **Sample outputs** in `labs/lab02…` to `labs/lab05…` are replaced by new runs on LahLah OPC 4.34.0.
 - FG/AP v28. WA answer key v13: slide numbers and one slide title. Questions, suggested answers, papers, timetable and LU hours unchanged. 227 slides.
+- 3 January 2027, trainer files only: PP answer key v13 shows a sample screenshot for every image the tasks ask for, and FG/AP v29 carry it. Slides, guides, labs, questions and papers unchanged.
 
 ## v4.3 — 2 January 2027
 
