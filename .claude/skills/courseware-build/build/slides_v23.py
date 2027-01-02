@@ -117,12 +117,15 @@ def cta(D,label,url,y=6.08,icon_name='download'):
  t=text(s,1.4,y+.08,11.1,.5,label,16,WHITE,bold=True,font=SERIF,anchor='m',autofit=False);t.click_action.hyperlink.address=url
  return b
 
-MUSE_WEB='https://muse.ai/';MUSE_CODE='H1KWDZ'
+MUSE_WEB='https://muse.ai/'
 def muse_invite(D,kick):
  """Scenario 1 activity (was Activity 1A until v3.12): everyone joins Muse on the web and redeems the trainer's invite code."""
  s=D.new();header(D,s,kick,'Join Meta Muse and Claim 1 Billion Tokens',
   'Sign in with Facebook, key in your trainer’s code within 48 hours, and you both get 1 billion Muse tokens.')
- picture(s,t1a('muse-invite.png'),.6,2.2,maxw=3.45,maxh=4.0)
+ card(s,.6,2.2,3.45,4.0,fill=CHAR)
+ text(s,.85,2.45,2.95,1.3,'1 bn',66,ACC,bold=True,font=SERIF,autofit=False)
+ text(s,.85,3.85,2.95,.8,'Muse tokens for you, and 1 billion for your trainer',16,WHITE,bold=True,font=SERIF,autofit=False)
+ text(s,.85,4.95,2.95,1.0,'Redeem within 48 hours of joining, or the offer lapses.',13,SOFT,autofit=False)
  rx,rw=4.45,8.25
  for i,(ti,de) in enumerate([('Open muse.ai','Sign in with Facebook. It works much like ChatGPT. On your phone? Install Muse from Meta.'),
    ('Settings › General › Usage','Tap Redeem invite code.'),
@@ -132,8 +135,8 @@ def muse_invite(D,kick):
   text(s,rx+.7,yy-.02,rw-.7,.36,ti,16,INK,bold=True,font=SERIF,autofit=False)
   text(s,rx+.7,yy+.36,rw-.7,.42,de,12.5,MUTED,minpt=10)
  card(s,rx,4.9,rw,1.3,fill=CHAR)
- text(s,rx+.35,5.0,3.0,.3,'YOUR TRAINER’S INVITE CODE',11,SOFT,bold=True,autofit=False)
- text(s,rx+.35,5.3,4.2,.8,MUSE_CODE,44,ACC,bold=True,font=MONO,autofit=False,anchor='m')
+ text(s,rx+.35,5.0,3.0,.3,'THE CODE IS NOT ON THIS SLIDE',11,SOFT,bold=True,autofit=False)
+ text(s,rx+.35,5.3,4.4,.8,'Your trainer reads it out now',22,ACC,bold=True,font=SERIF,autofit=False,anchor='m')
  t=text(s,rx+4.7,5.12,3.3,.9,'muse.ai\nclick to open',20,WHITE,bold=True,font=SERIF,align='r',autofit=False)
  t.click_action.hyperlink.address=MUSE_WEB   # shape-level link keeps the white text styling
  tip(D,s,'Joined already? Help the person next to you. The next slide has the video prompt, and Muse works on it while you wait.',y=6.35)
@@ -428,7 +431,7 @@ def big_six(D,mark):
   ('phone','Calls, messages, payments','Takes forwarded calls, emails from its own address and pays within the budget you set.'),
   ('users','Agent teams','Agents share a group chat and a goal; you make the final call.'),
   ('puzzle','Connectors and routines','Gmail, Trip.com, Oura and more; routines repeat your steps; scan a QR code to create an agent.')],
-  [('Get Cue','cue.im on the web, desktop or Android; iOS pending.'),
+  [('Get Cue','cue.im on the web or desktop, or the iPhone or Android app.'),
    ('Invite code','Sign up with an invite code from your trainer or a user.'),
    ('Create an agent','Give it one responsibility and the context it needs.'),
    ('Identity + limits','Choose its email, phone, wallet; set budgets and approvals.'),

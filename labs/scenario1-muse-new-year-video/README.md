@@ -33,12 +33,9 @@ Copy-ready prompts: [`COPY-PROMPTS.txt`](COPY-PROMPTS.txt) or the course [Lab Pr
 ## Steps
 
 ### 1. Join Meta Muse and redeem the invite code (5 min)
-Open https://muse.ai and sign in with your Facebook account, or install Muse from Meta on your phone. Then go to Settings → General → Usage → Redeem invite code and key in H1KWDZ. Do it within 48 hours of joining: you and your trainer each receive 1 billion Muse tokens.
+Open https://muse.ai and sign in with your Facebook account, or install Muse from Meta on your phone. Then go to Settings → General → Usage → Redeem invite code and key in the code your trainer reads out in class. Do it within 48 hours of joining: you and your trainer each receive 1 billion Muse tokens.
 
 ✓ **Expected:** You can chat with Muse and the invite code is accepted.
-
-![Your trainer's invite code, as Muse shows it. Type these six characters under Redeem invite code](images/muse-invite.png)
-*Your trainer's invite code, as Muse shows it. Type these six characters under Redeem invite code*
 
 ### 2. Ask Muse to film the Kopi Kaki short (6 min)
 Swap a scene if you like: the void deck, a rainy window, a cat asleep on a coffee sack. Keep the end card. Meta announced Muse Video 2 on 16 December 2026, with clips up to 30 seconds and sound from one prompt, free within a usage limit and rolling out in stages. If your account has no video yet, ask for a New Year 2027 poster with the same end card and carry on.
@@ -100,7 +97,7 @@ Show me the exact To, Subject, message and attachment or link. Do not send until
 
 | Symptom | Fix |
 |---|---|
-| Invite code rejected | Redeem it within 48 hours of joining. It is H1KWDZ, with the digit one. |
+| Invite code rejected | Redeem it within 48 hours of joining. Ask your trainer to read the six characters again: a one and a letter I look alike. |
 | No video option in Muse | Muse Video 2 is rolling out in stages. Make a New Year poster instead, or share a neighbour's clip. |
 | The shop name or the date is garbled | Ask: keep the scenes, replace the end card with these exact words in large plain capitals, then paste the words again. |
 | Muse cannot attach the video | Save the clip, open Gmail and attach it yourself, or send the share link. |

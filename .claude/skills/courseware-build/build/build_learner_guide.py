@@ -20,7 +20,7 @@ import workflow_visuals
 workflow_visuals.build()
 import prodoc
 import labs_v34_steps as _ST
-from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316, V40, V41, V42
+from version_history import PRIOR, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316, V40, V41, V42, V43
 
 def _find_repo(start):
     env = os.environ.get("COURSE_REPO")
@@ -152,7 +152,7 @@ from data_2026 import CASE_GROUPS, PATTERNS, SOURCES, VIDEOS
 h1("Before You Begin — Official SWDA AI Subscription")
 p("Check the official MySkillsFuture 'Free AI sub' label and your own eligibility. Singapore Citizens aged 18+ who attend an eligible course ending on 16 September 2026 or later may redeem one free six-month subscription. The WSQ code alone does not prove this course carries the label.")
 numbered(["Find the eligible-course label on MySkillsFuture and check your own eligibility.","Attend the eligible course.","Receive the official notification email with redemption details.","Within 60 days of that notification, submit the linked request form and select your preferred subscription. Selection cannot be changed after submission.","Follow the outcome email and provider activation instructions. Check any provider-specific renewal terms before activating."])
-src("Official guide: https://www.myskillsfuture.gov.sg/content/portal/en/career-resources/career-resources/education-career-personal-development/redeem-ai-subscription.html — checked 29 October 2026.")
+src("Official guide: https://www.myskillsfuture.gov.sg/content/portal/en/career-resources/career-resources/education-career-personal-development/redeem-ai-subscription.html — checked 2 January 2027.")
 note("Redemption follows eligible attendance. It is not a Day 1 prerequisite. Consumer subscription, agent access and API credits are separate entitlements; use trainer-provisioned lab access.")
 p(C.CONTACT_TIME_NOTE)
 h1("Topic 1 — " + C.TOPICS[0]["title"])
@@ -254,7 +254,7 @@ src("Video (YouTube Short): 3 steps to set up Grok Bot — https://www.youtube.c
 h3("Manus Cue (reference; early access)")
 p("**What it can do:** gives each agent its own email, phone number, wallet and computer; takes forwarded calls; pays within budgets you set; lets agents work together in a group chat; connects to Gmail, Trip.com and more; repeats your steps as routines; creates an agent from a QR code.")
 p("**How to set it up:**")
-bullets(['Step 1 — Use cue.im on the web, the desktop app or Android; the iOS app is pending review.', 'Step 2 — Sign up with an invite code from your trainer or an existing user during early access.', 'Step 3 — Create an agent and give it one responsibility and the context it needs.', 'Step 4 — Choose its email, phone, wallet and computer; set wallet budgets and which actions need your approval.', 'Step 5 — Connect Gmail or other services, then define routines for steps you repeat. Keep budgets small and require approval for payments, calls and messages.'])
+bullets(['Step 1 — Use cue.im on the web, the desktop app, or the iPhone or Android app.', 'Step 2 — Sign up with an invite code from your trainer or an existing user during early access.', 'Step 3 — Create an agent and give it one responsibility and the context it needs.', 'Step 4 — Choose its email, phone, wallet and computer; set wallet budgets and which actions need your approval.', 'Step 5 — Connect Gmail or other services, then define routines for steps you repeat. Keep budgets small and require approval for payments, calls and messages.'])
 src("Cue by Manus: https://cue.im/ ; Manus 2.0: https://manus.im/blog/introducing-manus-2-0")
 src("Video (YouTube Short): Meet Manus Cue — https://www.youtube.com/shorts/ZW7gCKTLtpo")
 for _c in ("SC1", "SC2", "SC3", "SC4", "SC5"):
@@ -489,7 +489,7 @@ normal = doc.styles["Normal"]; normal.font.name = "Arial"; normal.font.size = Pt
 prodoc.style_headings(doc)
 prodoc.add_cover_page(doc, "Learner Guide", C.TITLE, C.VERSION.lstrip("v"),
                       org_logo=os.path.join(ASSETS, "tertiary-infotech-logo.png"), course_logo=None, course_code=C.COURSE_CODE)
-prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316, V40, V41, V42])
+prodoc.add_version_control(doc, PRIOR + [V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V310, V311, V312, V313, V314, V315, V316, V40, V41, V42, V43])
 prodoc.add_toc(doc)
 
 def add_md_runs(par, text, size=None, color=None):

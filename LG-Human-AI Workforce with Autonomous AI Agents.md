@@ -1,6 +1,6 @@
 # Learner Guide — Build a Human-AI Workforce with Autonomous AI Agents
 
-**TGS-2024043854 · Version 4.2 · 2 January 2027 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
+**TGS-2024043854 · Version 4.3 · 2 January 2027 · Tertiary Infotech Academy Pte Ltd (UEN: 201200696W)**
 
 > Markdown mirror of `courseware/LG-Human-AI Workforce with Autonomous AI Agents.docx` — generated from the same source.
 
@@ -27,7 +27,7 @@ This Learner Guide accompanies the WSQ course **Build a Human-AI Workforce with 
 | Provider | Tertiary Infotech Academy Pte Ltd (UEN: 201200696W) |
 | Course scenario | Kopi Kaki Co. — a fictional Singapore kopi startup you found, launching the Gula Melaka Cold Brew at its Tiong Bahru flagship on 1 Feb 2027 (#ShiokColdBrew) — all company data is fictional |
 | Course repository | https://github.com/tertiarycourses/TGS-2024043854-Build-a-Human-AI-Workforce-with-Autonomous-AI-Agents |
-| Trainer deck | Human-AI Workforce with Autonomous AI Agents-v4.2.pptx (221 slides). Slide numbers refer to this deck. |
+| Trainer deck | Human-AI Workforce with Autonomous AI Agents-v4.3.pptx (221 slides). Slide numbers refer to this deck. |
 
 ### Learning Outcomes
 
@@ -67,7 +67,7 @@ Check the official MySkillsFuture 'Free AI sub' label and your own eligibility. 
 4. Within 60 days of that notification, submit the linked request form and select your preferred subscription. Selection cannot be changed after submission.
 5. Follow the outcome email and provider activation instructions. Check any provider-specific renewal terms before activating.
 
-<sub>Official guide: https://www.myskillsfuture.gov.sg/content/portal/en/career-resources/career-resources/education-career-personal-development/redeem-ai-subscription.html — checked 29 October 2026.</sub>
+<sub>Official guide: https://www.myskillsfuture.gov.sg/content/portal/en/career-resources/career-resources/education-career-personal-development/redeem-ai-subscription.html — checked 2 January 2027.</sub>
 
 > **Note:** Redemption follows eligible attendance. It is not a Day 1 prerequisite. Consumer subscription, agent access and API credits are separate entitlements; use trainer-provisioned lab access.
 
@@ -292,7 +292,7 @@ All bots on one account share a cloud computer, browser logins and connected app
 
 **How to set it up:**
 
-- Step 1 — Use cue.im on the web, the desktop app or Android; the iOS app is pending review.
+- Step 1 — Use cue.im on the web, the desktop app, or the iPhone or Android app.
 - Step 2 — Sign up with an invite code from your trainer or an existing user during early access.
 - Step 3 — Create an agent and give it one responsibility and the context it needs.
 - Step 4 — Choose its email, phone, wallet and computer; set wallet budgets and which actions need your approval.
@@ -344,12 +344,9 @@ Copy every prompt from https://tertiarycourses.github.io/TGS-2024043854-Build-a-
 
 **Step 1 — Join Meta Muse and redeem the invite code (5 min)**
 
-Open https://muse.ai and sign in with your Facebook account, or install Muse from Meta on your phone. Then go to Settings → General → Usage → Redeem invite code and key in H1KWDZ. Do it within 48 hours of joining: you and your trainer each receive 1 billion Muse tokens.
+Open https://muse.ai and sign in with your Facebook account, or install Muse from Meta on your phone. Then go to Settings → General → Usage → Redeem invite code and key in the code your trainer reads out in class. Do it within 48 hours of joining: you and your trainer each receive 1 billion Muse tokens.
 
 ✓ Expected: You can chat with Muse and the invite code is accepted.
-
-![Your trainer's invite code, as Muse shows it. Type these six characters under Redeem invite code](courseware/assets/topic1/muse-invite.png)
-*Your trainer's invite code, as Muse shows it. Type these six characters under Redeem invite code*
 
 **Step 2 — Ask Muse to film the Kopi Kaki short (6 min)**
 
@@ -416,7 +413,7 @@ Show me the exact To, Subject, message and attachment or link. Do not send until
 
 | Symptom | Fix |
 |---|---|
-| Invite code rejected | Redeem it within 48 hours of joining. It is H1KWDZ, with the digit one. |
+| Invite code rejected | Redeem it within 48 hours of joining. Ask your trainer to read the six characters again: a one and a letter I look alike. |
 | No video option in Muse | Muse Video 2 is rolling out in stages. Make a New Year poster instead, or share a neighbour's clip. |
 | The shop name or the date is garbled | Ask: keep the scenes, replace the end card with these exact words in large plain capitals, then paste the words again. |
 | Muse cannot attach the video | Save the clip, open Gmail and attach it yourself, or send the share link. |

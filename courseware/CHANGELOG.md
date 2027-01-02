@@ -1,5 +1,11 @@
 # Courseware change history
 
+## v4.3 — 2 January 2027
+
+- **The Meta Muse invite code is no longer printed.** The trainer reads it out in class.
+- **Manus Cue** has an iPhone app, so the slide and the Learner Guide no longer call it pending. Source dates in the speaker notes corrected.
+- FG/AP v27. 221 slides; timetable, labs, learning outcomes and assessment unchanged.
+
 ## v4.2 — 2 January 2027
 
 - **Topic 2 opens with a guided tour of LahLah OPC** (owner request): 30 slides walk the sidebar from top to bottom on Kopi Kaki Co. Company (profile, ontology, memory, AI providers, settings), CEO (update, goals, appointments, notes), the workforce (org chart, people and agents, the six tabs of an agent, teams and their three structures), projects, tasks, scheduled jobs and agentic workflows, then connectors, skills and channels. It takes 25 minutes inside Topic 2 Part A.
@@ -192,7 +198,7 @@ Includes the v3.0 and v2.9 changes below (neither was published separately).
 
 ## v3.0 — 30 October 2026 (not published separately)
 
-- **Activity 1 in two parts.** *1A, everyone:* join Meta Muse at muse.ai with Facebook, then redeem the trainer's invite code **H1KWDZ** in Settings › General › Usage within 48 hours of joining. You and the trainer each get 1 billion Muse tokens. *1B, if your ChatGPT plan includes dots:* set up an OpenAI Dot and give it a standing job. OpenAI is rolling dots out to Pro and Business Premium, with an Enterprise/Edu/Healthcare beta. Two new visual lab slides show the invite card, a plan check and the embedded Dots setup video. Grok Bot becomes a reference route.
+- **Activity 1 in two parts.** *1A, everyone:* join Meta Muse at muse.ai with Facebook, then redeem the invite code your trainer reads out in Settings › General › Usage within 48 hours of joining. You and the trainer each get 1 billion Muse tokens. *1B, if your ChatGPT plan includes dots:* set up an OpenAI Dot and give it a standing job. OpenAI is rolling dots out to Pro and Business Premium, with an Enterprise/Edu/Healthcare beta. Two new visual lab slides show the invite card, a plan check and the embedded Dots setup video. Grok Bot becomes a reference route.
 - **Try Scenario 2 live.** A new slide after Scenario 2: scan Tertiary Infotech Academy's WhatsApp Business QR code, so the whole class messages one account at once.
 - LG 1.5, 1.7 and the Lesson Plan updated to match; FG/AP v11. Assessment v7 unchanged (slide citations re-bound).
 

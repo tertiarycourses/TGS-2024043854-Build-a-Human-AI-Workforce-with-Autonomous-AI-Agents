@@ -5,7 +5,7 @@ from ccdeck import *
 SWDA='https://www.myskillsfuture.gov.sg/content/portal/en/career-resources/career-resources/education-career-personal-development/redeem-ai-subscription.html'
 ANCHORS={}
 def tag(D,kind,source='Classroom design; verify against supplied data'):
-    s=D.prs.slides[-1]; s.notes_slide.notes_text_frame.text=f'Technical anchor: {kind}\nSource: {source}\nResearch checked: 29 October 2026.\nUse-case designs are teaching scenarios unless explicitly labelled research evidence.'
+    s=D.prs.slides[-1]; s.notes_slide.notes_text_frame.text=f'Technical anchor: {kind}\nSource: {source}\nSources reviewed between October 2026 and January 2027.\nUse-case designs are teaching scenarios unless explicitly labelled research evidence.'
     ANCHORS[D.n]=(kind,source)
 def trace(D,k,title,steps,evidence,source='Classroom workflow design',sub=None):
     flow(D,k,title,steps,sub=sub,tipt=evidence);tag(D,'ARCH',source)
